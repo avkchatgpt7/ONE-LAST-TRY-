@@ -262,7 +262,7 @@ export default function App() {
           </main>
           <footer className="relative z-10 pb-10 pt-4 text-center px-4">
             <p className="font-tech text-[9px] tracking-[0.24em] text-dim/70 leading-relaxed">
-              ONE LAST TRY / 03 DEC - 27 DEC 2026 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
+              ONE LAST TRY / 04 DEC - 28 DEC 2026 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
             </p>
           </footer>
         </div>

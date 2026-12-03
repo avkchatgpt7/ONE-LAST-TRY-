@@ -12,91 +12,91 @@
         "tasks": [
           {
             "id": "anat-d01-1-T",
-            "title": "1-T · General osteology",
+            "title": "1 · The bone as an organ – structure, development and growth of the bones (Theory)",
             "guide": "1-T: Bone types (long/short/flat/irregular/pneumatic/sesamoid); compacta, spongiosa, periosteum, endosteum, marrow; blood supply (aa. nutriciae, periosteal, epiphyseal); enchondral vs desmal ossification; epiphyseal plates; landmark vocabulary (tuberculum, tuberositas, crista, linea, sulcus, fossa, incisura, foramen, canalis, epicondylus).",
             "kind": "theory"
           },
           {
             "id": "anat-d01-1-P",
-            "title": "1-P · Name diaphysis, metaphysis, epiphysis, foramen nutricium and 10 l",
+            "title": "1 · The bone as an organ – structure, development and growth of the bones (Practical)",
             "guide": "On any bone name diaphysis, metaphysis, epiphysis, foramen nutricium and 10 landmark types in Latin. Read growth plates on a child's hand X-ray.",
             "kind": "practical"
           },
           {
             "id": "anat-d01-1-E",
-            "title": "1-E · General osteology essay outline",
+            "title": "1 · The bone as an organ – structure, development and growth of the bones (Essay outline)",
             "guide": "Write the General osteology essay outline from memory using the source template [BJ-general].",
             "kind": "drill"
           },
           {
             "id": "anat-d01-2-T",
-            "title": "2-T · Clavicle, scapula, humerus",
+            "title": "2 · Joints – types. Structure and mechanics (Theory)",
             "guide": "2-T: Clavicle (sulcus m. subclavii, tuberculum conoideum, linea trapezoidea). Scapula (fossae supra/infraspinata, spina, acromion, proc. coracoideus, incisura scapulae, cavitas glenoidalis, tubercula supra/infraglenoidale, angulus inferior). Humerus (caput, collum anatomicum/chirurgicum, tubercula, sulcus intertubercularis, tuberositas deltoidea, sulcus n. radialis, epicondyli, trochlea, capitulum, fossae). Attachments; n. axillaris at surgical neck, n. radialis in groove, n. ulnaris behind medial epicondyle; ossification.",
             "kind": "theory"
           },
           {
             "id": "anat-d01-2-P",
-            "title": "2-P · Practical identification",
+            "title": "2 · Joints – types. Structure and mechanics (Practical)",
             "guide": "Side determination; name 15 landmarks per bone; show muscle attachments; palpate clavicle, acromion, spina scapulae, angulus inferior, epicondyles on yourself.",
             "kind": "practical"
           },
           {
             "id": "anat-d01-2-E",
-            "title": "2-E · Clavicle, scapula, humerus essay outline",
+            "title": "2 · Joints – types. Structure and mechanics (Essay outline)",
             "guide": "Write the Clavicle, scapula, humerus essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d01-24-T",
-            "title": "24-T · General myology",
+            "title": "24 · Structure, subsidiary formations and mechanic of the muscles (Theory)",
             "guide": "24-T: Muscle structure; shapes (fusiform, pennate, digastric, multicaudal); origin/insertion, tendon, aponeurosis; accessory apparatus (fascia, vagina synovialis, bursa, trochlea, sesamoid); agonist/antagonist/synergist; levers; segmental innervation; nomenclature.",
             "kind": "theory"
           },
           {
             "id": "anat-d01-24-P",
-            "title": "24-P · Belly, tendon, aponeurosis, retinaculum, synovial sheath and burs",
+            "title": "24 · Structure, subsidiary formations and mechanic of the muscles (Practical)",
             "guide": "Identify belly, tendon, aponeurosis, retinaculum, synovial sheath and bursa on a specimen; classify 10 muscles by shape.",
             "kind": "practical"
           },
           {
             "id": "anat-d01-24-E",
-            "title": "24-E · General myology essay outline",
+            "title": "24 · Structure, subsidiary formations and mechanic of the muscles (Essay outline)",
             "guide": "Write the General myology essay outline from memory using the source template [MG-general].",
             "kind": "drill"
           },
           {
             "id": "anat-d01-13-T",
-            "title": "13-T · General arthrology + SC and AC joints",
+            "title": "13 · Joints of the shoulder girdle (Theory)",
             "guide": "13-T: Synarthroses (synchondrosis, syndesmosis, synostosis) vs diarthroses (capsule, cavity, cartilage, fluid, disc, meniscus, labrum); classification by axes and shape. SC joint (disc; ligg. sternoclaviculare, interclaviculare, costoclaviculare); AC joint (lig. acromioclaviculare; lig. coracoclaviculare: conoideum + trapezoideum); girdle movements; scapulohumeral rhythm.",
             "kind": "theory"
           },
           {
             "id": "anat-d01-13-P",
-            "title": "13-P · Every ligament on the model",
+            "title": "13 · Joints of the shoulder girdle (Practical)",
             "guide": "Name every ligament on the model; demonstrate girdle movements; palpate the AC joint; spot AC separation on X-ray.",
             "kind": "practical"
           },
           {
             "id": "anat-d01-13-E",
-            "title": "13-E · General arthrology + SC and AC joints essay outline",
+            "title": "13 · Joints of the shoulder girdle (Essay outline)",
             "guide": "Write the General arthrology + SC and AC joints essay outline from memory using the source template [BJ-general].",
             "kind": "drill"
           },
           {
             "id": "anat-d01-14-T",
-            "title": "14-T · Shoulder joint",
+            "title": "14 · Shoulder joint (Theory)",
             "guide": "14-T: Surfaces; labrum; capsule (weak inferiorly, recessus axillaris); lig. coracohumerale, ligg. glenohumeralia, lig. transversum humeri; bursae (subacromialis, subdeltoidea, subscapularis); intracapsular biceps long head; 3 axes with prime movers; relations (n. axillaris, a. circumflexa humeri post.); dislocation; rotator cuff; X-ray.",
             "kind": "theory"
           },
           {
             "id": "anat-d01-14-P",
-            "title": "14-P · Ligaments",
+            "title": "14 · Shoulder joint (Practical)",
             "guide": "Name ligaments; move the model through all axes naming movers; find the intracapsular tendon; locate the axillary nerve at the inferior capsule; read a shoulder AP film.",
             "kind": "practical"
           },
           {
             "id": "anat-d01-14-E",
-            "title": "14-E · Shoulder joint essay outline",
+            "title": "14 · Shoulder joint (Essay outline)",
             "guide": "Write the Shoulder joint essay outline from memory using the source template [BJ].",
             "kind": "drill"
           }
@@ -108,91 +108,91 @@
         "tasks": [
           {
             "id": "anat-d02-32-T",
-            "title": "32-T · Girdle muscles ~ (pectorals, subclavius, serratus anterior)",
+            "title": "32 · Muscles of the shoulder girdle (Theory)",
             "guide": "32-T: Pectoralis major (clavicular, sternocostal, abdominal parts → crista tuberculi majoris; nn. pectorales C5–T1). Pectoralis minor (ribs 3–5 → proc. coracoideus). Subclavius. Serratus anterior (ribs 1–9 → margo medialis; n. thoracicus longus C5–C7; winging). Trapezius, rhomboids, levator scapulae, latissimus (full attachments on Day 11, topic 27). Fascia clavipectoralis.",
             "kind": "theory"
           },
           {
             "id": "anat-d02-32-P",
-            "title": "32-P · Each muscle",
+            "title": "32 · Muscles of the shoulder girdle (Practical)",
             "guide": "Show each muscle; give origin and insertion; demonstrate actions; palpate pectoralis major and serratus anterior; show the winging mechanism.",
             "kind": "practical"
           },
           {
             "id": "anat-d02-32-E",
-            "title": "32-E · Girdle muscles ~ (pectorals, subclavius, serratus anterior) essay outline",
+            "title": "32 · Muscles of the shoulder girdle (Essay outline)",
             "guide": "Write the Girdle muscles ~ (pectorals, subclavius, serratus anterior) essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d02-36-T",
-            "title": "36-T · Shoulder muscles ~ (deltoid + rotator cuff)",
+            "title": "36 · Proper muscles of the shoulder girdle (Theory)",
             "guide": "36-T: Deltoid (clavicle, acromion, spina → tuberositas deltoidea; n. axillaris C5–C6). Supraspinatus (n. suprascapularis; first 15° abduction), infraspinatus, teres minor (axillary), teres major (lower subscapular), subscapularis (subscapular nn.). Cuff insertions: sup/infra/teres minor → tuberculum majus, subscapularis → minus. Foramen quadrilaterum and trilaterum contents.",
             "kind": "theory"
           },
           {
             "id": "anat-d02-36-P",
-            "title": "36-P · The cuff tendons",
+            "title": "36 · Proper muscles of the shoulder girdle (Practical)",
             "guide": "Pin the cuff tendons; show quadrilateral and triangular spaces and what passes through each.",
             "kind": "practical"
           },
           {
             "id": "anat-d02-36-E",
-            "title": "36-E · Shoulder muscles ~ (deltoid + rotator cuff) essay outline",
+            "title": "36 · Proper muscles of the shoulder girdle (Essay outline)",
             "guide": "Write the Shoulder muscles ~ (deltoid + rotator cuff) essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d02-37-T",
-            "title": "37-T · Arm muscles",
+            "title": "37 · Muscles of the arm. Arm fascia (Theory)",
             "guide": "37-T: Biceps (long head from tub. supraglenoidale, short from coracoid → tuberositas radii; aponeurosis bicipitalis), coracobrachialis (pierced by n. musculocutaneus C5–C6), brachialis, triceps (3 heads; n. radialis C6–C8), anconeus. Fascia brachii, septa, anterior/posterior compartments.",
             "kind": "theory"
           },
           {
             "id": "anat-d02-37-P",
-            "title": "37-P · The compartments and the nerve for each",
+            "title": "37 · Muscles of the arm. Arm fascia (Practical)",
             "guide": "Identify the compartments and the nerve for each; palpate the biceps tendon; show the musculocutaneous nerve piercing coracobrachialis.",
             "kind": "practical"
           },
           {
             "id": "anat-d02-37-E",
-            "title": "37-E · Arm muscles essay outline",
+            "title": "37 · Muscles of the arm. Arm fascia (Essay outline)",
             "guide": "Write the Arm muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d02-223-T",
-            "title": "223-T · Regio deltoidea",
+            "title": "223 · Regio deltoidea (Theory)",
             "guide": "223-T: Borders; layers (skin, fascia deltoidea, deltoid, bursa subdeltoidea, surgical neck); n. axillaris + a. circumflexa humeri post. via the quadrilateral space; n. cutaneus brachii lateralis sup.; subacromial space.",
             "kind": "theory"
           },
           {
             "id": "anat-d02-223-P",
-            "title": "223-P · The layers and the quadrilateral space with its nerve",
+            "title": "223 · Regio deltoidea (Practical)",
             "guide": "Show the layers and the quadrilateral space with its nerve; mark the safe injection zone; relate the surgical neck to the nerve.",
             "kind": "practical"
           },
           {
             "id": "anat-d02-223-E",
-            "title": "223-E · Regio deltoidea essay outline",
+            "title": "223 · Regio deltoidea (Essay outline)",
             "guide": "Write the Regio deltoidea essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d02-209-T",
-            "title": "209-T · Infraclavicular region",
+            "title": "209 · Regio infraclavicularis (Theory)",
             "guide": "209-T: Trigonum clavipectorale (Mohrenheim; clavicle, pectoralis major, deltoid); v. cephalica entering through the clavipectoral fascia; a. thoracoacromialis; relation to axillary vessels; subclavian vein access; infraclavicular nodes.",
             "kind": "theory"
           },
           {
             "id": "anat-d02-209-P",
-            "title": "209-P · The deltopectoral groove and triangle",
+            "title": "209 · Regio infraclavicularis (Practical)",
             "guide": "Locate the deltopectoral groove and triangle; follow the cephalic vein to its entry; identify the coracoid process.",
             "kind": "practical"
           },
           {
             "id": "anat-d02-209-E",
-            "title": "209-E · Infraclavicular region essay outline",
+            "title": "209 · Regio infraclavicularis (Essay outline)",
             "guide": "Write the Infraclavicular region essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -204,91 +204,91 @@
         "tasks": [
           {
             "id": "anat-d03-93-T",
-            "title": "93-T · Vessel wall, collaterals",
+            "title": "93 · Structure of the blood vessel wall. Arteries, veins, capillaries (Theory)",
             "guide": "93-T: Tunica intima/media/adventitia; elastic vs muscular vs mixed arteries; vasa vasorum; capillary types; venous valves; arterial vs venous wall differences; terms: trunk, branch, collateral, anastomosis, rete; collateral circulation; vein-nerve-artery bundles.",
             "kind": "theory"
           },
           {
             "id": "anat-d03-93-P",
-            "title": "93-P · Distinguish artery/vein/nerve by wall, lumen, colour and valves",
+            "title": "93 · Structure of the blood vessel wall. Arteries, veins, capillaries (Practical)",
             "guide": "On a specimen distinguish artery/vein/nerve by wall, lumen, colour and valves; point to an anastomosis and a collateral.",
             "kind": "practical"
           },
           {
             "id": "anat-d03-93-E",
-            "title": "93-E · Vessel wall, collaterals essay outline",
+            "title": "93 · Structure of the blood vessel wall. Arteries, veins, capillaries (Essay outline)",
             "guide": "Write the Vessel wall, collaterals essay outline from memory using the source template [A-general].",
             "kind": "drill"
           },
           {
             "id": "anat-d03-100-T",
-            "title": "100-T · Axillary artery",
+            "title": "100 · Axillary and brachial arteries (Theory)",
             "guide": "100-T: Parts 1–3 relative to pectoralis minor. Branches: a. thoracica suprema (1st); a. thoracoacromialis, a. thoracica lateralis (2nd); a. subscapularis (→ a. circumflexa scapulae, a. thoracodorsalis), aa. circumflexae humeri ant./post. (3rd). Scapular anastomosis with the subclavian; cords' relation to the artery; v. axillaris.",
             "kind": "theory"
           },
           {
             "id": "anat-d03-100-P",
-            "title": "100-P · Each branch from its origin",
+            "title": "100 · Axillary and brachial arteries (Practical)",
             "guide": "Trace each branch from its origin; show the scapular anastomosis; identify the cords around the artery; palpate the axillary pulse.",
             "kind": "practical"
           },
           {
             "id": "anat-d03-100-E",
-            "title": "100-E · Axillary artery essay outline",
+            "title": "100 · Axillary and brachial arteries (Essay outline)",
             "guide": "Write the Axillary artery essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d03-210-T",
-            "title": "210-T · Axillary region",
+            "title": "210 · Regio axillaris (Theory)",
             "guide": "210-T: Four walls (anterior: pectoralis major/minor + clavipectoral fascia; posterior: subscapularis, teres major, latissimus; medial: serratus anterior + ribs 1–4; lateral: humerus with biceps/coracobrachialis). Apex = cervicoaxillary canal; base = skin/fascia axillaris. Triangles (clavipectoral, subpectoral, subscapular). Contents; n. thoracicus longus; n. thoracodorsalis; nodes (see 119); pus spread.",
             "kind": "theory"
           },
           {
             "id": "anat-d03-210-P",
-            "title": "210-P · The walls and triangles",
+            "title": "210 · Regio axillaris (Practical)",
             "guide": "Show the walls and triangles; relate the cords to the artery; locate the nerves on the medial and posterior walls.",
             "kind": "practical"
           },
           {
             "id": "anat-d03-210-E",
-            "title": "210-E · Axillary region essay outline",
+            "title": "210 · Regio axillaris (Essay outline)",
             "guide": "Write the Axillary region essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d03-224-T",
-            "title": "224-T · Regio brachii anterior",
+            "title": "224 · Regio brachii anterior (Theory)",
             "guide": "224-T: Sulcus bicipitalis medialis (a./v. brachialis, n. medianus, n. ulnaris, n. cutaneus antebrachii med., v. basilica) and lateralis (v. cephalica, n. musculocutaneus → n. cutaneus antebrachii lat.). Median nerve crossing the artery from lateral to medial; fascial compartments.",
             "kind": "theory"
           },
           {
             "id": "anat-d03-224-P",
-            "title": "224-P · The brachial pulse and the BP cuff site",
+            "title": "224 · Regio brachii anterior (Practical)",
             "guide": "Locate the brachial pulse and the BP cuff site; show the median nerve crossing; show the musculocutaneous nerve between biceps and brachialis.",
             "kind": "practical"
           },
           {
             "id": "anat-d03-224-E",
-            "title": "224-E · Regio brachii anterior essay outline",
+            "title": "224 · Regio brachii anterior (Essay outline)",
             "guide": "Write the Regio brachii anterior essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d03-225-T",
-            "title": "225-T · Regio brachii posterior",
+            "title": "225 · Regio brachii posterior (Theory)",
             "guide": "225-T: Triceps; canalis humeromuscularis (n. radialis + a. profunda brachii) in the sulcus n. radialis; n. radialis piercing the lateral intermuscular septum; n. ulnaris piercing the medial septum and running behind the medial epicondyle; collateral anastomosis around the elbow; injury sites.",
             "kind": "theory"
           },
           {
             "id": "anat-d03-225-P",
-            "title": "225-P · The radial groove contents and the septum perforation",
+            "title": "225 · Regio brachii posterior (Practical)",
             "guide": "Show the radial groove contents and the septum perforation; mark the site of radial nerve injury in a shaft fracture.",
             "kind": "practical"
           },
           {
             "id": "anat-d03-225-E",
-            "title": "225-E · Regio brachii posterior essay outline",
+            "title": "225 · Regio brachii posterior (Essay outline)",
             "guide": "Write the Regio brachii posterior essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -300,91 +300,91 @@
         "tasks": [
           {
             "id": "anat-d04-15-T",
-            "title": "15-T · Forearm bones, elbow and radioulnar joints",
+            "title": "15 · Elbow joint. Connections of the bones of the forearm (Theory)",
             "guide": "15-T: Ulna (olecranon, proc. coronoideus, incisura trochlearis/radialis, tuberositas, crista m. supinatoris, caput, proc. styloideus). Radius (caput, collum, tuberositas, incisura ulnaris, proc. styloideus, tuberculum dorsale [Lister]). Elbow (humeroulnar, humeroradial, proximal radioulnar; ligg. collateralia radiale/ulnare, lig. anulare radii); flexion/extension and pronation/supination axes with muscles; Hueter line/triangle; distal radioulnar joint; membrana interossea; supracondylar fracture risk to brachial a./median n.",
             "kind": "theory"
           },
           {
             "id": "anat-d04-15-P",
-            "title": "15-P · Practical identification",
+            "title": "15 · Elbow joint. Connections of the bones of the forearm (Practical)",
             "guide": "Side determination; landmarks; ligaments on the model; palpate olecranon and both epicondyles (Hueter); read an elbow X-ray.",
             "kind": "practical"
           },
           {
             "id": "anat-d04-15-E",
-            "title": "15-E · Forearm bones, elbow and radioulnar joints essay outline",
+            "title": "15 · Elbow joint. Connections of the bones of the forearm (Essay outline)",
             "guide": "Write the Forearm bones, elbow and radioulnar joints essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d04-38-T",
-            "title": "38-T · Anterior forearm muscles",
+            "title": "38 · Muscles of the forearm – anterior and lateral group (Theory)",
             "guide": "38-T: Superficial: pronator teres, FCR, palmaris longus, FCU, FDS. Deep: FDP, FPL, pronator quadratus. Common flexor origin (medial epicondyle). Nerves: median (anterior interosseous), ulnar (FCU + medial half of FDP). Pirogov (Parona) space.",
             "kind": "theory"
           },
           {
             "id": "anat-d04-38-P",
-            "title": "38-P · The layers",
+            "title": "38 · Muscles of the forearm – anterior and lateral group (Practical)",
             "guide": "Identify the layers; follow the tendons into the canalis carpi; name the nerve for each; palpate the tendons at the wrist.",
             "kind": "practical"
           },
           {
             "id": "anat-d04-38-E",
-            "title": "38-E · Anterior forearm muscles essay outline",
+            "title": "38 · Muscles of the forearm – anterior and lateral group (Essay outline)",
             "guide": "Write the Anterior forearm muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d04-39-T",
-            "title": "39-T · Posterior forearm muscles",
+            "title": "39 · Muscles of the forearm – posterior group. Forearm fascia (Theory)",
             "guide": "39-T: Superficial: brachioradialis, ECRL, ECRB, extensor digitorum, EDM, ECU, anconeus. Deep: supinator, APL, EPB, EPL, extensor indicis. N. radialis → r. profundus → n. interosseus posterior (arcade of Frohse). Retinaculum compartments 1–6 (APL/EPB | ECRL/ECRB | EPL | ED/EI | EDM | ECU); anatomical snuffbox.",
             "kind": "theory"
           },
           {
             "id": "anat-d04-39-P",
-            "title": "39-P · The six compartments",
+            "title": "39 · Muscles of the forearm – posterior group. Forearm fascia (Practical)",
             "guide": "Name the six compartments; show the snuffbox borders and the radial artery; follow the deep radial branch through the supinator; EPL around the Lister tubercle.",
             "kind": "practical"
           },
           {
             "id": "anat-d04-39-E",
-            "title": "39-E · Posterior forearm muscles essay outline",
+            "title": "39 · Muscles of the forearm – posterior group. Forearm fascia (Essay outline)",
             "guide": "Write the Posterior forearm muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d04-226-T",
-            "title": "226-T · Fossa cubitalis",
+            "title": "226 · Regio cubiti (Theory)",
             "guide": "226-T: Borders (pronator teres, brachioradialis, epicondylar line); floor (brachialis, supinator); roof (aponeurosis bicipitalis, v. mediana cubiti). Contents lateral → medial: n. radialis (deep, in lateral sulcus), biceps tendon, a. brachialis (bifurcates at radial neck), n. medianus. Nodi cubitales; venipuncture.",
             "kind": "theory"
           },
           {
             "id": "anat-d04-226-P",
-            "title": "226-P · Borders and contents",
+            "title": "226 · Regio cubiti (Practical)",
             "guide": "Identify borders and contents; locate the bifurcation and the superficial veins; mark the venipuncture site and the aponeurosis protecting the artery.",
             "kind": "practical"
           },
           {
             "id": "anat-d04-226-E",
-            "title": "226-E · Fossa cubitalis essay outline",
+            "title": "226 · Regio cubiti (Essay outline)",
             "guide": "Write the Fossa cubitalis essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d04-101-T",
-            "title": "101-T · Brachial and forearm arteries",
+            "title": "101 · Radial and ulnar arteries (Theory)",
             "guide": "101-T: A. brachialis → a. profunda brachii, aa. collaterales ulnaris sup./inf. Bifurcation → a. radialis (a. recurrens radialis, r. palmaris superficialis) and a. ulnaris (a. recurrens ulnaris, a. interossea communis → anterior/posterior interossea). Arcus palmaris superficialis/profundus, rete carpale; pulse sites; collateral circulation around the elbow.",
             "kind": "theory"
           },
           {
             "id": "anat-d04-101-P",
-            "title": "101-P · The arteries on a cadaver",
+            "title": "101 · Radial and ulnar arteries (Practical)",
             "guide": "Trace the arteries on a cadaver; find the interosseous branches; palpate radial/ulnar/brachial pulses; show the Allen test.",
             "kind": "practical"
           },
           {
             "id": "anat-d04-101-E",
-            "title": "101-E · Brachial and forearm arteries essay outline",
+            "title": "101 · Radial and ulnar arteries (Essay outline)",
             "guide": "Write the Brachial and forearm arteries essay outline from memory using the source template [A].",
             "kind": "drill"
           }
@@ -396,91 +396,91 @@
         "tasks": [
           {
             "id": "anat-d05-16-T",
-            "title": "16-T · Hand bones",
+            "title": "16 · Wrist joints (Theory)",
             "guide": "16-T: Proximal row (scaphoideum, lunatum, triquetrum, pisiforme), distal row (trapezium, trapezoideum, capitatum, hamatum + hamulus); sulcus carpi, eminentiae carpi; metacarpals I–V, phalanges, sesamoids; ossification; scaphoid fracture and blood supply.",
             "kind": "theory"
           },
           {
             "id": "anat-d05-16-P",
-            "title": "16-P · Each carpal bone and the side",
+            "title": "16 · Wrist joints (Practical)",
             "guide": "Identify each carpal bone and the side; palpate scaphoid, pisiform, hamulus; read a hand X-ray for age.",
             "kind": "practical"
           },
           {
             "id": "anat-d05-16-E",
-            "title": "16-E · Hand bones essay outline",
+            "title": "16 · Wrist joints (Essay outline)",
             "guide": "Write the Hand bones essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d05-17-T",
-            "title": "17-T · Wrist and hand joints",
+            "title": "17 · Carpo-metacarpal joints. Joints of the fingers (Theory)",
             "guide": "17-T: Radiocarpal (radius + disc; scaphoid, lunatum, triquetrum), midcarpal, CMC I (saddle, opposition), MCP (ellipsoid), IP (hinge); ligaments (collateral, palmar radiocarpal, interosseous); axes and movements with muscles.",
             "kind": "theory"
           },
           {
             "id": "anat-d05-17-P",
-            "title": "17-P · The ligaments",
+            "title": "17 · Carpo-metacarpal joints. Joints of the fingers (Practical)",
             "guide": "Name the ligaments; demonstrate thumb opposition and radial/ulnar deviation; X-ray wrist.",
             "kind": "practical"
           },
           {
             "id": "anat-d05-17-E",
-            "title": "17-E · Wrist and hand joints essay outline",
+            "title": "17 · Carpo-metacarpal joints. Joints of the fingers (Essay outline)",
             "guide": "Write the Wrist and hand joints essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d05-40-T",
-            "title": "40-T · Hand muscles",
+            "title": "40 · Muscles of the hand (Theory)",
             "guide": "40-T: Thenar (APB, FPB, opponens pollicis, adductor pollicis), hypothenar (ADM, FDM, ODM), lumbricals (I–II median, III–IV ulnar), interossei (DAB/PAD), palmaris brevis. Median recurrent branch → thenar; ulnar deep branch → rest. Fibrous and synovial sheaths of the fingers; the V-finger and thumb sheaths communicate; dorsal aponeurosis.",
             "kind": "theory"
           },
           {
             "id": "anat-d05-40-P",
-            "title": "40-P · Each",
+            "title": "40 · Muscles of the hand (Practical)",
             "guide": "Identify each; test opposition and adduction (Froment); show sheaths and pulleys.",
             "kind": "practical"
           },
           {
             "id": "anat-d05-40-E",
-            "title": "40-E · Hand muscles essay outline",
+            "title": "40 · Muscles of the hand (Essay outline)",
             "guide": "Write the Hand muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d05-227-T",
-            "title": "227-T · Forearm regions",
+            "title": "227 · Regio antebrachii anterior (Theory)",
             "guide": "227-T: Three bundles: radial (a., vv., superficial radial n. under brachioradialis), median (n. medianus between FDS and FDP + a. mediana), ulnar (a. + n. ulnaris under FCU). Posterior: n. + a. interossea posterior; fascial compartments; Pirogov space.",
             "kind": "theory"
           },
           {
             "id": "anat-d05-227-P",
-            "title": "227-P · The three bundles",
+            "title": "227 · Regio antebrachii anterior (Practical)",
             "guide": "Identify the three bundles; show the pulse sites; show Pirogov's space.",
             "kind": "practical"
           },
           {
             "id": "anat-d05-227-E",
-            "title": "227-E · Forearm regions essay outline",
+            "title": "227 · Regio antebrachii anterior (Essay outline)",
             "guide": "Write the Forearm regions essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d05-228-T",
-            "title": "228-T · Wrist region",
+            "title": "228 · Regio antebrachii posterior (Theory)",
             "guide": "228-T: Canalis carpi (flexor retinaculum, tubercles of scaphoid/trapezium and pisiform/hamate; n. medianus, 4 FDS, 4 FDP, FPL; FCR in its own canal). Canalis ulnaris (Guyon). Extensor retinaculum compartments; synovial sheaths; carpal tunnel syndrome.",
             "kind": "theory"
           },
           {
             "id": "anat-d05-228-P",
-            "title": "228-P · The tunnel landmarks",
+            "title": "228 · Regio antebrachii posterior (Practical)",
             "guide": "Palpate the tunnel landmarks; open the retinaculum and name the contents; show Guyon's canal.",
             "kind": "practical"
           },
           {
             "id": "anat-d05-228-E",
-            "title": "228-E · Wrist region essay outline",
+            "title": "228 · Regio antebrachii posterior (Essay outline)",
             "guide": "Write the Wrist region essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -492,73 +492,73 @@
         "tasks": [
           {
             "id": "anat-d06-229-T",
-            "title": "229-T · Palm",
+            "title": "229 · Dorsum manus (Theory)",
             "guide": "229-T: Aponeurosis palmaris (Dupuytren); middle palmar and thenar spaces; arcus palmaris superficialis (level of the distal border of the abducted thumb) and profundus (1–1.5 cm proximal); aa. digitales; n. medianus (3½ digits) and n. ulnaris (1½); synovial sheaths; Kanavel signs.",
             "kind": "theory"
           },
           {
             "id": "anat-d06-229-P",
-            "title": "229-P · The arch landmarks",
+            "title": "229 · Dorsum manus (Practical)",
             "guide": "Draw the arch landmarks; show the arches and digital branches; Allen test; infection spread.",
             "kind": "practical"
           },
           {
             "id": "anat-d06-229-E",
-            "title": "229-E · Palm essay outline",
+            "title": "229 · Dorsum manus (Essay outline)",
             "guide": "Write the Palm essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d06-230-T",
-            "title": "230-T · Dorsum of hand",
+            "title": "230 · Palma manus (Theory)",
             "guide": "230-T: Fascial layers; extensor tendons with intertendinous connections; dorsal venous network; r. superficialis n. radialis, r. dorsalis n. ulnaris; rete carpale dorsale; a. radialis in the snuffbox.",
             "kind": "theory"
           },
           {
             "id": "anat-d06-230-P",
-            "title": "230-P · The tendons by finger test",
+            "title": "230 · Palma manus (Practical)",
             "guide": "Identify the tendons by finger test; locate the snuffbox; trace the dorsal digital nerves.",
             "kind": "practical"
           },
           {
             "id": "anat-d06-230-E",
-            "title": "230-E · Dorsum of hand essay outline",
+            "title": "230 · Palma manus (Essay outline)",
             "guide": "Write the Dorsum of hand essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d06-119-T",
-            "title": "119-T · UL and mammary lymph",
+            "title": "119 · Lymphatic vessels and lymphatic nodes of the upper extremity (Theory)",
             "guide": "119-T: Axillary nodes: pectoral (ant.), subscapular (post.), humeral (lat.), central, apical; Berry levels I–III; supratrochlear/cubital and infraclavicular nodes; breast drainage (lateral → pectoral; medial → parasternal; deep → apical).",
             "kind": "theory"
           },
           {
             "id": "anat-d06-119-P",
-            "title": "119-P · The axillary groups on yourself and on a specimen",
+            "title": "119 · Lymphatic vessels and lymphatic nodes of the upper extremity (Practical)",
             "guide": "Palpate the axillary groups on yourself and on a specimen; trace lymph from the hand and breast to the nodes.",
             "kind": "practical"
           },
           {
             "id": "anat-d06-119-E",
-            "title": "119-E · UL and mammary lymph essay outline",
+            "title": "119 · Lymphatic vessels and lymphatic nodes of the upper extremity (Essay outline)",
             "guide": "Write the UL and mammary lymph essay outline from memory using the source template [VL].",
             "kind": "drill"
           },
           {
             "id": "anat-d06-18-T",
-            "title": "18-T · Pelvic bones and pelvis",
+            "title": "18 · Connections of the pelvis bones. Form and dimensions of the pelvis (Theory)",
             "guide": "18-T: Os ilium (ala, crista, ASIS/AIIS/PSIS/PIIS, fossa iliaca, linea arcuata, facies auricularis, lineae gluteales), os ischii (tuber, spina, incisurae major/minor), os pubis (rami, tuberculum pubicum, eminentia iliopubica, pecten), acetabulum, foramen obturatum. Pelvis major/minor, linea terminalis, conjugatae, ligg. sacrotuberale/sacrospinale forming the foramina ischiadica, sex differences.",
             "kind": "theory"
           },
           {
             "id": "anat-d06-18-P",
-            "title": "18-P · Practical identification",
+            "title": "18 · Connections of the pelvis bones. Form and dimensions of the pelvis (Practical)",
             "guide": "Side determination; landmarks; palpate ASIS, crista, PSIS, ischial tuberosity, symphysis; pelvimetry planes.",
             "kind": "practical"
           },
           {
             "id": "anat-d06-18-E",
-            "title": "18-E · Pelvic bones and pelvis essay outline",
+            "title": "18 · Connections of the pelvis bones. Form and dimensions of the pelvis (Essay outline)",
             "guide": "Write the Pelvic bones and pelvis essay outline from memory using the source template [BJ-region].",
             "kind": "drill"
           }
@@ -570,91 +570,91 @@
         "tasks": [
           {
             "id": "anat-d07-19-T",
-            "title": "19-T · Femur and hip joint",
+            "title": "19 · Hip joint (Theory)",
             "guide": "19-T: Femur (caput + fovea, collum, trochanter major/minor, fossa trochanterica, linea/crista intertrochanterica, linea aspera, tuberositas glutea, condyli, epicondyli, tuberculum adductorium). Hip joint (acetabulum + labrum + lig. transversum; capsule to the intertrochanteric line anteriorly; lig. iliofemorale, pubofemorale, ischiofemorale; lig. capitis femoris + artery; zona orbicularis); a. circumflexa femoris medialis; neck-fracture avascular necrosis; X-ray.",
             "kind": "theory"
           },
           {
             "id": "anat-d07-19-P",
-            "title": "19-P · Side and landmarks",
+            "title": "19 · Hip joint (Practical)",
             "guide": "Side and landmarks; draw the capsule line; name the ligaments; palpate the greater trochanter; read an AP pelvis.",
             "kind": "practical"
           },
           {
             "id": "anat-d07-19-E",
-            "title": "19-E · Femur and hip joint essay outline",
+            "title": "19 · Hip joint (Essay outline)",
             "guide": "Write the Femur and hip joint essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d07-41-T",
-            "title": "41-T · Gluteal and hip muscles",
+            "title": "41 · Muscles around the hip joint (Theory)",
             "guide": "41-T: Gluteus maximus (n. gluteus inf. L5–S2), medius and minimus (n. gluteus sup. L4–S1), TFL, piriformis, obturator internus, gemelli, quadratus femoris, obturator externus, iliopsoas (L2–L4); iliotibial tract; Trendelenburg sign.",
             "kind": "theory"
           },
           {
             "id": "anat-d07-41-P",
-            "title": "41-P · Layered identification",
+            "title": "41 · Muscles around the hip joint (Practical)",
             "guide": "Layered identification; piriformis as the landmark; trace tendons to the trochanter; iliopsoas course under the inguinal ligament.",
             "kind": "practical"
           },
           {
             "id": "anat-d07-41-E",
-            "title": "41-E · Gluteal and hip muscles essay outline",
+            "title": "41 · Muscles around the hip joint (Essay outline)",
             "guide": "Write the Gluteal and hip muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d07-231-T",
-            "title": "231-T · Regio glutea",
+            "title": "231 · Regio glutea (Theory)",
             "guide": "231-T: Layers; foramen suprapiriforme (a./v./n. gluteus sup.), foramen infrapiriforme (n. ischiadicus, n. cutaneus femoris post., a./v./n. gluteus inf., pudendal bundle, nn. to obturator internus/quadratus); foramen ischiadicum minus; injection quadrant; sciatic projection (midpoint between tuber and trochanter); anastomosis cruciata/trochanterica.",
             "kind": "theory"
           },
           {
             "id": "anat-d07-231-P",
-            "title": "231-P · Foramina and contents",
+            "title": "231 · Regio glutea (Practical)",
             "guide": "Identify foramina and contents; mark the injection site; show the sciatic nerve; trace a. glutea.",
             "kind": "practical"
           },
           {
             "id": "anat-d07-231-E",
-            "title": "231-E · Regio glutea essay outline",
+            "title": "231 · Regio glutea (Essay outline)",
             "guide": "Write the Regio glutea essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d07-105-T",
-            "title": "105-T · Femoral artery",
+            "title": "105 · Common iliac artery. External iliac artery. Femoral artery (Theory)",
             "guide": "105-T: From the mid-inguinal point to the adductor hiatus. Branches: a. epigastrica superficialis, a. circumflexa ilium superficialis, aa. pudendae externae, **a. profunda femoris** (aa. circumflexae femoris med./lat., aa. perforantes), a. descendens genus. Relations in the trigonum femorale; cruciate and trochanteric anastomoses.",
             "kind": "theory"
           },
           {
             "id": "anat-d07-105-P",
-            "title": "105-P · The pulse",
+            "title": "105 · Common iliac artery. External iliac artery. Femoral artery (Practical)",
             "guide": "Locate the pulse; trace the profunda and perforators; show the circumflex branches; find the adductor hiatus.",
             "kind": "practical"
           },
           {
             "id": "anat-d07-105-E",
-            "title": "105-E · Femoral artery essay outline",
+            "title": "105 · Common iliac artery. External iliac artery. Femoral artery (Essay outline)",
             "guide": "Write the Femoral artery essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d07-120-T",
-            "title": "120-T · LL lymph",
+            "title": "120 · Lymphatic vessels and lymphatic nodes of the lower extremity (Theory)",
             "guide": "120-T: Popliteal nodes; superficial inguinal (horizontal group → lower abdominal wall, perineum, gluteal; vertical group → LL); deep inguinal (Cloquet node); external iliac; afferents and efferents.",
             "kind": "theory"
           },
           {
             "id": "anat-d07-120-P",
-            "title": "120-P · The groups relative to the saphenous opening",
+            "title": "120 · Lymphatic vessels and lymphatic nodes of the lower extremity (Practical)",
             "guide": "Locate the groups relative to the saphenous opening; trace the drainage from the foot, perineum and glutes.",
             "kind": "practical"
           },
           {
             "id": "anat-d07-120-E",
-            "title": "120-E · LL lymph essay outline",
+            "title": "120 · Lymphatic vessels and lymphatic nodes of the lower extremity (Essay outline)",
             "guide": "Write the LL lymph essay outline from memory using the source template [VL].",
             "kind": "drill"
           }
@@ -666,91 +666,91 @@
         "tasks": [
           {
             "id": "anat-d08-20-T",
-            "title": "20-T · Patella and knee joint",
+            "title": "20 · Knee joint (Theory)",
             "guide": "20-T: Patella (basis, apex, facies articularis); condyles. Menisci (medial C-shaped fixed to the MCL; lateral O-shaped); ligg. cruciata (ant. blocks anterior tibial translation; post. blocks posterior); ligg. collateralia tibiale/fibulare; lig. patellae; retinacula; lig. popliteum obliquum/arcuatum; bursae (suprapatellar communicates; pre/infrapatellar); plica; locking mechanism; \"unhappy triad\"; rete articulare genus; MRI landmarks.",
             "kind": "theory"
           },
           {
             "id": "anat-d08-20-P",
-            "title": "20-P · A knee, find menisci and cruciates",
+            "title": "20 · Knee joint (Practical)",
             "guide": "Open a knee, find menisci and cruciates; drawer test concept; locate bursae; palpate patella, tibial tuberosity, joint line, fibular head.",
             "kind": "practical"
           },
           {
             "id": "anat-d08-20-E",
-            "title": "20-E · Patella and knee joint essay outline",
+            "title": "20 · Knee joint (Essay outline)",
             "guide": "Write the Patella and knee joint essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d08-42-T",
-            "title": "42-T · Thigh muscles",
+            "title": "42 · Muscles of the thigh. Thigh fascia (Theory)",
             "guide": "42-T: Anterior: sartorius, quadriceps (rectus + 3 vasti), articularis genus (femoral n. L2–L4). Medial: gracilis, pectineus (femoral/obturator), adductor longus/brevis/magnus (obturator; magnus also sciatic), obturator externus. Posterior: biceps femoris, semitendinosus, semimembranosus (tibial n.; short head of biceps via the common fibular n.). Fascia lata, septa, pes anserinus.",
             "kind": "theory"
           },
           {
             "id": "anat-d08-42-P",
-            "title": "42-P · The compartments",
+            "title": "42 · Muscles of the thigh. Thigh fascia (Practical)",
             "guide": "Identify the compartments; trace the pes anserinus; show the adductor hiatus; palpate the hamstring tendons.",
             "kind": "practical"
           },
           {
             "id": "anat-d08-42-E",
-            "title": "42-E · Thigh muscles essay outline",
+            "title": "42 · Muscles of the thigh. Thigh fascia (Essay outline)",
             "guide": "Write the Thigh muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d08-232-T",
-            "title": "232-T · Trigonum femorale and canalis adductorius",
+            "title": "232 · Regio femoris anterior (Theory)",
             "guide": "232-T: Femoral triangle (inguinal ligament, sartorius, adductor longus; floor iliopsoas + pectineus; roof fascia lata/hiatus saphenus). Contents lateral → medial: n., a., v. femoralis, nodi (NAVL). Lacuna musculorum vs lacuna vasorum; canalis femoralis (femoral ring, hernia); canalis adductorius (vastoadductor membrane; a./v. femoralis, n. saphenus, n. to vastus medialis).",
             "kind": "theory"
           },
           {
             "id": "anat-d08-232-P",
-            "title": "232-P · The triangle, the lacunae and the femoral ring",
+            "title": "232 · Regio femoris anterior (Practical)",
             "guide": "Identify the triangle, the lacunae and the femoral ring; locate the femoral pulse; show the saphenous opening; trace the canal to the popliteal fossa.",
             "kind": "practical"
           },
           {
             "id": "anat-d08-232-E",
-            "title": "232-E · Trigonum femorale and canalis adductorius essay outline",
+            "title": "232 · Regio femoris anterior (Essay outline)",
             "guide": "Write the Trigonum femorale and canalis adductorius essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d08-233-T",
-            "title": "233-T · Regio femoris posterior",
+            "title": "233 · Regio femoris posterior (Theory)",
             "guide": "233-T: Hamstrings; n. ischiadicus under the long head of biceps and its division at the upper popliteal fossa; aa. perforantes; a. comitans n. ischiadici; n. cutaneus femoris post.",
             "kind": "theory"
           },
           {
             "id": "anat-d08-233-P",
-            "title": "233-P · The sciatic nerve and its division",
+            "title": "233 · Regio femoris posterior (Practical)",
             "guide": "Show the sciatic nerve and its division; identify the perforators.",
             "kind": "practical"
           },
           {
             "id": "anat-d08-233-E",
-            "title": "233-E · Regio femoris posterior essay outline",
+            "title": "233 · Regio femoris posterior (Essay outline)",
             "guide": "Write the Regio femoris posterior essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d08-234-T",
-            "title": "234-T · Regio genus / fossa poplitea",
+            "title": "234 · Regio genus (Theory)",
             "guide": "234-T: Fossa poplitea (biceps tendon superolateral, semitendinosus + semimembranosus superomedial, gastrocnemius heads inferior; floor planum popliteum, lig. popliteum obliquum, popliteus). Contents superficial → deep: n. tibialis, v. poplitea, a. poplitea; n. fibularis communis along the biceps; v. saphena parva; nodi poplitei; Baker cyst.",
             "kind": "theory"
           },
           {
             "id": "anat-d08-234-P",
-            "title": "234-P · The borders and the deep → superficial order",
+            "title": "234 · Regio genus (Practical)",
             "guide": "Identify the borders and the deep → superficial order; palpate the popliteal pulse; locate the common fibular nerve at the fibular head.",
             "kind": "practical"
           },
           {
             "id": "anat-d08-234-E",
-            "title": "234-E · Regio genus / fossa poplitea essay outline",
+            "title": "234 · Regio genus (Essay outline)",
             "guide": "Write the Regio genus / fossa poplitea essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -762,91 +762,91 @@
         "tasks": [
           {
             "id": "anat-d09-21-T",
-            "title": "21-T · Leg bones, tibiofibular joints, ankle",
+            "title": "21 · Connections of the leg bones. Ankle joint (Theory)",
             "guide": "21-T: Tibia (condyles, eminentia intercondylaris, tuberositas, margo anterior, malleolus medialis, incisura fibularis); fibula (caput, collum, malleolus lateralis); membrana interossea; proximal joint + syndesmosis. Talocrural joint (mortise); lig. deltoideum (4 parts), lateral ligg. (talofibulare ant./post., calcaneofibulare); movements and muscles; Pott fractures.",
             "kind": "theory"
           },
           {
             "id": "anat-d09-21-P",
-            "title": "21-P · Side and landmarks",
+            "title": "21 · Connections of the leg bones. Ankle joint (Practical)",
             "guide": "Side and landmarks; ligaments; palpate malleoli, tibial tuberosity, fibular head; read an ankle X-ray (mortise).",
             "kind": "practical"
           },
           {
             "id": "anat-d09-21-E",
-            "title": "21-E · Leg bones, tibiofibular joints, ankle essay outline",
+            "title": "21 · Connections of the leg bones. Ankle joint (Essay outline)",
             "guide": "Write the Leg bones, tibiofibular joints, ankle essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d09-107-T",
-            "title": "107-T · Popliteal and leg arteries",
+            "title": "107 · Popliteal artery. Arteries of the leg and foot (Theory)",
             "guide": "107-T: A. poplitea (5 genicular aa.) → a. tibialis anterior (through the interosseous membrane → a. dorsalis pedis) and a. tibialis posterior (→ a. fibularis; aa. plantares medialis/lateralis). Plantar arch, rete malleolare, genicular anastomosis; pulse sites.",
             "kind": "theory"
           },
           {
             "id": "anat-d09-107-P",
-            "title": "107-P · The trunks and branches",
+            "title": "107 · Popliteal artery. Arteries of the leg and foot (Practical)",
             "guide": "Trace the trunks and branches; find the dorsalis pedis and posterior tibial pulses.",
             "kind": "practical"
           },
           {
             "id": "anat-d09-107-E",
-            "title": "107-E · Popliteal and leg arteries essay outline",
+            "title": "107 · Popliteal artery. Arteries of the leg and foot (Essay outline)",
             "guide": "Write the Popliteal and leg arteries essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d09-43-T",
-            "title": "43-T · Anterior and lateral leg muscles",
+            "title": "43 · Muscles of the leg – anterior and lateral group (Theory)",
             "guide": "43-T: Anterior: tibialis anterior, EDL, EHL, fibularis tertius (n. fibularis profundus L4–S1). Lateral: fibularis longus, brevis (n. fibularis superficialis L5–S1). Retinacula; compartment syndrome; actions (dorsiflexion, eversion).",
             "kind": "theory"
           },
           {
             "id": "anat-d09-43-P",
-            "title": "43-P · The muscles",
+            "title": "43 · Muscles of the leg – anterior and lateral group (Practical)",
             "guide": "Identify the muscles; trace the tendons under the retinacula; follow fibularis longus into the sole.",
             "kind": "practical"
           },
           {
             "id": "anat-d09-43-E",
-            "title": "43-E · Anterior and lateral leg muscles essay outline",
+            "title": "43 · Muscles of the leg – anterior and lateral group (Essay outline)",
             "guide": "Write the Anterior and lateral leg muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d09-44-T",
-            "title": "44-T · Posterior leg muscles",
+            "title": "44 · Muscles of the leg – posterior group. Leg fascia (Theory)",
             "guide": "44-T: Gastrocnemius, soleus, plantaris → tendo calcaneus; deep: popliteus, tibialis posterior, FDL, FHL (n. tibialis). Canalis cruropopliteus borders; compartments; Achilles reflex.",
             "kind": "theory"
           },
           {
             "id": "anat-d09-44-P",
-            "title": "44-P · Layered dissection",
+            "title": "44 · Muscles of the leg – posterior group. Leg fascia (Practical)",
             "guide": "Layered dissection; behind the medial malleolus: tibialis posterior, FDL, [a., v., n.], FHL; palpate the Achilles tendon.",
             "kind": "practical"
           },
           {
             "id": "anat-d09-44-E",
-            "title": "44-E · Posterior leg muscles essay outline",
+            "title": "44 · Muscles of the leg – posterior group. Leg fascia (Essay outline)",
             "guide": "Write the Posterior leg muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d09-235-T",
-            "title": "235-T · Leg regions",
+            "title": "235 · Regio cruris (Theory)",
             "guide": "235-T: Anterior: a. tibialis anterior + n. fibularis profundus on the interosseous membrane. Lateral: n. fibularis superficialis between fibularis longus and EDL. Posterior: canalis cruropopliteus (Gruber; arcus tendineus m. solei → n. tibialis, aa. tibiales posteriores); canalis musculoperoneus sup./inf. (a. fibularis); n. suralis.",
             "kind": "theory"
           },
           {
             "id": "anat-d09-235-P",
-            "title": "235-P · The canal",
+            "title": "235 · Regio cruris (Practical)",
             "guide": "Open the canal; identify the bundles; map the compartments; mark the pulses.",
             "kind": "practical"
           },
           {
             "id": "anat-d09-235-E",
-            "title": "235-E · Leg regions essay outline",
+            "title": "235 · Regio cruris (Essay outline)",
             "guide": "Write the Leg regions essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -858,91 +858,91 @@
         "tasks": [
           {
             "id": "anat-d10-22-T",
-            "title": "22-T · Foot bones",
+            "title": "22 · Talocalcaneonavicular joint (Theory)",
             "guide": "22-T: Talus (caput, collum, trochlea), calcaneus (tuber, sustentaculum tali, sulcus calcanei, trochlea fibularis), naviculare, cuneiformia I–III, cuboideum (sulcus tendinis m. fibularis longi), metatarsals (tuberositas of V), phalanges, sesamoids; ossification; Böhler angle.",
             "kind": "theory"
           },
           {
             "id": "anat-d10-22-P",
-            "title": "22-P · Each tarsal and the side",
+            "title": "22 · Talocalcaneonavicular joint (Practical)",
             "guide": "Identify each tarsal and the side; find the sustentaculum; palpate the calcaneus, navicular tuberosity, base of MT V.",
             "kind": "practical"
           },
           {
             "id": "anat-d10-22-E",
-            "title": "22-E · Foot bones essay outline",
+            "title": "22 · Talocalcaneonavicular joint (Essay outline)",
             "guide": "Write the Foot bones essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d10-23-T",
-            "title": "23-T · Foot joints and arches",
+            "title": "23 · Semi-mobile joints of the foot. Joints of the toes (Theory)",
             "guide": "23-T: Subtalar, talocalcaneonavicular, calcaneocuboid (Chopart), tarsometatarsal (Lisfranc), MTP, IP; lig. calcaneonaviculare plantare, lig. plantare longum, bifurcate lig.; longitudinal (medial/lateral) and transverse arches; static vs dynamic supports; flat foot; inversion/eversion.",
             "kind": "theory"
           },
           {
             "id": "anat-d10-23-P",
-            "title": "23-P · The ligaments",
+            "title": "23 · Semi-mobile joints of the foot. Joints of the toes (Practical)",
             "guide": "Name the ligaments; demonstrate the arch supports; read arches on a weight-bearing X-ray.",
             "kind": "practical"
           },
           {
             "id": "anat-d10-23-E",
-            "title": "23-E · Foot joints and arches essay outline",
+            "title": "23 · Semi-mobile joints of the foot. Joints of the toes (Essay outline)",
             "guide": "Write the Foot joints and arches essay outline from memory using the source template [BJ-region].",
             "kind": "drill"
           },
           {
             "id": "anat-d10-45-T",
-            "title": "45-T · Foot muscles",
+            "title": "45 · Muscles and fascias of the foot (Theory)",
             "guide": "45-T: Dorsum: EDB, EHB. Sole, 4 layers: (1) abductor hallucis, FDB, abductor digiti minimi; (2) quadratus plantae, lumbricals + FDL/FHL tendons; (3) FHB, adductor hallucis, FDMB; (4) interossei + tendons of tibialis posterior and fibularis longus. Nn. plantares medialis/lateralis.",
             "kind": "theory"
           },
           {
             "id": "anat-d10-45-P",
-            "title": "45-P · The layers",
+            "title": "45 · Muscles and fascias of the foot (Practical)",
             "guide": "Dissect the layers; list the contents of each; show the FDL/FHL crossing.",
             "kind": "practical"
           },
           {
             "id": "anat-d10-45-E",
-            "title": "45-E · Foot muscles essay outline",
+            "title": "45 · Muscles and fascias of the foot (Essay outline)",
             "guide": "Write the Foot muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d10-236-T",
-            "title": "236-T · Ankle region",
+            "title": "236 · Dorsum pedis (Theory)",
             "guide": "236-T: Medial: canalis malleolaris (tibialis posterior, FDL, a./v. tibialis post., n. tibialis, FHL); lateral: fibularis longus/brevis behind the lateral malleolus; anterior: tibialis anterior, EHL, a. dorsalis pedis, n. fibularis profundus, EDL; tarsal tunnel syndrome.",
             "kind": "theory"
           },
           {
             "id": "anat-d10-236-P",
-            "title": "236-P · The DP and PT pulses",
+            "title": "236 · Dorsum pedis (Practical)",
             "guide": "Palpate the DP and PT pulses; identify the retinacula and the structures in order.",
             "kind": "practical"
           },
           {
             "id": "anat-d10-236-E",
-            "title": "236-E · Ankle region essay outline",
+            "title": "236 · Dorsum pedis (Essay outline)",
             "guide": "Write the Ankle region essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d10-237-T",
-            "title": "237-T · Foot regions",
+            "title": "237 · Planta pedis (Theory)",
             "guide": "237-T: Dorsum: a. dorsalis pedis → a. arcuata, a. plantaris profunda. Plantar: aponeurosis plantaris, 4 layers, medial/middle/lateral compartments, aa. plantares and the plantar arch; n. plantaris medialis (3½ toes), lateralis (1½ + most intrinsics); infection spread.",
             "kind": "theory"
           },
           {
             "id": "anat-d10-237-P",
-            "title": "237-P · The plantar layers and arch",
+            "title": "237 · Planta pedis (Practical)",
             "guide": "Show the plantar layers and arch; map nerve territories; identify the compartments.",
             "kind": "practical"
           },
           {
             "id": "anat-d10-237-E",
-            "title": "237-E · Foot regions essay outline",
+            "title": "237 · Planta pedis (Essay outline)",
             "guide": "Write the Foot regions essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -954,91 +954,91 @@
         "tasks": [
           {
             "id": "anat-d11-3-T",
-            "title": "3-T · Vertebral column bones",
+            "title": "3 · Vertebral column. Connections between the vertebrae (Theory)",
             "guide": "3-T: Typical vertebra (corpus, arcus, foramen vertebrale, processus, incisurae); C1, C2 (dens), C7, thoracic (foveae costales), lumbar, sacrum (promontorium, foramina, hiatus), coccyx; foramen transversarium (a. vertebralis C6–C1); curvatures; ossification; variants.",
             "kind": "theory"
           },
           {
             "id": "anat-d11-3-P",
-            "title": "3-P · The region and the vertebra",
+            "title": "3 · Vertebral column. Connections between the vertebrae (Practical)",
             "guide": "Identify the region and the vertebra; palpate C7, T3 (spine of the scapula), T7 (inferior angle), L4 (iliac crest).",
             "kind": "practical"
           },
           {
             "id": "anat-d11-3-E",
-            "title": "3-E · Vertebral column bones essay outline",
+            "title": "3 · Vertebral column. Connections between the vertebrae (Essay outline)",
             "guide": "Write the Vertebral column bones essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d11-11-T",
-            "title": "11-T · Joints of the vertebral column",
+            "title": "11 · Atlanto-occipital joint. Atlanto-axial joint (Theory)",
             "guide": "11-T: Intervertebral discs (nucleus pulposus, anulus fibrosus); uncovertebral joints; zygapophysial joints; lig. longitudinale ant./post., ligg. flava, interspinale, supraspinale, lig. nuchae; atlanto-occipital and atlanto-axial joints (lig. cruciforme, apicis, alaria); movements by region; herniation.",
             "kind": "theory"
           },
           {
             "id": "anat-d11-11-P",
-            "title": "11-P · The ligaments on a sagittal section",
+            "title": "11 · Atlanto-occipital joint. Atlanto-axial joint (Practical)",
             "guide": "Name the ligaments on a sagittal section; demonstrate the movements by region; read an MRI of the lumbar spine.",
             "kind": "practical"
           },
           {
             "id": "anat-d11-11-E",
-            "title": "11-E · Joints of the vertebral column essay outline",
+            "title": "11 · Atlanto-occipital joint. Atlanto-axial joint (Essay outline)",
             "guide": "Write the Joints of the vertebral column essay outline from memory using the source template [BJ-general].",
             "kind": "drill"
           },
           {
             "id": "anat-d11-27-T",
-            "title": "27-T · Superficial back muscles",
+            "title": "27 · Superficial muscles of the back (Theory)",
             "guide": "27-T: Trapezius (accessory n. XI + C3–C4), latissimus dorsi (thoracodorsal n.), rhomboids (dorsal scapular), levator scapulae, serratus posterior sup./inf.; thoracolumbar fascia.",
             "kind": "theory"
           },
           {
             "id": "anat-d11-27-P",
-            "title": "27-P · The layers",
+            "title": "27 · Superficial muscles of the back (Practical)",
             "guide": "Identify the layers; give attachments; palpate during movement.",
             "kind": "practical"
           },
           {
             "id": "anat-d11-27-E",
-            "title": "27-E · Superficial back muscles essay outline",
+            "title": "27 · Superficial muscles of the back (Essay outline)",
             "guide": "Write the Superficial back muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d11-28-T",
-            "title": "28-T · Deep back muscles",
+            "title": "28 · Deep muscles of the back. Dorsal fasciae (Theory)",
             "guide": "28-T: Erector spinae (iliocostalis, longissimus, spinalis); transversospinalis (semispinalis, multifidus, rotatores); interspinales, intertransversarii; suboccipital muscles and the suboccipital triangle (a. vertebralis, n. suboccipitalis); innervation by rr. posteriores.",
             "kind": "theory"
           },
           {
             "id": "anat-d11-28-P",
-            "title": "28-P · The layers",
+            "title": "28 · Deep muscles of the back. Dorsal fasciae (Practical)",
             "guide": "Dissect the layers; show the suboccipital triangle and the a. vertebralis in it.",
             "kind": "practical"
           },
           {
             "id": "anat-d11-28-E",
-            "title": "28-E · Deep back muscles essay outline",
+            "title": "28 · Deep muscles of the back. Dorsal fasciae (Essay outline)",
             "guide": "Write the Deep back muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d11-214-T",
-            "title": "214-T · Regio vertebralis and spinal canal",
+            "title": "214 · Regio dorsi. Spinal canal and its content (Theory)",
             "guide": "214-T: Layers; triangle of auscultation; lumbar triangle (Petit); canalis vertebralis contents (meninges, epidural space with venous plexus, subarachnoid space, conus medullaris L1–L2, cauda equina, filum terminale); aa. spinales, a. radicularis magna (Adamkiewicz); lumbar puncture (L3–L4).",
             "kind": "theory"
           },
           {
             "id": "anat-d11-214-P",
-            "title": "214-P · The canal and name the layers",
+            "title": "214 · Regio dorsi. Spinal canal and its content (Practical)",
             "guide": "Open the canal and name the layers; mark the puncture site; identify the cauda equina.",
             "kind": "practical"
           },
           {
             "id": "anat-d11-214-E",
-            "title": "214-E · Regio vertebralis and spinal canal essay outline",
+            "title": "214 · Regio dorsi. Spinal canal and its content (Essay outline)",
             "guide": "Write the Regio vertebralis and spinal canal essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -1050,91 +1050,91 @@
         "tasks": [
           {
             "id": "anat-d12-4-T",
-            "title": "4-T · Thoracic skeleton and joints",
+            "title": "4 · Thorax. Connections of the bony elements. The thorax as a whole (Theory)",
             "guide": "4-T: Sternum (manubrium, corpus, proc. xiphoideus, angulus sterni = rib 2), ribs (typical; 1st: tuberculum m. scaleni, sulci a./v. subclaviae; 2nd), costal cartilages; costovertebral joints (capitis, costotransversaria), sternocostal joints; apertura thoracis sup./inf.; thoracic shape.",
             "kind": "theory"
           },
           {
             "id": "anat-d12-4-P",
-            "title": "4-P · True/false/floating ribs",
+            "title": "4 · Thorax. Connections of the bony elements. The thorax as a whole (Practical)",
             "guide": "Identify true/false/floating ribs; typical vs atypical; palpate the sternal angle and count the ribs.",
             "kind": "practical"
           },
           {
             "id": "anat-d12-4-E",
-            "title": "4-E · Thoracic skeleton and joints essay outline",
+            "title": "4 · Thorax. Connections of the bony elements. The thorax as a whole (Essay outline)",
             "guide": "Write the Thoracic skeleton and joints essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d12-31-T",
-            "title": "31-T · Thoracic muscles",
+            "title": "31 · Muscles of the thoracic wall. Proper muscles of the thoracic wall (Theory)",
             "guide": "31-T: Mm. intercostales ext./int./intimi, subcostales, transversus thoracis, levatores costarum, serratus posterior; respiratory mechanics; endothoracic fascia; segmental innervation.",
             "kind": "theory"
           },
           {
             "id": "anat-d12-31-P",
-            "title": "31-P · The three layers and the fibre directions",
+            "title": "31 · Muscles of the thoracic wall. Proper muscles of the thoracic wall (Practical)",
             "guide": "Show the three layers and the fibre directions; demonstrate the movements.",
             "kind": "practical"
           },
           {
             "id": "anat-d12-31-E",
-            "title": "31-E · Thoracic muscles essay outline",
+            "title": "31 · Muscles of the thoracic wall. Proper muscles of the thoracic wall (Essay outline)",
             "guide": "Write the Thoracic muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d12-211-T",
-            "title": "211-T · Thoracic wall regions and intercostal space",
+            "title": "211 · Thoracic wall (Theory)",
             "guide": "211-T: Intercostal space layers; neurovascular bundle (vein-artery-nerve under the rib); pleural puncture site (7th–8th intercostal space on the upper margin of the rib); pleural boundaries and recesses; mammary gland (position, structure, supply, lymph; see 119).",
             "kind": "theory"
           },
           {
             "id": "anat-d12-211-P",
-            "title": "211-P · An intercostal space",
+            "title": "211 · Thoracic wall (Practical)",
             "guide": "Open an intercostal space; identify the bundle; mark the puncture site; project the pleural lines on the chest.",
             "kind": "practical"
           },
           {
             "id": "anat-d12-211-E",
-            "title": "211-E · Thoracic wall regions and intercostal space essay outline",
+            "title": "211 · Thoracic wall (Essay outline)",
             "guide": "Write the Thoracic wall regions and intercostal space essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d12-33-T",
-            "title": "33-T · Diaphragm",
+            "title": "33 · The diaphragm (Theory)",
             "guide": "33-T: Pars lumbalis (crura, ligg. arcuata mediale/laterale/medianum), costalis, sternalis; centrum tendineum. Openings: foramen venae cavae (T8), hiatus oesophageus (T10), hiatus aorticus (T12). Trigonum sternocostale (Larrey), trigonum lumbocostale (Bochdalek); n. phrenicus C3–C5; blood supply; hernias.",
             "kind": "theory"
           },
           {
             "id": "anat-d12-33-P",
-            "title": "33-P · The parts and openings with their contents",
+            "title": "33 · The diaphragm (Practical)",
             "guide": "Identify the parts and openings with their contents; show the weak triangles.",
             "kind": "practical"
           },
           {
             "id": "anat-d12-33-E",
-            "title": "33-E · Diaphragm essay outline",
+            "title": "33 · The diaphragm (Essay outline)",
             "guide": "Write the Diaphragm essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d12-109-T",
-            "title": "109-T · Thoracic wall vessels",
+            "title": "109 · Veins of the thoracic wall (Theory)",
             "guide": "109-T: A./v. thoracica interna (→ aa. intercostales anteriores, a. musculophrenica, a. epigastrica sup.), aa./vv. intercostales posteriores, venous drainage to the azygos system; collateral routes (coarctation).",
             "kind": "theory"
           },
           {
             "id": "anat-d12-109-P",
-            "title": "109-P · The internal thoracic artery behind the costal cartilages",
+            "title": "109 · Veins of the thoracic wall (Practical)",
             "guide": "Trace the internal thoracic artery behind the costal cartilages; show the intercostal vessels.",
             "kind": "practical"
           },
           {
             "id": "anat-d12-109-E",
-            "title": "109-E · Thoracic wall vessels essay outline",
+            "title": "109 · Veins of the thoracic wall (Essay outline)",
             "guide": "Write the Thoracic wall vessels essay outline from memory using the source template [A/V].",
             "kind": "drill"
           }
@@ -1146,91 +1146,91 @@
         "tasks": [
           {
             "id": "anat-d13-88-T",
-            "title": "88-T · Heart: position, pericardium",
+            "title": "88 · Heart. Development, topography and external features (Theory)",
             "guide": "88-T: Position in the middle mediastinum; apex at the 5th ICS medial to the midclavicular line; borders projected on the chest; surfaces and sulci; pericardium (fibrous, serous parietal/visceral, sinus transversus/obliquus); wall layers; valve projection and auscultation points.",
             "kind": "theory"
           },
           {
             "id": "anat-d13-88-P",
-            "title": "88-P · The pericardium and probe the sinuses",
+            "title": "88 · Heart. Development, topography and external features (Practical)",
             "guide": "Open the pericardium and probe the sinuses; mark the borders and the auscultation sites on a chest.",
             "kind": "practical"
           },
           {
             "id": "anat-d13-88-E",
-            "title": "88-E · Heart: position, pericardium essay outline",
+            "title": "88 · Heart. Development, topography and external features (Essay outline)",
             "guide": "Write the Heart: position, pericardium essay outline from memory using the source template [OS].",
             "kind": "drill"
           },
           {
             "id": "anat-d13-89-T",
-            "title": "89-T · Right atrium and ventricle",
+            "title": "89 · Heart ventricles. Heart valves (Theory)",
             "guide": "89-T: Atrium (auricula, crista terminalis, mm. pectinati, sinus venarum, orifices of SVC/IVC/sinus coronarius, valvula venae cavae inf., fossa ovalis, triangle of Koch). Ventricle (trabeculae carneae, mm. papillares ant./post./septal, chordae, conus arteriosus, crista supraventricularis, trabecula septomarginalis).",
             "kind": "theory"
           },
           {
             "id": "anat-d13-89-P",
-            "title": "89-P · The right heart",
+            "title": "89 · Heart ventricles. Heart valves (Practical)",
             "guide": "Open the right heart; identify the structures and follow the blood path.",
             "kind": "practical"
           },
           {
             "id": "anat-d13-89-E",
-            "title": "89-E · Right atrium and ventricle essay outline",
+            "title": "89 · Heart ventricles. Heart valves (Essay outline)",
             "guide": "Write the Right atrium and ventricle essay outline from memory using the source template [OS].",
             "kind": "drill"
           },
           {
             "id": "anat-d13-90-T",
-            "title": "90-T · Left atrium and ventricle",
+            "title": "90 · Structure of the heart wall. Fibrous skeleton of the heart (Theory)",
             "guide": "90-T: Atrium (auricula, 4 pulmonary vein orifices). Ventricle (wall 3× the right, 2 papillary muscles, septum interventriculare pars muscularis/membranacea, vestibulum aortae, sinus aortae).",
             "kind": "theory"
           },
           {
             "id": "anat-d13-90-P",
-            "title": "90-P · The left heart",
+            "title": "90 · Structure of the heart wall. Fibrous skeleton of the heart (Practical)",
             "guide": "Open the left heart; compare the wall thickness; show the membranous septum.",
             "kind": "practical"
           },
           {
             "id": "anat-d13-90-E",
-            "title": "90-E · Left atrium and ventricle essay outline",
+            "title": "90 · Structure of the heart wall. Fibrous skeleton of the heart (Essay outline)",
             "guide": "Write the Left atrium and ventricle essay outline from memory using the source template [OS].",
             "kind": "drill"
           },
           {
             "id": "anat-d13-91-T",
-            "title": "91-T · Valves, fibrous skeleton, conduction system",
+            "title": "91 · Pericardium. Pericardial cavity (Theory)",
             "guide": "91-T: Tricuspid (3 cusps), mitral (2), aortic and pulmonary semilunar valves (nodulus, lunula); anuli fibrosi, trigona; SA node (SVC–auricle junction), AV node (Koch), His bundle, crura, Purkinje; supply of the nodes; heart sounds.",
             "kind": "theory"
           },
           {
             "id": "anat-d13-91-P",
-            "title": "91-P · Each cusp",
+            "title": "91 · Pericardium. Pericardial cavity (Practical)",
             "guide": "Identify each cusp; locate the nodes by landmarks; draw the conduction path.",
             "kind": "practical"
           },
           {
             "id": "anat-d13-91-E",
-            "title": "91-E · Valves, fibrous skeleton, conduction system essay outline",
+            "title": "91 · Pericardium. Pericardial cavity (Essay outline)",
             "guide": "Write the Valves, fibrous skeleton, conduction system essay outline from memory using the source template [OS].",
             "kind": "drill"
           },
           {
             "id": "anat-d13-113-T",
-            "title": "113-T · Fetal circulation",
+            "title": "113 · Blood circulation in the fetus and its remnants (Theory)",
             "guide": "113-T: V. umbilicalis, aa. umbilicales, ductus venosus, foramen ovale, ductus arteriosus; changes at birth; remnants (lig. teres hepatis, lig. venosum, ligg. umbilicalia medialia, lig. arteriosum, fossa ovalis).",
             "kind": "theory"
           },
           {
             "id": "anat-d13-113-P",
-            "title": "113-P · The fetal blood path on a diagram and show each remnant on an adu",
+            "title": "113 · Blood circulation in the fetus and its remnants (Practical)",
             "guide": "Trace the fetal blood path on a diagram and show each remnant on an adult specimen.",
             "kind": "practical"
           },
           {
             "id": "anat-d13-113-E",
-            "title": "113-E · Fetal circulation essay outline",
+            "title": "113 · Blood circulation in the fetus and its remnants (Essay outline)",
             "guide": "Write the Fetal circulation essay outline from memory using the source template [A/V].",
             "kind": "drill"
           }
@@ -1242,91 +1242,91 @@
         "tasks": [
           {
             "id": "anat-d14-92-T",
-            "title": "92-T · Coronary vessels and heart innervation",
+            "title": "92 · Blood supply and innervation of the heart. Impulse-conducting system (Theory)",
             "guide": "92-T: A. coronaria dextra (r. nodi sinuatrialis, r. marginalis dexter, r. interventricularis post.), a. coronaria sinistra (r. interventricularis ant., r. circumflexus, r. marginalis sin.); dominance types; vv. cardiacae magna/media/parva → sinus coronarius; anastomoses; cardiac plexus.",
             "kind": "theory"
           },
           {
             "id": "anat-d14-92-P",
-            "title": "92-P · The arteries on a specimen",
+            "title": "92 · Blood supply and innervation of the heart. Impulse-conducting system (Practical)",
             "guide": "Trace the arteries on a specimen; identify the great cardiac vein; mark the territory of each artery.",
             "kind": "practical"
           },
           {
             "id": "anat-d14-92-E",
-            "title": "92-E · Coronary vessels and heart innervation essay outline",
+            "title": "92 · Blood supply and innervation of the heart. Impulse-conducting system (Essay outline)",
             "guide": "Write the Coronary vessels and heart innervation essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d14-94-T",
-            "title": "94-T · Aorta: ascending and arch",
+            "title": "94 · Vessels of the pulmonary circulation (Theory)",
             "guide": "94-T: Aorta ascendens (sinuses, coronary origins), arcus aortae (isthmus, relations), branches (truncus brachiocephalicus, a. carotis communis sin., a. subclavia sin.); lig. arteriosum; recurrent laryngeal loop; projection; coarctation.",
             "kind": "theory"
           },
           {
             "id": "anat-d14-94-P",
-            "title": "94-P · The three branches",
+            "title": "94 · Vessels of the pulmonary circulation (Practical)",
             "guide": "Identify the three branches; show the ligamentum arteriosum and the recurrent nerve loop.",
             "kind": "practical"
           },
           {
             "id": "anat-d14-94-E",
-            "title": "94-E · Aorta: ascending and arch essay outline",
+            "title": "94 · Vessels of the pulmonary circulation (Essay outline)",
             "guide": "Write the Aorta: ascending and arch essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d14-95-T",
-            "title": "95-T · Common carotid artery",
+            "title": "95 · Aorta – general review (Theory)",
             "guide": "95-T: Origin (right from the brachiocephalic trunk, left from the arch); bifurcation at the upper border of the thyroid cartilage (C4); sinus caroticus and glomus caroticum; carotid sheath (a., v. jugularis interna, n. vagus); tuberculum caroticum (C6); no branches.",
             "kind": "theory"
           },
           {
             "id": "anat-d14-95-P",
-            "title": "95-P · The pulse and the carotid tubercle",
+            "title": "95 · Aorta – general review (Practical)",
             "guide": "Locate the pulse and the carotid tubercle; show the sheath contents.",
             "kind": "practical"
           },
           {
             "id": "anat-d14-95-E",
-            "title": "95-E · Common carotid artery essay outline",
+            "title": "95 · Aorta – general review (Essay outline)",
             "guide": "Write the Common carotid artery essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d14-103-T",
-            "title": "103-T · Abdominal aorta (trunk, parietal branches)",
+            "title": "103 · Abdominal aorta (Theory)",
             "guide": "103-T: Course (T12 → L4 bifurcation); relations; parietal branches (aa. phrenicae inf., aa. lumbales, a. sacralis mediana); paired visceral branches (suprarenal, renal, testicular/ovarian); terminal branches (aa. iliacae communes); a. iliaca externa/interna.",
             "kind": "theory"
           },
           {
             "id": "anat-d14-103-P",
-            "title": "103-P · The aorta in situ with its relations",
+            "title": "103 · Abdominal aorta (Practical)",
             "guide": "Show the aorta in situ with its relations; identify the lumbar and renal branches.",
             "kind": "practical"
           },
           {
             "id": "anat-d14-103-E",
-            "title": "103-E · Abdominal aorta (trunk, parietal branches) essay outline",
+            "title": "103 · Abdominal aorta (Essay outline)",
             "guide": "Write the Abdominal aorta (trunk, parietal branches) essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d14-108-T",
-            "title": "108-T · SVC and azygos system",
+            "title": "108 · System of the superior vena cava (Theory)",
             "guide": "108-T: Vv. brachiocephalicae → V. cava superior; azygos, hemiazygos, accessory hemiazygos; venous angle; cavo-caval anastomoses; v. thoracica interna.",
             "kind": "theory"
           },
           {
             "id": "anat-d14-108-P",
-            "title": "108-P · The SVC tributaries",
+            "title": "108 · System of the superior vena cava (Practical)",
             "guide": "Trace the SVC tributaries; show the azygos arch over the right bronchus.",
             "kind": "practical"
           },
           {
             "id": "anat-d14-108-E",
-            "title": "108-E · SVC and azygos system essay outline",
+            "title": "108 · System of the superior vena cava (Essay outline)",
             "guide": "Write the SVC and azygos system essay outline from memory using the source template [VL].",
             "kind": "drill"
           }
@@ -1338,91 +1338,91 @@
         "tasks": [
           {
             "id": "anat-d15-212-T",
-            "title": "212-T · Superior and anterior mediastinum",
+            "title": "212 · Anterior mediastinum (Theory)",
             "guide": "212-T: Boundaries; thymus; great vessels; trachea; phrenic nn.; vagi; lymph nodes; pericardium.",
             "kind": "theory"
           },
           {
             "id": "anat-d15-212-P",
-            "title": "212-P · The layers from the sternum back",
+            "title": "212 · Anterior mediastinum (Practical)",
             "guide": "Identify the layers from the sternum back; show the thymus remnant; follow the phrenic and vagus nerves.",
             "kind": "practical"
           },
           {
             "id": "anat-d15-212-E",
-            "title": "212-E · Superior and anterior mediastinum essay outline",
+            "title": "212 · Anterior mediastinum (Essay outline)",
             "guide": "Write the Superior and anterior mediastinum essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d15-213-T",
-            "title": "213-T · Middle and posterior mediastinum",
+            "title": "213 · Posterior mediastinum (Theory)",
             "guide": "213-T: Middle: heart, root of the lung, phrenic nn. Posterior: esophagus (constrictions), thoracic aorta, azygos system, thoracic duct, sympathetic trunks, splanchnic nn., vagal trunks.",
             "kind": "theory"
           },
           {
             "id": "anat-d15-213-P",
-            "title": "213-P · The posterior mediastinal structures in order and the esophageal",
+            "title": "213 · Posterior mediastinum (Practical)",
             "guide": "Show the posterior mediastinal structures in order and the esophageal relations.",
             "kind": "practical"
           },
           {
             "id": "anat-d15-213-E",
-            "title": "213-E · Middle and posterior mediastinum essay outline",
+            "title": "213 · Posterior mediastinum (Essay outline)",
             "guide": "Write the Middle and posterior mediastinum essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d15-102-T",
-            "title": "102-T · Thoracic aorta",
+            "title": "102 · Aortic arch. Thoracic aorta (Theory)",
             "guide": "102-T: Parietal (aa. intercostales post., a. subcostalis, aa. phrenicae sup.) and visceral (rr. bronchiales, oesophageales, pericardiaci, mediastinales) branches; relations; projection.",
             "kind": "theory"
           },
           {
             "id": "anat-d15-102-P",
-            "title": "102-P · The intercostal arteries from the aorta",
+            "title": "102 · Aortic arch. Thoracic aorta (Practical)",
             "guide": "Trace the intercostal arteries from the aorta; identify the bronchial and esophageal branches.",
             "kind": "practical"
           },
           {
             "id": "anat-d15-102-E",
-            "title": "102-E · Thoracic aorta essay outline",
+            "title": "102 · Aortic arch. Thoracic aorta (Essay outline)",
             "guide": "Write the Thoracic aorta essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d15-114-T",
-            "title": "114-T · Thoracic duct and lymphatic trunks",
+            "title": "114 · Lymphatic system. General review. Structure of the lymphatic vessels wall. Major lymphatic vessels (Theory)",
             "guide": "114-T: Cisterna chyli (L1–L2); duct course; tributaries (trunci jugularis, subclavius, bronchomediastinalis); ductus lymphaticus dexter; termination at the left venous angle.",
             "kind": "theory"
           },
           {
             "id": "anat-d15-114-P",
-            "title": "114-P · The duct from the aortic hiatus to the venous angle",
+            "title": "114 · Lymphatic system. General review. Structure of the lymphatic vessels wall. Major lymphatic vessels (Practical)",
             "guide": "Trace the duct from the aortic hiatus to the venous angle.",
             "kind": "practical"
           },
           {
             "id": "anat-d15-114-E",
-            "title": "114-E · Thoracic duct and lymphatic trunks essay outline",
+            "title": "114 · Lymphatic system. General review. Structure of the lymphatic vessels wall. Major lymphatic vessels (Essay outline)",
             "guide": "Write the Thoracic duct and lymphatic trunks essay outline from memory using the source template [VL].",
             "kind": "drill"
           },
           {
             "id": "anat-d15-115-T",
-            "title": "115-T · Thoracic lymph nodes",
+            "title": "115 · Lymph nodes. Thymus (Theory)",
             "guide": "115-T: Parietal (parasternal, intercostal, phrenic) and visceral (anterior and posterior mediastinal, tracheobronchial, bronchopulmonary); drainage of breast, lung, esophagus.",
             "kind": "theory"
           },
           {
             "id": "anat-d15-115-P",
-            "title": "115-P · The groups on a specimen and trace the drainage routes",
+            "title": "115 · Lymph nodes. Thymus (Practical)",
             "guide": "Locate the groups on a specimen and trace the drainage routes.",
             "kind": "practical"
           },
           {
             "id": "anat-d15-115-E",
-            "title": "115-E · Thoracic lymph nodes essay outline",
+            "title": "115 · Lymph nodes. Thymus (Essay outline)",
             "guide": "Write the Thoracic lymph nodes essay outline from memory using the source template [VL].",
             "kind": "drill"
           }
@@ -1434,91 +1434,91 @@
         "tasks": [
           {
             "id": "anat-d16-5-T",
-            "title": "5-T · Calvarial bones, sutures",
+            "title": "5 · Calvaria. Cranial sutures (Theory)",
             "guide": "5-T: Frontal (squama, pars orbitalis, glabella, sinus, foramen supraorbitale), parietal, occipital (squama, foramen magnum, condyli, pars basilaris, protuberantia, canalis hypoglossi, tuberculum jugulare); sutures; fontanelles and closure ages; bregma/lambda/pterion/asterion.",
             "kind": "theory"
           },
           {
             "id": "anat-d16-5-P",
-            "title": "5-P · The bones and sutures",
+            "title": "5 · Calvaria. Cranial sutures (Practical)",
             "guide": "Identify the bones and sutures; orient the skull; palpate the external occipital protuberance.",
             "kind": "practical"
           },
           {
             "id": "anat-d16-5-E",
-            "title": "5-E · Calvarial bones, sutures essay outline",
+            "title": "5 · Calvaria. Cranial sutures (Essay outline)",
             "guide": "Write the Calvarial bones, sutures essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d16-6-T",
-            "title": "6-T · Temporal bone",
+            "title": "6 · Internal surface of the cranial base (Theory)",
             "guide": "6-T: Pars squamosa (fossa mandibularis, tuberculum articulare), tympanica, petrosa (eminentia arcuata, tegmen tympani, porus acusticus internus), mastoid (sulcus sinus sigmoidei, foramen mastoideum), proc. styloideus, foramen stylomastoideum, canalis caroticus, fossa jugularis, canalis facialis.",
             "kind": "theory"
           },
           {
             "id": "anat-d16-6-P",
-            "title": "6-P · The parts and openings",
+            "title": "6 · Internal surface of the cranial base (Practical)",
             "guide": "Identify the parts and openings; trace the facial canal; show the carotid canal exit.",
             "kind": "practical"
           },
           {
             "id": "anat-d16-6-E",
-            "title": "6-E · Temporal bone essay outline",
+            "title": "6 · Internal surface of the cranial base (Essay outline)",
             "guide": "Write the Temporal bone essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d16-7-T",
-            "title": "7-T · Sphenoid and ethmoid",
+            "title": "7 · External surface of the cranial base (Theory)",
             "guide": "7-T: Sphenoid (sella turcica, sinus, canalis opticus, fissura orbitalis sup., foramina rotundum/ovale/spinosum, proc. pterygoideus, canalis pterygoideus, hamulus); ethmoid (lamina cribrosa, crista galli, lamina perpendicularis, labyrinth, lamina papyracea, conchae, bulla).",
             "kind": "theory"
           },
           {
             "id": "anat-d16-7-P",
-            "title": "7-P · Each foramen and the structure passing through it",
+            "title": "7 · External surface of the cranial base (Practical)",
             "guide": "Identify each foramen and the structure passing through it; orient the bones.",
             "kind": "practical"
           },
           {
             "id": "anat-d16-7-E",
-            "title": "7-E · Sphenoid and ethmoid essay outline",
+            "title": "7 · External surface of the cranial base (Essay outline)",
             "guide": "Write the Sphenoid and ethmoid essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d16-8-T",
-            "title": "8-T · Facial bones, skull norms",
+            "title": "8 · Lateral surface of the skull (Theory)",
             "guide": "8-T: Maxilla (sinus, foramen infraorbitale, procc.), mandible (corpus, ramus, angulus, procc. coronoideus/condylaris, foramen mandibulae, lingula, foramen mentale, linea mylohyoidea), zygomatic, palatine, vomer, nasal, lacrimal, inferior concha, hyoid; palatum durum; norms (frontalis, lateralis, occipitalis, verticalis, basilaris); age changes.",
             "kind": "theory"
           },
           {
             "id": "anat-d16-8-P",
-            "title": "8-P · Each bone in each norm",
+            "title": "8 · Lateral surface of the skull (Practical)",
             "guide": "Identify each bone in each norm; palpate the mandible, zygomatic arch, infraorbital foramen.",
             "kind": "practical"
           },
           {
             "id": "anat-d16-8-E",
-            "title": "8-E · Facial bones, skull norms essay outline",
+            "title": "8 · Lateral surface of the skull (Essay outline)",
             "guide": "Write the Facial bones, skull norms essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d16-196-T",
-            "title": "196-T · Cranial region and cranial base",
+            "title": "196 · Basis cranii – anterior, middle and posterior cerebral fossae (Theory)",
             "guide": "196-T: Scalp layers (skin, dense connective tissue, galea, loose tissue, periosteum); vessels and nerves; emissary and diploic veins; dura mater and sinuses (sagittalis sup./inf., rectus, transversus, sigmoideus, cavernosus, petrosus sup./inf.); cranial fossae and the foramina → contents table; a. meningea media at the pterion.",
             "kind": "theory"
           },
           {
             "id": "anat-d16-196-P",
-            "title": "196-P · The scalp layers and the danger area",
+            "title": "196 · Basis cranii – anterior, middle and posterior cerebral fossae (Practical)",
             "guide": "Show the scalp layers and the danger area; project the sinuses and the a. meningea media; recite all foramina with contents.",
             "kind": "practical"
           },
           {
             "id": "anat-d16-196-E",
-            "title": "196-E · Cranial region and cranial base essay outline",
+            "title": "196 · Basis cranii – anterior, middle and posterior cerebral fossae (Essay outline)",
             "guide": "Write the Cranial region and cranial base essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -1530,91 +1530,91 @@
         "tasks": [
           {
             "id": "anat-d17-29-T",
-            "title": "29-T · Neck muscles",
+            "title": "29 · Superficialis muscles of the neck. Neck fascia (Theory)",
             "guide": "29-T: Platysma; SCM (XI + C2–C3); suprahyoid (digastric, stylohyoid, mylohyoid, geniohyoid); infrahyoid (sternohyoid, omohyoid, sternothyroid, thyrohyoid; ansa cervicalis C1–C3); scalenes (interscalene space); prevertebral muscles.",
             "kind": "theory"
           },
           {
             "id": "anat-d17-29-P",
-            "title": "29-P · Each muscle",
+            "title": "29 · Superficialis muscles of the neck. Neck fascia (Practical)",
             "guide": "Identify each muscle; show the digastric triangle and the interscalene space; palpate the hyoid and SCM.",
             "kind": "practical"
           },
           {
             "id": "anat-d17-29-E",
-            "title": "29-E · Neck muscles essay outline",
+            "title": "29 · Superficialis muscles of the neck. Neck fascia (Essay outline)",
             "guide": "Write the Neck muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d17-205-T",
-            "title": "205-T · Anterior median neck",
+            "title": "205 · Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare (Theory)",
             "guide": "205-T: Muscular (omotracheal) triangle; larynx, thyroid gland with isthmus (tracheal rings 2–4), trachea, esophagus, parathyroids; pretracheal space; a. thyroidea ima; n. laryngeus recurrens; tracheostomy levels; thyroid vessels.",
             "kind": "theory"
           },
           {
             "id": "anat-d17-205-P",
-            "title": "205-P · The hyoid, thyroid cartilage, cricoid",
+            "title": "205 · Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare (Practical)",
             "guide": "Palpate the hyoid, thyroid cartilage, cricoid; show the tracheostomy levels and the structures at risk.",
             "kind": "practical"
           },
           {
             "id": "anat-d17-205-E",
-            "title": "205-E · Anterior median neck essay outline",
+            "title": "205 · Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare (Essay outline)",
             "guide": "Write the Anterior median neck essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d17-206-T",
-            "title": "206-T · Trigonum submandibulare",
+            "title": "206 · Regio sternocleidomastoidea (Theory)",
             "guide": "206-T: Borders; gl. submandibularis (duct of Wharton); n. lingualis, n. hypoglossus, a. facialis, a. lingualis; Pirogov triangle; nodes; fascial capsule.",
             "kind": "theory"
           },
           {
             "id": "anat-d17-206-P",
-            "title": "206-P · The gland and the crossings of the nerves and vessels",
+            "title": "206 · Regio sternocleidomastoidea (Practical)",
             "guide": "Show the gland and the crossings of the nerves and vessels; identify the Pirogov triangle.",
             "kind": "practical"
           },
           {
             "id": "anat-d17-206-E",
-            "title": "206-E · Trigonum submandibulare essay outline",
+            "title": "206 · Regio sternocleidomastoidea (Essay outline)",
             "guide": "Write the Trigonum submandibulare essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d17-207-T",
-            "title": "207-T · Trigonum caroticum and SCM region",
+            "title": "207 · Trigonum caroticum (Theory)",
             "guide": "207-T: Borders (SCM, omohyoid, posterior digastric belly). Bifurcation, sinus, glomus; branches of the ECA; v. jugularis interna with tributaries; n. vagus; n. hypoglossus; superior root of the ansa; n. laryngeus sup.; carotid sheath; deep cervical nodes.",
             "kind": "theory"
           },
           {
             "id": "anat-d17-207-P",
-            "title": "207-P · The structures in order",
+            "title": "207 · Trigonum caroticum (Practical)",
             "guide": "Identify the structures in order; show the external carotid ligation site; carotid massage landmark.",
             "kind": "practical"
           },
           {
             "id": "anat-d17-207-E",
-            "title": "207-E · Trigonum caroticum and SCM region essay outline",
+            "title": "207 · Trigonum caroticum (Essay outline)",
             "guide": "Write the Trigonum caroticum and SCM region essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d17-96-T",
-            "title": "96-T · External carotid artery",
+            "title": "96 · External carotid artery (Theory)",
             "guide": "96-T: Eight branches: a. thyroidea sup., a. lingualis, a. facialis, a. pharyngea asc., a. occipitalis, a. auricularis post., a. temporalis superficialis, a. maxillaris. Course through the parotid; anastomoses with the ICA and the subclavian; pulse sites (facial, temporal).",
             "kind": "theory"
           },
           {
             "id": "anat-d17-96-P",
-            "title": "96-P · The branches from proximal to distal",
+            "title": "96 · External carotid artery (Practical)",
             "guide": "Name the branches from proximal to distal; identify the branch to the tongue vs the face; palpate the facial and temporal pulses.",
             "kind": "practical"
           },
           {
             "id": "anat-d17-96-E",
-            "title": "96-E · External carotid artery essay outline",
+            "title": "96 · External carotid artery (Essay outline)",
             "guide": "Write the External carotid artery essay outline from memory using the source template [A].",
             "kind": "drill"
           }
@@ -1626,91 +1626,91 @@
         "tasks": [
           {
             "id": "anat-d18-9-T",
-            "title": "9-T · Bony orbit",
+            "title": "9 · Orbit (Theory)",
             "guide": "9-T: Seven bones; walls (roof, medial with lacrimal fossa and canalis nasolacrimalis, lateral, floor); canalis opticus (II, a. ophthalmica), fissura orbitalis sup. (III, IV, V1, VI, v. ophthalmica sup.), fissura orbitalis inf. (V2, zygomatic nerve, infraorbital vessels); foramina ethmoidalia; blow-out fracture.",
             "kind": "theory"
           },
           {
             "id": "anat-d18-9-P",
-            "title": "9-P · The walls and the apertures with their contents",
+            "title": "9 · Orbit (Practical)",
             "guide": "Name the walls and the apertures with their contents; Caldwell X-ray.",
             "kind": "practical"
           },
           {
             "id": "anat-d18-9-E",
-            "title": "9-E · Bony orbit essay outline",
+            "title": "9 · Orbit (Essay outline)",
             "guide": "Write the Bony orbit essay outline from memory using the source template [BJ-region].",
             "kind": "drill"
           },
           {
             "id": "anat-d18-10-T",
-            "title": "10-T · Nasal cavity skeleton, paranasal sinuses",
+            "title": "10 · Bony skeleton of the nasal cavity (Theory)",
             "guide": "10-T: Septum (lamina perpendicularis, vomer, cartilage); conchae; meatuses (hiatus semilunaris, bulla, nasolacrimal opening); sphenoethmoidal recess; choanae; sinuses (frontal, ethmoid, maxillary with a high ostium, sphenoid) and their openings; foramen sphenopalatinum.",
             "kind": "theory"
           },
           {
             "id": "anat-d18-10-P",
-            "title": "10-P · Orient a sagittal section",
+            "title": "10 · Bony skeleton of the nasal cavity (Practical)",
             "guide": "Orient a sagittal section; probe the ostia; read a Waters view.",
             "kind": "practical"
           },
           {
             "id": "anat-d18-10-E",
-            "title": "10-E · Nasal cavity skeleton, paranasal sinuses essay outline",
+            "title": "10 · Bony skeleton of the nasal cavity (Essay outline)",
             "guide": "Write the Nasal cavity skeleton, paranasal sinuses essay outline from memory using the source template [BJ-region].",
             "kind": "drill"
           },
           {
             "id": "anat-d18-97-T",
-            "title": "97-T · Internal carotid artery",
+            "title": "97 · Internal carotid artery (Theory)",
             "guide": "97-T: Parts (cervical, petrous, cavernous, cerebral); carotid canal; branches (a. ophthalmica, a. cerebri ant./media, a. communicans post., a. choroidea ant.); circulus arteriosus; cavernous sinus relations.",
             "kind": "theory"
           },
           {
             "id": "anat-d18-97-P",
-            "title": "97-P · Through the canal and the cavernous sinus",
+            "title": "97 · Internal carotid artery (Practical)",
             "guide": "Trace through the canal and the cavernous sinus; identify the circle's components.",
             "kind": "practical"
           },
           {
             "id": "anat-d18-97-E",
-            "title": "97-E · Internal carotid artery essay outline",
+            "title": "97 · Internal carotid artery (Essay outline)",
             "guide": "Write the Internal carotid artery essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d18-200-T",
-            "title": "200-T · Regio orbitalis",
+            "title": "200 · Orbit – upper floor (Theory)",
             "guide": "200-T: Periorbita; extraocular muscles; nerves (II, III, IV, VI, V1 branches); a. ophthalmica and vv. ophthalmicae; ciliary ganglion; eyelid layers; lacrimal apparatus.",
             "kind": "theory"
           },
           {
             "id": "anat-d18-200-P",
-            "title": "200-P · The muscles and the nerve order at the apex",
+            "title": "200 · Orbit – upper floor (Practical)",
             "guide": "Show the muscles and the nerve order at the apex; trace the lacrimal pathway.",
             "kind": "practical"
           },
           {
             "id": "anat-d18-200-E",
-            "title": "200-E · Regio orbitalis essay outline",
+            "title": "200 · Orbit – upper floor (Essay outline)",
             "guide": "Write the Regio orbitalis essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d18-201-T",
-            "title": "201-T · Regio nasalis",
+            "title": "201 · Orbit – middle and lower floor (Theory)",
             "guide": "201-T: Nasal walls; olfactory vs respiratory mucosa; blood supply (a. sphenopalatina, aa. ethmoidales, Kiesselbach area); nerves (nasopalatine, olfactory); sinus drainage; relations to the orbit and the cranial base.",
             "kind": "theory"
           },
           {
             "id": "anat-d18-201-P",
-            "title": "201-P · The walls and the arterial supply",
+            "title": "201 · Orbit – middle and lower floor (Practical)",
             "guide": "Show the walls and the arterial supply; identify the Kiesselbach area.",
             "kind": "practical"
           },
           {
             "id": "anat-d18-201-E",
-            "title": "201-E · Regio nasalis essay outline",
+            "title": "201 · Orbit – middle and lower floor (Essay outline)",
             "guide": "Write the Regio nasalis essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -1722,91 +1722,91 @@
         "tasks": [
           {
             "id": "anat-d19-12-T",
-            "title": "12-T · Temporomandibular joint",
+            "title": "12 · Temporo-mandibular joint (Theory)",
             "guide": "12-T: Caput mandibulae, fossa mandibularis, tuberculum articulare, discus (upper/lower compartments), capsule; lig. laterale, sphenomandibulare, stylomandibulare; movements and muscles; dislocation; supply (a. temporalis sup., a. maxillaris; n. auriculotemporalis, massetericus).",
             "kind": "theory"
           },
           {
             "id": "anat-d19-12-P",
-            "title": "12-P · Each structure",
+            "title": "12 · Temporo-mandibular joint (Practical)",
             "guide": "Name each structure; model opening and closing; palpate in front of the tragus.",
             "kind": "practical"
           },
           {
             "id": "anat-d19-12-E",
-            "title": "12-E · Temporomandibular joint essay outline",
+            "title": "12 · Temporo-mandibular joint (Essay outline)",
             "guide": "Write the Temporomandibular joint essay outline from memory using the source template [BJ].",
             "kind": "drill"
           },
           {
             "id": "anat-d19-26-T",
-            "title": "26-T · Masticatory muscles",
+            "title": "26 · Masticatory muscles (Theory)",
             "guide": "26-T: Temporalis, masseter, pterygoideus medialis/lateralis (2 heads, discus insertion); V3; actions; fasciae; relation to the a. maxillaris.",
             "kind": "theory"
           },
           {
             "id": "anat-d19-26-P",
-            "title": "26-P · The masseter",
+            "title": "26 · Masticatory muscles (Practical)",
             "guide": "Dissect the masseter; cut the zygomatic arch to show the temporalis; show the lateral pterygoid and the artery's relation.",
             "kind": "practical"
           },
           {
             "id": "anat-d19-26-E",
-            "title": "26-E · Masticatory muscles essay outline",
+            "title": "26 · Masticatory muscles (Essay outline)",
             "guide": "Write the Masticatory muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d19-98-T",
-            "title": "98-T · Maxillary artery",
+            "title": "98 · Maxillary artery (Theory)",
             "guide": "98-T: Mandibular part (a. auricularis prof., a. tympanica ant., a. alveolaris inf. → a. mentalis, a. meningea media via the foramen spinosum), pterygoid part (a. masseterica, aa. temporales prof., aa. pterygoideae, a. buccalis), pterygopalatine part (a. alveolaris sup. post., a. infraorbitalis, a. palatina descendens, a. sphenopalatina).",
             "kind": "theory"
           },
           {
             "id": "anat-d19-98-P",
-            "title": "98-P · The three parts",
+            "title": "98 · Maxillary artery (Practical)",
             "guide": "Trace the three parts; show the middle meningeal artery entering the skull; identify the sphenopalatine foramen.",
             "kind": "practical"
           },
           {
             "id": "anat-d19-98-E",
-            "title": "98-E · Maxillary artery essay outline",
+            "title": "98 · Maxillary artery (Essay outline)",
             "guide": "Write the Maxillary artery essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d19-197-T",
-            "title": "197-T · Regio temporalis",
+            "title": "197 · Regio temporalis (Theory)",
             "guide": "197-T: Layers; fascia temporalis; m. temporalis; a. temporalis sup.; n. auriculotemporalis; deep temporal vessels and nerves; relation to the scalp.",
             "kind": "theory"
           },
           {
             "id": "anat-d19-197-P",
-            "title": "197-P · The layers",
+            "title": "197 · Regio temporalis (Practical)",
             "guide": "Show the layers; palpate the temporal pulse.",
             "kind": "practical"
           },
           {
             "id": "anat-d19-197-E",
-            "title": "197-E · Regio temporalis essay outline",
+            "title": "197 · Regio temporalis (Essay outline)",
             "guide": "Write the Regio temporalis essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d19-198-T",
-            "title": "198-T · Infratemporal and pterygopalatine fossae",
+            "title": "198 · Regio fronto-parieto-occipitalis (Theory)",
             "guide": "198-T: Boundaries; pterygoid muscles; pterygoid plexus; a. maxillaris; V3 branches (n. lingualis, n. alveolaris inf., n. buccalis); chorda tympani; otic ganglion. Pterygopalatine fossa: ganglion, V2, communications (foramen rotundum, fissura orbitalis inf., canalis pterygoideus, foramen sphenopalatinum, canalis palatinus).",
             "kind": "theory"
           },
           {
             "id": "anat-d19-198-P",
-            "title": "198-P · The boundaries and contents",
+            "title": "198 · Regio fronto-parieto-occipitalis (Practical)",
             "guide": "Show the boundaries and contents; trace V3 and V2 branches to their exits.",
             "kind": "practical"
           },
           {
             "id": "anat-d19-198-E",
-            "title": "198-E · Infratemporal and pterygopalatine fossae essay outline",
+            "title": "198 · Regio fronto-parieto-occipitalis (Essay outline)",
             "guide": "Write the Infratemporal and pterygopalatine fossae essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -1818,91 +1818,91 @@
         "tasks": [
           {
             "id": "anat-d20-25-T",
-            "title": "25-T · Facial muscles",
+            "title": "25 · Muscles of facial expression (Theory)",
             "guide": "25-T: Orbicularis oculi/oris, frontalis, occipitalis, corrugator, procerus, nasalis, levator labii sup., zygomaticus major/minor, risorius, levator/depressor anguli oris, depressor labii inf., mentalis, buccinator, auricular muscles; n. facialis; SMAS; central vs peripheral paralysis.",
             "kind": "theory"
           },
           {
             "id": "anat-d20-25-P",
-            "title": "25-P · The muscles",
+            "title": "25 · Muscles of facial expression (Practical)",
             "guide": "Identify the muscles; demonstrate each expression; pin the buccinator and its duct relation.",
             "kind": "practical"
           },
           {
             "id": "anat-d20-25-E",
-            "title": "25-E · Facial muscles essay outline",
+            "title": "25 · Muscles of facial expression (Essay outline)",
             "guide": "Write the Facial muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d20-199-T",
-            "title": "199-T · Parotid-masseteric region",
+            "title": "199 · Face – topographo-anatomical specificities (Theory)",
             "guide": "199-T: Gl. parotidea (capsule, duct of Stensen), n. facialis (temporal, zygomatic, buccal, marginal mandibular, cervical), v. retromandibularis, ECA in the gland, nodes; masseter.",
             "kind": "theory"
           },
           {
             "id": "anat-d20-199-P",
-            "title": "199-P · The gland and trace the facial nerve branches",
+            "title": "199 · Face – topographo-anatomical specificities (Practical)",
             "guide": "Dissect the gland and trace the facial nerve branches; follow the duct to the buccinator.",
             "kind": "practical"
           },
           {
             "id": "anat-d20-199-E",
-            "title": "199-E · Parotid-masseteric region essay outline",
+            "title": "199 · Face – topographo-anatomical specificities (Essay outline)",
             "guide": "Write the Parotid-masseteric region essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d20-202-T",
-            "title": "202-T · Buccal region",
+            "title": "202 · Regio infraorbitalis, regio zygomatica (Theory)",
             "guide": "202-T: Layers; corpus adiposum buccae; buccinator; buccal vessels and nerves; facial artery and vein; fascia; spread of infection.",
             "kind": "theory"
           },
           {
             "id": "anat-d20-202-P",
-            "title": "202-P · The layers and the facial vessels crossing the mandible",
+            "title": "202 · Regio infraorbitalis, regio zygomatica (Practical)",
             "guide": "Show the layers and the facial vessels crossing the mandible.",
             "kind": "practical"
           },
           {
             "id": "anat-d20-202-E",
-            "title": "202-E · Buccal region essay outline",
+            "title": "202 · Regio infraorbitalis, regio zygomatica (Essay outline)",
             "guide": "Write the Buccal region essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d20-203-T",
-            "title": "203-T · Oral region, lips and cheek",
+            "title": "203 · Regio nasalis, regio oralis (Theory)",
             "guide": "203-T: Lips (layers, labial arteries, nerves); gingiva; oral vestibule; floor of the mouth (mylohyoid, sublingual space); nerves.",
             "kind": "theory"
           },
           {
             "id": "anat-d20-203-P",
-            "title": "203-P · The labial arteries",
+            "title": "203 · Regio nasalis, regio oralis (Practical)",
             "guide": "Show the labial arteries; identify the floor-of-mouth muscles.",
             "kind": "practical"
           },
           {
             "id": "anat-d20-203-E",
-            "title": "203-E · Oral region, lips and cheek essay outline",
+            "title": "203 · Regio nasalis, regio oralis (Essay outline)",
             "guide": "Write the Oral region, lips and cheek essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d20-204-T",
-            "title": "204-T · Mental and mandibular region",
+            "title": "204 · Regio buccalis, regio parotideomasseterica (Theory)",
             "guide": "204-T: Foramen mentale (n. mentalis, a. mentalis), canalis mandibulae, a. alveolaris inf., n. mylohyoideus; facial vessels at the mandibular border.",
             "kind": "theory"
           },
           {
             "id": "anat-d20-204-P",
-            "title": "204-P · The mental foramen",
+            "title": "204 · Regio buccalis, regio parotideomasseterica (Practical)",
             "guide": "Locate the mental foramen; trace the alveolar canal.",
             "kind": "practical"
           },
           {
             "id": "anat-d20-204-E",
-            "title": "204-E · Mental and mandibular region essay outline",
+            "title": "204 · Regio buccalis, regio parotideomasseterica (Essay outline)",
             "guide": "Write the Mental and mandibular region essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -1914,91 +1914,91 @@
         "tasks": [
           {
             "id": "anat-d21-30-T",
-            "title": "30-T · Neck fasciae and spaces",
+            "title": "30 · Deep muscles of the neck (Theory)",
             "guide": "30-T: Fascia colli: superficial, lamina superficialis, lamina pretrachealis (muscular and visceral parts), lamina prevertebralis, vagina carotica; spaces (suprasternal [Burns], previsceral, retrovisceral, parapharyngeal, submandibular); infection pathways to the mediastinum.",
             "kind": "theory"
           },
           {
             "id": "anat-d21-30-P",
-            "title": "30-P · The layers on a C6 cross-section",
+            "title": "30 · Deep muscles of the neck (Practical)",
             "guide": "Identify the layers on a C6 cross-section; trace the spaces and the drainage routes.",
             "kind": "practical"
           },
           {
             "id": "anat-d21-30-E",
-            "title": "30-E · Neck fasciae and spaces essay outline",
+            "title": "30 · Deep muscles of the neck (Essay outline)",
             "guide": "Write the Neck fasciae and spaces essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d21-208-T",
-            "title": "208-T · Lateral neck region",
+            "title": "208 · Regio colli lateralis (Theory)",
             "guide": "208-T: Borders (SCM, trapezius, clavicle); omoclavicular and occipital triangles; n. accessorius, cervical plexus branches at Erb's point; brachial plexus trunks; a. subclavia 3rd part, v. subclavia; a. transversa colli, a. suprascapularis; v. jugularis ext.; cupula pleurae; nodes.",
             "kind": "theory"
           },
           {
             "id": "anat-d21-208-P",
-            "title": "208-P · The structures and their order",
+            "title": "208 · Regio colli lateralis (Practical)",
             "guide": "Identify the structures and their order; locate Erb's point and the supraclavicular block site.",
             "kind": "practical"
           },
           {
             "id": "anat-d21-208-E",
-            "title": "208-E · Lateral neck region essay outline",
+            "title": "208 · Regio colli lateralis (Essay outline)",
             "guide": "Write the Lateral neck region essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d21-99-T",
-            "title": "99-T · Subclavian artery",
+            "title": "99 · Subclavian artery (Theory)",
             "guide": "99-T: Parts 1–3 relative to scalenus anterior. Branches: a. vertebralis, truncus thyrocervicalis (a. thyroidea inf., a. cervicalis asc., a. suprascapularis, a. transversa colli), a. thoracica interna, truncus costocervicalis (a. cervicalis prof., a. intercostalis suprema); relations (v. subclavia, plexus, pleura); collaterals.",
             "kind": "theory"
           },
           {
             "id": "anat-d21-99-P",
-            "title": "99-P · All branches",
+            "title": "99 · Subclavian artery (Practical)",
             "guide": "Trace all branches; show the interscalene relations; palpate the supraclavicular pulse.",
             "kind": "practical"
           },
           {
             "id": "anat-d21-99-E",
-            "title": "99-E · Subclavian artery essay outline",
+            "title": "99 · Subclavian artery (Essay outline)",
             "guide": "Write the Subclavian artery essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d21-118-T",
-            "title": "118-T · Head and neck lymph",
+            "title": "118 · Lymphatic vessels and lymphatic nodes of the head and neck (Theory)",
             "guide": "118-T: Occipital, retroauricular, parotid, submandibular, submental, superficial cervical, deep cervical (jugulodigastric, juguloomohyoid), retropharyngeal nodes; Waldeyer ring; tongue and face drainage.",
             "kind": "theory"
           },
           {
             "id": "anat-d21-118-P",
-            "title": "118-P · The groups",
+            "title": "118 · Lymphatic vessels and lymphatic nodes of the head and neck (Practical)",
             "guide": "Palpate the groups; trace drainage of the tongue tip, the lateral tongue and the face.",
             "kind": "practical"
           },
           {
             "id": "anat-d21-118-E",
-            "title": "118-E · Head and neck lymph essay outline",
+            "title": "118 · Lymphatic vessels and lymphatic nodes of the head and neck (Essay outline)",
             "guide": "Write the Head and neck lymph essay outline from memory using the source template [VL].",
             "kind": "drill"
           },
           {
             "id": "anat-d21-117-T",
-            "title": "117-T · Bone marrow",
+            "title": "117 · Bone marrow (Theory)",
             "guide": "117-T: Red vs yellow marrow; distribution by age; hemopoiesis; blood supply (nutrient arteries); puncture sites (sternum, iliac crest); relation to the lymphoid system.",
             "kind": "theory"
           },
           {
             "id": "anat-d21-117-P",
-            "title": "117-P · The marrow in a sectioned bone",
+            "title": "117 · Bone marrow (Practical)",
             "guide": "Show the marrow in a sectioned bone; mark the puncture sites on a skeleton.",
             "kind": "practical"
           },
           {
             "id": "anat-d21-117-E",
-            "title": "117-E · Bone marrow essay outline",
+            "title": "117 · Bone marrow (Essay outline)",
             "guide": "Write the Bone marrow essay outline from memory using the source template [OS].",
             "kind": "drill"
           }
@@ -2010,73 +2010,73 @@
         "tasks": [
           {
             "id": "anat-d22-34-T",
-            "title": "34-T · Anterolateral abdominal muscles",
+            "title": "34 · Abdominal wall muscle (Theory)",
             "guide": "34-T: External oblique (ribs 5–12 → linea alba, crista, lig. inguinale; anulus inguinalis superficialis), internal oblique (→ ribs 10–12, linea alba; cremaster; conjoint tendon), transversus abdominis; T7–L1; linea alba, semilunaris, arcuata.",
             "kind": "theory"
           },
           {
             "id": "anat-d22-34-P",
-            "title": "34-P · Layered dissection",
+            "title": "34 · Abdominal wall muscle (Practical)",
             "guide": "Layered dissection; show the inguinal ligament and the superficial ring.",
             "kind": "practical"
           },
           {
             "id": "anat-d22-34-E",
-            "title": "34-E · Anterolateral abdominal muscles essay outline",
+            "title": "34 · Abdominal wall muscle (Essay outline)",
             "guide": "Write the Anterolateral abdominal muscles essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d22-35-T",
-            "title": "35-T · Rectus sheath and posterior abdominal wall",
+            "title": "35 · Inguinal canal (Theory)",
             "guide": "35-T: Rectus abdominis (3 inscriptions), pyramidalis; sheath above and below the arcuate line; fascia transversalis; quadratus lumborum, psoas major/minor, iliacus; thoracolumbar fascia; aa. epigastricae sup./inf. anastomosis.",
             "kind": "theory"
           },
           {
             "id": "anat-d22-35-P",
-            "title": "35-P · The sheath",
+            "title": "35 · Inguinal canal (Practical)",
             "guide": "Open the sheath; identify the arcuate line; show the epigastric vessels.",
             "kind": "practical"
           },
           {
             "id": "anat-d22-35-E",
-            "title": "35-E · Rectus sheath and posterior abdominal wall essay outline",
+            "title": "35 · Inguinal canal (Essay outline)",
             "guide": "Write the Rectus sheath and posterior abdominal wall essay outline from memory using the source template [MG].",
             "kind": "drill"
           },
           {
             "id": "anat-d22-215-T",
-            "title": "215-T · Abdominal regions and anterior wall",
+            "title": "215 · Topographo-anatomical regions of the abdomen (Theory)",
             "guide": "215-T: Nine regions and planes (transpyloric L1, subcostal, intertubercular L5); layers (skin, Camper/Scarpa, muscles, fascia transversalis, preperitoneal fat, peritoneum); vessels and segmental nerves (T10 = umbilicus); umbilical folds and fossae; incisions. Organ projections are completed on Days 23–24.",
             "kind": "theory"
           },
           {
             "id": "anat-d22-215-P",
-            "title": "215-P · The regions and planes on a torso",
+            "title": "215 · Topographo-anatomical regions of the abdomen (Practical)",
             "guide": "Mark the regions and planes on a torso; trace the epigastric vessels; project the liver, stomach and appendix.",
             "kind": "practical"
           },
           {
             "id": "anat-d22-215-E",
-            "title": "215-E · Abdominal regions and anterior wall essay outline",
+            "title": "215 · Topographo-anatomical regions of the abdomen (Essay outline)",
             "guide": "Write the Abdominal regions and anterior wall essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d22-216-T",
-            "title": "216-T · Inguinal canal",
+            "title": "216 · Anterior abdominal wall, inguinal canal (Theory)",
             "guide": "216-T: Walls (anterior, posterior, roof, floor); anulus profundus (lateral to the a. epigastrica inf.) and superficialis; spermatic cord (ductus deferens, a. testicularis, pampiniform plexus, cremasteric a., genital branch of the genitofemoral n.) or lig. teres uteri; coverings; n. ilioinguinalis; Hesselbach triangle; indirect vs direct hernia; processus vaginalis.",
             "kind": "theory"
           },
           {
             "id": "anat-d22-216-P",
-            "title": "216-P · The canal layer by layer",
+            "title": "216 · Anterior abdominal wall, inguinal canal (Practical)",
             "guide": "Open the canal layer by layer; show the rings and the cord contents; tell direct from indirect hernia on a specimen.",
             "kind": "practical"
           },
           {
             "id": "anat-d22-216-E",
-            "title": "216-E · Inguinal canal essay outline",
+            "title": "216 · Anterior abdominal wall, inguinal canal (Essay outline)",
             "guide": "Write the Inguinal canal essay outline from memory using the source template [TR].",
             "kind": "drill"
           }
@@ -2088,73 +2088,73 @@
         "tasks": [
           {
             "id": "anat-d23-104-T",
-            "title": "104-T · Abdominal aorta: visceral branches",
+            "title": "104 · Celiac trunk. Superior and inferior mesenteric arteries (Theory)",
             "guide": "104-T: **Celiac trunk (T12):** a. gastrica sinistra; a. lienalis (aa. pancreaticae, a. gastrica post., a. gastroomentalis sin., aa. gastricae breves); a. hepatica communis → a. gastroduodenalis (a. pancreaticoduodenalis sup., a. gastroomentalis dextra) and a. hepatica propria (a. gastrica dextra, r. dexter [a. cystica], r. sinister). **SMA (L1):** a. pancreaticoduodenalis inf., aa. jejunales/ileales, a. ileocolica (a. appendicularis), a. colica dextra, a. colica media. **IMA (L3):** a. colica sin., aa. sigmoideae, a. rectalis sup. Anastomoses: celiac–SMA (pancreaticoduodenal), SMA–IMA (arc of Riolan, marginal a. of Drummond), IMA–internal iliac (rectal).",
             "kind": "theory"
           },
           {
             "id": "anat-d23-104-P",
-            "title": "104-P · The celiac trunk to each branch in situ",
+            "title": "104 · Celiac trunk. Superior and inferior mesenteric arteries (Practical)",
             "guide": "Trace the celiac trunk to each branch in situ; tell jejunal from ileal arcades; find the marginal artery; identify a hepatic variant.",
             "kind": "practical"
           },
           {
             "id": "anat-d23-104-E",
-            "title": "104-E · Abdominal aorta: visceral branches essay outline",
+            "title": "104 · Celiac trunk. Superior and inferior mesenteric arteries (Essay outline)",
             "guide": "Write the Abdominal aorta: visceral branches essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d23-217-T",
-            "title": "217-T · Peritoneal cavity",
+            "title": "217 · Upper part of the peritoneal cavity (Theory)",
             "guide": "217-T: Parietal/visceral; intra-/retro-/extraperitoneal organs; mesenteries, omenta, bursa omentalis and foramen epiploicum (Winslow); supracolic/infracolic floors; paracolic gutters; subphrenic/subhepatic (Morison) spaces; liver ligaments; pelvic pouches.",
             "kind": "theory"
           },
           {
             "id": "anat-d23-217-P",
-            "title": "217-P · The bursa omentalis and the foramen epiploicum",
+            "title": "217 · Upper part of the peritoneal cavity (Practical)",
             "guide": "Show the bursa omentalis and the foramen epiploicum; identify the liver ligaments and the hepatoduodenal ligament contents; project the organs onto the wall.",
             "kind": "practical"
           },
           {
             "id": "anat-d23-217-E",
-            "title": "217-E · Peritoneal cavity essay outline",
+            "title": "217 · Upper part of the peritoneal cavity (Essay outline)",
             "guide": "Write the Peritoneal cavity essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d23-218-T",
-            "title": "218-T · Abdominal organ syntopy",
+            "title": "218 · Lower part of the peritoneal cavity (Theory)",
             "guide": "218-T: Relations and projections of the stomach, liver, gallbladder (Calot triangle), pancreas, duodenum, jejunoileum, cecum/appendix (McBurney), colon; biliary tree.",
             "kind": "theory"
           },
           {
             "id": "anat-d23-218-P",
-            "title": "218-P · The relations and the Calot triangle",
+            "title": "218 · Lower part of the peritoneal cavity (Practical)",
             "guide": "Show the relations and the Calot triangle; project the organs on the anterior wall.",
             "kind": "practical"
           },
           {
             "id": "anat-d23-218-E",
-            "title": "218-E · Abdominal organ syntopy essay outline",
+            "title": "218 · Lower part of the peritoneal cavity (Essay outline)",
             "guide": "Write the Abdominal organ syntopy essay outline from memory using the source template [OS].",
             "kind": "drill"
           },
           {
             "id": "anat-d23-112-T",
-            "title": "112-T · Portal system",
+            "title": "112 · System of portal vein. Porto-caval anastomoses, cava-caval anastomoses (Theory)",
             "guide": "112-T: V. portae from v. mesenterica sup. + v. splenica behind the pancreatic neck (L1–L2); v. mesenterica inf., v. gastrica sin., v. cystica, vv. paraumbilicales; hepatoduodenal ligament; porto-caval anastomoses (esophageal, rectal, paraumbilical, retroperitoneal); portal hypertension.",
             "kind": "theory"
           },
           {
             "id": "anat-d23-112-P",
-            "title": "112-P · The portal vein and its tributaries",
+            "title": "112 · System of portal vein. Porto-caval anastomoses, cava-caval anastomoses (Practical)",
             "guide": "Trace the portal vein and its tributaries; show the anastomosis sites.",
             "kind": "practical"
           },
           {
             "id": "anat-d23-112-E",
-            "title": "112-E · Portal system essay outline",
+            "title": "112 · System of portal vein. Porto-caval anastomoses, cava-caval anastomoses (Essay outline)",
             "guide": "Write the Portal system essay outline from memory using the source template [VL].",
             "kind": "drill"
           }
@@ -2166,73 +2166,73 @@
         "tasks": [
           {
             "id": "anat-d24-219-T",
-            "title": "219-T · Retroperitoneal space",
+            "title": "219 · Regio lumbalis, retroperitoneal space (Theory)",
             "guide": "219-T: Kidney (position, fascia renalis, fat capsules, hilum order: v., a., pelvis), suprarenal, ureter (3 constrictions), aorta, IVC, lumbar plexus on the psoas, lumbar sympathetic trunk, nodes, spaces.",
             "kind": "theory"
           },
           {
             "id": "anat-d24-219-P",
-            "title": "219-P · The kidney layers and the hilum structures",
+            "title": "219 · Regio lumbalis, retroperitoneal space (Practical)",
             "guide": "Show the kidney layers and the hilum structures; trace the ureter; identify the nerves on the psoas.",
             "kind": "practical"
           },
           {
             "id": "anat-d24-219-E",
-            "title": "219-E · Retroperitoneal space essay outline",
+            "title": "219 · Regio lumbalis, retroperitoneal space (Essay outline)",
             "guide": "Write the Retroperitoneal space essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d24-110-T",
-            "title": "110-T · Inferior vena cava",
+            "title": "110 · System of the inferior vena cava (Theory)",
             "guide": "110-T: Formation (L5); course (groove in the liver; T8 through the diaphragm); parietal and visceral tributaries (hepatic, renal, right gonadal, suprarenal; left gonadal → renal vein); vv. iliacae; cavo-caval anastomoses.",
             "kind": "theory"
           },
           {
             "id": "anat-d24-110-P",
-            "title": "110-P · The IVC and each tributary",
+            "title": "110 · System of the inferior vena cava (Practical)",
             "guide": "Trace the IVC and each tributary; show the right vs left gonadal vein drainage.",
             "kind": "practical"
           },
           {
             "id": "anat-d24-110-E",
-            "title": "110-E · Inferior vena cava essay outline",
+            "title": "110 · System of the inferior vena cava (Essay outline)",
             "guide": "Write the Inferior vena cava essay outline from memory using the source template [VL].",
             "kind": "drill"
           },
           {
             "id": "anat-d24-220-T",
-            "title": "220-T · Pelvic peritoneum and pelvic spaces",
+            "title": "220 · Peritoneal space of the male and female (Theory)",
             "guide": "220-T: Pelvic peritoneum (excavatio rectovesicalis/rectouterina/vesicouterina); lig. latum (mesometrium, mesosalpinx, mesovarium); pelvic spaces (retropubic [Retzius], paravesical, pararectal, parametrium); pelvic diaphragm (levator ani, coccygeus); ureter–uterine artery relation.",
             "kind": "theory"
           },
           {
             "id": "anat-d24-220-P",
-            "title": "220-P · The pouches and spaces",
+            "title": "220 · Peritoneal space of the male and female (Practical)",
             "guide": "Show the pouches and spaces; identify the pelvic floor muscles; show the ureter under the uterine artery.",
             "kind": "practical"
           },
           {
             "id": "anat-d24-220-E",
-            "title": "220-E · Pelvic peritoneum and pelvic spaces essay outline",
+            "title": "220 · Peritoneal space of the male and female (Essay outline)",
             "guide": "Write the Pelvic peritoneum and pelvic spaces essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d24-116-T",
-            "title": "116-T · Spleen",
+            "title": "116 · Spleen (Theory)",
             "guide": "116-T: Position (left ribs 9–11); surfaces; hilum; lig. gastrosplenicum and splenorenale; a. lienalis, v. splenica; lymph; white/red pulp.",
             "kind": "theory"
           },
           {
             "id": "anat-d24-116-P",
-            "title": "116-P · The surfaces and the ligaments",
+            "title": "116 · Spleen (Practical)",
             "guide": "Show the surfaces and the ligaments; trace the splenic vessels to the hilum.",
             "kind": "practical"
           },
           {
             "id": "anat-d24-116-E",
-            "title": "116-E · Spleen essay outline",
+            "title": "116 · Spleen (Essay outline)",
             "guide": "Write the Spleen essay outline from memory using the source template [OS].",
             "kind": "drill"
           }
@@ -2244,73 +2244,73 @@
         "tasks": [
           {
             "id": "anat-d25-106-T",
-            "title": "106-T · Internal iliac artery",
+            "title": "106 · Internal iliac artery (Theory)",
             "guide": "106-T: Anterior trunk (a. umbilicalis → a. vesicalis sup.; a. obturatoria; a. vesicalis inf.; a. uterina or a. ductus deferentis; a. rectalis media; a. pudenda interna; a. glutea inf.); posterior trunk (a. iliolumbalis, aa. sacrales laterales, a. glutea sup.); relation to the ureter; collaterals after ligation.",
             "kind": "theory"
           },
           {
             "id": "anat-d25-106-P",
-            "title": "106-P · The trunks and branches on a hemipelvis",
+            "title": "106 · Internal iliac artery (Practical)",
             "guide": "Trace the trunks and branches on a hemipelvis; show the uterine artery crossing over the ureter.",
             "kind": "practical"
           },
           {
             "id": "anat-d25-106-E",
-            "title": "106-E · Internal iliac artery essay outline",
+            "title": "106 · Internal iliac artery (Essay outline)",
             "guide": "Write the Internal iliac artery essay outline from memory using the source template [A].",
             "kind": "drill"
           },
           {
             "id": "anat-d25-221-T",
-            "title": "221-T · Perineum",
+            "title": "221 · Regio anoperinealis and subperitoneal space in the male (Theory)",
             "guide": "221-T: Borders; urogenital and anal triangles; membrana perinei and m. transversus perinei profundus; superficial pouch (crura, bulbs, ischiocavernosus, bulbospongiosus, transversus perinei sup.); Colles fascia; a. pudenda interna branches; n. pudendus (n. perinealis, n. dorsalis penis/clitoridis, nn. anales inf.) in Alcock's canal; urethral rupture spread.",
             "kind": "theory"
           },
           {
             "id": "anat-d25-221-P",
-            "title": "221-P · The pouches and muscles",
+            "title": "221 · Regio anoperinealis and subperitoneal space in the male (Practical)",
             "guide": "Show the pouches and muscles; trace the pudendal bundle; identify the fascial boundaries.",
             "kind": "practical"
           },
           {
             "id": "anat-d25-221-E",
-            "title": "221-E · Perineum essay outline",
+            "title": "221 · Regio anoperinealis and subperitoneal space in the male (Essay outline)",
             "guide": "Write the Perineum essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d25-222-T",
-            "title": "222-T · Ischioanal fossa",
+            "title": "222 · Regio anoperinealis and subperitoneal space in the female (Theory)",
             "guide": "222-T: Wedge shape; walls (obturator internus + fascia/Alcock's canal; levator ani + sphincter ani ext.; sacrotuberous ligament/gluteus maximus); contents (fat, a./v./n. rectales inf., pudendal canal); recesses; horseshoe abscess.",
             "kind": "theory"
           },
           {
             "id": "anat-d25-222-P",
-            "title": "222-P · The fossa",
+            "title": "222 · Regio anoperinealis and subperitoneal space in the female (Practical)",
             "guide": "Open the fossa; identify the walls and the canal; show the recesses.",
             "kind": "practical"
           },
           {
             "id": "anat-d25-222-E",
-            "title": "222-E · Ischioanal fossa essay outline",
+            "title": "222 · Regio anoperinealis and subperitoneal space in the female (Essay outline)",
             "guide": "Write the Ischioanal fossa essay outline from memory using the source template [TR].",
             "kind": "drill"
           },
           {
             "id": "anat-d25-121-T",
-            "title": "121-T · Pelvic and abdominal lymph",
+            "title": "121 · Lymphatic vessels and lymphatic nodes in the abdominal cavity and pelvis (Theory)",
             "guide": "121-T: Iliac (ext., int., common), sacral, lumbar (aortic, caval), mesenteric (sup./inf.), celiac nodes → trunci lumbales/intestinalis → cisterna chyli; drainage: testis/ovary → lumbar, uterine fundus → inguinal via the round ligament, rectum/anal canal (above vs below the pectinate line).",
             "kind": "theory"
           },
           {
             "id": "anat-d25-121-P",
-            "title": "121-P · The drainage of three organs",
+            "title": "121 · Lymphatic vessels and lymphatic nodes in the abdominal cavity and pelvis (Practical)",
             "guide": "Trace the drainage of three organs; locate the node groups along the vessels.",
             "kind": "practical"
           },
           {
             "id": "anat-d25-121-E",
-            "title": "121-E · Pelvic and abdominal lymph essay outline",
+            "title": "121 · Lymphatic vessels and lymphatic nodes in the abdominal cavity and pelvis (Essay outline)",
             "guide": "Write the Pelvic and abdominal lymph essay outline from memory using the source template [VL].",
             "kind": "drill"
           }

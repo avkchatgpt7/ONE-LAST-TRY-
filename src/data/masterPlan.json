@@ -21,6 +21,36 @@
             "title": "2. Joints – types. Structure and mechanics",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d01-pin-1",
+            "title": "Dissection pins — Topic 1: On any bone name diaphysis, metaphysis, epiphysis, foramen nutricium and 10 landmark",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d01-pin-2",
+            "title": "Dissection pins — Topic 2: Side determination",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d01-pin-24",
+            "title": "Dissection pins — Topic 24: Identify belly, tendon, aponeurosis, retinaculum, synovial sheath and bursa on a",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d01-pin-13",
+            "title": "Dissection pins — Topic 13: Name every ligament on the model",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d01-pin-14",
+            "title": "Dissection pins — Topic 14: Name ligaments",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -45,6 +75,36 @@
             "title": "32. Muscles of the shoulder girdle",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d02-pin-32",
+            "title": "Dissection pins — Topic 32: Show each muscle",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d02-pin-36",
+            "title": "Dissection pins — Topic 36: Pin the cuff tendons",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d02-pin-37",
+            "title": "Dissection pins — Topic 37: Identify the compartments and the nerve for each",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d02-pin-223",
+            "title": "Dissection pins — Topic 223: Show the layers and the quadrilateral space with its nerve",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d02-pin-209",
+            "title": "Dissection pins — Topic 209: Locate the deltopectoral groove and triangle",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -69,6 +129,36 @@
             "title": "223. Regio deltoidea",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d03-pin-93",
+            "title": "Dissection pins — Topic 93: On a specimen distinguish artery/vein/nerve by wall, lumen, colour and valves",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d03-pin-100",
+            "title": "Dissection pins — Topic 100: Trace each branch from its origin",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d03-pin-210",
+            "title": "Dissection pins — Topic 210: Show the walls and triangles",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d03-pin-224",
+            "title": "Dissection pins — Topic 224: Locate the brachial pulse and the BP cuff site",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d03-pin-225",
+            "title": "Dissection pins — Topic 225: Show the radial groove contents and the septum perforation",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -93,6 +183,36 @@
             "title": "210. Regio axillaris",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d04-pin-15",
+            "title": "Dissection pins — Topic 15: Side determination",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d04-pin-38",
+            "title": "Dissection pins — Topic 38: Identify the layers",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d04-pin-39",
+            "title": "Dissection pins — Topic 39: Name the six compartments",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d04-pin-226",
+            "title": "Dissection pins — Topic 226: Identify borders and contents",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d04-pin-101",
+            "title": "Dissection pins — Topic 101: Trace the arteries on a cadaver",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -111,6 +231,36 @@
             "title": "37. Muscles of the arm. Arm fascia",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d05-pin-16",
+            "title": "Dissection pins — Topic 16: Identify each carpal bone and the side",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d05-pin-17",
+            "title": "Dissection pins — Topic 17: Name the ligaments",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d05-pin-40",
+            "title": "Dissection pins — Topic 40: Identify each",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d05-pin-227",
+            "title": "Dissection pins — Topic 227: Identify the three bundles",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d05-pin-228",
+            "title": "Dissection pins — Topic 228: Palpate the tunnel landmarks",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -135,6 +285,30 @@
             "title": "15. Elbow joint. Connections of the bones of the forearm",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d06-pin-229",
+            "title": "Dissection pins — Topic 229: Draw the arch landmarks",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d06-pin-230",
+            "title": "Dissection pins — Topic 230: Identify the tendons by finger test",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d06-pin-119",
+            "title": "Dissection pins — Topic 119: Palpate the axillary groups on yourself and on a specimen",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d06-pin-18",
+            "title": "Dissection pins — Topic 18: Side determination",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -159,6 +333,36 @@
             "title": "227. Regio antebrachii anterior",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d07-pin-19",
+            "title": "Dissection pins — Topic 19: Side and landmarks",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d07-pin-41",
+            "title": "Dissection pins — Topic 41: Layered identification",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d07-pin-231",
+            "title": "Dissection pins — Topic 231: Identify foramina and contents",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d07-pin-105",
+            "title": "Dissection pins — Topic 105: Locate the pulse",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d07-pin-120",
+            "title": "Dissection pins — Topic 120: Locate the groups relative to the saphenous opening",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -183,6 +387,36 @@
             "title": "16. Wrist joints",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d08-pin-20",
+            "title": "Dissection pins — Topic 20: Open a knee, find menisci and cruciates",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d08-pin-42",
+            "title": "Dissection pins — Topic 42: Identify the compartments",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d08-pin-232",
+            "title": "Dissection pins — Topic 232: Identify the triangle, the lacunae and the femoral ring",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d08-pin-233",
+            "title": "Dissection pins — Topic 233: Show the sciatic nerve and its division",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d08-pin-234",
+            "title": "Dissection pins — Topic 234: Identify the borders and the deep → superficial order",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -207,6 +441,36 @@
             "title": "101. Radial and ulnar arteries",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d09-pin-21",
+            "title": "Dissection pins — Topic 21: Side and landmarks",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d09-pin-107",
+            "title": "Dissection pins — Topic 107: Trace the trunks and branches",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d09-pin-43",
+            "title": "Dissection pins — Topic 43: Identify the muscles",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d09-pin-44",
+            "title": "Dissection pins — Topic 44: Layered dissection",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d09-pin-235",
+            "title": "Dissection pins — Topic 235: Open the canal",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -225,6 +489,36 @@
             "title": "230. Palma manus",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d10-pin-22",
+            "title": "Dissection pins — Topic 22: Identify each tarsal and the side",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d10-pin-23",
+            "title": "Dissection pins — Topic 23: Name the ligaments",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d10-pin-45",
+            "title": "Dissection pins — Topic 45: Dissect the layers",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d10-pin-236",
+            "title": "Dissection pins — Topic 236: Palpate the DP and PT pulses",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d10-pin-237",
+            "title": "Dissection pins — Topic 237: Show the plantar layers and arch",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -243,6 +537,36 @@
             "title": "19. Hip joint",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d11-pin-3",
+            "title": "Dissection pins — Topic 3: Identify the region and the vertebra",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d11-pin-11",
+            "title": "Dissection pins — Topic 11: Name the ligaments on a sagittal section",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d11-pin-27",
+            "title": "Dissection pins — Topic 27: Identify the layers",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d11-pin-28",
+            "title": "Dissection pins — Topic 28: Dissect the layers",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d11-pin-214",
+            "title": "Dissection pins — Topic 214: Open the canal and name the layers",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -267,6 +591,36 @@
             "title": "106. Internal iliac artery",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d12-pin-4",
+            "title": "Dissection pins — Topic 4: Identify true/false/floating ribs",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d12-pin-31",
+            "title": "Dissection pins — Topic 31: Show the three layers and the fibre directions",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d12-pin-211",
+            "title": "Dissection pins — Topic 211: Open an intercostal space",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d12-pin-33",
+            "title": "Dissection pins — Topic 33: Identify the parts and openings with their contents",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d12-pin-109",
+            "title": "Dissection pins — Topic 109: Trace the internal thoracic artery behind the costal cartilages",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -291,6 +645,36 @@
             "title": "232. Regio femoris anterior",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d13-pin-88",
+            "title": "Dissection pins — Topic 88: Open the pericardium and probe the sinuses",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d13-pin-89",
+            "title": "Dissection pins — Topic 89: Open the right heart",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d13-pin-90",
+            "title": "Dissection pins — Topic 90: Open the left heart",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d13-pin-91",
+            "title": "Dissection pins — Topic 91: Identify each cusp",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d13-pin-113",
+            "title": "Dissection pins — Topic 113: Trace the fetal blood path on a diagram and show each remnant on an adult specimen",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -315,6 +699,36 @@
             "title": "234. Regio genus",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d14-pin-92",
+            "title": "Dissection pins — Topic 92: Trace the arteries on a specimen",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d14-pin-94",
+            "title": "Dissection pins — Topic 94: Identify the three branches",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d14-pin-95",
+            "title": "Dissection pins — Topic 95: Locate the pulse and the carotid tubercle",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d14-pin-103",
+            "title": "Dissection pins — Topic 103: Show the aorta in situ with its relations",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d14-pin-108",
+            "title": "Dissection pins — Topic 108: Trace the SVC tributaries",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -333,6 +747,36 @@
             "title": "43. Muscles of the leg – anterior and lateral group",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d15-pin-212",
+            "title": "Dissection pins — Topic 212: Identify the layers from the sternum back",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d15-pin-213",
+            "title": "Dissection pins — Topic 213: Show the posterior mediastinal structures in order and the esophageal relations",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d15-pin-102",
+            "title": "Dissection pins — Topic 102: Trace the intercostal arteries from the aorta",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d15-pin-114",
+            "title": "Dissection pins — Topic 114: Trace the duct from the aortic hiatus to the venous angle",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d15-pin-115",
+            "title": "Dissection pins — Topic 115: Locate the groups on a specimen and trace the drainage routes",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -357,6 +801,36 @@
             "title": "235. Regio cruris",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d16-pin-5",
+            "title": "Dissection pins — Topic 5: Identify the bones and sutures",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d16-pin-6",
+            "title": "Dissection pins — Topic 6: Identify the parts and openings",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d16-pin-7",
+            "title": "Dissection pins — Topic 7: Identify each foramen and the structure passing through it",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d16-pin-8",
+            "title": "Dissection pins — Topic 8: Identify each bone in each norm",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d16-pin-196",
+            "title": "Dissection pins — Topic 196: Show the scalp layers and the danger area",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -381,6 +855,36 @@
             "title": "45. Muscles and fascias of the foot",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d17-pin-29",
+            "title": "Dissection pins — Topic 29: Identify each muscle",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d17-pin-205",
+            "title": "Dissection pins — Topic 205: Palpate the hyoid, thyroid cartilage, cricoid",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d17-pin-206",
+            "title": "Dissection pins — Topic 206: Show the gland and the crossings of the nerves and vessels",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d17-pin-207",
+            "title": "Dissection pins — Topic 207: Identify the structures in order",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d17-pin-96",
+            "title": "Dissection pins — Topic 96: Name the branches from proximal to distal",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -405,6 +909,36 @@
             "title": "111. Superficial and deep veins of the extremities",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d18-pin-9",
+            "title": "Dissection pins — Topic 9: Name the walls and the apertures with their contents",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d18-pin-10",
+            "title": "Dissection pins — Topic 10: Orient a sagittal section",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d18-pin-97",
+            "title": "Dissection pins — Topic 97: Trace through the canal and the cavernous sinus",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d18-pin-200",
+            "title": "Dissection pins — Topic 200: Show the muscles and the nerve order at the apex",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d18-pin-201",
+            "title": "Dissection pins — Topic 201: Show the walls and the arterial supply",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -423,6 +957,36 @@
             "title": "89. Heart ventricles. Heart valves",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d19-pin-12",
+            "title": "Dissection pins — Topic 12: Name each structure",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d19-pin-26",
+            "title": "Dissection pins — Topic 26: Dissect the masseter",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d19-pin-98",
+            "title": "Dissection pins — Topic 98: Trace the three parts",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d19-pin-197",
+            "title": "Dissection pins — Topic 197: Show the layers",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d19-pin-198",
+            "title": "Dissection pins — Topic 198: Show the boundaries and contents",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -441,6 +1005,36 @@
             "title": "91. Pericardium. Pericardial cavity",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d20-pin-25",
+            "title": "Dissection pins — Topic 25: Identify the muscles",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d20-pin-199",
+            "title": "Dissection pins — Topic 199: Dissect the gland and trace the facial nerve branches",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d20-pin-202",
+            "title": "Dissection pins — Topic 202: Show the layers and the facial vessels crossing the mandible",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d20-pin-203",
+            "title": "Dissection pins — Topic 203: Show the labial arteries",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d20-pin-204",
+            "title": "Dissection pins — Topic 204: Locate the mental foramen",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -459,6 +1053,36 @@
             "title": "94. Vessels of the pulmonary circulation",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d21-pin-30",
+            "title": "Dissection pins — Topic 30: Identify the layers on a C6 cross-section",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d21-pin-208",
+            "title": "Dissection pins — Topic 208: Identify the structures and their order",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d21-pin-99",
+            "title": "Dissection pins — Topic 99: Trace all branches",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d21-pin-118",
+            "title": "Dissection pins — Topic 118: Palpate the groups",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d21-pin-117",
+            "title": "Dissection pins — Topic 117: Show the marrow in a sectioned bone",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -477,6 +1101,30 @@
             "title": "95. Aorta – general review",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d22-pin-34",
+            "title": "Dissection pins — Topic 34: Layered dissection",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d22-pin-35",
+            "title": "Dissection pins — Topic 35: Open the sheath",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d22-pin-215",
+            "title": "Dissection pins — Topic 215: Mark the regions and planes on a torso",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d22-pin-216",
+            "title": "Dissection pins — Topic 216: Open the canal layer by layer",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -495,6 +1143,30 @@
             "title": "108. System of the superior vena cava",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d23-pin-104",
+            "title": "Dissection pins — Topic 104: Trace the celiac trunk to each branch in situ",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d23-pin-217",
+            "title": "Dissection pins — Topic 217: Show the bursa omentalis and the foramen epiploicum",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d23-pin-218",
+            "title": "Dissection pins — Topic 218: Show the relations and the Calot triangle",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d23-pin-112",
+            "title": "Dissection pins — Topic 112: Trace the portal vein and its tributaries",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -513,6 +1185,30 @@
             "title": "110. System of the inferior vena cava",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d24-pin-219",
+            "title": "Dissection pins — Topic 219: Show the kidney layers and the hilum structures",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d24-pin-110",
+            "title": "Dissection pins — Topic 110: Trace the IVC and each tributary",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d24-pin-220",
+            "title": "Dissection pins — Topic 220: Show the pouches and spaces",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d24-pin-116",
+            "title": "Dissection pins — Topic 116: Show the surfaces and the ligaments",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -525,6 +1221,30 @@
             "title": "113. Blood circulation in the fetus and its remnants",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "anat-d25-pin-106",
+            "title": "Dissection pins — Topic 106: Trace the trunks and branches on a hemipelvis",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d25-pin-221",
+            "title": "Dissection pins — Topic 221: Show the pouches and muscles",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d25-pin-222",
+            "title": "Dissection pins — Topic 222: Open the fossa",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "anat-d25-pin-121",
+            "title": "Dissection pins — Topic 121: Trace the drainage of three organs",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       }
@@ -1029,6 +1749,24 @@
             "title": "Histology and dissection foundations",
             "guide": "",
             "kind": "practical"
+          },
+          {
+            "id": "organs-d01-slide-s01",
+            "title": "Histology slide S01 — Lip HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d01-slide-s02",
+            "title": "Histology slide S02 — Tongue HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d01-sp-1",
+            "title": "Practical dissection / spatial identification — Sagittal mouth and tongue",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1047,6 +1785,30 @@
             "title": "47. Tongue",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d02-slide-s04",
+            "title": "Histology slide S04 — Parotid HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d02-slide-s05",
+            "title": "Histology slide S05 — Submandibular HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d02-slide-s06",
+            "title": "Histology slide S06 — Sublingual HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d02-sp-1",
+            "title": "Practical dissection / spatial identification — Parotid bed",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1059,6 +1821,30 @@
             "title": "49. Principal salivary glands",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d03-slide-s03",
+            "title": "Histology slide S03 — Palatine tonsil HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d03-slide-s07",
+            "title": "Histology slide S07 — Oesophagus HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d03-sp-1",
+            "title": "Practical dissection / spatial identification — Neck section at C6",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d03-test-4",
+            "title": "Histology practical test — TEST 1 S01-S07, all unknown",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1077,6 +1863,30 @@
             "title": "51. Oesophagus",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d04-slide-s08",
+            "title": "Histology slide S08 — Stomach fundus HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d04-slide-s09",
+            "title": "Histology slide S09 — Stomach pylorus HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d04-slide-s10",
+            "title": "Histology slide S10 — Duodenum HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d04-sp-1",
+            "title": "Practical dissection / spatial identification — Duodenal C-loop and pancreatic head",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1089,6 +1899,36 @@
             "title": "52. Stomach",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d05-slide-s11",
+            "title": "Histology slide S11 — Small intestine HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d05-slide-s12",
+            "title": "Histology slide S12 — Small intestine, mucicarmine identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d05-slide-s13",
+            "title": "Histology slide S13 — Large intestine HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d05-slide-s14",
+            "title": "Histology slide S14 — Appendix HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d05-sp-1",
+            "title": "Practical dissection / spatial identification — Mesentery root",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1107,6 +1947,36 @@
             "title": "54. Small intestine",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d06-slide-s15",
+            "title": "Histology slide S15 — Liver HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d06-slide-s16",
+            "title": "Histology slide S16 — Liver Azan identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d06-slide-s17",
+            "title": "Histology slide S17 — Liver Van Gieson identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d06-sp-1",
+            "title": "Practical dissection / spatial identification — Visceral surface of the liver",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d06-test-6",
+            "title": "Histology practical test — TEST 2 7 slides by RNG from S01-S14",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1125,6 +1995,30 @@
             "title": "56. Large intestine – rectum",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d07-slide-s18",
+            "title": "Histology slide S18 — Gall bladder HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d07-slide-s19",
+            "title": "Histology slide S19 — Pancreas HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d07-slide-s20",
+            "title": "Histology slide S20 — Pancreas PAF identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d07-sp-1",
+            "title": "Practical dissection / spatial identification — Retroperitoneal block at L1-L2",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1137,6 +2031,36 @@
             "title": "57. Liver",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d08-slide-s21",
+            "title": "Histology slide S21 — Spleen HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d08-slide-s22",
+            "title": "Histology slide S22 — Spleen Azan identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d08-slide-s23",
+            "title": "Histology slide S23 — Thymus HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d08-slide-s24",
+            "title": "Histology slide S24 — Lymph node HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d08-sp-1",
+            "title": "Practical dissection / spatial identification — Gastrosplenic and splenorenal ligaments, lesser sac",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1155,6 +2079,18 @@
             "title": "59. Exocrine pancreas",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d09-sp-1",
+            "title": "Practical dissection / spatial identification — Mega-drill: rebuild abdominal axial slices at T10, L1, L3 from memory.",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d09-test-3",
+            "title": "Histology practical test — TEST 3 12 slides by RNG from S01-S24: organ, stain, features, EM line.",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1191,6 +2127,24 @@
             "title": "63. Larynx – cartilaginous skeleton and principal structure",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d11-slide-s25",
+            "title": "Histology slide S25 — Nasal cavity lateral wall HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d11-slide-s26",
+            "title": "Histology slide S26 — Epiglottis HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d11-sp-1",
+            "title": "Practical dissection / spatial identification — Lateral nasal wall",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1209,6 +2163,24 @@
             "title": "65. Trachea. Bronchi",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d12-slide-s27",
+            "title": "Histology slide S27 — Larynx HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d12-slide-s28",
+            "title": "Histology slide S28 — Trachea HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d12-sp-1",
+            "title": "Practical dissection / spatial identification — Coronal larynx",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1227,6 +2199,36 @@
             "title": "67. Pleura. Pleural cavity",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d13-slide-s29",
+            "title": "Histology slide S29 — Lung HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d13-slide-s30",
+            "title": "Histology slide S30 — Lung Azan identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d13-slide-s31",
+            "title": "Histology slide S31 — Fetal lung HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d13-slide-s32",
+            "title": "Histology slide S32 — Fetal lung Azan identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d13-sp-1",
+            "title": "Practical dissection / spatial identification — Hilum of each lung",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1245,6 +2247,42 @@
             "title": "68. Urinary system – general review and growth",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d14-slide-s33",
+            "title": "Histology slide S33 — Heart HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d14-slide-s34",
+            "title": "Histology slide S34 — Impulse-conducting tissue HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d14-slide-s35",
+            "title": "Histology slide S35 — Aorta HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d14-slide-s36",
+            "title": "Histology slide S36 — Artery and vein HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d14-sp-1",
+            "title": "Practical dissection / spatial identification — Pleural recesses and mediastinum",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d14-test-7",
+            "title": "Histology practical test — TEST A 6 slides by RNG from S25-S36",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1257,6 +2295,24 @@
             "title": "72. Genitals – general review and growth",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d15-slide-s37",
+            "title": "Histology slide S37 — Kidney HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d15-slide-s38",
+            "title": "Histology slide S38 — Ureter HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d15-sp-1",
+            "title": "Practical dissection / spatial identification — Kidney and ureter in the retroperitoneum",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1269,6 +2325,36 @@
             "title": "81. Perineum. Muscles and fascias",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d16-slide-s39",
+            "title": "Histology slide S39 — Urinary bladder HE (links to T70) identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d16-slide-s40",
+            "title": "Histology slide S40 — Testis HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d16-slide-s41",
+            "title": "Histology slide S41 — Testis Azan identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d16-sp-1",
+            "title": "Practical dissection / spatial identification — Testis descent",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d16-test-5",
+            "title": "Histology practical test — TEST B 6 slides by RNG from S01-S38",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1281,6 +2367,24 @@
             "title": "48. Isthmus faucium. Tonsils",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d17-slide-s42",
+            "title": "Histology slide S42 — Ductus deferens HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d17-slide-s43",
+            "title": "Histology slide S43 — Prostate HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d17-sp-1",
+            "title": "Practical dissection / spatial identification — Male pelvis sagittal",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1293,6 +2397,36 @@
             "title": "69. Kidney",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d18-slide-s44",
+            "title": "Histology slide S44 — Penis HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d18-slide-s45",
+            "title": "Histology slide S45 — Ovary HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d18-slide-s46",
+            "title": "Histology slide S46 — Ovary Azan identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d18-sp-1",
+            "title": "Practical dissection / spatial identification — Ovary and penis",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d18-test-5",
+            "title": "Histology practical test — TEST C 5 slides by RNG from S33-S43",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1311,6 +2445,24 @@
             "title": "71. Urethra in males and females",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d19-slide-s47",
+            "title": "Histology slide S47 — Uterine tube HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d19-slide-s48",
+            "title": "Histology slide S48 — Uterus HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d19-sp-1",
+            "title": "Practical dissection / spatial identification — Broad ligament and pelvic floor",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1329,6 +2481,36 @@
             "title": "74. Epididymis. Seminal duct. Spermatic cord",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d20-slide-s49",
+            "title": "Histology slide S49 — Vagina HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d20-slide-s50",
+            "title": "Histology slide S50 — Mammary gland HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d20-slide-s51",
+            "title": "Histology slide S51 — Mammary gland, lactating and non-lactating HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d20-sp-1",
+            "title": "Practical dissection / spatial identification — Fornices and breast lymph drainage",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d20-test-6",
+            "title": "Histology practical test — TEST D 6 slides by RNG from S37-S48",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1347,6 +2529,24 @@
             "title": "76. Penis. Scrotum",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d21-slide-s52",
+            "title": "Histology slide S52 — Hypophysis HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d21-slide-s53",
+            "title": "Histology slide S53 — Pineal HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d21-sp-1",
+            "title": "Practical dissection / spatial identification — Midsagittal brain",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1365,6 +2565,30 @@
             "title": "78. Uterine tube",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d22-slide-s54",
+            "title": "Histology slide S54 — Thyroid HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d22-slide-s55",
+            "title": "Histology slide S55 — Suprarenal HE identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d22-slide-s56",
+            "title": "Histology slide S56 — Suprarenal Azan identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d22-sp-1",
+            "title": "Practical dissection / spatial identification — Neck and retroperitoneum",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1383,6 +2607,12 @@
             "title": "80. Vagina. External female genitals",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d23-test-2",
+            "title": "Histology practical test — TEST E 5 slides by RNG from the endocrine set (S20, S52-S56) mixed with S01-S24.",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -1407,6 +2637,12 @@
             "title": "84. Epiphysis",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "organs-d24-test-3",
+            "title": "Histology practical test — TEST F All 56 slides by RNG order: stain, organ, 2 features each, plus 1 EM line for\nyour 20 weakest",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -2829,6 +4065,24 @@
             "title": "149. Meninges and meningeal spaces",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d01-spec-1",
+            "title": "Specimen / dissection practical — Pin test: name each fossa and its",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d01-spec-2",
+            "title": "Specimen / dissection practical — Pin test: fill in the",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d01-spec-3",
+            "title": "Specimen / dissection practical — Pin test: name each",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -2859,6 +4113,18 @@
             "title": "152. Venous drainage of the brain and dural venous sinuses",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d02-slide-06",
+            "title": "Neuroanatomy slide 6 — cord HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d02-slide-07",
+            "title": "Neuroanatomy slide 7 — cord AgNO₃",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       },
@@ -2895,6 +4161,18 @@
             "title": "153. Spinal nerve, roots, ganglion and rami",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d04-slide-04",
+            "title": "Neuroanatomy slide 4 — cerebellum HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d04-slide-05",
+            "title": "Neuroanatomy slide 5 — cerebellum AgNO₃",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       },
@@ -2913,6 +4191,12 @@
             "title": "177. Accessory and hypoglossal nerves",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d05-spec-1",
+            "title": "Specimen / dissection practical — Pin test: all 12 exits on the base",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -2943,6 +4227,24 @@
             "title": "172. Facial and vestibulocochlear nerves",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d06-spec-1",
+            "title": "Specimen / dissection practical — Identify on the specimen",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d06-spec-2",
+            "title": "Specimen / dissection practical — Locate them",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d06-spec-3",
+            "title": "Specimen / dissection practical — Identify",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -2961,6 +4263,18 @@
             "title": "167. Oculomotor, trochlear and abducens nerves",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d07-spec-1",
+            "title": "Specimen / dissection practical — Pin test",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d07-spec-2",
+            "title": "Specimen / dissection practical — Remove the opercula and identify the insula",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -2979,6 +4293,30 @@
             "title": "176. Vagus nerve",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d08-spec-1",
+            "title": "Specimen / dissection practical — Identify",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d08-slide-01",
+            "title": "Neuroanatomy slide 1 — cerebrum HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d08-slide-02",
+            "title": "Neuroanatomy slide 2 — cerebrum AgNO₃",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d08-slide-03",
+            "title": "Neuroanatomy slide 3 — cerebrum Au sublimate",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       },
@@ -2991,6 +4329,12 @@
             "title": "128. Cerebellar cortex and external structure",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d09-spec-1",
+            "title": "Specimen / dissection practical — Horizontal section",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -3009,6 +4353,66 @@
             "title": "130. Fourth ventricle",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d10-spec-1",
+            "title": "Specimen / dissection practical — Dissect and trace it to the mamillary body",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-spec-2",
+            "title": "Specimen / dissection practical — Locate each and its neighbouring structures",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-spec-3",
+            "title": "Specimen / dissection practical — Skull, meninges, gyri, ventricles, base of brain",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-slide-01",
+            "title": "Neuroanatomy slide 1 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-slide-02",
+            "title": "Neuroanatomy slide 2 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-slide-03",
+            "title": "Neuroanatomy slide 3 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-slide-04",
+            "title": "Neuroanatomy slide 4 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-slide-05",
+            "title": "Neuroanatomy slide 5 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-slide-06",
+            "title": "Neuroanatomy slide 6 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d10-slide-07",
+            "title": "Neuroanatomy slide 7 — revision identification",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       },
@@ -3021,6 +4425,36 @@
             "title": "132. Thalamus, epithalamus and metathalamus",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d11-slide-13",
+            "title": "Neuroanatomy slide 13 — Pacini corpuscle HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d11-slide-08",
+            "title": "Neuroanatomy slide 8 — ganglion HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d11-slide-09",
+            "title": "Neuroanatomy slide 9 — ganglion AgNO₃",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d11-slide-10",
+            "title": "Neuroanatomy slide 10 — OsO₄",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d11-slide-11",
+            "title": "Neuroanatomy slide 11 — Azan",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       },
@@ -3039,6 +4473,30 @@
             "title": "134. Third ventricle",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d12-slide-08",
+            "title": "Neuroanatomy slide 8 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d12-slide-09",
+            "title": "Neuroanatomy slide 9 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d12-slide-10",
+            "title": "Neuroanatomy slide 10 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d12-slide-11",
+            "title": "Neuroanatomy slide 11 — revision identification",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       },
@@ -3129,6 +4587,12 @@
             "title": "138. Cerebral white matter and internal capsule",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d17-spec-1",
+            "title": "Specimen / dissection practical — Trace through the orbit",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -3147,6 +4611,18 @@
             "title": "152. Venous drainage of the brain and dural venous sinuses",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d18-spec-1",
+            "title": "Specimen / dissection practical — Trace on the skull",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d18-spec-2",
+            "title": "Specimen / dissection practical — Trace on the skull",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -3165,6 +4641,12 @@
             "title": "146. Proprioceptive pathways",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d19-spec-1",
+            "title": "Specimen / dissection practical — Trace the canal",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -3183,6 +4665,12 @@
             "title": "145. Trigeminal sensory pathway",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d20-spec-1",
+            "title": "Specimen / dissection practical — Foramina   ↔       nerves",
+            "kind": "practical",
+            "guide": ""
           }
         ]
       },
@@ -3207,6 +4695,12 @@
             "title": "148. Extrapyramidal system",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d22-slide-12",
+            "title": "Neuroanatomy slide 12 — eye HE",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       },
@@ -3255,6 +4749,48 @@
             "title": "168. Trigeminal nerve",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d24-slide-01",
+            "title": "Neuroanatomy slide 1 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d24-slide-02",
+            "title": "Neuroanatomy slide 2 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d24-slide-03",
+            "title": "Neuroanatomy slide 3 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d24-slide-04",
+            "title": "Neuroanatomy slide 4 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d24-slide-05",
+            "title": "Neuroanatomy slide 5 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d24-slide-06",
+            "title": "Neuroanatomy slide 6 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d24-slide-07",
+            "title": "Neuroanatomy slide 7 — revision identification",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       },
@@ -3267,6 +4803,84 @@
             "title": "151. Arterial supply of the brain",
             "guide": "",
             "kind": "theory"
+          },
+          {
+            "id": "neuro-d25-slide-01",
+            "title": "Neuroanatomy slide 1 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-02",
+            "title": "Neuroanatomy slide 2 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-03",
+            "title": "Neuroanatomy slide 3 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-04",
+            "title": "Neuroanatomy slide 4 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-05",
+            "title": "Neuroanatomy slide 5 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-06",
+            "title": "Neuroanatomy slide 6 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-07",
+            "title": "Neuroanatomy slide 7 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-08",
+            "title": "Neuroanatomy slide 8 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-09",
+            "title": "Neuroanatomy slide 9 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-10",
+            "title": "Neuroanatomy slide 10 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-11",
+            "title": "Neuroanatomy slide 11 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-12",
+            "title": "Neuroanatomy slide 12 — revision identification",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "neuro-d25-slide-13",
+            "title": "Neuroanatomy slide 13 — revision identification",
+            "kind": "slide",
+            "guide": ""
           }
         ]
       }

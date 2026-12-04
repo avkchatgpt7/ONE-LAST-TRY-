@@ -60,7 +60,6 @@ function TaskRow({ task, sid, hue, idx, done, mask, onToggle }: {
   task: Task; sid: string; hue: string; idx: number; mask?: number;
   done: Completion | undefined; onToggle: (i: number, kind: Kind, x: number, y: number) => void;
 }) {
-  const [open, setOpen] = useState(false);
   const members = task.members?.length ?? 1;
   const isBundle = members > 1;
   const [float, setFloat] = useState<{ xp: number; key: number } | null>(null);
@@ -91,7 +90,7 @@ function TaskRow({ task, sid, hue, idx, done, mask, onToggle }: {
           {done ? <CheckIcon className="w-5 h-5 stamp-in" /> : <span className="font-tech text-xs">{String(idx + 1).padStart(2, "0")}</span>}
         </button>
 
-        <button onClick={() => setOpen(o => !o)} className="flex-1 min-w-0 text-left py-0.5" aria-expanded={open}>
+        <div className="flex-1 min-w-0 text-left py-0.5">
           <p className={`font-display font-semibold text-[15px] sm:text-base leading-snug tracking-wide ${done ? "text-dim line-through decoration-volt/50 decoration-1" : "text-steel"}`}>
             {task.title}
           </p>
@@ -103,22 +102,6 @@ function TaskRow({ task, sid, hue, idx, done, mask, onToggle }: {
             </span>
             {task.cluster && !isBundle && <span className="font-tech text-[9px] text-dim">CLUSTER {task.cluster}</span>}
             {mask !== undefined && mask !== 7 && <span className={`review-status ${gateColour(mask)}`}>{gateColour(mask)} / recall</span>}
-          </div>
-        </button>
-
-        <button onClick={() => setOpen(o => !o)} aria-label="Toggle briefing" className="shrink-0 w-8 h-10 flex items-center justify-center text-dim hover:text-ice">
-          <Chevron className={`w-4 h-4 transition-transform ${open ? "rotate-180" : ""}`} />
-        </button>
-      </div>
-
-      <div className={`task-guide ${open ? "open" : ""}`}>
-        <div>
-          <div className="mx-3 mb-3 px-3 py-2.5 border-l-2 bg-abyss/50 text-sm text-steel/85 leading-relaxed" style={{ borderColor: hue }}>
-            <p className="font-tech text-[9px] tracking-[0.24em] text-dim mb-1">FIELD BRIEFING · {sid.toUpperCase()}</p>
-            {isBundle && <div className="quest-bundle-brief"><div className="quest-bundle-heading"><Icon name="layers" size={14} /><span>ONE COMBINED QUEST / {members} STUDY PARTS</span></div><p>{sid === "bg" ? "Read the vocabulary, use it in the grammar examples, then secure the whole lesson once." : "Work through every part below. They form one assessment and one completion, not separate tasks."}</p></div>}
-            <p className="quest-guide-copy">{task.guide}</p>
-            {sid === "neuro" && task.kind === "theory" && <p className="mt-2 font-tech text-[10px] text-ice/75">ONE QUEST / RECALL + DIAGRAM + ORAL EXPLANATION</p>}
-            {isBundle && <p className="mt-3 font-tech text-[10px] text-ice/75">ALL {members} PARTS FINISHED = ONE CHECK / +{taskBaseXp(task.kind, members)} BASE XP</p>}
           </div>
         </div>
       </div>

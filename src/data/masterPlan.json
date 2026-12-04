@@ -11,13 +11,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d01-topic-1",
+            "id": "anat-d01-1-T",
             "title": "1. The bone as an organ – structure, development and growth of the bones",
             "guide": "1 · The bone as an organ – structure, development and growth of the bones (Theory)\n1-T: Bone types (long/short/flat/irregular/pneumatic/sesamoid); compacta, spongiosa, periosteum, endosteum, marrow; blood supply (aa. nutriciae, periosteal, epiphyseal); enchondral vs desmal ossification; epiphyseal plates; landmark vocabulary (tuberculum, tuberositas, crista, linea, sulcus, fossa, incisura, foramen, canalis, epicondylus).\n\n1 · The bone as an organ – structure, development and growth of the bones (Practical)\nOn any bone name diaphysis, metaphysis, epiphysis, foramen nutricium and 10 landmark types in Latin. Read growth plates on a child's hand X-ray.\n\n1 · The bone as an organ – structure, development and growth of the bones (Essay outline)\nWrite the General osteology essay outline from memory using the source template [BJ-general].",
             "kind": "theory"
           },
           {
-            "id": "anat-d01-topic-2",
+            "id": "anat-d01-2-T",
             "title": "2. Joints – types. Structure and mechanics",
             "guide": "2 · Joints – types. Structure and mechanics (Theory)\n2-T: Clavicle (sulcus m. subclavii, tuberculum conoideum, linea trapezoidea). Scapula (fossae supra/infraspinata, spina, acromion, proc. coracoideus, incisura scapulae, cavitas glenoidalis, tubercula supra/infraglenoidale, angulus inferior). Humerus (caput, collum anatomicum/chirurgicum, tubercula, sulcus intertubercularis, tuberositas deltoidea, sulcus n. radialis, epicondyli, trochlea, capitulum, fossae). Attachments; n. axillaris at surgical neck, n. radialis in groove, n. ulnaris behind medial epicondyle; ossification.\n\n2 · Joints – types. Structure and mechanics (Practical)\nSide determination; name 15 landmarks per bone; show muscle attachments; palpate clavicle, acromion, spina scapulae, angulus inferior, epicondyles on yourself.\n\n2 · Joints – types. Structure and mechanics (Essay outline)\nWrite the Clavicle, scapula, humerus essay outline from memory using the source template [BJ].",
             "kind": "theory"
@@ -29,19 +29,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d02-topic-24",
+            "id": "anat-d01-24-T",
             "title": "24. Structure, subsidiary formations and mechanic of the muscles",
             "guide": "24 · Structure, subsidiary formations and mechanic of the muscles (Theory)\n24-T: Muscle structure; shapes (fusiform, pennate, digastric, multicaudal); origin/insertion, tendon, aponeurosis; accessory apparatus (fascia, vagina synovialis, bursa, trochlea, sesamoid); agonist/antagonist/synergist; levers; segmental innervation; nomenclature.\n\n24 · Structure, subsidiary formations and mechanic of the muscles (Practical)\nIdentify belly, tendon, aponeurosis, retinaculum, synovial sheath and bursa on a specimen; classify 10 muscles by shape.\n\n24 · Structure, subsidiary formations and mechanic of the muscles (Essay outline)\nWrite the General myology essay outline from memory using the source template [MG-general].",
             "kind": "theory"
           },
           {
-            "id": "anat-d02-topic-13",
+            "id": "anat-d01-13-T",
             "title": "13. Joints of the shoulder girdle",
             "guide": "13 · Joints of the shoulder girdle (Theory)\n13-T: Synarthroses (synchondrosis, syndesmosis, synostosis) vs diarthroses (capsule, cavity, cartilage, fluid, disc, meniscus, labrum); classification by axes and shape. SC joint (disc; ligg. sternoclaviculare, interclaviculare, costoclaviculare); AC joint (lig. acromioclaviculare; lig. coracoclaviculare: conoideum + trapezoideum); girdle movements; scapulohumeral rhythm.\n\n13 · Joints of the shoulder girdle (Practical)\nName every ligament on the model; demonstrate girdle movements; palpate the AC joint; spot AC separation on X-ray.\n\n13 · Joints of the shoulder girdle (Essay outline)\nWrite the General arthrology + SC and AC joints essay outline from memory using the source template [BJ-general].",
             "kind": "theory"
           },
           {
-            "id": "anat-d02-topic-32",
+            "id": "anat-d02-32-T",
             "title": "32. Muscles of the shoulder girdle",
             "guide": "32 · Muscles of the shoulder girdle (Theory)\n32-T: Pectoralis major (clavicular, sternocostal, abdominal parts → crista tuberculi majoris; nn. pectorales C5–T1). Pectoralis minor (ribs 3–5 → proc. coracoideus). Subclavius. Serratus anterior (ribs 1–9 → margo medialis; n. thoracicus longus C5–C7; winging). Trapezius, rhomboids, levator scapulae, latissimus (full attachments on Day 11, topic 27). Fascia clavipectoralis.\n\n32 · Muscles of the shoulder girdle (Practical)\nShow each muscle; give origin and insertion; demonstrate actions; palpate pectoralis major and serratus anterior; show the winging mechanism.\n\n32 · Muscles of the shoulder girdle (Essay outline)\nWrite the Girdle muscles ~ (pectorals, subclavius, serratus anterior) essay outline from memory using the source template [MG].",
             "kind": "theory"
@@ -53,19 +53,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d03-topic-14",
+            "id": "anat-d01-14-T",
             "title": "14. Shoulder joint",
             "guide": "14 · Shoulder joint (Theory)\n14-T: Surfaces; labrum; capsule (weak inferiorly, recessus axillaris); lig. coracohumerale, ligg. glenohumeralia, lig. transversum humeri; bursae (subacromialis, subdeltoidea, subscapularis); intracapsular biceps long head; 3 axes with prime movers; relations (n. axillaris, a. circumflexa humeri post.); dislocation; rotator cuff; X-ray.\n\n14 · Shoulder joint (Practical)\nName ligaments; move the model through all axes naming movers; find the intracapsular tendon; locate the axillary nerve at the inferior capsule; read a shoulder AP film.\n\n14 · Shoulder joint (Essay outline)\nWrite the Shoulder joint essay outline from memory using the source template [BJ].",
             "kind": "theory"
           },
           {
-            "id": "anat-d03-topic-36",
+            "id": "anat-d02-36-T",
             "title": "36. Proper muscles of the shoulder girdle",
             "guide": "36 · Proper muscles of the shoulder girdle (Theory)\n36-T: Deltoid (clavicle, acromion, spina → tuberositas deltoidea; n. axillaris C5–C6). Supraspinatus (n. suprascapularis; first 15° abduction), infraspinatus, teres minor (axillary), teres major (lower subscapular), subscapularis (subscapular nn.). Cuff insertions: sup/infra/teres minor → tuberculum majus, subscapularis → minus. Foramen quadrilaterum and trilaterum contents.\n\n36 · Proper muscles of the shoulder girdle (Practical)\nPin the cuff tendons; show quadrilateral and triangular spaces and what passes through each.\n\n36 · Proper muscles of the shoulder girdle (Essay outline)\nWrite the Shoulder muscles ~ (deltoid + rotator cuff) essay outline from memory using the source template [MG].",
             "kind": "theory"
           },
           {
-            "id": "anat-d03-topic-223",
+            "id": "anat-d02-223-T",
             "title": "223. Regio deltoidea",
             "guide": "223 · Regio deltoidea (Theory)\n223-T: Borders; layers (skin, fascia deltoidea, deltoid, bursa subdeltoidea, surgical neck); n. axillaris + a. circumflexa humeri post. via the quadrilateral space; n. cutaneus brachii lateralis sup.; subacromial space.\n\n223 · Regio deltoidea (Practical)\nShow the layers and the quadrilateral space with its nerve; mark the safe injection zone; relate the surgical neck to the nerve.\n\n223 · Regio deltoidea (Essay outline)\nWrite the Regio deltoidea essay outline from memory using the source template [TR].",
             "kind": "theory"
@@ -77,19 +77,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d04-topic-99",
+            "id": "anat-d21-99-T",
             "title": "99. Subclavian artery",
             "guide": "99 · Subclavian artery (Theory)\n99-T: Parts 1–3 relative to scalenus anterior. Branches: a. vertebralis, truncus thyrocervicalis (a. thyroidea inf., a. cervicalis asc., a. suprascapularis, a. transversa colli), a. thoracica interna, truncus costocervicalis (a. cervicalis prof., a. intercostalis suprema); relations (v. subclavia, plexus, pleura); collaterals.\n\n99 · Subclavian artery (Practical)\nTrace all branches; show the interscalene relations; palpate the supraclavicular pulse.\n\n99 · Subclavian artery (Essay outline)\nWrite the Subclavian artery essay outline from memory using the source template [A].",
             "kind": "theory"
           },
           {
-            "id": "anat-d04-topic-100",
+            "id": "anat-d03-100-T",
             "title": "100. Axillary and brachial arteries",
             "guide": "100 · Axillary and brachial arteries (Theory)\n100-T: Parts 1–3 relative to pectoralis minor. Branches: a. thoracica suprema (1st); a. thoracoacromialis, a. thoracica lateralis (2nd); a. subscapularis (→ a. circumflexa scapulae, a. thoracodorsalis), aa. circumflexae humeri ant./post. (3rd). Scapular anastomosis with the subclavian; cords' relation to the artery; v. axillaris.\n\n100 · Axillary and brachial arteries (Practical)\nTrace each branch from its origin; show the scapular anastomosis; identify the cords around the artery; palpate the axillary pulse.\n\n100 · Axillary and brachial arteries (Essay outline)\nWrite the Axillary artery essay outline from memory using the source template [A].",
             "kind": "theory"
           },
           {
-            "id": "anat-d04-topic-210",
+            "id": "anat-d03-210-T",
             "title": "210. Regio axillaris",
             "guide": "210 · Regio axillaris (Theory)\n210-T: Four walls (anterior: pectoralis major/minor + clavipectoral fascia; posterior: subscapularis, teres major, latissimus; medial: serratus anterior + ribs 1–4; lateral: humerus with biceps/coracobrachialis). Apex = cervicoaxillary canal; base = skin/fascia axillaris. Triangles (clavipectoral, subpectoral, subscapular). Contents; n. thoracicus longus; n. thoracodorsalis; nodes (see 119); pus spread.\n\n210 · Regio axillaris (Practical)\nShow the walls and triangles; relate the cords to the artery; locate the nerves on the medial and posterior walls.\n\n210 · Regio axillaris (Essay outline)\nWrite the Axillary region essay outline from memory using the source template [TR].",
             "kind": "theory"
@@ -101,13 +101,13 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "anat-d05-topic-209",
+            "id": "anat-d02-209-T",
             "title": "209. Regio infraclavicularis",
             "guide": "209 · Regio infraclavicularis (Theory)\n209-T: Trigonum clavipectorale (Mohrenheim; clavicle, pectoralis major, deltoid); v. cephalica entering through the clavipectoral fascia; a. thoracoacromialis; relation to axillary vessels; subclavian vein access; infraclavicular nodes.\n\n209 · Regio infraclavicularis (Practical)\nLocate the deltopectoral groove and triangle; follow the cephalic vein to its entry; identify the coracoid process.\n\n209 · Regio infraclavicularis (Essay outline)\nWrite the Infraclavicular region essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d05-topic-37",
+            "id": "anat-d02-37-T",
             "title": "37. Muscles of the arm. Arm fascia",
             "guide": "37 · Muscles of the arm. Arm fascia (Theory)\n37-T: Biceps (long head from tub. supraglenoidale, short from coracoid → tuberositas radii; aponeurosis bicipitalis), coracobrachialis (pierced by n. musculocutaneus C5–C6), brachialis, triceps (3 heads; n. radialis C6–C8), anconeus. Fascia brachii, septa, anterior/posterior compartments.\n\n37 · Muscles of the arm. Arm fascia (Practical)\nIdentify the compartments and the nerve for each; palpate the biceps tendon; show the musculocutaneous nerve piercing coracobrachialis.\n\n37 · Muscles of the arm. Arm fascia (Essay outline)\nWrite the Arm muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
@@ -119,19 +119,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d06-topic-224",
+            "id": "anat-d03-224-T",
             "title": "224. Regio brachii anterior",
             "guide": "224 · Regio brachii anterior (Theory)\n224-T: Sulcus bicipitalis medialis (a./v. brachialis, n. medianus, n. ulnaris, n. cutaneus antebrachii med., v. basilica) and lateralis (v. cephalica, n. musculocutaneus → n. cutaneus antebrachii lat.). Median nerve crossing the artery from lateral to medial; fascial compartments.\n\n224 · Regio brachii anterior (Practical)\nLocate the brachial pulse and the BP cuff site; show the median nerve crossing; show the musculocutaneous nerve between biceps and brachialis.\n\n224 · Regio brachii anterior (Essay outline)\nWrite the Regio brachii anterior essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d06-topic-225",
+            "id": "anat-d03-225-T",
             "title": "225. Regio brachii posterior",
             "guide": "225 · Regio brachii posterior (Theory)\n225-T: Triceps; canalis humeromuscularis (n. radialis + a. profunda brachii) in the sulcus n. radialis; n. radialis piercing the lateral intermuscular septum; n. ulnaris piercing the medial septum and running behind the medial epicondyle; collateral anastomosis around the elbow; injury sites.\n\n225 · Regio brachii posterior (Practical)\nShow the radial groove contents and the septum perforation; mark the site of radial nerve injury in a shaft fracture.\n\n225 · Regio brachii posterior (Essay outline)\nWrite the Regio brachii posterior essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d06-topic-15",
+            "id": "anat-d04-15-T",
             "title": "15. Elbow joint. Connections of the bones of the forearm",
             "guide": "15 · Elbow joint. Connections of the bones of the forearm (Theory)\n15-T: Ulna (olecranon, proc. coronoideus, incisura trochlearis/radialis, tuberositas, crista m. supinatoris, caput, proc. styloideus). Radius (caput, collum, tuberositas, incisura ulnaris, proc. styloideus, tuberculum dorsale [Lister]). Elbow (humeroulnar, humeroradial, proximal radioulnar; ligg. collateralia radiale/ulnare, lig. anulare radii); flexion/extension and pronation/supination axes with muscles; Hueter line/triangle; distal radioulnar joint; membrana interossea; supracondylar fracture risk to brachial a./median n.\n\n15 · Elbow joint. Connections of the bones of the forearm (Practical)\nSide determination; landmarks; ligaments on the model; palpate olecranon and both epicondyles (Hueter); read an elbow X-ray.\n\n15 · Elbow joint. Connections of the bones of the forearm (Essay outline)\nWrite the Forearm bones, elbow and radioulnar joints essay outline from memory using the source template [BJ].",
             "kind": "theory"
@@ -143,19 +143,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d07-topic-38",
+            "id": "anat-d04-38-T",
             "title": "38. Muscles of the forearm – anterior and lateral group",
             "guide": "38 · Muscles of the forearm – anterior and lateral group (Theory)\n38-T: Superficial: pronator teres, FCR, palmaris longus, FCU, FDS. Deep: FDP, FPL, pronator quadratus. Common flexor origin (medial epicondyle). Nerves: median (anterior interosseous), ulnar (FCU + medial half of FDP). Pirogov (Parona) space.\n\n38 · Muscles of the forearm – anterior and lateral group (Practical)\nIdentify the layers; follow the tendons into the canalis carpi; name the nerve for each; palpate the tendons at the wrist.\n\n38 · Muscles of the forearm – anterior and lateral group (Essay outline)\nWrite the Anterior forearm muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
           },
           {
-            "id": "anat-d07-topic-226",
+            "id": "anat-d04-226-T",
             "title": "226. Regio cubiti",
             "guide": "226 · Regio cubiti (Theory)\n226-T: Borders (pronator teres, brachioradialis, epicondylar line); floor (brachialis, supinator); roof (aponeurosis bicipitalis, v. mediana cubiti). Contents lateral → medial: n. radialis (deep, in lateral sulcus), biceps tendon, a. brachialis (bifurcates at radial neck), n. medianus. Nodi cubitales; venipuncture.\n\n226 · Regio cubiti (Practical)\nIdentify borders and contents; locate the bifurcation and the superficial veins; mark the venipuncture site and the aponeurosis protecting the artery.\n\n226 · Regio cubiti (Essay outline)\nWrite the Fossa cubitalis essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d07-topic-227",
+            "id": "anat-d05-227-T",
             "title": "227. Regio antebrachii anterior",
             "guide": "227 · Regio antebrachii anterior (Theory)\n227-T: Three bundles: radial (a., vv., superficial radial n. under brachioradialis), median (n. medianus between FDS and FDP + a. mediana), ulnar (a. + n. ulnaris under FCU). Posterior: n. + a. interossea posterior; fascial compartments; Pirogov space.\n\n227 · Regio antebrachii anterior (Practical)\nIdentify the three bundles; show the pulse sites; show Pirogov's space.\n\n227 · Regio antebrachii anterior (Essay outline)\nWrite the Forearm regions essay outline from memory using the source template [TR].",
             "kind": "theory"
@@ -167,19 +167,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d08-topic-39",
+            "id": "anat-d04-39-T",
             "title": "39. Muscles of the forearm – posterior group. Forearm fascia",
             "guide": "39 · Muscles of the forearm – posterior group. Forearm fascia (Theory)\n39-T: Superficial: brachioradialis, ECRL, ECRB, extensor digitorum, EDM, ECU, anconeus. Deep: supinator, APL, EPB, EPL, extensor indicis. N. radialis → r. profundus → n. interosseus posterior (arcade of Frohse). Retinaculum compartments 1–6 (APL/EPB | ECRL/ECRB | EPL | ED/EI | EDM | ECU); anatomical snuffbox.\n\n39 · Muscles of the forearm – posterior group. Forearm fascia (Practical)\nName the six compartments; show the snuffbox borders and the radial artery; follow the deep radial branch through the supinator; EPL around the Lister tubercle.\n\n39 · Muscles of the forearm – posterior group. Forearm fascia (Essay outline)\nWrite the Posterior forearm muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
           },
           {
-            "id": "anat-d08-topic-228",
+            "id": "anat-d05-228-T",
             "title": "228. Regio antebrachii posterior",
             "guide": "228 · Regio antebrachii posterior (Theory)\n228-T: Canalis carpi (flexor retinaculum, tubercles of scaphoid/trapezium and pisiform/hamate; n. medianus, 4 FDS, 4 FDP, FPL; FCR in its own canal). Canalis ulnaris (Guyon). Extensor retinaculum compartments; synovial sheaths; carpal tunnel syndrome.\n\n228 · Regio antebrachii posterior (Practical)\nPalpate the tunnel landmarks; open the retinaculum and name the contents; show Guyon's canal.\n\n228 · Regio antebrachii posterior (Essay outline)\nWrite the Wrist region essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d08-topic-16",
+            "id": "anat-d05-16-T",
             "title": "16. Wrist joints",
             "guide": "16 · Wrist joints (Theory)\n16-T: Proximal row (scaphoideum, lunatum, triquetrum, pisiforme), distal row (trapezium, trapezoideum, capitatum, hamatum + hamulus); sulcus carpi, eminentiae carpi; metacarpals I–V, phalanges, sesamoids; ossification; scaphoid fracture and blood supply.\n\n16 · Wrist joints (Practical)\nIdentify each carpal bone and the side; palpate scaphoid, pisiform, hamulus; read a hand X-ray for age.\n\n16 · Wrist joints (Essay outline)\nWrite the Hand bones essay outline from memory using the source template [BJ].",
             "kind": "theory"
@@ -191,19 +191,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d09-topic-17",
+            "id": "anat-d05-17-T",
             "title": "17. Carpo-metacarpal joints. Joints of the fingers",
             "guide": "17 · Carpo-metacarpal joints. Joints of the fingers (Theory)\n17-T: Radiocarpal (radius + disc; scaphoid, lunatum, triquetrum), midcarpal, CMC I (saddle, opposition), MCP (ellipsoid), IP (hinge); ligaments (collateral, palmar radiocarpal, interosseous); axes and movements with muscles.\n\n17 · Carpo-metacarpal joints. Joints of the fingers (Practical)\nName the ligaments; demonstrate thumb opposition and radial/ulnar deviation; X-ray wrist.\n\n17 · Carpo-metacarpal joints. Joints of the fingers (Essay outline)\nWrite the Wrist and hand joints essay outline from memory using the source template [BJ].",
             "kind": "theory"
           },
           {
-            "id": "anat-d09-topic-40",
+            "id": "anat-d05-40-T",
             "title": "40. Muscles of the hand",
             "guide": "40 · Muscles of the hand (Theory)\n40-T: Thenar (APB, FPB, opponens pollicis, adductor pollicis), hypothenar (ADM, FDM, ODM), lumbricals (I–II median, III–IV ulnar), interossei (DAB/PAD), palmaris brevis. Median recurrent branch → thenar; ulnar deep branch → rest. Fibrous and synovial sheaths of the fingers; the V-finger and thumb sheaths communicate; dorsal aponeurosis.\n\n40 · Muscles of the hand (Practical)\nIdentify each; test opposition and adduction (Froment); show sheaths and pulleys.\n\n40 · Muscles of the hand (Essay outline)\nWrite the Hand muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
           },
           {
-            "id": "anat-d09-topic-101",
+            "id": "anat-d04-101-T",
             "title": "101. Radial and ulnar arteries",
             "guide": "101 · Radial and ulnar arteries (Theory)\n101-T: A. brachialis → a. profunda brachii, aa. collaterales ulnaris sup./inf. Bifurcation → a. radialis (a. recurrens radialis, r. palmaris superficialis) and a. ulnaris (a. recurrens ulnaris, a. interossea communis → anterior/posterior interossea). Arcus palmaris superficialis/profundus, rete carpale; pulse sites; collateral circulation around the elbow.\n\n101 · Radial and ulnar arteries (Practical)\nTrace the arteries on a cadaver; find the interosseous branches; palpate radial/ulnar/brachial pulses; show the Allen test.\n\n101 · Radial and ulnar arteries (Essay outline)\nWrite the Brachial and forearm arteries essay outline from memory using the source template [A].",
             "kind": "theory"
@@ -215,13 +215,13 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "anat-d10-topic-229",
+            "id": "anat-d06-229-T",
             "title": "229. Dorsum manus",
             "guide": "229 · Dorsum manus (Theory)\n229-T: Aponeurosis palmaris (Dupuytren); middle palmar and thenar spaces; arcus palmaris superficialis (level of the distal border of the abducted thumb) and profundus (1–1.5 cm proximal); aa. digitales; n. medianus (3½ digits) and n. ulnaris (1½); synovial sheaths; Kanavel signs.\n\n229 · Dorsum manus (Practical)\nDraw the arch landmarks; show the arches and digital branches; Allen test; infection spread.\n\n229 · Dorsum manus (Essay outline)\nWrite the Palm essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d10-topic-230",
+            "id": "anat-d06-230-T",
             "title": "230. Palma manus",
             "guide": "230 · Palma manus (Theory)\n230-T: Fascial layers; extensor tendons with intertendinous connections; dorsal venous network; r. superficialis n. radialis, r. dorsalis n. ulnaris; rete carpale dorsale; a. radialis in the snuffbox.\n\n230 · Palma manus (Practical)\nIdentify the tendons by finger test; locate the snuffbox; trace the dorsal digital nerves.\n\n230 · Palma manus (Essay outline)\nWrite the Dorsum of hand essay outline from memory using the source template [TR].",
             "kind": "theory"
@@ -233,13 +233,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d11-topic-18",
+            "id": "anat-d06-18-T",
             "title": "18. Connections of the pelvis bones. Form and dimensions of the pelvis",
             "guide": "18 · Connections of the pelvis bones. Form and dimensions of the pelvis (Theory)\n18-T: Os ilium (ala, crista, ASIS/AIIS/PSIS/PIIS, fossa iliaca, linea arcuata, facies auricularis, lineae gluteales), os ischii (tuber, spina, incisurae major/minor), os pubis (rami, tuberculum pubicum, eminentia iliopubica, pecten), acetabulum, foramen obturatum. Pelvis major/minor, linea terminalis, conjugatae, ligg. sacrotuberale/sacrospinale forming the foramina ischiadica, sex differences.\n\n18 · Connections of the pelvis bones. Form and dimensions of the pelvis (Practical)\nSide determination; landmarks; palpate ASIS, crista, PSIS, ischial tuberosity, symphysis; pelvimetry planes.\n\n18 · Connections of the pelvis bones. Form and dimensions of the pelvis (Essay outline)\nWrite the Pelvic bones and pelvis essay outline from memory using the source template [BJ-region].",
             "kind": "theory"
           },
           {
-            "id": "anat-d11-topic-19",
+            "id": "anat-d07-19-T",
             "title": "19. Hip joint",
             "guide": "19 · Hip joint (Theory)\n19-T: Femur (caput + fovea, collum, trochanter major/minor, fossa trochanterica, linea/crista intertrochanterica, linea aspera, tuberositas glutea, condyli, epicondyli, tuberculum adductorium). Hip joint (acetabulum + labrum + lig. transversum; capsule to the intertrochanteric line anteriorly; lig. iliofemorale, pubofemorale, ischiofemorale; lig. capitis femoris + artery; zona orbicularis); a. circumflexa femoris medialis; neck-fracture avascular necrosis; X-ray.\n\n19 · Hip joint (Practical)\nSide and landmarks; draw the capsule line; name the ligaments; palpate the greater trochanter; read an AP pelvis.\n\n19 · Hip joint (Essay outline)\nWrite the Femur and hip joint essay outline from memory using the source template [BJ].",
             "kind": "theory"
@@ -251,19 +251,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d12-topic-41",
+            "id": "anat-d07-41-T",
             "title": "41. Muscles around the hip joint",
             "guide": "41 · Muscles around the hip joint (Theory)\n41-T: Gluteus maximus (n. gluteus inf. L5–S2), medius and minimus (n. gluteus sup. L4–S1), TFL, piriformis, obturator internus, gemelli, quadratus femoris, obturator externus, iliopsoas (L2–L4); iliotibial tract; Trendelenburg sign.\n\n41 · Muscles around the hip joint (Practical)\nLayered identification; piriformis as the landmark; trace tendons to the trochanter; iliopsoas course under the inguinal ligament.\n\n41 · Muscles around the hip joint (Essay outline)\nWrite the Gluteal and hip muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
           },
           {
-            "id": "anat-d12-topic-231",
+            "id": "anat-d07-231-T",
             "title": "231. Regio glutea",
             "guide": "231 · Regio glutea (Theory)\n231-T: Layers; foramen suprapiriforme (a./v./n. gluteus sup.), foramen infrapiriforme (n. ischiadicus, n. cutaneus femoris post., a./v./n. gluteus inf., pudendal bundle, nn. to obturator internus/quadratus); foramen ischiadicum minus; injection quadrant; sciatic projection (midpoint between tuber and trochanter); anastomosis cruciata/trochanterica.\n\n231 · Regio glutea (Practical)\nIdentify foramina and contents; mark the injection site; show the sciatic nerve; trace a. glutea.\n\n231 · Regio glutea (Essay outline)\nWrite the Regio glutea essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d12-topic-106",
+            "id": "anat-d25-106-T",
             "title": "106. Internal iliac artery",
             "guide": "106 · Internal iliac artery (Theory)\n106-T: Anterior trunk (a. umbilicalis → a. vesicalis sup.; a. obturatoria; a. vesicalis inf.; a. uterina or a. ductus deferentis; a. rectalis media; a. pudenda interna; a. glutea inf.); posterior trunk (a. iliolumbalis, aa. sacrales laterales, a. glutea sup.); relation to the ureter; collaterals after ligation.\n\n106 · Internal iliac artery (Practical)\nTrace the trunks and branches on a hemipelvis; show the uterine artery crossing over the ureter.\n\n106 · Internal iliac artery (Essay outline)\nWrite the Internal iliac artery essay outline from memory using the source template [A].",
             "kind": "theory"
@@ -275,19 +275,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d13-topic-105",
+            "id": "anat-d07-105-T",
             "title": "105. Common iliac artery. External iliac artery. Femoral artery",
             "guide": "105 · Common iliac artery. External iliac artery. Femoral artery (Theory)\n105-T: From the mid-inguinal point to the adductor hiatus. Branches: a. epigastrica superficialis, a. circumflexa ilium superficialis, aa. pudendae externae, a. profunda femoris (aa. circumflexae femoris med./lat., aa. perforantes), a. descendens genus. Relations in the trigonum femorale; cruciate and trochanteric anastomoses.\n\n105 · Common iliac artery. External iliac artery. Femoral artery (Practical)\nLocate the pulse; trace the profunda and perforators; show the circumflex branches; find the adductor hiatus.\n\n105 · Common iliac artery. External iliac artery. Femoral artery (Essay outline)\nWrite the Femoral artery essay outline from memory using the source template [A].",
             "kind": "theory"
           },
           {
-            "id": "anat-d13-topic-42",
+            "id": "anat-d08-42-T",
             "title": "42. Muscles of the thigh. Thigh fascia",
             "guide": "42 · Muscles of the thigh. Thigh fascia (Theory)\n42-T: Anterior: sartorius, quadriceps (rectus + 3 vasti), articularis genus (femoral n. L2–L4). Medial: gracilis, pectineus (femoral/obturator), adductor longus/brevis/magnus (obturator; magnus also sciatic), obturator externus. Posterior: biceps femoris, semitendinosus, semimembranosus (tibial n.; short head of biceps via the common fibular n.). Fascia lata, septa, pes anserinus.\n\n42 · Muscles of the thigh. Thigh fascia (Practical)\nIdentify the compartments; trace the pes anserinus; show the adductor hiatus; palpate the hamstring tendons.\n\n42 · Muscles of the thigh. Thigh fascia (Essay outline)\nWrite the Thigh muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
           },
           {
-            "id": "anat-d13-topic-232",
+            "id": "anat-d08-232-T",
             "title": "232. Regio femoris anterior",
             "guide": "232 · Regio femoris anterior (Theory)\n232-T: Femoral triangle (inguinal ligament, sartorius, adductor longus; floor iliopsoas + pectineus; roof fascia lata/hiatus saphenus). Contents lateral → medial: n., a., v. femoralis, nodi (NAVL). Lacuna musculorum vs lacuna vasorum; canalis femoralis (femoral ring, hernia); canalis adductorius (vastoadductor membrane; a./v. femoralis, n. saphenus, n. to vastus medialis).\n\n232 · Regio femoris anterior (Practical)\nIdentify the triangle, the lacunae and the femoral ring; locate the femoral pulse; show the saphenous opening; trace the canal to the popliteal fossa.\n\n232 · Regio femoris anterior (Essay outline)\nWrite the Trigonum femorale and canalis adductorius essay outline from memory using the source template [TR].",
             "kind": "theory"
@@ -299,19 +299,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d14-topic-233",
+            "id": "anat-d08-233-T",
             "title": "233. Regio femoris posterior",
             "guide": "233 · Regio femoris posterior (Theory)\n233-T: Hamstrings; n. ischiadicus under the long head of biceps and its division at the upper popliteal fossa; aa. perforantes; a. comitans n. ischiadici; n. cutaneus femoris post.\n\n233 · Regio femoris posterior (Practical)\nShow the sciatic nerve and its division; identify the perforators.\n\n233 · Regio femoris posterior (Essay outline)\nWrite the Regio femoris posterior essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d14-topic-20",
+            "id": "anat-d08-20-T",
             "title": "20. Knee joint",
             "guide": "20 · Knee joint (Theory)\n20-T: Patella (basis, apex, facies articularis); condyles. Menisci (medial C-shaped fixed to the MCL; lateral O-shaped); ligg. cruciata (ant. blocks anterior tibial translation; post. blocks posterior); ligg. collateralia tibiale/fibulare; lig. patellae; retinacula; lig. popliteum obliquum/arcuatum; bursae (suprapatellar communicates; pre/infrapatellar); plica; locking mechanism; \"unhappy triad\"; rete articulare genus; MRI landmarks.\n\n20 · Knee joint (Practical)\nOpen a knee, find menisci and cruciates; drawer test concept; locate bursae; palpate patella, tibial tuberosity, joint line, fibular head.\n\n20 · Knee joint (Essay outline)\nWrite the Patella and knee joint essay outline from memory using the source template [BJ].",
             "kind": "theory"
           },
           {
-            "id": "anat-d14-topic-234",
+            "id": "anat-d08-234-T",
             "title": "234. Regio genus",
             "guide": "234 · Regio genus (Theory)\n234-T: Fossa poplitea (biceps tendon superolateral, semitendinosus + semimembranosus superomedial, gastrocnemius heads inferior; floor planum popliteum, lig. popliteum obliquum, popliteus). Contents superficial → deep: n. tibialis, v. poplitea, a. poplitea; n. fibularis communis along the biceps; v. saphena parva; nodi poplitei; Baker cyst.\n\n234 · Regio genus (Practical)\nIdentify the borders and the deep → superficial order; palpate the popliteal pulse; locate the common fibular nerve at the fibular head.\n\n234 · Regio genus (Essay outline)\nWrite the Regio genus / fossa poplitea essay outline from memory using the source template [TR].",
             "kind": "theory"
@@ -323,13 +323,13 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "anat-d15-topic-21",
+            "id": "anat-d09-21-T",
             "title": "21. Connections of the leg bones. Ankle joint",
             "guide": "21 · Connections of the leg bones. Ankle joint (Theory)\n21-T: Tibia (condyles, eminentia intercondylaris, tuberositas, margo anterior, malleolus medialis, incisura fibularis); fibula (caput, collum, malleolus lateralis); membrana interossea; proximal joint + syndesmosis. Talocrural joint (mortise); lig. deltoideum (4 parts), lateral ligg. (talofibulare ant./post., calcaneofibulare); movements and muscles; Pott fractures.\n\n21 · Connections of the leg bones. Ankle joint (Practical)\nSide and landmarks; ligaments; palpate malleoli, tibial tuberosity, fibular head; read an ankle X-ray (mortise).\n\n21 · Connections of the leg bones. Ankle joint (Essay outline)\nWrite the Leg bones, tibiofibular joints, ankle essay outline from memory using the source template [BJ].",
             "kind": "theory"
           },
           {
-            "id": "anat-d15-topic-43",
+            "id": "anat-d09-43-T",
             "title": "43. Muscles of the leg – anterior and lateral group",
             "guide": "43 · Muscles of the leg – anterior and lateral group (Theory)\n43-T: Anterior: tibialis anterior, EDL, EHL, fibularis tertius (n. fibularis profundus L4–S1). Lateral: fibularis longus, brevis (n. fibularis superficialis L5–S1). Retinacula; compartment syndrome; actions (dorsiflexion, eversion).\n\n43 · Muscles of the leg – anterior and lateral group (Practical)\nIdentify the muscles; trace the tendons under the retinacula; follow fibularis longus into the sole.\n\n43 · Muscles of the leg – anterior and lateral group (Essay outline)\nWrite the Anterior and lateral leg muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
@@ -341,19 +341,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d16-topic-107",
+            "id": "anat-d09-107-T",
             "title": "107. Popliteal artery. Arteries of the leg and foot",
             "guide": "107 · Popliteal artery. Arteries of the leg and foot (Theory)\n107-T: A. poplitea (5 genicular aa.) → a. tibialis anterior (through the interosseous membrane → a. dorsalis pedis) and a. tibialis posterior (→ a. fibularis; aa. plantares medialis/lateralis). Plantar arch, rete malleolare, genicular anastomosis; pulse sites.\n\n107 · Popliteal artery. Arteries of the leg and foot (Practical)\nTrace the trunks and branches; find the dorsalis pedis and posterior tibial pulses.\n\n107 · Popliteal artery. Arteries of the leg and foot (Essay outline)\nWrite the Popliteal and leg arteries essay outline from memory using the source template [A].",
             "kind": "theory"
           },
           {
-            "id": "anat-d16-topic-44",
+            "id": "anat-d09-44-T",
             "title": "44. Muscles of the leg – posterior group. Leg fascia",
             "guide": "44 · Muscles of the leg – posterior group. Leg fascia (Theory)\n44-T: Gastrocnemius, soleus, plantaris → tendo calcaneus; deep: popliteus, tibialis posterior, FDL, FHL (n. tibialis). Canalis cruropopliteus borders; compartments; Achilles reflex.\n\n44 · Muscles of the leg – posterior group. Leg fascia (Practical)\nLayered dissection; behind the medial malleolus: tibialis posterior, FDL, [a., v., n.], FHL; palpate the Achilles tendon.\n\n44 · Muscles of the leg – posterior group. Leg fascia (Essay outline)\nWrite the Posterior leg muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
           },
           {
-            "id": "anat-d16-topic-235",
+            "id": "anat-d09-235-T",
             "title": "235. Regio cruris",
             "guide": "235 · Regio cruris (Theory)\n235-T: Anterior: a. tibialis anterior + n. fibularis profundus on the interosseous membrane. Lateral: n. fibularis superficialis between fibularis longus and EDL. Posterior: canalis cruropopliteus (Gruber; arcus tendineus m. solei → n. tibialis, aa. tibiales posteriores); canalis musculoperoneus sup./inf. (a. fibularis); n. suralis.\n\n235 · Regio cruris (Practical)\nOpen the canal; identify the bundles; map the compartments; mark the pulses.\n\n235 · Regio cruris (Essay outline)\nWrite the Leg regions essay outline from memory using the source template [TR].",
             "kind": "theory"
@@ -365,19 +365,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d17-topic-22",
+            "id": "anat-d10-22-T",
             "title": "22. Talocalcaneonavicular joint",
             "guide": "22 · Talocalcaneonavicular joint (Theory)\n22-T: Talus (caput, collum, trochlea), calcaneus (tuber, sustentaculum tali, sulcus calcanei, trochlea fibularis), naviculare, cuneiformia I–III, cuboideum (sulcus tendinis m. fibularis longi), metatarsals (tuberositas of V), phalanges, sesamoids; ossification; Böhler angle.\n\n22 · Talocalcaneonavicular joint (Practical)\nIdentify each tarsal and the side; find the sustentaculum; palpate the calcaneus, navicular tuberosity, base of MT V.\n\n22 · Talocalcaneonavicular joint (Essay outline)\nWrite the Foot bones essay outline from memory using the source template [BJ].",
             "kind": "theory"
           },
           {
-            "id": "anat-d17-topic-23",
+            "id": "anat-d10-23-T",
             "title": "23. Semi-mobile joints of the foot. Joints of the toes",
             "guide": "23 · Semi-mobile joints of the foot. Joints of the toes (Theory)\n23-T: Subtalar, talocalcaneonavicular, calcaneocuboid (Chopart), tarsometatarsal (Lisfranc), MTP, IP; lig. calcaneonaviculare plantare, lig. plantare longum, bifurcate lig.; longitudinal (medial/lateral) and transverse arches; static vs dynamic supports; flat foot; inversion/eversion.\n\n23 · Semi-mobile joints of the foot. Joints of the toes (Practical)\nName the ligaments; demonstrate the arch supports; read arches on a weight-bearing X-ray.\n\n23 · Semi-mobile joints of the foot. Joints of the toes (Essay outline)\nWrite the Foot joints and arches essay outline from memory using the source template [BJ-region].",
             "kind": "theory"
           },
           {
-            "id": "anat-d17-topic-45",
+            "id": "anat-d10-45-T",
             "title": "45. Muscles and fascias of the foot",
             "guide": "45 · Muscles and fascias of the foot (Theory)\n45-T: Dorsum: EDB, EHB. Sole, 4 layers: (1) abductor hallucis, FDB, abductor digiti minimi; (2) quadratus plantae, lumbricals + FDL/FHL tendons; (3) FHB, adductor hallucis, FDMB; (4) interossei + tendons of tibialis posterior and fibularis longus. Nn. plantares medialis/lateralis.\n\n45 · Muscles and fascias of the foot (Practical)\nDissect the layers; list the contents of each; show the FDL/FHL crossing.\n\n45 · Muscles and fascias of the foot (Essay outline)\nWrite the Foot muscles essay outline from memory using the source template [MG].",
             "kind": "theory"
@@ -389,13 +389,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d18-topic-236",
+            "id": "anat-d10-236-T",
             "title": "236. Dorsum pedis",
             "guide": "236 · Dorsum pedis (Theory)\n236-T: Medial: canalis malleolaris (tibialis posterior, FDL, a./v. tibialis post., n. tibialis, FHL); lateral: fibularis longus/brevis behind the lateral malleolus; anterior: tibialis anterior, EHL, a. dorsalis pedis, n. fibularis profundus, EDL; tarsal tunnel syndrome.\n\n236 · Dorsum pedis (Practical)\nPalpate the DP and PT pulses; identify the retinacula and the structures in order.\n\n236 · Dorsum pedis (Essay outline)\nWrite the Ankle region essay outline from memory using the source template [TR].",
             "kind": "theory"
           },
           {
-            "id": "anat-d18-topic-237",
+            "id": "anat-d10-237-T",
             "title": "237. Planta pedis",
             "guide": "237 · Planta pedis (Theory)\n237-T: Dorsum: a. dorsalis pedis → a. arcuata, a. plantaris profunda. Plantar: aponeurosis plantaris, 4 layers, medial/middle/lateral compartments, aa. plantares and the plantar arch; n. plantaris medialis (3½ toes), lateralis (1½ + most intrinsics); infection spread.\n\n237 · Planta pedis (Practical)\nShow the plantar layers and arch; map nerve territories; identify the compartments.\n\n237 · Planta pedis (Essay outline)\nWrite the Foot regions essay outline from memory using the source template [TR].",
             "kind": "theory"
@@ -413,13 +413,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d19-topic-88",
+            "id": "anat-d13-88-T",
             "title": "88. Heart. Development, topography and external features",
             "guide": "88 · Heart. Development, topography and external features (Theory)\n88-T: Position in the middle mediastinum; apex at the 5th ICS medial to the midclavicular line; borders projected on the chest; surfaces and sulci; pericardium (fibrous, serous parietal/visceral, sinus transversus/obliquus); wall layers; valve projection and auscultation points.\n\n88 · Heart. Development, topography and external features (Practical)\nOpen the pericardium and probe the sinuses; mark the borders and the auscultation sites on a chest.\n\n88 · Heart. Development, topography and external features (Essay outline)\nWrite the Heart: position, pericardium essay outline from memory using the source template [OS].",
             "kind": "theory"
           },
           {
-            "id": "anat-d19-topic-89",
+            "id": "anat-d13-89-T",
             "title": "89. Heart ventricles. Heart valves",
             "guide": "89 · Heart ventricles. Heart valves (Theory)\n89-T: Atrium (auricula, crista terminalis, mm. pectinati, sinus venarum, orifices of SVC/IVC/sinus coronarius, valvula venae cavae inf., fossa ovalis, triangle of Koch). Ventricle (trabeculae carneae, mm. papillares ant./post./septal, chordae, conus arteriosus, crista supraventricularis, trabecula septomarginalis).\n\n89 · Heart ventricles. Heart valves (Practical)\nOpen the right heart; identify the structures and follow the blood path.\n\n89 · Heart ventricles. Heart valves (Essay outline)\nWrite the Right atrium and ventricle essay outline from memory using the source template [OS].",
             "kind": "theory"
@@ -431,13 +431,13 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "anat-d20-topic-90",
+            "id": "anat-d13-90-T",
             "title": "90. Structure of the heart wall. Fibrous skeleton of the heart",
             "guide": "90 · Structure of the heart wall. Fibrous skeleton of the heart (Theory)\n90-T: Atrium (auricula, 4 pulmonary vein orifices). Ventricle (wall 3× the right, 2 papillary muscles, septum interventriculare pars muscularis/membranacea, vestibulum aortae, sinus aortae).\n\n90 · Structure of the heart wall. Fibrous skeleton of the heart (Practical)\nOpen the left heart; compare the wall thickness; show the membranous septum.\n\n90 · Structure of the heart wall. Fibrous skeleton of the heart (Essay outline)\nWrite the Left atrium and ventricle essay outline from memory using the source template [OS].",
             "kind": "theory"
           },
           {
-            "id": "anat-d20-topic-91",
+            "id": "anat-d13-91-T",
             "title": "91. Pericardium. Pericardial cavity",
             "guide": "91 · Pericardium. Pericardial cavity (Theory)\n91-T: Tricuspid (3 cusps), mitral (2), aortic and pulmonary semilunar valves (nodulus, lunula); anuli fibrosi, trigona; SA node (SVC–auricle junction), AV node (Koch), His bundle, crura, Purkinje; supply of the nodes; heart sounds.\n\n91 · Pericardium. Pericardial cavity (Practical)\nIdentify each cusp; locate the nodes by landmarks; draw the conduction path.\n\n91 · Pericardium. Pericardial cavity (Essay outline)\nWrite the Valves, fibrous skeleton, conduction system essay outline from memory using the source template [OS].",
             "kind": "theory"
@@ -449,13 +449,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d21-topic-92",
+            "id": "anat-d14-92-T",
             "title": "92. Blood supply and innervation of the heart. Impulse-conducting system",
             "guide": "92 · Blood supply and innervation of the heart. Impulse-conducting system (Theory)\n92-T: A. coronaria dextra (r. nodi sinuatrialis, r. marginalis dexter, r. interventricularis post.), a. coronaria sinistra (r. interventricularis ant., r. circumflexus, r. marginalis sin.); dominance types; vv. cardiacae magna/media/parva → sinus coronarius; anastomoses; cardiac plexus.\n\n92 · Blood supply and innervation of the heart. Impulse-conducting system (Practical)\nTrace the arteries on a specimen; identify the great cardiac vein; mark the territory of each artery.\n\n92 · Blood supply and innervation of the heart. Impulse-conducting system (Essay outline)\nWrite the Coronary vessels and heart innervation essay outline from memory using the source template [A].",
             "kind": "theory"
           },
           {
-            "id": "anat-d21-topic-94",
+            "id": "anat-d14-94-T",
             "title": "94. Vessels of the pulmonary circulation",
             "guide": "94 · Vessels of the pulmonary circulation (Theory)\n94-T: Aorta ascendens (sinuses, coronary origins), arcus aortae (isthmus, relations), branches (truncus brachiocephalicus, a. carotis communis sin., a. subclavia sin.); lig. arteriosum; recurrent laryngeal loop; projection; coarctation.\n\n94 · Vessels of the pulmonary circulation (Practical)\nIdentify the three branches; show the ligamentum arteriosum and the recurrent nerve loop.\n\n94 · Vessels of the pulmonary circulation (Essay outline)\nWrite the Aorta: ascending and arch essay outline from memory using the source template [A].",
             "kind": "theory"
@@ -467,13 +467,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d22-topic-93",
+            "id": "anat-d03-93-T",
             "title": "93. Structure of the blood vessel wall. Arteries, veins, capillaries",
             "guide": "93 · Structure of the blood vessel wall. Arteries, veins, capillaries (Theory)\n93-T: Tunica intima/media/adventitia; elastic vs muscular vs mixed arteries; vasa vasorum; capillary types; venous valves; arterial vs venous wall differences; terms: trunk, branch, collateral, anastomosis, rete; collateral circulation; vein-nerve-artery bundles.\n\n93 · Structure of the blood vessel wall. Arteries, veins, capillaries (Practical)\nOn a specimen distinguish artery/vein/nerve by wall, lumen, colour and valves; point to an anastomosis and a collateral.\n\n93 · Structure of the blood vessel wall. Arteries, veins, capillaries (Essay outline)\nWrite the Vessel wall, collaterals essay outline from memory using the source template [A-general].",
             "kind": "theory"
           },
           {
-            "id": "anat-d22-topic-95",
+            "id": "anat-d14-95-T",
             "title": "95. Aorta – general review",
             "guide": "95 · Aorta – general review (Theory)\n95-T: Origin (right from the brachiocephalic trunk, left from the arch); bifurcation at the upper border of the thyroid cartilage (C4); sinus caroticus and glomus caroticum; carotid sheath (a., v. jugularis interna, n. vagus); tuberculum caroticum (C6); no branches.\n\n95 · Aorta – general review (Practical)\nLocate the pulse and the carotid tubercle; show the sheath contents.\n\n95 · Aorta – general review (Essay outline)\nWrite the Common carotid artery essay outline from memory using the source template [A].",
             "kind": "theory"
@@ -485,13 +485,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d23-topic-102",
+            "id": "anat-d15-102-T",
             "title": "102. Aortic arch. Thoracic aorta",
             "guide": "102 · Aortic arch. Thoracic aorta (Theory)\n102-T: Parietal (aa. intercostales post., a. subcostalis, aa. phrenicae sup.) and visceral (rr. bronchiales, oesophageales, pericardiaci, mediastinales) branches; relations; projection.\n\n102 · Aortic arch. Thoracic aorta (Practical)\nTrace the intercostal arteries from the aorta; identify the bronchial and esophageal branches.\n\n102 · Aortic arch. Thoracic aorta (Essay outline)\nWrite the Thoracic aorta essay outline from memory using the source template [A].",
             "kind": "theory"
           },
           {
-            "id": "anat-d23-topic-108",
+            "id": "anat-d14-108-T",
             "title": "108. System of the superior vena cava",
             "guide": "108 · System of the superior vena cava (Theory)\n108-T: Vv. brachiocephalicae → V. cava superior; azygos, hemiazygos, accessory hemiazygos; venous angle; cavo-caval anastomoses; v. thoracica interna.\n\n108 · System of the superior vena cava (Practical)\nTrace the SVC tributaries; show the azygos arch over the right bronchus.\n\n108 · System of the superior vena cava (Essay outline)\nWrite the SVC and azygos system essay outline from memory using the source template [VL].",
             "kind": "theory"
@@ -503,13 +503,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "anat-d24-topic-109",
+            "id": "anat-d12-109-T",
             "title": "109. Veins of the thoracic wall",
             "guide": "109 · Veins of the thoracic wall (Theory)\n109-T: A./v. thoracica interna (→ aa. intercostales anteriores, a. musculophrenica, a. epigastrica sup.), aa./vv. intercostales posteriores, venous drainage to the azygos system; collateral routes (coarctation).\n\n109 · Veins of the thoracic wall (Practical)\nTrace the internal thoracic artery behind the costal cartilages; show the intercostal vessels.\n\n109 · Veins of the thoracic wall (Essay outline)\nWrite the Thoracic wall vessels essay outline from memory using the source template [A/V].",
             "kind": "theory"
           },
           {
-            "id": "anat-d24-topic-110",
+            "id": "anat-d24-110-T",
             "title": "110. System of the inferior vena cava",
             "guide": "110 · System of the inferior vena cava (Theory)\n110-T: Formation (L5); course (groove in the liver; T8 through the diaphragm); parietal and visceral tributaries (hepatic, renal, right gonadal, suprarenal; left gonadal → renal vein); vv. iliacae; cavo-caval anastomoses.\n\n110 · System of the inferior vena cava (Practical)\nTrace the IVC and each tributary; show the right vs left gonadal vein drainage.\n\n110 · System of the inferior vena cava (Essay outline)\nWrite the Inferior vena cava essay outline from memory using the source template [VL].",
             "kind": "theory"
@@ -521,7 +521,7 @@
         "load": "Mock",
         "tasks": [
           {
-            "id": "anat-d25-topic-113",
+            "id": "anat-d13-113-T",
             "title": "113. Blood circulation in the fetus and its remnants",
             "guide": "113 · Blood circulation in the fetus and its remnants (Theory)\n113-T: V. umbilicalis, aa. umbilicales, ductus venosus, foramen ovale, ductus arteriosus; changes at birth; remnants (lig. teres hepatis, lig. venosum, ligg. umbilicalia medialia, lig. arteriosum, fossa ovalis).\n\n113 · Blood circulation in the fetus and its remnants (Practical)\nTrace the fetal blood path on a diagram and show each remnant on an adult specimen.\n\n113 · Blood circulation in the fetus and its remnants (Essay outline)\nWrite the Fetal circulation essay outline from memory using the source template [A/V].",
             "kind": "theory"
@@ -1043,7 +1043,7 @@
             "kind": "theory"
           },
           {
-            "id": "organs-d02-topic-47",
+            "id": "organs-d01-t005",
             "title": "47. Tongue",
             "guide": "T47 — Tongue — Explain parts, papillae, intrinsic and extrinsic muscles, sensory map (V3, VII, IX, X), motor supply (XII), vessels.\n\nE — Evening close — Essay: T47.",
             "kind": "theory"
@@ -1055,7 +1055,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d03-topic-49",
+            "id": "organs-d02-t002",
             "title": "49. Principal salivary glands",
             "guide": "T49 — Principal salivary glands — Give position, duct course and opening of each gland, relation to facial nerve VII and the lingual nerve, parasympathetic supply (IX to the parotid, VII to the others).\n\nE — Evening close — Essay: T49.\n\nW: S04, S05, S06 (P2)\n\nS03 — Palatine tonsil HE — LM: non-keratinised epithelium dipping into crypts, follicles with germinal centres, partial capsule, no sinuses, mucous glands outside. Trap: lymph node, appendix. EM: lymphocytes infiltrating the epithelium, HEV with plump endothelium, plasma cells rich in RER.\n\nS07 — Oesophagus HE — LM: star lumen, non-keratinised epithelium, thick muscularis mucosae, submucosal mucous glands, muscle that is skeletal → mixed → smooth. Trap: vagina (no muscularis mucosae, no glands). EM: desmosomes, tonofilaments, glycogen; striated muscle in the upper third, smooth in the lower third; myenteric ganglia.\n\nTEST 1 — S01-S07, all unknown — For each: organ, stain, 3 features, 1 EM line. Log errors.\n\nSP — Neck section at C6 — Show the pharynx/oesophagus junction, larynx, trachea, great vessels.",
             "kind": "theory"
@@ -1067,13 +1067,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d04-topic-50",
+            "id": "organs-d03-t004",
             "title": "50. Pharynx",
             "guide": "T50 — Pharynx — Give 3 parts, constrictors, longitudinal muscles, Killian's dehiscence, nerves (IX, X, pharyngeal plexus). Mini-note: wall layers, mucosa type per part, where the tonsils sit in the ring.\n\nE — Evening close — Essay: T50.\n\nW: S03, S07 (P2) · S01, S02 (P3)\n\nS08 — Stomach fundus HE — LM: shallow pits, long straight glands, parietal cells (round, central nucleus, pink), chief cells (basophilic base), neck mucous cells, 3 muscle layers. EM: parietal cell has intracellular canaliculi, tubulovesicles, many mitochondria; chief cell has RER and zymogen granules.\n\nS09 — Stomach pylorus HE — LM: deep pits (about half the mucosa), short coiled mucous glands, thick sphincter. Trap: fundus vs pylorus vs cardia. EM: pale mucinogen granules; G cells with basal dense-core gastrin granules.\n\nS10 — Duodenum HE — LM: broad leaf-like villi, Brunner's glands (submucosal mucous glands), goblet cells, crypts. EM: brush border with actin cores, glycocalyx, terminal web, junctional complex; Brunner cells with pale mucous granules.\n\nSP — Duodenal C-loop and pancreatic head — Draw the SMA, SMV, gastroduodenal artery, ampulla.",
             "kind": "theory"
           },
           {
-            "id": "organs-d04-topic-51",
+            "id": "organs-d03-t005",
             "title": "51. Oesophagus",
             "guide": "T51 — Oesophagus — Give parts, 3 constrictions, relations, layers, vessels, lymph, portal-systemic anastomoses.",
             "kind": "theory"
@@ -1085,7 +1085,7 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "organs-d05-topic-52",
+            "id": "organs-d04-t002",
             "title": "52. Stomach",
             "guide": "T52 — Stomach — Give parts, curvatures, stomach bed, celiac branches, vagal supply, lymph, wall layers, glands by region.\n\nE — Evening close — Essay: T52.\n\nW: S08, S09, S10 (P2) · S04-S06 (P3)\n\nS11 — Small intestine HE — LM: villi with striated border, goblet cells, Paneth cells (apical eosinophilic granules at the crypt base), enteroendocrine cells, plicae. EM: microvilli, tight junctions, Paneth lysozyme granules, M cells with a basal lymphocyte pocket, discontinuous lacteal endothelium.\n\nS12 — Small intestine, mucicarmine — LM: mucin red/pink (goblet cells, mucous glands), nuclei counterstained. State: \"mucicarmine demonstrates mucin\". EM: goblet cell with mucin granules (merocrine exocytosis), supranuclear Golgi, compressed basal nucleus.\n\nS13 — Large intestine HE — LM: no villi, straight crypts packed with goblet cells, no Paneth cells, lymphoid nodules, condensed taenia. EM: short irregular microvilli, abundant goblet cells, stem cells at the crypt base.\n\nS14 — Appendix HE — LM: small irregular lumen, abundant lymphoid follicles, few crypts, complete outer longitudinal layer. Trap: colon, tonsil. EM: M cells over follicles, serotonin-rich enteroendocrine cells, germinal centres with plasma cells.\n\nC — Contrast drill: duodenum / jejunum / ileum / colon / appendix — Give a 1-line discriminator for each.\n\nSP — Mesentery root — Draw the duodenojejunal flexure to the ileocaecal junction with the vascular arcades.",
             "kind": "theory"
@@ -1097,13 +1097,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d06-topic-53",
+            "id": "organs-d04-t005",
             "title": "53. Duodenum",
             "guide": "T53 — Duodenum — Give 4 parts, relations (CBD, pancreatic duct, ampulla of Vater), celiac/SMA watershed, mostly retroperitoneal.\n\nW: S11-S14 (P2) · S03, S07 (P3)\n\nS15 — Liver HE — LM: central vein, hepatocyte cords, sinusoids, portal triad, binucleate cells, Kupffer cells. EM: bile canaliculus with microvilli and tight junctions, fenestrated sinusoid without basement membrane, space of Disse, Ito (lipid) cells, abundant mitochondria, RER, SER, glycogen rosettes.\n\nS16 — Liver Azan — LM: collagen blue, nuclei red, cytoplasm pink/red, most blue in the capsule and portal tract. EM: fine type III reticular fibrils in the space of Disse, type I in the portal tract.\n\nS17 — Liver Van Gieson — LM: collagen red/pink, cells yellow, nuclei dark. Trap: Azan vs Van Gieson (confirm on the legend). EM: type I collagen fibrils with 67 nm banding, arteriolar smooth muscle with dense bodies.\n\nTEST 2 — 7 slides by RNG from S01-S14 — Give organ, stain, features, 1 EM line each.\n\nSP — Visceral surface of the liver — Order the porta hepatis structures (duct, artery, vein) and draw the segmental map.",
             "kind": "theory"
           },
           {
-            "id": "organs-d06-topic-54",
+            "id": "organs-d05-t002",
             "title": "54. Small intestine",
             "guide": "T54 — Small intestine — Separate jejunum from ileum (gross and micro), explain mesentery, vessels, Peyer's patches, Meckel's diverticulum.\n\nE — Evening close — Essay: T54.",
             "kind": "theory"
@@ -1115,13 +1115,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d07-topic-55",
+            "id": "organs-d05-t005",
             "title": "55. Large intestine – caecum, appendix and colon",
             "guide": "T55 — Large intestine: coecum, appendix, colon — Give taenia, haustra, appendices epiploicae, ileocaecal valve, appendix position and McBurney's point, SMA/IMA territories.\n\nW: S15-S17 (P2) · S08-S10 (P3)\n\nS18 — Gall bladder HE — LM: folded mucosa, simple columnar epithelium, no submucosa, no muscularis mucosae, Rokitansky-Aschoff sinuses, irregular smooth muscle, serosa. EM: short microvilli, lateral interdigitations (water transport), many mitochondria, no goblet cells.\n\nS19 — Pancreas HE — LM: serous acini, pale islets, centroacinar cells, interlobular ducts, no striated ducts. EM: acinar basal RER, Golgi, apical zymogen granules; centroacinar cells pale with few organelles.\n\nS20 — Pancreas PAF — LM: beta granules deep purple, alpha cells in the counterstain colour (confirm on the legend). EM: B granules have a crystalline insulin-zinc core with a wide halo; A granules have a round dense core with a narrow halo; D granules are pale.\n\nSP — Retroperitoneal block at L1-L2 — Place the pancreas, duodenum, SMA/SMV, splenic vein, portal vein formation, CBD.",
             "kind": "theory"
           },
           {
-            "id": "organs-d07-topic-56",
+            "id": "organs-d06-t002",
             "title": "56. Large intestine – rectum",
             "guide": "T56 — Rectum — Give ampulla, flexures, peritoneal reflections, anal canal zones, pectinate line (epithelium, venous and lymph drainage), sphincters.",
             "kind": "theory"
@@ -1133,7 +1133,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d08-topic-57",
+            "id": "organs-d06-t003",
             "title": "57. Liver",
             "guide": "T57 — Liver — Give lobes, segments, surfaces, porta hepatis, ligaments, vessels, lobule models (classical, portal, acinus).\n\nE — Evening close — Essay: T57.\n\nW: S18-S20 (P2) · S11-S14 (P3) · S01, S02 (P4)\n\nS21 — Spleen HE — LM: capsule, trabeculae, white pulp (central artery, PALS, follicle), red pulp (cords of Billroth, sinusoids), marginal zone. EM: sinus wall of stave cells with slits and an incomplete basement membrane, cord macrophages phagocytosing old red cells, open circulation.\n\nS22 — Spleen Azan — LM: capsule, trabeculae and sinus-wall fibres blue. EM: reticular fibres coated by reticular cells, ring-like basement-membrane fibres around sinuses.\n\nS23 — Thymus HE — LM: lobules, dark cortex, pale medulla, Hassall's corpuscles, no follicles. EM: epithelial reticular cells with tonofilaments; blood-thymus barrier (continuous endothelium, thick basal lamina, macrophages, epithelial cell layer); Hassall's corpuscle of concentric keratinised cells.\n\nS24 — Lymph node HE — LM: capsule, subcapsular sinus, cortical follicles, paracortex, medullary cords and sinuses, hilum. Trap: tonsil, spleen. EM: HEV with migrating lymphocytes, follicular dendritic cells, plasma cells with dilated RER, macrophages lining the sinuses.\n\nC — Lymphoid contrast: tonsil / appendix / node / spleen / thymus — Give 5 identifiers each.\n\nSP — Gastrosplenic and splenorenal ligaments, lesser sac — Draw the boundaries from memory.",
             "kind": "theory"
@@ -1145,13 +1145,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d09-topic-58",
+            "id": "organs-d07-t002",
             "title": "58. Intrahepatic and extrahepatic biliary ducts. Gall bladder",
             "guide": "T58 — Biliary ducts, gall bladder — Give intra- and extrahepatic ducts, Calot's triangle, cystic artery, gall bladder parts, sphincters.\n\nE — Evening close — Essay: T58.\n\nW: S21-S24 (P2) · S15-S17 (P3) · S04-S06 (P4)\n\nD9-0 — Overflow: finish any unfinished Day 1-8 tasks first.\n\nD9-1 — Error-log fix: redo every missed slide and rewrite the signature cards.\n\nTEST 3 — 12 slides by RNG from S01-S24: organ, stain, features, EM line.\n\nE — Evening close (no extra essay).",
             "kind": "theory"
           },
           {
-            "id": "organs-d09-topic-59",
+            "id": "organs-d07-t004",
             "title": "59. Exocrine pancreas",
             "guide": "T59 — Exocrine pancreas — Give parts, ducts (Wirsung, Santorini), relations, vessels; retroperitoneal except the tail.",
             "kind": "theory"
@@ -1163,13 +1163,13 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "organs-d10-topic-60",
+            "id": "organs-d08-t002",
             "title": "60. Peritoneum",
             "guide": "T60 — Peritoneum — Give parietal and visceral layers, omenta, mesenteries, recesses (lesser sac, hepatorenal pouch), intra- vs retroperitoneal organs. Mini-note: mesothelium.\n\nW: S18-S20 (P3) · S03, S07 (P4)\n\nD10-1 — Mock practical: 4 slides by RNG, unlabelled, exam format (stain, features, EM).\n\nD10-3 — Weak-slide sweep: every slide below 90%.\n\nD10-4 — Bridge: list the Part 2 organs that are variations of the 4-layer tube, then shuffle S01-S24 with the RNG into the deck and write the order down.\n\nD10-5 — Finish early and rest.",
             "kind": "theory"
           },
           {
-            "id": "organs-d10-topic-87",
+            "id": "organs-d07-t006",
             "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system",
             "guide": "T87 — Endocrine pancreas, GEP system — Give islet cells (A, B, D, PP), hormones, gut enteroendocrine cells (G, S, I, K).",
             "kind": "theory"
@@ -1181,13 +1181,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d11-topic-62",
+            "id": "organs-d11-t003",
             "title": "62. External nose. Nasal cavity. Paranasal sinuses",
             "guide": "T62 — External nose, nasal cavity, sinuses — Give walls, conchae and meatuses, sinus openings, vessels, nerves (I, V1, V2), skull-base and transsphenoidal relations. Mini-note: epithelium types.\n\nE — Evening close — Essay: T62.\n\nW: S21-S24 (P3) · S08-S10 (P4) · deck 5\n\nS25 — Nasal cavity lateral wall HE — LM: respiratory epithelium (pseudostratified ciliated, goblet cells), olfactory epithelium (no goblet cells, Bowman's glands), concha venous plexus. EM: cilia 9+2 with basal bodies; olfactory neuron with a dendritic knob and long non-motile cilia; unmyelinated olfactory axon bundles.\n\nS26 — Epiglottis HE — LM: elastic cartilage, stratified squamous lingual surface, ciliated laryngeal surface, mixed glands. EM: chondrocytes in lacunae, elastic fibres (amorphous elastin plus fibrillin microfibrils), type II collagen.\n\nSP — Lateral nasal wall — Draw it with the sphenoid sinus and sella behind.",
             "kind": "theory"
           },
           {
-            "id": "organs-d11-topic-63",
+            "id": "organs-d11-t005",
             "title": "63. Larynx – cartilaginous skeleton and principal structure",
             "guide": "T63 — Larynx: cartilages — Name the thyroid, cricoid, arytenoid, epiglottic, corniculate and cuneiform cartilages, and which are hyaline vs elastic.",
             "kind": "theory"
@@ -1199,13 +1199,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d12-topic-64",
+            "id": "organs-d12-t002",
             "title": "64. Larynx – muscles and cavity",
             "guide": "T64 — Larynx: muscles, cavity — Give intrinsic muscles and functions, the recurrent laryngeal nerve, cavity divisions. Mini-note: why the vocal fold has stratified squamous epithelium.\n\nE — Evening close — Essay: T64.\n\nW: S25, S26 (P2) · S11-S14 (P4) · deck 5\n\nS27 — Larynx HE — LM: vestibular fold (respiratory epithelium, glands) vs vocal fold (stratified squamous, vocalis muscle, Reinke's space, no glands). EM: Reinke's space has loose hyaluronan-rich matrix; vocal ligament is dense elastic and collagen; vocalis is striated muscle.\n\nS28 — Trachea HE — LM: C-shaped hyaline cartilage, posterior trachealis, respiratory epithelium, seromucous glands, thick basement membrane. EM: ciliated, goblet, brush, basal and small-granule neuroendocrine cells (dense-core granules).\n\nSP — Coronal larynx — Show both folds and the ventricle.",
             "kind": "theory"
           },
           {
-            "id": "organs-d12-topic-65",
+            "id": "organs-d12-t004",
             "title": "65. Trachea. Bronchi",
             "guide": "T65 — Trachea, bronchi — Give C-shaped rings, trachealis, carina, bronchial tree, right vs left main bronchus.",
             "kind": "theory"
@@ -1217,13 +1217,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d13-topic-66",
+            "id": "organs-d13-t002",
             "title": "66. Lungs",
             "guide": "T66 — Lungs — Give lobes, fissures, hilum and root contents, bronchopulmonary segments, pulmonary vs bronchial vessels, relations.\n\nE — Evening close — Essay: T66.\n\nW: S27, S28 (P2) · S15-S17 (P4) · deck 5\n\nS29 — Lung HE — LM: bronchus (cartilage plates, glands), bronchiole (no cartilage or glands, club cells), alveolar ducts and sacs, alveoli, type I and II pneumocytes, dust cells. EM: blood-air barrier (type I cell, fused basal laminae, endothelium); type II cell with lamellar bodies; club cells with abundant SER.\n\nS30 — Lung Azan — LM: collagen blue in septa, pleura, vessel walls. EM: septal interstitium with collagen, elastic fibres, fibroblasts, myofibroblasts at alveolar mouths; mesothelium with microvilli.\n\nS31 — Fetal lung HE — LM: gland-like tubules, thick septa, cuboidal epithelium; name the stage. EM: glycogen-rich cuboidal cells (pseudoglandular); lamellar bodies appear and capillaries approach the epithelium (canalicular).\n\nS32 — Fetal lung Azan — LM: more connective tissue in blue. Trap: adult vs fetal. EM: loose mesenchyme with developing collagen fibrils, thick septa with a double capillary layer.\n\nC — Contrast drill — Adult vs fetal, HE vs Azan.\n\nSP — Hilum of each lung — Give the order of artery, vein, bronchus on each side.",
             "kind": "theory"
           },
           {
-            "id": "organs-d13-topic-67",
+            "id": "organs-d14-t002",
             "title": "67. Pleura. Pleural cavity",
             "guide": "T67 — Pleura, pleural cavity — Give visceral and parietal pleura, recesses, innervation, borders. Mini-note: mesothelium.\n\nE — Evening close — Essay: T67.",
             "kind": "theory"
@@ -1235,13 +1235,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d14-topic-61",
+            "id": "organs-d11-t002",
             "title": "61. Respiratory system – general review and growth",
             "guide": "T61 — Respiratory system, review and growth — Explain conducting vs respiratory zones and the lung development stages (pseudoglandular, canalicular, saccular, alveolar).\n\nW: S29-S32 (P2) · S25, S26 (P3) · S18-S20 (P4) · deck 5\n\nS33 — Heart HE — LM: endocardium, myocardium (branching cells, central nucleus, intercalated discs), epicardium with fat. EM: sarcomeres, T-tubules at the Z-line forming diads, mitochondria about 40% of the cell; intercalated disc with fascia adherens and desmosomes (transverse) and gap junctions (lateral); atrial ANP granules.\n\nS34 — Impulse-conducting tissue HE — LM: Purkinje fibres, larger, paler, few myofibrils, glycogen. EM: abundant glycogen, few peripheral myofibrils, sparse T-tubules, many gap junctions.\n\nS35 — Aorta HE — LM: elastic artery, wavy elastic lamellae, thick media, vasa vasorum. EM: endothelium with Weibel-Palade bodies; fenestrated lamellae; synthetic-phenotype smooth muscle (RER, Golgi).\n\nS36 — Artery and vein HE — LM: muscular artery (round, thick media, wavy IEL) vs vein (thin wall, collapsed lumen, thick adventitia). EM: fenestrated IEL with myoendothelial junctions; smooth muscle with dense bodies and caveolae.\n\nTEST A — 6 slides by RNG from S25-S36 —\n\nSP — Pleural recesses and mediastinum — Draw them with heart chambers and coronary arteries.",
             "kind": "theory"
           },
           {
-            "id": "organs-d14-topic-68",
+            "id": "organs-d15-t002",
             "title": "68. Urinary system – general review and growth",
             "guide": "T68 — Urinary system, review and growth — Give parts, embryology (pro-, meso-, metanephros), common anomalies.",
             "kind": "theory"
@@ -1253,7 +1253,7 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "organs-d15-topic-72",
+            "id": "organs-d16-t003",
             "title": "72. Genitals – general review and growth",
             "guide": "T72 — Genitals, review and growth — Explain gonad development, Wolffian vs Müllerian ducts, external genitalia differentiation.\n\nW: S33-S36 (P2) · S27, S28 (P3) · S21-S24 (P4) · deck 5\n\nS37 — Kidney HE — LM: cortex (glomeruli, PCT with brush border, paler DCT, macula densa), medullary rays, medulla (thin limbs, collecting ducts). EM: podocyte foot processes, 30-40 nm filtration slits with slit diaphragm, GBM (3 layers), fenestrated endothelium; PCT brush border, basal infoldings, endocytic vesicles; JG cells with renin granules.\n\nS38 — Ureter HE — LM: star lumen, transitional epithelium, no submucosa, muscle (inner longitudinal, outer circular, third layer in the lower part). EM: umbrella cells with uroplakin plaques and tight junctions; smooth muscle with gap junctions.\n\nSP — Kidney and ureter in the retroperitoneum — Order the hilum structures (vein, artery, pelvis) and show the ureter's constrictions and its relation to the uterine artery or vas deferens.",
             "kind": "theory"
@@ -1265,7 +1265,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d16-topic-81",
+            "id": "organs-d19-t006",
             "title": "81. Perineum. Muscles and fascias",
             "guide": "T81 — Perineum: muscles, fasciae — Give urogenital and anal triangles, pelvic floor, pouches, ischioanal fossa.\n\nW: S37, S38 (P2) · S29-S32 (P3) · deck 5\n\nS40 — Testis HE — LM: seminiferous tubules with the spermatogenic series and Sertoli cells, interstitial Leydig cells, rete testis, albuginea. EM: Sertoli tight junctions (blood-testis barrier), tripartite nucleolus, abundant SER; synaptonemal complexes; acrosome phases; Leydig SER, tubulovesicular cristae, Reinke crystals.\n\nS41 — Testis Azan — LM: albuginea and boundary tissue blue, myoid cells, Leydig clusters. EM: laminated basal lamina, myoid cells with actin, albuginea of dense type I collagen.\n\nTEST B — 6 slides by RNG from S01-S38 —\n\nSP — Testis descent — Draw the spermatic cord layers in the inguinal canal.",
             "kind": "theory"
@@ -1277,7 +1277,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d17-topic-48",
+            "id": "organs-d03-t002",
             "title": "48. Isthmus faucium. Tonsils",
             "guide": "T48 — Isthmus faucium, tonsils — Give boundaries, palatoglossal and palatopharyngeal arches, Waldeyer's ring, the palatine tonsil's position and vessels.\n\nW: S39-S41 (P2) · S33-S36 (P3) · deck 5\n\nS42 — Ductus deferens HE — LM: narrow lumen, pseudostratified epithelium with stereocilia, three thick muscle layers. Trap: ureter. EM: long branched non-motile stereocilia, basal cells, gap junctions between muscle cells, rich autonomic innervation.\n\nS43 — Prostate HE — LM: irregular lumens with infoldings, corpora amylacea, fibromuscular stroma. EM: secretory cells with RER, Golgi, secretory granules (PSA, acid phosphatase), microvilli; basal and neuroendocrine cells; corpora amylacea as concentric glycoprotein lamellae.\n\nSP — Male pelvis sagittal — Show the bladder, prostate, urethra, rectum, peritoneal pouch.",
             "kind": "theory"
@@ -1289,7 +1289,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d18-topic-69",
+            "id": "organs-d15-t003",
             "title": "69. Kidney",
             "guide": "T69 — Kidney — Give position, relations, coverings, hilum, segments, renal and segmental arteries, nephron, JGA.\n\nE — Evening close — Essay: T69.\n\nW: S42, S43 (P2) · S37, S38 (P3) · S25, S26 (P4) · deck 5\n\nS44 — Penis HE — LM: corpora cavernosa (spaces, trabeculae), thick albuginea, corpus spongiosum with urethra, helicine arteries. EM: sinusoid endothelium with Weibel-Palade bodies; trabecular smooth muscle with dense bodies and gap junctions; helicine artery intimal cushions; nitrergic nerve terminals.\n\nS45 — Ovary HE — LM: follicles by stage (primordial, primary, secondary, tertiary), corpus luteum, atretic follicles, germinal epithelium. EM: oocyte with Balbiani body; zona pellucida crossed by granulosa processes; theca interna and luteal cells rich in SER, lipid, tubular cristae; atretic follicle with pyknotic granulosa cells and a glassy membrane.\n\nS46 — Ovary Azan — LM: stroma and thecal layers blue. EM: spindle stromal fibroblasts with type I/III collagen; thick glassy basal membrane; corpus albicans as a collagen scar.\n\nC — Follicle drill — Order the stages blind and give 2 identifiers each.\n\nTEST C — 5 slides by RNG from S33-S43 —\n\nSP — Ovary and penis — Show the ovary in its fossa with the suspensory, ovarian and mesovarium ligaments, and draw a penis cross-section.",
             "kind": "theory"
@@ -1301,13 +1301,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d19-topic-70",
+            "id": "organs-d15-t005",
             "title": "70. Renal pelvis. Ureter. Urinary bladder",
             "guide": "T70 — Renal pelvis, ureter, bladder — Give calyces, pelvis, ureter parts, 3 constrictions, bladder relations, trigone, vessels.\n\nS39 — Urinary bladder HE (links to T70) — LM: transitional epithelium with umbrella cells, thick lamina propria, three interlacing muscle layers. Trap: ureter. EM: fusiform vesicles insert into the apical membrane as the bladder fills; plaques with hinge regions; detrusor with gap junctions.\n\nE — Evening close — Essay: T70.\n\nW: S44-S46 (P2) · S39-S41 (P3) · S27, S28 (P4) · deck 5\n\nS47 — Uterine tube HE — LM: highly folded ampullary mucosa, ciliated and peg cells, thin muscularis. EM: ciliated cells with 9+2 axonemes beating toward the uterus; peg cells narrow and dark with apical granules.\n\nS48 — Uterus HE — LM: endometrium with tubular glands, functional vs basal layers, proliferative vs secretory phase (straight vs coiled saw-tooth glands), thick myometrium, perimetrium. EM: secretory phase has glycogen, giant mitochondria, nucleolar channel system; predecidual stromal cells; spiral arteries.\n\nSP — Broad ligament and pelvic floor — Show the uterine artery crossing the ureter, then the pelvic floor from below.",
             "kind": "theory"
           },
           {
-            "id": "organs-d19-topic-71",
+            "id": "organs-d17-t006",
             "title": "71. Urethra in males and females",
             "guide": "T71 — Urethra (male and female) — Give parts, sphincters, sex differences, relations. Mini-note: epithelium change along its length.",
             "kind": "theory"
@@ -1319,13 +1319,13 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "organs-d20-topic-73",
+            "id": "organs-d16-t004",
             "title": "73. Testis",
             "guide": "T73 — Testis — Give coverings, descent, vessels, lymph, microstructure, spermatogenesis.\n\nE — Evening close — Essay: T73.\n\nW: S47, S48 (P2) · S42, S43 (P3) · S29-S32 (P4) · deck 5\n\nS49 — Vagina HE — LM: non-keratinised epithelium with glycogen-rich cells, no glands, elastic lamina propria, thin muscle. Trap: oesophagus. EM: glycogen-packed cells, desmosomes and tonofilaments, no keratohyalin, Langerhans cells.\n\nS50 — Mammary gland HE — LM: duct system in dense stroma. EM: luminal cells with microvilli and apical junctions; myoepithelial cells with hemidesmosomes; sparse RER at rest.\n\nS51 — Mammary gland, lactating and non-lactating HE — LM: lactating = many alveoli, lipid vacuoles, milk in the lumen, little stroma; non-lactating = ducts, few alveoli, much stroma and fat. EM: abundant RER and Golgi, casein granules (merocrine), membrane-enclosed lipid droplets (apocrine-type), sealed tight junctions, IgA plasma cells.\n\nTEST D — 6 slides by RNG from S37-S48 —\n\nSP — Fornices and breast lymph drainage — Show the fornices and their relations, and the axillary nodes by level.",
             "kind": "theory"
           },
           {
-            "id": "organs-d20-topic-74",
+            "id": "organs-d17-t002",
             "title": "74. Epididymis. Seminal duct. Spermatic cord",
             "guide": "T74 — Epididymis, seminal duct, spermatic cord — Give parts, course, cord contents, vessels.",
             "kind": "theory"
@@ -1337,13 +1337,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d21-topic-75",
+            "id": "organs-d17-t004",
             "title": "75. Seminal vesicles. Prostate. Bulbo-urethral gland",
             "guide": "T75 — Seminal vesicles, prostate, bulbo-urethral glands — Give position, lobes and zones, relations, vessels and lymph, ducts to the urethra.\n\nE — Evening close — Essay: T75.\n\nW: S49-S51 (P2) · S44-S46 (P3) · S33-S36 (P4) · deck 5\n\nS52 — Hypophysis HE — LM: adenohypophysis (acidophils red, basophils blue, chromophobes), neurohypophysis (pituicytes, Herring bodies, axons), pars intermedia with colloid cysts. EM: somatotrophs with large round dense granules, lactotrophs with large irregular granules, folliculo-stellate cells; neurohypophysis with unmyelinated axons, neurosecretory granules, swollen terminals.\n\nS53 — Pineal HE — LM: pinealocytes, glial cells, corpora arenacea, septa. EM: pinealocytes with long processes ending near capillaries, synaptic ribbons, dense-core vesicles; concentric calcified concretions.\n\nSP — Midsagittal brain — Show the sella, third ventricle, pineal and their skull-base relations.",
             "kind": "theory"
           },
           {
-            "id": "organs-d21-topic-76",
+            "id": "organs-d18-t002",
             "title": "76. Penis. Scrotum",
             "guide": "T76 — Penis, scrotum — Give erectile bodies, fasciae, vessels, mechanism of erection, scrotal layers.",
             "kind": "theory"
@@ -1355,13 +1355,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d22-topic-77",
+            "id": "organs-d18-t004",
             "title": "77. Ovary",
             "guide": "T77 — Ovary — Give position, ligaments, vessels (ovarian artery from the aorta), follicle development, ovulation, corpus luteum.\n\nE — Evening close — Essay: T77.\n\nW: S52, S53 (P2) · S47, S48 (P3) · S37, S38 (P4) · deck 5\n\nS54 — Thyroid HE — LM: follicles with colloid, cuboidal follicular cells, pale C cells; a parathyroid may appear (chief and oxyphil cells). EM: apical microvilli, abundant RER and Golgi, thyroglobulin vesicles, lysosomes, colloid droplets; C cells with calcitonin dense-core granules; fenestrated capillaries.\n\nS55 — Suprarenal HE — LM: capsule, zona glomerulosa (arches), fasciculata (cords, vacuolated), reticularis (darker, anastomosing), medulla (chromaffin cells, central vein). EM: fasciculata with lipid droplets, tubular SER, tubulovesicular cristae; reticularis with lipofuscin; chromaffin granules (noradrenaline cells with an eccentric dense core).\n\nS56 — Suprarenal Azan — LM: capsule and reticular network blue. EM: type I collagen capsule, delicate reticular fibres supporting cords and fenestrated sinusoids.\n\nSP — Neck and retroperitoneum — Show the thyroid with the recurrent laryngeal nerve, and the adrenal above the kidney with its vessels.",
             "kind": "theory"
           },
           {
-            "id": "organs-d22-topic-78",
+            "id": "organs-d19-t002",
             "title": "78. Uterine tube",
             "guide": "T78 — Uterine tube — Give 4 parts, fimbriae, vessels, ectopic pregnancy sites.",
             "kind": "theory"
@@ -1373,13 +1373,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d23-topic-79",
+            "id": "organs-d19-t004",
             "title": "79. Uterus",
             "guide": "T79 — Uterus — Give parts, position, supports (cardinal, uterosacral, round ligaments), uterine artery, cycle, wall layers.\n\nE — Evening close — Essay: T79.\n\nW: S54-S56 (P2) · S49-S51 (P3) · S39-S41 (P4) · deck 5\n\nD23-1 — Weak-slide queue: every slide below 90%.\n\nD23-2 — Endocrine capstone: re-open S20 and S52-S56. Compare islet, pituitary, pineal, thyroid and adrenal, and say the hormones and ultrastructure of each out loud.\n\nTEST E — 5 slides by RNG from the endocrine set (S20, S52-S56) mixed with S01-S24.\n\nD23-4 — Pelvis mega-drill: rebuild male and female pelvis sagittal and axial slices from memory.",
             "kind": "theory"
           },
           {
-            "id": "organs-d23-topic-80",
+            "id": "organs-d20-t002",
             "title": "80. Vagina. External female genitals",
             "guide": "T80 — Vagina, external female genitals — Give fornices, relations, vessels, vestibule, vestibular glands.",
             "kind": "theory"
@@ -1391,19 +1391,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d24-topic-82",
+            "id": "organs-d20-t004",
             "title": "82. Mammary gland",
             "guide": "T82 — Mammary gland — Give position, lobes, ducts, vessels, lymph drainage, development.\n\nE — Evening close — Essay: T82.\n\nW: S54-S56 (compressed pass) · S52, S53 (P3) · S42, S43 (P4) · S44-S48 (final pass)\n\nD24-1 — Weak-slide queue.\n\nTEST F — All 56 slides by RNG order: stain, organ, 2 features each, plus 1 EM line for your 20 weakest.\n\nD24-3 — Essay sprint: the 3 weakest Part 2 topics, 15-20 minutes each.\n\nD24-4 — Look-alike drills: ureter vs bladder, ductus deferens vs ureter, parotid vs pancreas, colon vs appendix, oesophagus vs vagina, Azan vs Van Gieson, tonsil vs node vs appendix.\n\nE — Evening close.",
             "kind": "theory"
           },
           {
-            "id": "organs-d24-topic-83",
+            "id": "organs-d21-t002",
             "title": "83. Pituitary gland",
             "guide": "T83 — Pituitary gland — Give sella position, relations (optic chiasm, cavernous sinus, diaphragma sellae), lobes, portal system, hormones, transsphenoidal route.\n\nE — Evening close. Essay: T83.",
             "kind": "theory"
           },
           {
-            "id": "organs-d24-topic-84",
+            "id": "organs-d21-t004",
             "title": "84. Epiphysis",
             "guide": "T84 — Epiphysis (pineal) — Give position (roof of the third ventricle), vessels, sympathetic innervation, melatonin, calcification.",
             "kind": "theory"
@@ -1415,13 +1415,13 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "id": "organs-d25-topic-85",
+            "id": "organs-d22-t002",
             "title": "85. Thyroid gland. Parathyroid glands",
             "guide": "T85 — Thyroid, parathyroid — Give position, lobes, isthmus, relations (recurrent laryngeal nerve, external branch of the superior laryngeal nerve), vessels, parathyroid positions.\n\nW: S54-S56 (P3) · S52, S53 (D+4) · S49-S51 (final pass)\n\nD25-1 — Mock practical 1: 4 slides by RNG, full exam description including EM.\n\nD25-2 — Mock practical 2: another 4 slides.\n\nD25-4 — Light skim: signature cards only.\n\nD25-5 — Stop early and sleep.\n\nDay — Test — Scope\n\n3 — Test 1 — S01-S07\n\n6 — Test 2 — 7 by RNG from S01-S14\n\n9 — Test 3 — 12 by RNG from S01-S24\n\n10 — Mock (Part 1) — 4 by RNG\n\n14 — Test A — 6 from S25-S36\n\n16 — Test B — 6 from S01-S38\n\n18 — Test C — 5 from S33-S43\n\n20 — Test D — 6 from S37-S48\n\n23 — Test E — 5 from the endocrine set and S01-S24\n\n24 — Test F — all 56\n\n25 — Two mocks — 4 + 4 by RNG",
             "kind": "theory"
           },
           {
-            "id": "organs-d25-topic-86",
+            "id": "organs-d22-t004",
             "title": "86. Suprarenal gland. Paraganglia",
             "guide": "T86 — Suprarenal gland, paraganglia — Give position, vessels (3 arteries, 1 vein), cortex vs medulla, hormones, paraganglia.",
             "kind": "theory"
@@ -2819,13 +2819,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d01-topic-122",
+            "id": "neuro-d01-t003",
             "title": "122. General structure and development of the nervous system",
             "guide": "1.2 — 122 Neural tube → 3 → 5 vesicles → adult parts → cavities — Draw the chart, then point to each part on the whole brain (S)\n\n1.3 — 122 Principal structure: gray vs white matter, nucleus vs ganglion, tract vs nerve — Label each on a brain slice and a cord section (S)",
             "kind": "theory"
           },
           {
-            "id": "neuro-d01-topic-149",
+            "id": "neuro-d01-t006",
             "title": "149. Meninges and meningeal spaces",
             "guide": "1.6 — 149 Dura: falx cerebri, tentorium cerebelli, falx cerebelli, diaphragma sellae — Match each fold to its skull landmark (crista galli, petrous ridge, sella) (S)\n\n1.7 — 149 Cavum trigeminale — Identify it separately, with the trigeminal ganglion and petrous apex (S)\n\n1.9 — 149 Arachnoid, subarachnoid space, pia, arachnoid granulations — Trace the three layers from outside in (S)",
             "kind": "theory"
@@ -2837,19 +2837,19 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d02-topic-149",
+            "id": "neuro-d01-t007",
             "title": "149. Meninges and meningeal spaces",
             "guide": "1.6 — 149 Dura: falx cerebri, tentorium cerebelli, falx cerebelli, diaphragma sellae — Match each fold to its skull landmark (crista galli, petrous ridge, sella) (S)\n\n1.7 — 149 Cavum trigeminale — Identify it separately, with the trigeminal ganglion and petrous apex (S)\n\n1.9 — 149 Arachnoid, subarachnoid space, pia, arachnoid granulations — Trace the three layers from outside in (S)",
             "kind": "theory"
           },
           {
-            "id": "neuro-d02-topic-150",
+            "id": "neuro-d10-t008",
             "title": "150. Cerebrospinal fluid and ventricular system",
             "guide": "10.6 — 150 CSF production, circulation, absorption — Draw the full route\n\n10.7 — 150 Cisterns — Locate each and its neighbouring structures (S)",
             "kind": "theory"
           },
           {
-            "id": "neuro-d02-topic-151",
+            "id": "neuro-d05-t007",
             "title": "151. Arterial supply of the brain",
             "guide": "5.6 — 151 Vertebral → basilar → PICA, AICA, SCA, PCA — Clean the basal surface and identify each artery (S)\n\n5.7 — 151 Internal carotid, ACA, MCA, communicating arteries, circle of Willis — Identify the whole circle (S)\n\n7.9 — 151 Cortical territories of ACA, MCA, PCA — Shade lateral and medial views",
             "kind": "theory"
@@ -2867,13 +2867,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d03-topic-123",
+            "id": "neuro-d01-t010",
             "title": "123. Spinal cord: external structure, membranes and blood supply",
             "guide": "1.10 — 123 Cord form, enlargements, conus, filum terminale, cauda equina, vertebral levels — Identify each part and mark the cord end at L1–L2 (S)\n\n1.11 — 123 Envelopes (epidural space, denticulate ligaments) and blood supply — Draw the layers and the spinal arteries. Mark the lumbar puncture level",
             "kind": "theory"
           },
           {
-            "id": "neuro-d03-topic-124",
+            "id": "neuro-d02-t002",
             "title": "124. Spinal cord: grey matter, horns and nuclei",
             "guide": "2.1 — 124 Gray horns, differences between C, T, L and S levels — Differentiate cord sections by shape (S)\n\n2.2 — 124 Nuclei and laminae (substantia gelatinosa, nucleus proprius, Clarke's column, intermediolateral nucleus, motor nuclei) — SL 6, cord HE: identify, then write the description",
             "kind": "theory"
@@ -2891,7 +2891,7 @@
             "kind": "theory"
           },
           {
-            "id": "neuro-d04-topic-153",
+            "id": "neuro-d11-t007",
             "title": "153. Spinal nerve, roots, ganglion and rami",
             "guide": "2.5 — 153 Dorsal and ventral roots, ganglion, mixed nerve, rami, segment — Identify them on the cord specimen (S)\n\n11.4 — 153 Spinal ganglion: pseudounipolar neurons, satellite cells — Draw it\n\n11.5 — 153 — SL 8, ganglion HE: identify and write the description\n\n11.6 — 153 — SL 9, ganglion AgNO₃: identify and write the description",
             "kind": "theory"
@@ -2903,13 +2903,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d05-topic-126",
+            "id": "neuro-d03-t002",
             "title": "126. Medulla oblongata",
             "guide": "3.1 — 126 Medulla external: pyramids, decussation, olive, tubercles, inferior peduncle — Identify on the basal and dorsal views. Mark the exits of IX, X, XI, XII (S)\n\n3.2 — 126 Medulla internal: four levels — Draw all four cross-sections",
             "kind": "theory"
           },
           {
-            "id": "neuro-d05-topic-177",
+            "id": "neuro-d20-t004",
             "title": "177. Accessory and hypoglossal nerves",
             "guide": "20.3 — 177 Accessory — Trace both roots and muscles\n\n20.4 — 177 Hypoglossal — Trace it and the tongue muscles",
             "kind": "theory"
@@ -2921,13 +2921,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d06-topic-127",
+            "id": "neuro-d03-t005",
             "title": "127. Pons",
             "guide": "3.4 — 127 Pons external: basilar part, middle peduncle, CN V–VIII exits — Locate the pontomedullary sulcus and the cerebellopontine angle (S)\n\n3.5 — 127 Pons internal: basilar part, tegmentum, trapezoid body, medial lemniscus — Draw the pons section at the facial colliculus level",
             "kind": "theory"
           },
           {
-            "id": "neuro-d06-topic-167",
+            "id": "neuro-d17-t002",
             "title": "167. Oculomotor, trochlear and abducens nerves",
             "guide": "17.1 — 167 Courses through the cavernous sinus and superior orbital fissure — Trace on the skull (S)\n\n17.2 — 167 Muscle actions and palsies — Make a table",
             "kind": "theory"
@@ -2939,7 +2939,7 @@
             "kind": "theory"
           },
           {
-            "id": "neuro-d06-topic-172",
+            "id": "neuro-d19-t002",
             "title": "172. Facial and vestibulocochlear nerves",
             "guide": "19.1 — 172 Internal acoustic meatus, facial canal, geniculate ganglion — Trace the canal (S)\n\n19.2 — 172 Greater petrosal, stapedial and chorda tympani branches — Draw each\n\n19.3 — 172 Five terminal branches — Draw each",
             "kind": "theory"
@@ -2951,13 +2951,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d07-topic-131",
+            "id": "neuro-d05-t002",
             "title": "131. Midbrain",
             "guide": "5.1 — 131 Midbrain external: peduncles, interpeduncular fossa, colliculi — Identify and mark the exits of III and IV (S)\n\n5.2 — 131 Internal: inferior colliculus level — Draw the section and the aqueduct\n\n5.3 — 131 Internal: superior colliculus level (red nucleus, substantia nigra, crus, tracts) — Draw the section",
             "kind": "theory"
           },
           {
-            "id": "neuro-d07-topic-167",
+            "id": "neuro-d17-t003",
             "title": "167. Oculomotor, trochlear and abducens nerves",
             "guide": "17.1 — 167 Courses through the cavernous sinus and superior orbital fissure — Trace on the skull (S)\n\n17.2 — 167 Muscle actions and palsies — Make a table",
             "kind": "theory"
@@ -2969,13 +2969,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d08-topic-175",
+            "id": "neuro-d19-t006",
             "title": "175. Glossopharyngeal nerve",
             "guide": "19.5 — 175 Glossopharyngeal: jugular foramen, tympanic nerve — Trace the course\n\n19.6 — 175 Branches, and the lesser petrosal → otic ganglion — Draw the route (completes 181)",
             "kind": "theory"
           },
           {
-            "id": "neuro-d08-topic-176",
+            "id": "neuro-d20-t002",
             "title": "176. Vagus nerve",
             "guide": "20.1 — 176 Vagus course in neck, thorax, abdomen — Trace it\n\n20.2 — 176 Nuclei and branches — Draw the nuclei and the branches",
             "kind": "theory"
@@ -2987,7 +2987,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d09-topic-128",
+            "id": "neuro-d04-t002",
             "title": "128. Cerebellar cortex and external structure",
             "guide": "4.1 — 128 External form: vermis, hemispheres, lobes, fissures, tonsils, phylogenetic divisions — Identify on the cerebellum (S)\n\n4.2 — 128 Cortex: 3 layers — SL 4, cerebellum HE: identify and write the description\n\n4.3 — 128 Cell types, mossy and climbing fibres — SL 5, cerebellum AgNO₃: identify the Purkinje dendritic tree and basket cells, then write the description",
             "kind": "theory"
@@ -2999,13 +2999,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d10-topic-129",
+            "id": "neuro-d04-t005",
             "title": "129. Cerebellar white matter, peduncles and nuclei",
             "guide": "4.4 — 129 Nuclei: dentate, emboliform, globose, fastigial. Corpus medullare — Horizontal section (S)\n\n4.5 — 129 Three peduncles — Build the table of what enters and what leaves, and identify them (S)",
             "kind": "theory"
           },
           {
-            "id": "neuro-d10-topic-130",
+            "id": "neuro-d04-t007",
             "title": "130. Fourth ventricle",
             "guide": "4.6 — 130 4th ventricle roof and floor (striae medullares, facial colliculus, trigones, obex) — Open through the vermis and identify each feature (S)\n\n4.7 — 130 Apertures (Magendie, Luschka) and choroid plexus — Trace the CSF exit routes (S)",
             "kind": "theory"
@@ -3017,7 +3017,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d11-topic-132",
+            "id": "neuro-d06-t004",
             "title": "132. Thalamus, epithalamus and metathalamus",
             "guide": "6.1 — 132 Thalamus: form and nuclear groups — Identify on the specimen (S)\n\n6.3 — 132 Metathalamus: LGN and MGN — Locate them (S)\n\n6.6 — 132 Epithalamus: pineal, habenula, posterior commissure — Identify (S)",
             "kind": "theory"
@@ -3029,13 +3029,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d12-topic-133",
+            "id": "neuro-d06-t008",
             "title": "133. Hypothalamus and subthalamus",
             "guide": "6.7 — 133 Hypothalamus: regions, nuclei, infundibulum, tuber cinereum, mamillary bodies, hypophysis — Identify the base structures (S)\n\n6.8 — 133 Subthalamus — Locate it on a diencephalic section",
             "kind": "theory"
           },
           {
-            "id": "neuro-d12-topic-134",
+            "id": "neuro-d06-t010",
             "title": "134. Third ventricle",
             "guide": "6.9 — 134 3rd ventricle: walls, recesses, adhesio interthalamica, interventricular foramen, tela choroidea — Open it and identify the walls (S)",
             "kind": "theory"
@@ -3047,7 +3047,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d13-topic-135",
+            "id": "neuro-d07-t003",
             "title": "135. Cerebral hemispheres: sulci and gyri",
             "guide": "7.1 — 135 Lateral surface: lobes, sulci, gyri — Pin test (S)\n\n7.2 — 135 Insula and opercula — Remove the opercula and identify the insula (S)\n\n7.3 — 135 Medial surface: cingulate, paracentral, calcarine, parieto-occipital sulci — Identify them (S)\n\n7.4 — 135, 140 Inferior surface and limbic lobe: parahippocampal gyrus, medial and lateral occipitotemporal gyri, gyrus fasciolaris, dentate gyrus — Identify them (S)",
             "kind": "theory"
@@ -3059,13 +3059,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d14-topic-136",
+            "id": "neuro-d08-t003",
             "title": "136. Cerebral cortex: cytoarchitecture and myeloarchitecture",
             "guide": "8.1 — 136 Cytoarchitectonics: 6 layers, cell types, granular vs agranular cortex, Brodmann areas — Draw the layers\n\n8.2 — 136 Myeloarchitectonics: radial and tangential fibres, Baillarger bands, Gennari line — Add the fibre bands to the drawing\n\n8.3 — 136 — SL 1, cerebrum HE: identify and write the description\n\n8.4 — 136 — SL 2, cerebrum AgNO₃: identify and write the description\n\n8.5 — 136 — SL 3, cerebrum Au sublimate: identify and write the description",
             "kind": "theory"
           },
           {
-            "id": "neuro-d14-topic-137",
+            "id": "neuro-d07-t007",
             "title": "137. Functional cortical areas and hemispheric dominance",
             "guide": "7.6 — 137 Functional localisation — Colour a blank hemisphere\n\n7.7 — 137 Asymmetry and lateralisation — Make a dominant vs non-dominant table",
             "kind": "theory"
@@ -3077,13 +3077,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d15-topic-141",
+            "id": "neuro-d09-t002",
             "title": "141. Corpus callosum, commissures and fornix",
             "guide": "9.1 — 141 Corpus callosum: rostrum, genu, trunk, splenium. Indusium griseum, striae longitudinales — Identify each part and the striae (S)\n\n9.2 — 141 Commissures: anterior, posterior, habenular, hippocampal — Identify them on the midsagittal section (S)\n\n10.1 — 141 Fornix: crura, body, columns — Dissect and trace it to the mamillary body (S)",
             "kind": "theory"
           },
           {
-            "id": "neuro-d15-topic-142",
+            "id": "neuro-d10-t003",
             "title": "142. Lateral ventricle",
             "guide": "10.2 — 142 Lateral ventricle: anterior horn, central part, posterior horn, inferior horn — Open and identify (S)\n\n10.3 — 142 Features: choroid plexus, interventricular foramen, pes hippocampi, collateral trigone, calcar avis — Identify (S). Make a table of walls for each horn",
             "kind": "theory"
@@ -3095,7 +3095,7 @@
             "kind": "theory"
           },
           {
-            "id": "neuro-d15-topic-135",
+            "id": "neuro-d07-t004",
             "title": "135. Cerebral hemispheres: sulci and gyri",
             "guide": "7.1 — 135 Lateral surface: lobes, sulci, gyri — Pin test (S)\n\n7.2 — 135 Insula and opercula — Remove the opercula and identify the insula (S)\n\n7.3 — 135 Medial surface: cingulate, paracentral, calcarine, parieto-occipital sulci — Identify them (S)\n\n7.4 — 135, 140 Inferior surface and limbic lobe: parahippocampal gyrus, medial and lateral occipitotemporal gyri, gyrus fasciolaris, dentate gyrus — Identify them (S)",
             "kind": "theory"
@@ -3107,13 +3107,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d16-topic-140",
+            "id": "neuro-d07-t005",
             "title": "140. Limbic system and hippocampal formation",
             "guide": "7.4 — 135, 140 Inferior surface and limbic lobe: parahippocampal gyrus, medial and lateral occipitotemporal gyri, gyrus fasciolaris, dentate gyrus — Identify them (S)\n\n7.5 — 140 Rhinencephalon gross: olfactory bulb, tract, trigone, anterior perforated substance, piriform lobe, area subcallosa, gyrus paraterminalis — Identify them (S)\n\n10.4 — 140 Limbic system and Papez circuit — Draw it on the medial view",
             "kind": "theory"
           },
           {
-            "id": "neuro-d16-topic-141",
+            "id": "neuro-d09-t003",
             "title": "141. Corpus callosum, commissures and fornix",
             "guide": "9.1 — 141 Corpus callosum: rostrum, genu, trunk, splenium. Indusium griseum, striae longitudinales — Identify each part and the striae (S)\n\n9.2 — 141 Commissures: anterior, posterior, habenular, hippocampal — Identify them on the midsagittal section (S)\n\n10.1 — 141 Fornix: crura, body, columns — Dissect and trace it to the mamillary body (S)",
             "kind": "theory"
@@ -3125,7 +3125,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d17-topic-138",
+            "id": "neuro-d08-t007",
             "title": "138. Cerebral white matter and internal capsule",
             "guide": "8.6 — 138 Association fibres (arcuate, SLF, ILF, uncinate, cingulum) — Unravel the hemisphere (S)\n\n8.7 — 138 Commissural and projection fibres, corona radiata — Identify (S)\n\n8.8 — 138 Internal capsule: limbs, genu, retrolenticular and sublenticular parts — Horizontal section (S)\n\n8.9 — 138 Capsule topography and blood supply — Place the tracts in each limb. Add the lenticulostriate and anterior choroidal arteries",
             "kind": "theory"
@@ -3137,7 +3137,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d18-topic-139",
+            "id": "neuro-d09-t004",
             "title": "139. Basal nuclei",
             "guide": "9.3 — 139 Caudate, putamen, globus pallidus, claustrum — Horizontal section (S)\n\n9.4 — 139 Amygdala, external and extreme capsules — Identify them and their relation to the internal capsule (S)",
             "kind": "theory"
@@ -3155,13 +3155,13 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d19-topic-143",
+            "id": "neuro-d03-t008",
             "title": "143. Pathway of touch, pressure and conscious proprioception",
             "guide": "2.6 — 143 Touch and pressure, spinal part — Draw the first-order neuron and where it ascends\n\n3.7 — 143, 144 Brainstem course (medial lemniscus, spinal lemniscus) — Trace both through the medulla and pons on your drawings\n\n6.2 — 143, 144, 145, 146, 184 Relays VPL and VPM — Complete all sensory pathways to the thalamus, including the trigeminal pathway and the gustatory pathway (solitary nucleus → VPM)\n\n10.8 — R All pathways 143–148 — Redraw each with every decussation\n\n24.1 — R Redraw all pathways 143–148 on one page",
             "kind": "theory"
           },
           {
-            "id": "neuro-d19-topic-146",
+            "id": "neuro-d06-t003",
             "title": "146. Proprioceptive pathways",
             "guide": "2.8 — 146 Proprioception, spinal part — Draw the gracile/cuneate and spinocerebellar routes in two colours\n\n4.8 — 146 Spinocerebellar tracts — Draw their entry through the peduncles\n\n6.2 — 143, 144, 145, 146, 184 Relays VPL and VPM — Complete all sensory pathways to the thalamus, including the trigeminal pathway and the gustatory pathway (solitary nucleus → VPM)",
             "kind": "theory"
@@ -3191,7 +3191,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d21-topic-147",
+            "id": "neuro-d09-t007",
             "title": "147. Pyramidal and oculomotor systems",
             "guide": "5.5 — 147 Oculomotor system: III, IV, VI, MLF, Edinger-Westphal nucleus, superior colliculus, frontal eye field — Draw the horizontal gaze circuit\n\n9.5 — 147 Pyramidal: corticospinal and corticonuclear — Draw cortex → capsule → peduncle → pyramids → decussation → cord\n\n9.6 — 147 UMN vs LMN signs — Make a table",
             "kind": "theory"
@@ -3203,7 +3203,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d22-topic-148",
+            "id": "neuro-d10-t009",
             "title": "148. Extrapyramidal system",
             "guide": "9.7 — 148 Extrapyramidal tracts — Draw them from their origin nuclei\n\n9.8 — 148 Basal ganglia circuits — Draw the loop and link it to disease\n\n10.8 — R All pathways 143–148 — Redraw each with every decussation\n\n24.1 — R Redraw all pathways 143–148 on one page",
             "kind": "theory"
@@ -3215,7 +3215,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d23-topic-173",
+            "id": "neuro-d05-t005",
             "title": "173. Auditory pathway",
             "guide": "5.4 — 173 Auditory stage 2: lateral lemniscus → inferior colliculus — Extend your auditory drawing\n\n6.4 — 173 Auditory stage 3: MGN → superior temporal gyrus — Finish the auditory drawing and mark the crossings\n\n23.5 — 173 Organ of Corti and cochlear nerve — Draw the cross-section, then link to the Day 3, 5 and 6 pathway",
             "kind": "theory"
@@ -3263,7 +3263,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "neuro-d25-topic-151",
+            "id": "neuro-d05-t008",
             "title": "151. Arterial supply of the brain",
             "guide": "5.6 — 151 Vertebral → basilar → PICA, AICA, SCA, PCA — Clean the basal surface and identify each artery (S)\n\n5.7 — 151 Internal carotid, ACA, MCA, communicating arteries, circle of Willis — Identify the whole circle (S)\n\n7.9 — 151 Cortical territories of ACA, MCA, PCA — Shade lateral and medial views",
             "kind": "theory"

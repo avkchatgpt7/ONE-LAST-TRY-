@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type Dispatch } from "react";
-import { Bat, CheckIcon, Chevron, Ring } from "./Art";
+import { Bat, CheckIcon, Ring } from "./Art";
 import { KIND_LABEL, SUBJECTS, loadTone, taskId, type Kind, type Subject, type Task } from "../data";
 import { dueGates, gateColour, taskBaseXp, type Action, type Completion, type Derived, type Save } from "../game/logic";
 import { DayBriefing, RevisionQueue } from "./StudyTools";
@@ -56,8 +56,8 @@ export function SectorRail({ save, d, activeSid, onSelect }: {
   );
 }
 
-function TaskRow({ task, sid, hue, idx, done, mask, onToggle }: {
-  task: Task; sid: string; hue: string; idx: number; mask?: number;
+function TaskRow({ task, hue, idx, done, mask, onToggle }: {
+  task: Task; hue: string; idx: number; mask?: number;
   done: Completion | undefined; onToggle: (i: number, kind: Kind, x: number, y: number) => void;
 }) {
   const members = task.members?.length ?? 1;
@@ -168,7 +168,7 @@ export function TaskBoard({ save, d, subject, onToggle, dispatch, onGrade }: {
       {tab === "quests" && <>{due.length > 0 && <button className="recall-alert" onClick={() => setTab("notes")}>{due.length} flagged {due.length === 1 ? "topic" : "topics"} due for recall. Review before new material.</button>}
       <div className="space-y-2" key={`${subject.id}-${day}`}>
         {plan.tasks.map((t, i) => (
-          <TaskRow key={i} task={t} sid={subject.id} hue={subject.hue} idx={i} mask={save.gates[taskId(subject.id, day, i)]} done={save.done[taskId(subject.id, day, i)]} onToggle={onToggle} />
+          <TaskRow key={i} task={t} hue={subject.hue} idx={i} mask={save.gates[taskId(subject.id, day, i)]} done={save.done[taskId(subject.id, day, i)]} onToggle={onToggle} />
         ))}
       </div></>}
     </section>

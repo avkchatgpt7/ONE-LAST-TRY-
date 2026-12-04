@@ -7,15 +7,15 @@ export * from "./types";
 
 export const SUBJECTS: Subject[] = [anatomy, bulgarian, organs, micro, neuro, social];
 export const NIGHTS = 25;
-export const START = new Date(2026, 11, 4);
+export const START = new Date(2026, 11, 5);
 
-export const dateOf = (day: number) => new Date(2026, 11, day + 3);
+export const dateOf = (day: number) => new Date(2026, 11, day + 4);
 export const fmtDate = (d: Date) =>
   d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }).toUpperCase().replace(/,/g, "");
 
 export function campaignClock(now = new Date()) {
   const a = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  const diff = Math.round((a - Date.UTC(2026, 11, 4)) / 86400000) + 1;
+  const diff = Math.round((a - Date.UTC(2026, 11, 5)) / 86400000) + 1;
   return { night: Math.min(NIGHTS, Math.max(1, diff)), phase: diff < 1 ? "pre" : diff > NIGHTS ? "post" : "live", tminus: 1 - diff };
 }
 

@@ -1,4 +1,4 @@
-const CACHE = "gotham-protocol-12-v6";
+const CACHE = "gotham-protocol-12-v7";
 const CORE = ["./", "./index.html", "./sw.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
@@ -17,21 +17,15 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   const sameOrigin = url.origin === self.location.origin;
   if (!sameOrigin) return;
-
   if (req.mode === "navigate") {
-    e.respondWith(
-      fetch(req).then((res) => {
-        if (res.ok && res.headers.get("content-type")?.includes("text/html")) {
-          const copy = res.clone();
-          e.waitUntil(caches.open(CACHE).then((c) => c.put("./", copy)));
-        }
-        return res;
-      }).catch(() => caches.match("./"))
-    );
+    e.respondWith(fetch(req).then((res) => {
+      if (res.ok && res.headers.get("content-type")?.includes("text/html")) {
+        const copy = res.clone();
+        e.waitUntil(caches.open(CACHE).then((c) => c.put("./", copy)));
+      }
+      return res;
+    }).catch(() => caches.match("./")));
     return;
   }
-
-  e.respondWith(
-    caches.match(req).then((hit) => hit || fetch(req))
-  );
+  e.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
 });

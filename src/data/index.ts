@@ -7,15 +7,15 @@ export * from "./types";
 
 export const SUBJECTS: Subject[] = [anatomy, bulgarian, organs, micro, neuro, social];
 export const NIGHTS = 25;
-export const START = new Date(2026, 11, 5);
+export const START = new Date(2026, 11, 6);
 
-export const dateOf = (day: number) => new Date(2026, 11, day + 4);
+export const dateOf = (day: number) => new Date(2026, 11, day + 5);
 export const fmtDate = (d: Date) =>
   d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }).toUpperCase().replace(/,/g, "");
 
 export function campaignClock(now = new Date()) {
   const a = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  const diff = Math.round((a - Date.UTC(2026, 11, 5)) / 86400000) + 1;
+  const diff = Math.round((a - Date.UTC(2026, 11, 6)) / 86400000) + 1;
   return { night: Math.min(NIGHTS, Math.max(1, diff)), phase: diff < 1 ? "pre" : diff > NIGHTS ? "post" : "live", tminus: 1 - diff };
 }
 
@@ -69,16 +69,7 @@ export const QUOTES: { q: string; by: string }[] = [
 ];
 
 export const RANKS: { xp: number; name: string }[] = [
-  { xp: 0, name: "INITIATE" },
-  { xp: 1200, name: "SHADOW" },
-  { xp: 3000, name: "VIGILANTE" },
-  { xp: 6000, name: "OPERATIVE" },
-  { xp: 10500, name: "GUARDIAN" },
-  { xp: 17000, name: "SENTINEL" },
-  { xp: 26000, name: "PROTECTOR" },
-  { xp: 38000, name: "SILENT GUARDIAN" },
-  { xp: 54000, name: "DARK KNIGHT" },
-  { xp: 78000, name: "LEGEND OF GOTHAM" },
+  { xp: 0, name: "INITIATE" }, { xp: 1200, name: "SHADOW" }, { xp: 3000, name: "VIGILANTE" }, { xp: 6000, name: "OPERATIVE" }, { xp: 10500, name: "GUARDIAN" }, { xp: 17000, name: "SENTINEL" }, { xp: 26000, name: "PROTECTOR" }, { xp: 38000, name: "SILENT GUARDIAN" }, { xp: 54000, name: "DARK KNIGHT" }, { xp: 78000, name: "LEGEND OF GOTHAM" },
 ];
 
 export function loadTone(load: string): { label: string; cls: string } {

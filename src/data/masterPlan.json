@@ -1745,12 +1745,6 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d01-foundation",
-            "title": "Foundation: histology and prosection orientation",
-            "kind": "practical",
-            "guide": ""
-          },
-          {
             "id": "organs-d01-dissection-1",
             "title": "Dissection: Orientation: anatomical planes and body regions; read a prosection by identifying skin, fascia, muscle and organ layers; review HE, Azan, Van Gieson, Mucicarmin and PAF stains, epithelial types and the 5-question slide method.",
             "kind": "practical",

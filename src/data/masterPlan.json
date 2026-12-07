@@ -1741,30 +1741,18 @@
     "hue": "#8ed8c8",
     "days": [
       {
-        "title": "Day 1: Histology and dissection foundations",
+        "title": "Day 1: Foundation day",
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d01-setup",
-            "title": "Histology and dissection foundations",
-            "guide": "",
-            "kind": "practical"
-          },
-          {
-            "id": "organs-d01-slide-s01",
-            "title": "Histology slide S01 — Lip HE identification",
-            "kind": "slide",
+            "id": "organs-d01-foundation",
+            "title": "Foundation: histology and prosection orientation",
+            "kind": "practical",
             "guide": ""
           },
           {
-            "id": "organs-d01-slide-s02",
-            "title": "Histology slide S02 — Tongue HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d01-sp-1",
-            "title": "Practical dissection / spatial identification — Sagittal mouth and tongue",
+            "id": "organs-d01-dissection-1",
+            "title": "Dissection: Orientation: anatomical planes and body regions; read a prosection by identifying skin, fascia, muscle and organ layers; review HE, Azan, Van Gieson, Mucicarmin and PAF stains, epithelial types and the 5-question slide method.",
             "kind": "practical",
             "guide": ""
           }
@@ -1777,36 +1765,30 @@
           {
             "id": "organs-d02-topic-46",
             "title": "46. Oral cavity. Hard and soft palate",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d01-t005",
+            "id": "organs-d02-topic-47",
             "title": "47. Tongue",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d02-slide-s04",
-            "title": "Histology slide S04 — Parotid HE identification",
+            "id": "organs-d02-slide-01",
+            "title": "Slide 1. Lip - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d02-slide-s05",
-            "title": "Histology slide S05 — Submandibular HE identification",
+            "id": "organs-d02-slide-02",
+            "title": "Slide 2. Tongue - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d02-slide-s06",
-            "title": "Histology slide S06 — Sublingual HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d02-sp-1",
-            "title": "Practical dissection / spatial identification — Parotid bed",
+            "id": "organs-d02-dissection-1",
+            "title": "Dissection: Sagittal section of the head: identify vestibule, hard and soft palate, uvula, tongue (dorsum and underside), and lingual and hypoglossal nerves.",
             "kind": "practical",
             "guide": ""
           }
@@ -1817,32 +1799,32 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d02-t002",
+            "id": "organs-d03-topic-49",
             "title": "49. Principal salivary glands",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d03-slide-s03",
-            "title": "Histology slide S03 — Palatine tonsil HE identification",
+            "id": "organs-d03-slide-03",
+            "title": "Slide 3. Parotid gland - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d03-slide-s07",
-            "title": "Histology slide S07 — Oesophagus HE identification",
+            "id": "organs-d03-slide-04",
+            "title": "Slide 4. Submandibular gland - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d03-sp-1",
-            "title": "Practical dissection / spatial identification — Neck section at C6",
-            "kind": "practical",
+            "id": "organs-d03-slide-05",
+            "title": "Slide 5. Sublingual gland - HE",
+            "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d03-test-4",
-            "title": "Histology practical test — TEST 1 S01-S07, all unknown",
+            "id": "organs-d03-dissection-1",
+            "title": "Dissection: Parotid region: facial nerve branches within the gland and Stensen's duct; submandibular triangle: gland, Wharton's duct and lingual nerve.",
             "kind": "practical",
             "guide": ""
           }
@@ -1853,38 +1835,32 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d03-t004",
+            "id": "organs-d04-topic-50",
             "title": "50. Pharynx",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d03-t005",
+            "id": "organs-d04-topic-51",
             "title": "51. Oesophagus",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d04-slide-s08",
-            "title": "Histology slide S08 — Stomach fundus HE identification",
+            "id": "organs-d04-slide-06",
+            "title": "Slide 6. Oesophagus - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d04-slide-s09",
-            "title": "Histology slide S09 — Stomach pylorus HE identification",
+            "id": "organs-d04-slide-07",
+            "title": "Slide 7. Stomach - fundus - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d04-slide-s10",
-            "title": "Histology slide S10 — Duodenum HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d04-sp-1",
-            "title": "Practical dissection / spatial identification — Duodenal C-loop and pancreatic head",
+            "id": "organs-d04-dissection-1",
+            "title": "Dissection: Posterior view of the pharynx: constrictors and Killian's gap. Follow the oesophagus through neck, thorax and diaphragm; identify its relations and three constrictions.",
             "kind": "practical",
             "guide": ""
           }
@@ -1892,42 +1868,36 @@
       },
       {
         "title": "Day 5: 52. Stomach",
-        "load": "Checkpoint",
+        "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d04-t002",
+            "id": "organs-d05-topic-52",
             "title": "52. Stomach",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d05-slide-s11",
-            "title": "Histology slide S11 — Small intestine HE identification",
+            "id": "organs-d05-slide-08",
+            "title": "Slide 8. Stomach - pylor - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d05-slide-s12",
-            "title": "Histology slide S12 — Small intestine, mucicarmine identification",
+            "id": "organs-d05-slide-11",
+            "title": "Slide 11. Duodenum - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d05-slide-s13",
-            "title": "Histology slide S13 — Large intestine HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d05-slide-s14",
-            "title": "Histology slide S14 — Appendix HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d05-sp-1",
-            "title": "Practical dissection / spatial identification — Mesentery root",
+            "id": "organs-d05-dissection-1",
+            "title": "Dissection: Stomach in situ: parts, curvatures, omenta, vessels from the coeliac trunk and vagal nerves.",
             "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d05-checkpoint",
+            "title": "Checkpoint: test 8 random slides, write 1 timed essay answer and answer 5 viva questions aloud",
+            "kind": "exam",
             "guide": ""
           }
         ]
@@ -1937,86 +1907,68 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d04-t005",
+            "id": "organs-d06-topic-53",
             "title": "53. Duodenum",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d05-t002",
+            "id": "organs-d06-topic-54",
             "title": "54. Small intestine",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d06-slide-s15",
-            "title": "Histology slide S15 — Liver HE identification",
+            "id": "organs-d06-slide-09",
+            "title": "Slide 9. Small intestine - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d06-slide-s16",
-            "title": "Histology slide S16 — Liver Azan identification",
+            "id": "organs-d06-slide-10",
+            "title": "Slide 10. Small intestine - Mucicarmin",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d06-slide-s17",
-            "title": "Histology slide S17 — Liver Van Gieson identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d06-sp-1",
-            "title": "Practical dissection / spatial identification — Visceral surface of the liver",
-            "kind": "practical",
-            "guide": ""
-          },
-          {
-            "id": "organs-d06-test-6",
-            "title": "Histology practical test — TEST 2 7 slides by RNG from S01-S14",
+            "id": "organs-d06-dissection-1",
+            "title": "Dissection: Duodenum: four parts, major papilla and relations to pancreas; mesentery root; trace SMA branches and SMV; distinguish jejunum from ileum.",
             "kind": "practical",
             "guide": ""
           }
         ]
       },
       {
-        "title": "Day 7: 55. Large intestine – caecum, appendix and colon | 56. Large intestine – rectum",
+        "title": "Day 7: 55. Large intestine - coecum, appendix, colon | 56. Large intestine - rectum",
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d05-t005",
-            "title": "55. Large intestine – caecum, appendix and colon",
-            "guide": "",
-            "kind": "theory"
+            "id": "organs-d07-topic-55",
+            "title": "55. Large intestine - coecum, appendix, colon",
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d06-t002",
-            "title": "56. Large intestine – rectum",
-            "guide": "",
-            "kind": "theory"
+            "id": "organs-d07-topic-56",
+            "title": "56. Large intestine - rectum",
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d07-slide-s18",
-            "title": "Histology slide S18 — Gall bladder HE identification",
+            "id": "organs-d07-slide-12",
+            "title": "Slide 12. Large intestine - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d07-slide-s19",
-            "title": "Histology slide S19 — Pancreas HE identification",
+            "id": "organs-d07-slide-13",
+            "title": "Slide 13. Appendix - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d07-slide-s20",
-            "title": "Histology slide S20 — Pancreas PAF identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d07-sp-1",
-            "title": "Practical dissection / spatial identification — Retroperitoneal block at L1-L2",
+            "id": "organs-d07-dissection-1",
+            "title": "Dissection: Caecum and appendix (position); colon (taeniae, haustra, appendices epiploicae and peritoneal relations), marginal artery, rectum and anal canal in pelvic specimen.",
             "kind": "practical",
             "guide": ""
           }
@@ -2027,68 +1979,68 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d06-t003",
+            "id": "organs-d08-topic-57",
             "title": "57. Liver",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d08-slide-s21",
-            "title": "Histology slide S21 — Spleen HE identification",
+            "id": "organs-d08-slide-14",
+            "title": "Slide 14. Liver - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d08-slide-s22",
-            "title": "Histology slide S22 — Spleen Azan identification",
+            "id": "organs-d08-slide-15",
+            "title": "Slide 15. Liver - Azan",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d08-slide-s23",
-            "title": "Histology slide S23 — Thymus HE identification",
+            "id": "organs-d08-slide-16",
+            "title": "Slide 16. Liver - Van Gieson",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d08-slide-s24",
-            "title": "Histology slide S24 — Lymph node HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d08-sp-1",
-            "title": "Practical dissection / spatial identification — Gastrosplenic and splenorenal ligaments, lesser sac",
+            "id": "organs-d08-dissection-1",
+            "title": "Dissection: Liver surfaces and lobes, ligaments, porta hepatis (hepatic artery, portal vein, bile duct), IVC groove, ligamentum teres and ligamentum venosum.",
             "kind": "practical",
             "guide": ""
           }
         ]
       },
       {
-        "title": "Day 9: 58. Intrahepatic and extrahepatic biliary ducts. Gall bladder | 59. Exocrine pancreas",
+        "title": "Day 9: 58. Intra-and extrahepatal biliary ducts. Gall bladder | 59. Exocrine pancreas",
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d07-t002",
-            "title": "58. Intrahepatic and extrahepatic biliary ducts. Gall bladder",
-            "guide": "",
-            "kind": "theory"
-          },
-          {
-            "id": "organs-d07-t004",
-            "title": "59. Exocrine pancreas",
-            "guide": "",
-            "kind": "theory"
-          },
-          {
-            "id": "organs-d09-sp-1",
-            "title": "Practical dissection / spatial identification — Mega-drill: rebuild abdominal axial slices at T10, L1, L3 from memory.",
-            "kind": "practical",
+            "id": "organs-d09-topic-58",
+            "title": "58. Intra-and extrahepatal biliary ducts. Gall bladder",
+            "kind": "theory",
             "guide": ""
           },
           {
-            "id": "organs-d09-test-3",
-            "title": "Histology practical test — TEST 3 12 slides by RNG from S01-S24: organ, stain, features, EM line.",
+            "id": "organs-d09-topic-59",
+            "title": "59. Exocrine pancreas",
+            "kind": "theory",
+            "guide": ""
+          },
+          {
+            "id": "organs-d09-slide-18",
+            "title": "Slide 18. Gall bladder - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d09-slide-17",
+            "title": "Slide 17. Pancreas - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d09-dissection-1",
+            "title": "Dissection: Biliary tree (hepatic ducts, cystic duct, common bile duct), Calot's triangle with cystic artery; pancreas (head, neck, body, tail, duct and relations).",
             "kind": "practical",
             "guide": ""
           }
@@ -2096,89 +2048,113 @@
       },
       {
         "title": "Day 10: 60. Peritoneum | 87. Endocrine pancreas. Gastro-entero-pancreatic system",
-        "load": "Checkpoint",
+        "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d08-t002",
+            "id": "organs-d10-topic-60",
             "title": "60. Peritoneum",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d07-t006",
+            "id": "organs-d10-topic-87",
             "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
+          },
+          {
+            "id": "organs-d10-slide-55",
+            "title": "Slide 55. Pancreas - PAF - alpha and beta cells",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d10-dissection-1",
+            "title": "Dissection: Peritoneal reflections, greater and lesser sac, epiploic foramen, omenta, hepatorenal pouch and retroperitoneal organs.",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d10-checkpoint",
+            "title": "Checkpoint: test 8 random slides, write 1 timed essay answer and answer 5 viva questions aloud",
+            "kind": "exam",
+            "guide": ""
           }
         ]
       },
       {
-        "title": "Day 11: 62. External nose. Nasal cavity. Paranasal sinuses | 63. Larynx – cartilaginous skeleton and principal structure",
+        "title": "Day 11: 62. External nose. Nasal cavity. Paranasal sinuses | 63. Larynx - cartilaginous skeleton. Principal structure",
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d11-t003",
+            "id": "organs-d11-topic-62",
             "title": "62. External nose. Nasal cavity. Paranasal sinuses",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d11-t005",
-            "title": "63. Larynx – cartilaginous skeleton and principal structure",
-            "guide": "",
-            "kind": "theory"
+            "id": "organs-d11-topic-63",
+            "title": "63. Larynx - cartilaginous skeleton. Principal structure",
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d11-slide-s25",
-            "title": "Histology slide S25 — Nasal cavity lateral wall HE identification",
+            "id": "organs-d11-slide-19",
+            "title": "Slide 19. Lateral wall of the nasal cavity - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d11-slide-s26",
-            "title": "Histology slide S26 — Epiglottis HE identification",
+            "id": "organs-d11-slide-20",
+            "title": "Slide 20. Epiglottis - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d11-sp-1",
-            "title": "Practical dissection / spatial identification — Lateral nasal wall",
+            "id": "organs-d11-slide-21",
+            "title": "Slide 21. Larynx - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d11-dissection-1",
+            "title": "Dissection: Sagittal head section: nasal septum, conchae, meatuses and sinus openings; identify laryngeal cartilages on a larynx specimen.",
             "kind": "practical",
             "guide": ""
           }
         ]
       },
       {
-        "title": "Day 12: 64. Larynx – muscles and cavity | 65. Trachea. Bronchi",
+        "title": "Day 12: 64. Larynx - skeletal and proper muscles. Laryngeal cavity | 65. Trachea. Bronchi",
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d12-t002",
-            "title": "64. Larynx – muscles and cavity",
-            "guide": "",
-            "kind": "theory"
+            "id": "organs-d12-topic-64",
+            "title": "64. Larynx - skeletal and proper muscles. Laryngeal cavity",
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d12-t004",
+            "id": "organs-d12-topic-65",
             "title": "65. Trachea. Bronchi",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d12-slide-s27",
-            "title": "Histology slide S27 — Larynx HE identification",
+            "id": "organs-d12-slide-22",
+            "title": "Slide 22. Trachea - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d12-slide-s28",
-            "title": "Histology slide S28 — Trachea HE identification",
+            "id": "organs-d12-slide-23",
+            "title": "Slide 23. Lung - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d12-sp-1",
-            "title": "Practical dissection / spatial identification — Coronal larynx",
+            "id": "organs-d12-dissection-1",
+            "title": "Dissection: Opened larynx: vestibule, ventricle and vocal folds; intrinsic muscles with recurrent laryngeal nerve; trachea and right and left main bronchi.",
             "kind": "practical",
             "guide": ""
           }
@@ -2189,129 +2165,111 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d13-t002",
+            "id": "organs-d13-topic-66",
             "title": "66. Lungs",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d14-t002",
+            "id": "organs-d13-topic-67",
             "title": "67. Pleura. Pleural cavity",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d13-slide-s29",
-            "title": "Histology slide S29 — Lung HE identification",
+            "id": "organs-d13-slide-24",
+            "title": "Slide 24. Lung - Azan",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d13-slide-s30",
-            "title": "Histology slide S30 — Lung Azan identification",
+            "id": "organs-d13-slide-25",
+            "title": "Slide 25. Lung (from fetus) - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d13-slide-s31",
-            "title": "Histology slide S31 — Fetal lung HE identification",
+            "id": "organs-d13-slide-26",
+            "title": "Slide 26. Lung (from fetus) - Azan",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d13-slide-s32",
-            "title": "Histology slide S32 — Fetal lung Azan identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d13-sp-1",
-            "title": "Practical dissection / spatial identification — Hilum of each lung",
+            "id": "organs-d13-dissection-1",
+            "title": "Dissection: Lungs: lobes, fissures, hilum and root contents, surfaces; pleural layers and costodiaphragmatic recess.",
             "kind": "practical",
             "guide": ""
           }
         ]
       },
       {
-        "title": "Day 14: 61. Respiratory system – general review and growth | 68. Urinary system – general review and growth",
+        "title": "Day 14: 61. Respiratory system - general review and growth | 68. Urinary system - general review and growth",
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d11-t002",
-            "title": "61. Respiratory system – general review and growth",
-            "guide": "",
-            "kind": "theory"
+            "id": "organs-d14-topic-61",
+            "title": "61. Respiratory system - general review and growth",
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d15-t002",
-            "title": "68. Urinary system – general review and growth",
-            "guide": "",
-            "kind": "theory"
+            "id": "organs-d14-topic-68",
+            "title": "68. Urinary system - general review and growth",
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d14-slide-s33",
-            "title": "Histology slide S33 — Heart HE identification",
+            "id": "organs-d14-slide-27",
+            "title": "Slide 27. Heart - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d14-slide-s34",
-            "title": "Histology slide S34 — Impulse-conducting tissue HE identification",
+            "id": "organs-d14-slide-28",
+            "title": "Slide 28. Heart - impulse conducting tissue - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d14-slide-s35",
-            "title": "Histology slide S35 — Aorta HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d14-slide-s36",
-            "title": "Histology slide S36 — Artery and vein HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d14-sp-1",
-            "title": "Practical dissection / spatial identification — Pleural recesses and mediastinum",
-            "kind": "practical",
-            "guide": ""
-          },
-          {
-            "id": "organs-d14-test-7",
-            "title": "Histology practical test — TEST A 6 slides by RNG from S25-S36",
+            "id": "organs-d14-dissection-1",
+            "title": "Dissection: Thoracic cavity in situ: mediastinum, heart in pericardium and great vessels; overview of posterior abdominal wall with kidneys.",
             "kind": "practical",
             "guide": ""
           }
         ]
       },
       {
-        "title": "Day 15: 72. Genitals – general review and growth",
-        "load": "Checkpoint",
+        "title": "Day 15: 72. Genitals - general review and growth",
+        "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d16-t003",
-            "title": "72. Genitals – general review and growth",
-            "guide": "",
-            "kind": "theory"
+            "id": "organs-d15-topic-72",
+            "title": "72. Genitals - general review and growth",
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d15-slide-s37",
-            "title": "Histology slide S37 — Kidney HE identification",
+            "id": "organs-d15-slide-29",
+            "title": "Slide 29. Aorta - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d15-slide-s38",
-            "title": "Histology slide S38 — Ureter HE identification",
+            "id": "organs-d15-slide-30",
+            "title": "Slide 30. Artery and vein - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d15-sp-1",
-            "title": "Practical dissection / spatial identification — Kidney and ureter in the retroperitoneum",
+            "id": "organs-d15-dissection-1",
+            "title": "Dissection: Abdominal aorta and IVC with branches (renal and gonadal vessels), plus an overview of the pelvis.",
             "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d15-checkpoint",
+            "title": "Checkpoint: test 8 random slides, write 1 timed essay answer and answer 5 viva questions aloud",
+            "kind": "exam",
             "guide": ""
           }
         ]
@@ -2321,38 +2279,32 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d19-t006",
+            "id": "organs-d16-topic-81",
             "title": "81. Perineum. Muscles and fascias",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d16-slide-s39",
-            "title": "Histology slide S39 — Urinary bladder HE (links to T70) identification",
+            "id": "organs-d16-slide-31",
+            "title": "Slide 31. Spleen - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d16-slide-s40",
-            "title": "Histology slide S40 — Testis HE identification",
+            "id": "organs-d16-slide-32",
+            "title": "Slide 32. Spleen - Azan",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d16-slide-s41",
-            "title": "Histology slide S41 — Testis Azan identification",
+            "id": "organs-d16-slide-33",
+            "title": "Slide 33. Thymus - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d16-sp-1",
-            "title": "Practical dissection / spatial identification — Testis descent",
-            "kind": "practical",
-            "guide": ""
-          },
-          {
-            "id": "organs-d16-test-5",
-            "title": "Histology practical test — TEST B 6 slides by RNG from S01-S38",
+            "id": "organs-d16-dissection-1",
+            "title": "Dissection: Perineum: urogenital and anal triangles, superficial and deep pouches, ischioanal fossa, pudendal canal and levator ani; spleen in situ (left hypochondrium and ligaments).",
             "kind": "practical",
             "guide": ""
           }
@@ -2363,26 +2315,26 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d03-t002",
+            "id": "organs-d17-topic-48",
             "title": "48. Isthmus faucium. Tonsils",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d17-slide-s42",
-            "title": "Histology slide S42 — Ductus deferens HE identification",
+            "id": "organs-d17-slide-34",
+            "title": "Slide 34. Lymph node - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d17-slide-s43",
-            "title": "Histology slide S43 — Prostate HE identification",
+            "id": "organs-d17-slide-35",
+            "title": "Slide 35. Palatine tonsil - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d17-sp-1",
-            "title": "Practical dissection / spatial identification — Male pelvis sagittal",
+            "id": "organs-d17-dissection-1",
+            "title": "Dissection: Isthmus of fauces, palatoglossal and palatopharyngeal arches, tonsillar fossa and deep cervical lymph nodes (jugulodigastric).",
             "kind": "practical",
             "guide": ""
           }
@@ -2393,38 +2345,20 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d15-t003",
+            "id": "organs-d18-topic-69",
             "title": "69. Kidney",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d18-slide-s44",
-            "title": "Histology slide S44 — Penis HE identification",
+            "id": "organs-d18-slide-36",
+            "title": "Slide 36. Kidney - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d18-slide-s45",
-            "title": "Histology slide S45 — Ovary HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d18-slide-s46",
-            "title": "Histology slide S46 — Ovary Azan identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d18-sp-1",
-            "title": "Practical dissection / spatial identification — Ovary and penis",
-            "kind": "practical",
-            "guide": ""
-          },
-          {
-            "id": "organs-d18-test-5",
-            "title": "Histology practical test — TEST C 5 slides by RNG from S33-S43",
+            "id": "organs-d18-dissection-1",
+            "title": "Dissection: Kidneys in situ: coverings, relations, renal vessels and hilum; coronal section: cortex, medulla, pyramids, calyces and pelvis.",
             "kind": "practical",
             "guide": ""
           }
@@ -2435,32 +2369,32 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d15-t005",
+            "id": "organs-d19-topic-70",
             "title": "70. Renal pelvis. Ureter. Urinary bladder",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d17-t006",
+            "id": "organs-d19-topic-71",
             "title": "71. Urethra in males and females",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d19-slide-s47",
-            "title": "Histology slide S47 — Uterine tube HE identification",
+            "id": "organs-d19-slide-37",
+            "title": "Slide 37. Ureter - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d19-slide-s48",
-            "title": "Histology slide S48 — Uterus HE identification",
+            "id": "organs-d19-slide-38",
+            "title": "Slide 38. Urinary bladder - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d19-sp-1",
-            "title": "Practical dissection / spatial identification — Broad ligament and pelvic floor",
+            "id": "organs-d19-dissection-1",
+            "title": "Dissection: Course of ureter and its three constrictions; crossing relations (gonadal vessels, uterine artery or ductus deferens); bladder (trigone and interior) and male versus female urethra.",
             "kind": "practical",
             "guide": ""
           }
@@ -2468,48 +2402,42 @@
       },
       {
         "title": "Day 20: 73. Testis | 74. Epididymis. Seminal duct. Spermatic cord",
-        "load": "Checkpoint",
+        "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d16-t004",
+            "id": "organs-d20-topic-73",
             "title": "73. Testis",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d17-t002",
+            "id": "organs-d20-topic-74",
             "title": "74. Epididymis. Seminal duct. Spermatic cord",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d20-slide-s49",
-            "title": "Histology slide S49 — Vagina HE identification",
+            "id": "organs-d20-slide-39",
+            "title": "Slide 39. Testis - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d20-slide-s50",
-            "title": "Histology slide S50 — Mammary gland HE identification",
+            "id": "organs-d20-slide-40",
+            "title": "Slide 40. Testis - Azan",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d20-slide-s51",
-            "title": "Histology slide S51 — Mammary gland, lactating and non-lactating HE identification",
-            "kind": "slide",
-            "guide": ""
-          },
-          {
-            "id": "organs-d20-sp-1",
-            "title": "Practical dissection / spatial identification — Fornices and breast lymph drainage",
+            "id": "organs-d20-dissection-1",
+            "title": "Dissection: Inguinal canal, spermatic cord (contents and coverings), scrotum and testis (tunica vaginalis, epididymis head, body and tail, ductus deferens).",
             "kind": "practical",
             "guide": ""
           },
           {
-            "id": "organs-d20-test-6",
-            "title": "Histology practical test — TEST D 6 slides by RNG from S37-S48",
-            "kind": "practical",
+            "id": "organs-d20-checkpoint",
+            "title": "Checkpoint: test 8 random slides, write 1 timed essay answer and answer 5 viva questions aloud",
+            "kind": "exam",
             "guide": ""
           }
         ]
@@ -2519,32 +2447,38 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d17-t004",
+            "id": "organs-d21-topic-75",
             "title": "75. Seminal vesicles. Prostate. Bulbo-urethral gland",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d18-t002",
+            "id": "organs-d21-topic-76",
             "title": "76. Penis. Scrotum",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d21-slide-s52",
-            "title": "Histology slide S52 — Hypophysis HE identification",
+            "id": "organs-d21-slide-41",
+            "title": "Slide 41. Ductus deferens - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d21-slide-s53",
-            "title": "Histology slide S53 — Pineal HE identification",
+            "id": "organs-d21-slide-42",
+            "title": "Slide 42. Prostate gland - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d21-sp-1",
-            "title": "Practical dissection / spatial identification — Midsagittal brain",
+            "id": "organs-d21-slide-43",
+            "title": "Slide 43. Penis - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d21-dissection-1",
+            "title": "Dissection: Male pelvis: seminal vesicles, ampulla, prostate lobes, ejaculatory ducts and bulbo-urethral glands; penis cross-section (corpora cavernosa, corpus spongiosum, urethra and fasciae).",
             "kind": "practical",
             "guide": ""
           }
@@ -2555,38 +2489,38 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d18-t004",
+            "id": "organs-d22-topic-77",
             "title": "77. Ovary",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d19-t002",
+            "id": "organs-d22-topic-78",
             "title": "78. Uterine tube",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d22-slide-s54",
-            "title": "Histology slide S54 — Thyroid HE identification",
+            "id": "organs-d22-slide-44",
+            "title": "Slide 44. Ovary - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d22-slide-s55",
-            "title": "Histology slide S55 — Suprarenal HE identification",
+            "id": "organs-d22-slide-45",
+            "title": "Slide 45. Ovary - Azan",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d22-slide-s56",
-            "title": "Histology slide S56 — Suprarenal Azan identification",
+            "id": "organs-d22-slide-46",
+            "title": "Slide 46. Uterine tube - HE",
             "kind": "slide",
             "guide": ""
           },
           {
-            "id": "organs-d22-sp-1",
-            "title": "Practical dissection / spatial identification — Neck and retroperitoneum",
+            "id": "organs-d22-dissection-1",
+            "title": "Dissection: Female pelvis: ovary (suspensory, ovarian and proper ligaments, ovarian vessels and ureter relation); uterine tube (infundibulum, ampulla, isthmus and uterine part).",
             "kind": "practical",
             "guide": ""
           }
@@ -2597,20 +2531,38 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d19-t004",
+            "id": "organs-d23-topic-79",
             "title": "79. Uterus",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d20-t002",
+            "id": "organs-d23-topic-80",
             "title": "80. Vagina. External female genitals",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d23-test-2",
-            "title": "Histology practical test — TEST E 5 slides by RNG from the endocrine set (S20, S52-S56) mixed with S01-S24.",
+            "id": "organs-d23-slide-47",
+            "title": "Slide 47. Uterus - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d23-slide-48",
+            "title": "Slide 48. Vagina - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d23-slide-49",
+            "title": "Slide 49. Mammary gland - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d23-dissection-1",
+            "title": "Dissection: Uterus (parts, broad, round, cardinal and uterosacral ligaments, peritoneal pouches, uterine artery crossing ureter); vagina (fornices and relations) and vulva (labia, clitoris and vestibular glands).",
             "kind": "practical",
             "guide": ""
           }
@@ -2621,46 +2573,94 @@
         "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d20-t004",
+            "id": "organs-d24-topic-82",
             "title": "82. Mammary gland",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d21-t002",
+            "id": "organs-d24-topic-83",
             "title": "83. Pituitary gland",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d21-t004",
+            "id": "organs-d24-topic-84",
             "title": "84. Epiphysis",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d24-test-3",
-            "title": "Histology practical test — TEST F All 56 slides by RNG order: stain, organ, 2 features each, plus 1 EM line for\nyour 20 weakest",
+            "id": "organs-d24-slide-50",
+            "title": "Slide 50. Mammary gland, lactating and non-lactating - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d24-slide-51",
+            "title": "Slide 51. Hypophysis - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d24-slide-56",
+            "title": "Slide 56. Pineal gland - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d24-dissection-1",
+            "title": "Dissection: Breast and axilla (lobes, suspensory ligaments and lymph drainage to axillary nodes); sella turcica with pituitary and optic chiasm; pineal gland on midsagittal brain.",
             "kind": "practical",
             "guide": ""
           }
         ]
       },
       {
-        "title": "Day 25: 85. Thyroid gland. Parathyroid glands | 86. Suprarenal gland. Paraganglia",
-        "load": "Checkpoint",
+        "title": "Day 25: 85. Thyroid gland, parathyroid glands | 86. Suprarenal gland. Paraganglia",
+        "load": "Standard",
         "tasks": [
           {
-            "id": "organs-d22-t002",
-            "title": "85. Thyroid gland. Parathyroid glands",
-            "guide": "",
-            "kind": "theory"
+            "id": "organs-d25-topic-85",
+            "title": "85. Thyroid gland, parathyroid glands",
+            "kind": "theory",
+            "guide": ""
           },
           {
-            "id": "organs-d22-t004",
+            "id": "organs-d25-topic-86",
             "title": "86. Suprarenal gland. Paraganglia",
-            "guide": "",
-            "kind": "theory"
+            "kind": "theory",
+            "guide": ""
+          },
+          {
+            "id": "organs-d25-slide-52",
+            "title": "Slide 52. Thyroid gland - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d25-slide-53",
+            "title": "Slide 53. Suprarenal gland - HE",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d25-slide-54",
+            "title": "Slide 54. Suprarenal gland - Azan",
+            "kind": "slide",
+            "guide": ""
+          },
+          {
+            "id": "organs-d25-dissection-1",
+            "title": "Dissection: Anterior neck: thyroid lobes and isthmus, superior and inferior thyroid arteries, recurrent laryngeal nerve and parathyroid positions; suprarenal glands in situ (relations, vessels, right vein into IVC, left vein into left renal vein).",
+            "kind": "practical",
+            "guide": ""
+          },
+          {
+            "id": "organs-d25-checkpoint",
+            "title": "Checkpoint: test 8 random slides, write 1 timed essay answer and answer 5 viva questions aloud",
+            "kind": "exam",
+            "guide": ""
           }
         ]
       }

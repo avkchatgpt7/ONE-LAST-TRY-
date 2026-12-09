@@ -9,7 +9,7 @@ export const NEW_SUBJECTS: Subject[] = (RAW as unknown as Subject[]).map((subjec
     tasks: day.tasks.map((task, index) => ({
       ...task,
       id: task.id || `olt-${subject.id}-${String(index + 1).padStart(3, "0")}`,
-      sourceRefs: task.ref ? [task.ref] : [],
+      sourceRefs: task.sourceRefs?.length ? task.sourceRefs : (task.ref ? [task.ref] : []),
     })),
   })),
 }));

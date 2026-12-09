@@ -106,6 +106,19 @@ function TaskRow({ task, hue, idx, done, mask, onToggle }: {
         </div>
       </div>
 
+      {isBundle && task.members && (
+        <details className="border-t border-line/70 px-3 py-2.5">
+          <summary className="cursor-pointer select-none font-tech text-[10px] tracking-[0.16em] text-ice/80 hover:text-ice">
+            VIEW INCLUDED OBJECTIVES ({members})
+          </summary>
+          <ul className="mt-2 grid gap-1.5 pl-4 list-disc text-xs leading-relaxed text-dim">
+            {task.members.map((member, memberIndex) => (
+              <li key={memberIndex}>{member.title}</li>
+            ))}
+          </ul>
+        </details>
+      )}
+
       {float && (
         <span key={float.key} className="xp-float pointer-events-none absolute right-3 top-1 font-display font-bold text-ice text-lg glow-text">
           +{float.xp}

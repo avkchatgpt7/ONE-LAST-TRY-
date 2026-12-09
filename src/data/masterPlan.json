@@ -7,7 +7,7 @@
     "hue": "#64b5ff",
     "days": [
       {
-        "title": "Day 1: (Load 4). Learning split 35/35.",
+        "title": "Day 1 — (Load 4). Learning split 35/35.",
         "load": "Standard",
         "tasks": [
           {
@@ -169,7 +169,7 @@
         ]
       },
       {
-        "title": "Day 2: (Load 6). Split 20/20/30.",
+        "title": "Day 2 — (Load 6). Split 20/20/30.",
         "load": "Standard",
         "tasks": [
           {
@@ -319,7 +319,7 @@
         ]
       },
       {
-        "title": "Day 3: (Load 7). Split 30/20/20.",
+        "title": "Day 3 — (Load 7). Split 30/20/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -469,7 +469,7 @@
         ]
       },
       {
-        "title": "Day 4: (Load 6). Split 30/20/20.",
+        "title": "Day 4 — (Load 6). Split 30/20/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -643,7 +643,7 @@
         ]
       },
       {
-        "title": "Day 5: (CHECKPOINT, Load 6). Split: 25 on topic 210, then 20/20.",
+        "title": "Day 5 — (CHECKPOINT, Load 6). Split: 25 on topic 210, then 20/20.",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -829,7 +829,7 @@
         ]
       },
       {
-        "title": "Day 6: (Load 7). Split 30/25/15. Recall includes drawing the brachial plexus.",
+        "title": "Day 6 — (Load 7). Split 30/25/15. Recall includes drawing the brachial plexus.",
         "load": "Standard",
         "tasks": [
           {
@@ -979,7 +979,7 @@
         ]
       },
       {
-        "title": "Day 7: (Load 7). Split 30/20/20.",
+        "title": "Day 7 — (Load 7). Split 30/20/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -1153,7 +1153,7 @@
         ]
       },
       {
-        "title": "Day 8: (Load 7). Split 30/20/20.",
+        "title": "Day 8 — (Load 7). Split 30/20/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -1315,7 +1315,7 @@
         ]
       },
       {
-        "title": "Day 9: (CHECKPOINT, Load 6). Split: 25 on topic 40, then 20/20.",
+        "title": "Day 9 — (CHECKPOINT, Load 6). Split: 25 on topic 40, then 20/20.",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -1489,7 +1489,7 @@
         ]
       },
       {
-        "title": "Day 10: (Load 6). Split 20/20/30.",
+        "title": "Day 10 — (Load 6). Split 20/20/30.",
         "load": "Standard",
         "tasks": [
           {
@@ -1681,7 +1681,7 @@
         ]
       },
       {
-        "title": "Day 11: (Load 7). Split 30/20/20.",
+        "title": "Day 11 — (Load 7). Split 30/20/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -1849,7 +1849,7 @@
         ]
       },
       {
-        "title": "Day 12: (Load 7). Split 30/20/20.",
+        "title": "Day 12 — (Load 7). Split 30/20/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -2029,7 +2029,7 @@
         ]
       },
       {
-        "title": "Day 13: (CHECKPOINT, Load 6). Split: 25 on topic 42, then 20/20.",
+        "title": "Day 13 — (CHECKPOINT, Load 6). Split: 25 on topic 42, then 20/20.",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -2203,7 +2203,7 @@
         ]
       },
       {
-        "title": "Day 14: (Load 7). Split 30/20/20. Recall includes drawing the femoral triangle.",
+        "title": "Day 14 — (Load 7). Split 30/20/20. Recall includes drawing the femoral triangle.",
         "load": "Standard",
         "tasks": [
           {
@@ -2353,7 +2353,7 @@
         ]
       },
       {
-        "title": "Day 15: (Load 6). Split: 30 on topic 44, then 20/20.",
+        "title": "Day 15 — (Load 6). Split: 30 on topic 44, then 20/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -2533,7 +2533,7 @@
         ]
       },
       {
-        "title": "Day 16: (Load 5). Split 20/30/20.",
+        "title": "Day 16 — (Load 5). Split 20/30/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -2701,7 +2701,7 @@
         ]
       },
       {
-        "title": "Day 17: (CHECKPOINT, Load 6). Split: 25 on topic 45, then 20/20.",
+        "title": "Day 17 — (CHECKPOINT, Load 6). Split: 25 on topic 45, then 20/20.",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -2869,7 +2869,7 @@
         ]
       },
       {
-        "title": "Day 18: (Load 6). Split 20/30/20.",
+        "title": "Day 18 — (Load 6). Split 20/30/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -3025,7 +3025,7 @@
         ]
       },
       {
-        "title": "Day 19: (Load 5). Split 20/30/20.",
+        "title": "Day 19 — (Load 5). Split 20/30/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -3181,7 +3181,7 @@
         ]
       },
       {
-        "title": "Day 20: (Load 6). Split 30/20/20.",
+        "title": "Day 20 — (Load 6). Split 30/20/20.",
         "load": "Standard",
         "tasks": [
           {
@@ -3373,7 +3373,7 @@
         ]
       },
       {
-        "title": "Day 21: (MOCK DAY 1, Load 4). Learning split 15/15/15.",
+        "title": "Day 21 — (MOCK DAY 1, Load 4). Learning split 15/15/15.",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -3604,7 +3604,7 @@
     "hue": "#8faeff",
     "days": [
       {
-        "title": "Day 1: : Sounds and first sentences",
+        "title": "Day 1 — Sounds and first sentences",
         "load": "Standard",
         "tasks": [
           {
@@ -3652,7 +3652,7 @@
         ]
       },
       {
-        "title": "Day 2: : Nouns, article, numbers",
+        "title": "Day 2 — Nouns, article, numbers",
         "load": "Standard",
         "tasks": [
           {
@@ -3736,7 +3736,7 @@
         ]
       },
       {
-        "title": "Day 3: : Adjectives, possessives, countable form",
+        "title": "Day 3 — Adjectives, possessives, countable form",
         "load": "Standard",
         "tasks": [
           {
@@ -3826,7 +3826,7 @@
         ]
       },
       {
-        "title": "Day 4: : Pronouns, body and pain sentences",
+        "title": "Day 4 — Pronouns, body and pain sentences",
         "load": "Standard",
         "tasks": [
           {
@@ -3928,7 +3928,7 @@
         ]
       },
       {
-        "title": "Day 5: : Present tense family",
+        "title": "Day 5 — Present tense family",
         "load": "Standard",
         "tasks": [
           {
@@ -4024,7 +4024,7 @@
         ]
       },
       {
-        "title": "Day 6: : Future tense, aspect, imperative",
+        "title": "Day 6 — Future tense, aspect, imperative",
         "load": "Standard",
         "tasks": [
           {
@@ -4138,7 +4138,7 @@
         ]
       },
       {
-        "title": "Day 7: : Past simple and compound imperatives (heaviest day), plus checkpoint",
+        "title": "Day 7 — Past simple and compound imperatives (heaviest day), plus checkpoint",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -4276,7 +4276,7 @@
         ]
       },
       {
-        "title": "Day 8: : Wk 1. «Минало свършено време – преговор / Органи и системи на човешкото",
+        "title": "Day 8 — Wk 1. «Минало свършено време – преговор / Органи и системи на човешкото",
         "load": "Standard",
         "tasks": [
           {
@@ -4294,7 +4294,7 @@
         ]
       },
       {
-        "title": "Day 9: : Wk 2. «В кабинета на лекаря по вътрешни болести / Въпроси за снемане на",
+        "title": "Day 9 — Wk 2. «В кабинета на лекаря по вътрешни болести / Въпроси за снемане на",
         "load": "Standard",
         "tasks": [
           {
@@ -4312,7 +4312,7 @@
         ]
       },
       {
-        "title": "Day 10: : Wk 3. «Боян отива на изпит / Боян беше на изпит» (Boyan goes to an exam / Boyan",
+        "title": "Day 10 — Wk 3. «Боян отива на изпит / Боян беше на изпит» (Boyan goes to an exam / Boyan",
         "load": "Standard",
         "tasks": [
           {
@@ -4330,7 +4330,7 @@
         ]
       },
       {
-        "title": "Day 11: : Wk 4. «Всичко е направено / Пациентът ще бъде приет» (Everything is done / The",
+        "title": "Day 11 — Wk 4. «Всичко е направено / Пациентът ще бъде приет» (Everything is done / The",
         "load": "Standard",
         "tasks": [
           {
@@ -4342,7 +4342,7 @@
         ]
       },
       {
-        "title": "Day 12: : Wk 5. «Кой знае повече? / Страдателен залог с възвратни форми» (Who knows",
+        "title": "Day 12 — Wk 5. «Кой знае повече? / Страдателен залог с възвратни форми» (Who knows",
         "load": "Standard",
         "tasks": [
           {
@@ -4354,7 +4354,7 @@
         ]
       },
       {
-        "title": "Day 13: : Wk 6. «Покана за конференция / Защо няма да можеш да дойдеш?» (Conference",
+        "title": "Day 13 — Wk 6. «Покана за конференция / Защо няма да можеш да дойдеш?» (Conference",
         "load": "Standard",
         "tasks": [
           {
@@ -4372,7 +4372,7 @@
         ]
       },
       {
-        "title": "Day 14: : Wk 7. «Бронхит / Апендицит» (Bronchitis / Appendicitis). Medical vocabulary, verbal",
+        "title": "Day 14 — Wk 7. «Бронхит / Апендицит» (Bronchitis / Appendicitis). Medical vocabulary, verbal",
         "load": "Standard",
         "tasks": [
           {
@@ -4384,7 +4384,7 @@
         ]
       },
       {
-        "title": "Day 15: : Wk 8 (light). «Граматичен преговор / Тест» (Grammar revision / Test). Reflexive,",
+        "title": "Day 15 — Wk 8 (light). «Граматичен преговор / Тест» (Grammar revision / Test). Reflexive,",
         "load": "Light",
         "tasks": [
           {
@@ -4396,7 +4396,7 @@
         ]
       },
       {
-        "title": "Day 16: : Wk 9. «Отиваме на екскурзия / Минало неопределено време» (We go on an",
+        "title": "Day 16 — Wk 9. «Отиваме на екскурзия / Минало неопределено време» (We go on an",
         "load": "Standard",
         "tasks": [
           {
@@ -4408,7 +4408,7 @@
         ]
       },
       {
-        "title": "Day 17: : Wk 10. «На Рила / Моята студентска група» (At Rila / My student group). Present",
+        "title": "Day 17 — Wk 10. «На Рила / Моята студентска група» (At Rila / My student group). Present",
         "load": "Standard",
         "tasks": [
           {
@@ -4420,7 +4420,7 @@
         ]
       },
       {
-        "title": "Day 18: : Wk 11. «Днес Боян има рожден ден / Минало неопределено време за заключение",
+        "title": "Day 18 — Wk 11. «Днес Боян има рожден ден / Минало неопределено време за заключение",
         "load": "Standard",
         "tasks": [
           {
@@ -4438,7 +4438,7 @@
         ]
       },
       {
-        "title": "Day 19: : Wk 12. «Честит рожден ден, Бояне! / Непряка реч с минало неопределено време»",
+        "title": "Day 19 — Wk 12. «Честит рожден ден, Бояне! / Непряка реч с минало неопределено време»",
         "load": "Standard",
         "tasks": [
           {
@@ -4456,7 +4456,7 @@
         ]
       },
       {
-        "title": "Day 20: : Wk 13. «Трудно е да си лекар / Гостоприемна България» (It's hard to be a doctor /",
+        "title": "Day 20 — Wk 13. «Трудно е да си лекар / Гостоприемна България» (It's hard to be a doctor /",
         "load": "Standard",
         "tasks": [
           {
@@ -4474,7 +4474,7 @@
         ]
       },
       {
-        "title": "Day 21: : Wk 14. «Разходка из България / Словообразуване» (A walk around Bulgaria / Word",
+        "title": "Day 21 — Wk 14. «Разходка из България / Словообразуване» (A walk around Bulgaria / Word",
         "load": "Standard",
         "tasks": [
           {
@@ -4549,7 +4549,7 @@
     "hue": "#8ed8c8",
     "days": [
       {
-        "title": "Day 1: (foundation + first content day)",
+        "title": "Day 1 — (foundation + first content day)",
         "load": "Standard",
         "tasks": [
           {
@@ -4609,7 +4609,7 @@
         ]
       },
       {
-        "title": "Day 2: ",
+        "title": "Day 2 —",
         "load": "Standard",
         "tasks": [
           {
@@ -4663,7 +4663,7 @@
         ]
       },
       {
-        "title": "Day 3: ",
+        "title": "Day 3 —",
         "load": "Standard",
         "tasks": [
           {
@@ -4717,7 +4717,7 @@
         ]
       },
       {
-        "title": "Day 4: ",
+        "title": "Day 4 —",
         "load": "Standard",
         "tasks": [
           {
@@ -4765,7 +4765,7 @@
         ]
       },
       {
-        "title": "Day 5: (CHECKPOINT)",
+        "title": "Day 5 — (CHECKPOINT)",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -4825,7 +4825,7 @@
         ]
       },
       {
-        "title": "Day 6: ",
+        "title": "Day 6 —",
         "load": "Standard",
         "tasks": [
           {
@@ -4879,7 +4879,7 @@
         ]
       },
       {
-        "title": "Day 7: ",
+        "title": "Day 7 —",
         "load": "Standard",
         "tasks": [
           {
@@ -4933,7 +4933,7 @@
         ]
       },
       {
-        "title": "Day 8: ",
+        "title": "Day 8 —",
         "load": "Standard",
         "tasks": [
           {
@@ -4987,7 +4987,7 @@
         ]
       },
       {
-        "title": "Day 9: (CHECKPOINT)",
+        "title": "Day 9 — (CHECKPOINT)",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -5035,7 +5035,7 @@
         ]
       },
       {
-        "title": "Day 10: ",
+        "title": "Day 10 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5083,7 +5083,7 @@
         ]
       },
       {
-        "title": "Day 11: ",
+        "title": "Day 11 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5131,7 +5131,7 @@
         ]
       },
       {
-        "title": "Day 12: ",
+        "title": "Day 12 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5179,7 +5179,7 @@
         ]
       },
       {
-        "title": "Day 13: (CHECKPOINT)",
+        "title": "Day 13 — (CHECKPOINT)",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -5233,7 +5233,7 @@
         ]
       },
       {
-        "title": "Day 14: ",
+        "title": "Day 14 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5287,7 +5287,7 @@
         ]
       },
       {
-        "title": "Day 15: ",
+        "title": "Day 15 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5335,7 +5335,7 @@
         ]
       },
       {
-        "title": "Day 16: ",
+        "title": "Day 16 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5389,7 +5389,7 @@
         ]
       },
       {
-        "title": "Day 17: (CHECKPOINT)",
+        "title": "Day 17 — (CHECKPOINT)",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -5443,7 +5443,7 @@
         ]
       },
       {
-        "title": "Day 18: ",
+        "title": "Day 18 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5491,7 +5491,7 @@
         ]
       },
       {
-        "title": "Day 19: ",
+        "title": "Day 19 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5545,7 +5545,7 @@
         ]
       },
       {
-        "title": "Day 20: ",
+        "title": "Day 20 —",
         "load": "Standard",
         "tasks": [
           {
@@ -5587,7 +5587,7 @@
         ]
       },
       {
-        "title": "Day 21: (CHECKPOINT)",
+        "title": "Day 21 — (CHECKPOINT)",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -5770,7 +5770,7 @@
     "hue": "#6dc8ff",
     "days": [
       {
-        "title": "Day 1: : STRUCTURE, STAINING, MICROSCOPY",
+        "title": "Day 1 — STRUCTURE, STAINING, MICROSCOPY",
         "load": "Standard",
         "tasks": [
           {
@@ -6010,7 +6010,7 @@
         ]
       },
       {
-        "title": "Day 2: : GROWTH, METABOLISM, CULTURE, BIOCHEMISTRY, SEROLOGY",
+        "title": "Day 2 — GROWTH, METABOLISM, CULTURE, BIOCHEMISTRY, SEROLOGY",
         "load": "Standard",
         "tasks": [
           {
@@ -6250,7 +6250,7 @@
         ]
       },
       {
-        "title": "Day 3: : ANTIMICROBIALS AND STERILIZATION",
+        "title": "Day 3 — ANTIMICROBIALS AND STERILIZATION",
         "load": "Standard",
         "tasks": [
           {
@@ -6460,7 +6460,7 @@
         ]
       },
       {
-        "title": "Day 4: : RESISTANCE, SUSCEPTIBILITY TESTING, VIRULENCE, STAPHYLOCOCCUS",
+        "title": "Day 4 — RESISTANCE, SUSCEPTIBILITY TESTING, VIRULENCE, STAPHYLOCOCCUS",
         "load": "Standard",
         "tasks": [
           {
@@ -6712,7 +6712,7 @@
         ]
       },
       {
-        "title": "Day 5: : STREPTOCOCCI, ENTEROCOCCI, NORMAL FLORA",
+        "title": "Day 5 — STREPTOCOCCI, ENTEROCOCCI, NORMAL FLORA",
         "load": "Standard",
         "tasks": [
           {
@@ -6952,7 +6952,7 @@
         ]
       },
       {
-        "title": "Day 6: : GRAM-POSITIVE RODS (ANTHRAX, DIPHTHERIA, LISTERIA, C. PERFRINGENS)",
+        "title": "Day 6 — GRAM-POSITIVE RODS (ANTHRAX, DIPHTHERIA, LISTERIA, C. PERFRINGENS)",
         "load": "Standard",
         "tasks": [
           {
@@ -7192,7 +7192,7 @@
         ]
       },
       {
-        "title": "Day 7: : TOXIN CLOSTRIDIA AND NEISSERIA",
+        "title": "Day 7 — TOXIN CLOSTRIDIA AND NEISSERIA",
         "load": "Standard",
         "tasks": [
           {
@@ -7420,7 +7420,7 @@
         ]
       },
       {
-        "title": "Day 8: : FASTIDIOUS GRAM-NEGATIVES AND THE START OF ENTEROBACTERALES",
+        "title": "Day 8 — FASTIDIOUS GRAM-NEGATIVES AND THE START OF ENTEROBACTERALES",
         "load": "Standard",
         "tasks": [
           {
@@ -7672,7 +7672,7 @@
         ]
       },
       {
-        "title": "Day 9: : SALMONELLA, OTHER ENTEROBACTERALES, YERSINIA, VIBRIO",
+        "title": "Day 9 — SALMONELLA, OTHER ENTEROBACTERALES, YERSINIA, VIBRIO",
         "load": "Standard",
         "tasks": [
           {
@@ -7936,7 +7936,7 @@
         ]
       },
       {
-        "title": "Day 10: : NON-FERMENTERS, TB, FUNGI + PART 1 CHECKPOINT",
+        "title": "Day 10 — NON-FERMENTERS, TB, FUNGI + PART 1 CHECKPOINT",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -8338,7 +8338,7 @@
         ]
       },
       {
-        "title": "Day 11: : GENETICS, INFECTION, COMPLEMENT",
+        "title": "Day 11 — GENETICS, INFECTION, COMPLEMENT",
         "load": "Standard",
         "tasks": [
           {
@@ -8494,7 +8494,7 @@
         ]
       },
       {
-        "title": "Day 12: : PHAGOCYTES, ADAPTIVE IMMUNITY, HYPERSENSITIVITY, VACCINES",
+        "title": "Day 12 — PHAGOCYTES, ADAPTIVE IMMUNITY, HYPERSENSITIVITY, VACCINES",
         "load": "Standard",
         "tasks": [
           {
@@ -8650,7 +8650,7 @@
         ]
       },
       {
-        "title": "Day 13: : MOCK #1 + ZOONOTIC AND GI BACTERIA",
+        "title": "Day 13 — MOCK #1 + ZOONOTIC AND GI BACTERIA",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -8782,7 +8782,7 @@
         ]
       },
       {
-        "title": "Day 14: : MYCOBACTERIA, SYPHILIS, SPIROCHETES",
+        "title": "Day 14 — MYCOBACTERIA, SYPHILIS, SPIROCHETES",
         "load": "Standard",
         "tasks": [
           {
@@ -8962,7 +8962,7 @@
         ]
       },
       {
-        "title": "Day 15: : ATYPICAL PNEUMONIA AGENTS, VIROLOGY FOUNDATIONS, HEPATITIS A AND",
+        "title": "Day 15 — ATYPICAL PNEUMONIA AGENTS, VIROLOGY FOUNDATIONS, HEPATITIS A AND",
         "load": "Standard",
         "tasks": [
           {
@@ -9130,7 +9130,7 @@
         ]
       },
       {
-        "title": "Day 16: : HEPATITIS B, C, D AND HERPESVIRUSES I",
+        "title": "Day 16 — HEPATITIS B, C, D AND HERPESVIRUSES I",
         "load": "Standard",
         "tasks": [
           {
@@ -9292,7 +9292,7 @@
         ]
       },
       {
-        "title": "Day 17: : MOCK #2 + HERPESVIRUSES II AND PAPILLOMAVIRUS",
+        "title": "Day 17 — MOCK #2 + HERPESVIRUSES II AND PAPILLOMAVIRUS",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -9424,7 +9424,7 @@
         ]
       },
       {
-        "title": "Day 18: : ENTEROVIRUSES, INFLUENZA, MUMPS",
+        "title": "Day 18 — ENTEROVIRUSES, INFLUENZA, MUMPS",
         "load": "Standard",
         "tasks": [
           {
@@ -9586,7 +9586,7 @@
         ]
       },
       {
-        "title": "Day 19: : MEASLES, RUBELLA, ROTAVIRUS, RABIES, HIV I",
+        "title": "Day 19 — MEASLES, RUBELLA, ROTAVIRUS, RABIES, HIV I",
         "load": "Standard",
         "tasks": [
           {
@@ -9760,7 +9760,7 @@
         ]
       },
       {
-        "title": "Day 20: : HIV II, VIRAL DIAGNOSIS, SYNDROMIC DIAGNOSIS I",
+        "title": "Day 20 — HIV II, VIRAL DIAGNOSIS, SYNDROMIC DIAGNOSIS I",
         "load": "Standard",
         "tasks": [
           {
@@ -9970,7 +9970,7 @@
         ]
       },
       {
-        "title": "Day 21: : MOCK #3 + SYNDROMIC DIAGNOSIS II + INTEGRATION",
+        "title": "Day 21 — MOCK #3 + SYNDROMIC DIAGNOSIS II + INTEGRATION",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -10441,7 +10441,7 @@
     "hue": "#78baff",
     "days": [
       {
-        "title": "Day 1: - ORIENTATION, SKULL FOSSAE, DURA MATER",
+        "title": "Day 1 — ORIENTATION, SKULL FOSSAE, DURA MATER",
         "load": "Standard",
         "tasks": [
           {
@@ -10621,7 +10621,7 @@
         ]
       },
       {
-        "title": "Day 2: - ARACHNOID, SINUSES, BASAL ARTERIES, FORAMEN NAMES",
+        "title": "Day 2 — ARACHNOID, SINUSES, BASAL ARTERIES, FORAMEN NAMES",
         "load": "Standard",
         "tasks": [
           {
@@ -10831,7 +10831,7 @@
         ]
       },
       {
-        "title": "Day 3: - SPINAL CORD I: FORM, ENVELOPES, GREY MATTER",
+        "title": "Day 3 — SPINAL CORD I: FORM, ENVELOPES, GREY MATTER",
         "load": "Standard",
         "tasks": [
           {
@@ -11053,7 +11053,7 @@
         ]
       },
       {
-        "title": "Day 4: - SPINAL CORD II: WHITE MATTER, SPINAL NERVE, GANGLION",
+        "title": "Day 4 — SPINAL CORD II: WHITE MATTER, SPINAL NERVE, GANGLION",
         "load": "Standard",
         "tasks": [
           {
@@ -11227,7 +11227,7 @@
         ]
       },
       {
-        "title": "Day 5: - MEDULLA OBLONGATA, IX, X (LEVEL 1), XI, XII",
+        "title": "Day 5 — MEDULLA OBLONGATA, IX, X (LEVEL 1), XI, XII",
         "load": "Standard",
         "tasks": [
           {
@@ -11491,7 +11491,7 @@
         ]
       },
       {
-        "title": "Day 6: - PONS, V, VI, VII, VIII (LEVEL 1)",
+        "title": "Day 6 — PONS, V, VI, VII, VIII (LEVEL 1)",
         "load": "Standard",
         "tasks": [
           {
@@ -11695,7 +11695,7 @@
         ]
       },
       {
-        "title": "Day 7: - MIDBRAIN, III, IV, WHOLE BRAINSTEM CONSOLIDATION",
+        "title": "Day 7 — MIDBRAIN, III, IV, WHOLE BRAINSTEM CONSOLIDATION",
         "load": "Standard",
         "tasks": [
           {
@@ -11899,7 +11899,7 @@
         ]
       },
       {
-        "title": "Day 8: - CEREBELLUM I: SURFACE AND CORTEX",
+        "title": "Day 8 — CEREBELLUM I: SURFACE AND CORTEX",
         "load": "Standard",
         "tasks": [
           {
@@ -12037,7 +12037,7 @@
         ]
       },
       {
-        "title": "Day 9: - CEREBELLUM II AND FOURTH VENTRICLE",
+        "title": "Day 9 — CEREBELLUM II AND FOURTH VENTRICLE",
         "load": "Standard",
         "tasks": [
           {
@@ -12217,7 +12217,7 @@
         ]
       },
       {
-        "title": "Day 10: - DIENCEPHALON I: THALAMUS, EPITHALAMUS, METATHALAMUS",
+        "title": "Day 10 — DIENCEPHALON I: THALAMUS, EPITHALAMUS, METATHALAMUS",
         "load": "Standard",
         "tasks": [
           {
@@ -12355,7 +12355,7 @@
         ]
       },
       {
-        "title": "Day 11: - DIENCEPHALON II: HYPOTHALAMUS, SUBTHALAMUS, THIRD VENTRICLE",
+        "title": "Day 11 — DIENCEPHALON II: HYPOTHALAMUS, SUBTHALAMUS, THIRD VENTRICLE",
         "load": "Standard",
         "tasks": [
           {
@@ -12469,7 +12469,7 @@
         ]
       },
       {
-        "title": "Day 12: - CORTEX I: SULCI AND GYRI",
+        "title": "Day 12 — CORTEX I: SULCI AND GYRI",
         "load": "Standard",
         "tasks": [
           {
@@ -12625,7 +12625,7 @@
         ]
       },
       {
-        "title": "Day 13: - CORTEX II: MICROSCOPY, LOCALIZATION, ASYMMETRY",
+        "title": "Day 13 — CORTEX II: MICROSCOPY, LOCALIZATION, ASYMMETRY",
         "load": "Standard",
         "tasks": [
           {
@@ -12775,7 +12775,7 @@
         ]
       },
       {
-        "title": "Day 14: - CORPUS CALLOSUM, COMMISSURES, LATERAL VENTRICLE, CSF",
+        "title": "Day 14 — CORPUS CALLOSUM, COMMISSURES, LATERAL VENTRICLE, CSF",
         "load": "Standard",
         "tasks": [
           {
@@ -12925,7 +12925,7 @@
         ]
       },
       {
-        "title": "Day 15: - LIMBIC SYSTEM, HIPPOCAMPUS, FORNIX",
+        "title": "Day 15 — LIMBIC SYSTEM, HIPPOCAMPUS, FORNIX",
         "load": "Standard",
         "tasks": [
           {
@@ -13075,7 +13075,7 @@
         ]
       },
       {
-        "title": "Day 16: - WHITE MATTER AND INTERNAL CAPSULE",
+        "title": "Day 16 — WHITE MATTER AND INTERNAL CAPSULE",
         "load": "Standard",
         "tasks": [
           {
@@ -13225,7 +13225,7 @@
         ]
       },
       {
-        "title": "Day 17: - BASAL NUCLEI AND CEREBRAL VEINS",
+        "title": "Day 17 — BASAL NUCLEI AND CEREBRAL VEINS",
         "load": "Standard",
         "tasks": [
           {
@@ -13369,7 +13369,7 @@
         ]
       },
       {
-        "title": "Day 18: - PATHWAYS I: SENSORY (TOUCH, DEEP SENSATION, PAIN, TEMPERATURE,",
+        "title": "Day 18 — PATHWAYS I: SENSORY (TOUCH, DEEP SENSATION, PAIN, TEMPERATURE,",
         "load": "Standard",
         "tasks": [
           {
@@ -13555,7 +13555,7 @@
         ]
       },
       {
-        "title": "Day 19: - PATHWAYS II: MOTOR (PYRAMIDAL, OCULOMOTOR, EXTRAPYRAMIDAL)",
+        "title": "Day 19 — PATHWAYS II: MOTOR (PYRAMIDAL, OCULOMOTOR, EXTRAPYRAMIDAL)",
         "load": "Standard",
         "tasks": [
           {
@@ -13723,7 +13723,7 @@
         ]
       },
       {
-        "title": "Day 20: - AUDITORY AND VESTIBULAR ROUTES, SENSES SHEET",
+        "title": "Day 20 — AUDITORY AND VESTIBULAR ROUTES, SENSES SHEET",
         "load": "Standard",
         "tasks": [
           {
@@ -13903,7 +13903,7 @@
         ]
       },
       {
-        "title": "Day 21: - ARTERIAL TERRITORIES, SKULL AND PIN CHECK, MOCK",
+        "title": "Day 21 — ARTERIAL TERRITORIES, SKULL AND PIN CHECK, MOCK",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -14254,7 +14254,7 @@
     "hue": "#a9b5c8",
     "days": [
       {
-        "title": "Day 1: | LOAD: LIGHT | Fixed: C1, C2, C3",
+        "title": "Day 1 — LOAD: LIGHT | Fixed: C1, C2, C3",
         "load": "Light",
         "tasks": [
           {
@@ -14362,7 +14362,7 @@
         ]
       },
       {
-        "title": "Day 2: | LOAD: LIGHT | Fixed: O1, C1, C2, C3",
+        "title": "Day 2 — LOAD: LIGHT | Fixed: O1, C1, C2, C3",
         "load": "Light",
         "tasks": [
           {
@@ -14476,7 +14476,7 @@
         ]
       },
       {
-        "title": "Day 3: | LOAD: MEDIUM | Fixed: O1, C1, C2, C3",
+        "title": "Day 3 — LOAD: MEDIUM | Fixed: O1, C1, C2, C3",
         "load": "Standard",
         "tasks": [
           {
@@ -14578,7 +14578,7 @@
         ]
       },
       {
-        "title": "Day 4: | LOAD: HEAVY (formulas) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 4 — LOAD: HEAVY (formulas) | Fixed: O1, O2, C1, C2, C3",
         "load": "Heavy",
         "tasks": [
           {
@@ -14698,7 +14698,7 @@
         ]
       },
       {
-        "title": "Day 5: | LOAD: MEDIUM-HEAVY (comparison learning) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 5 — LOAD: MEDIUM-HEAVY (comparison learning) | Fixed: O1, O2, C1, C2, C3",
         "load": "Heavy",
         "tasks": [
           {
@@ -14806,7 +14806,7 @@
         ]
       },
       {
-        "title": "Day 6: | LOAD: MEDIUM (checkpoint) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 6 — LOAD: MEDIUM (checkpoint) | Fixed: O1, O2, C1, C2, C3",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -14920,7 +14920,7 @@
         ]
       },
       {
-        "title": "Day 7: | LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 7 — LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
         "load": "Standard",
         "tasks": [
           {
@@ -15016,7 +15016,7 @@
         ]
       },
       {
-        "title": "Day 8: | LOAD: HEAVY (formulas) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 8 — LOAD: HEAVY (formulas) | Fixed: O1, O2, C1, C2, C3",
         "load": "Heavy",
         "tasks": [
           {
@@ -15106,7 +15106,7 @@
         ]
       },
       {
-        "title": "Day 9: | LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 9 — LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
         "load": "Standard",
         "tasks": [
           {
@@ -15208,7 +15208,7 @@
         ]
       },
       {
-        "title": "Day 10: | LOAD: MEDIUM (checkpoint, end of Part I) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 10 — LOAD: MEDIUM (checkpoint, end of Part I) | Fixed: O1, O2, C1, C2, C3",
         "load": "Checkpoint",
         "tasks": [
           {
@@ -15298,7 +15298,7 @@
         ]
       },
       {
-        "title": "Day 11: | LOAD: MEDIUM-HEAVY (3 related topics) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 11 — LOAD: MEDIUM-HEAVY (3 related topics) | Fixed: O1, O2, C1, C2, C3",
         "load": "Heavy",
         "tasks": [
           {
@@ -15424,7 +15424,7 @@
         ]
       },
       {
-        "title": "Day 12: | LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 12 — LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
         "load": "Standard",
         "tasks": [
           {
@@ -15514,7 +15514,7 @@
         ]
       },
       {
-        "title": "Day 13: | LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 13 — LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
         "load": "Standard",
         "tasks": [
           {
@@ -15610,7 +15610,7 @@
         ]
       },
       {
-        "title": "Day 14: | LOAD: LIGHT-MEDIUM (descriptive, checkpoint) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 14 — LOAD: LIGHT-MEDIUM (descriptive, checkpoint) | Fixed: O1, O2, C1, C2, C3",
         "load": "Light",
         "tasks": [
           {
@@ -15754,7 +15754,7 @@
         ]
       },
       {
-        "title": "Day 15: | LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 15 — LOAD: MEDIUM | Fixed: O1, O2, C1, C2, C3",
         "load": "Standard",
         "tasks": [
           {
@@ -15856,7 +15856,7 @@
         ]
       },
       {
-        "title": "Day 16: | LOAD: MEDIUM (3 descriptive topics) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 16 — LOAD: MEDIUM (3 descriptive topics) | Fixed: O1, O2, C1, C2, C3",
         "load": "Standard",
         "tasks": [
           {
@@ -15982,7 +15982,7 @@
         ]
       },
       {
-        "title": "Day 17: | LOAD: MEDIUM (3 topics) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 17 — LOAD: MEDIUM (3 topics) | Fixed: O1, O2, C1, C2, C3",
         "load": "Standard",
         "tasks": [
           {
@@ -16096,7 +16096,7 @@
         ]
       },
       {
-        "title": "Day 18: | LOAD: MEDIUM-HEAVY (last learning day) | Fixed: O1, O2, C1, C2, C3",
+        "title": "Day 18 — LOAD: MEDIUM-HEAVY (last learning day) | Fixed: O1, O2, C1, C2, C3",
         "load": "Heavy",
         "tasks": [
           {
@@ -16264,7 +16264,7 @@
         ]
       },
       {
-        "title": "Day 19: | PART I CONSOLIDATION (T1-T20)",
+        "title": "Day 19 — PART I CONSOLIDATION (T1-T20)",
         "load": "Standard",
         "tasks": [
           {
@@ -16312,7 +16312,7 @@
         ]
       },
       {
-        "title": "Day 20: | PART II CONSOLIDATION (T21-T41)",
+        "title": "Day 20 — PART II CONSOLIDATION (T21-T41)",
         "load": "Standard",
         "tasks": [
           {
@@ -16360,7 +16360,7 @@
         ]
       },
       {
-        "title": "Day 21: | FULL EXAM SIMULATION",
+        "title": "Day 21 — FULL EXAM SIMULATION",
         "load": "Standard",
         "tasks": [
           {

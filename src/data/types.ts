@@ -5,8 +5,8 @@ export interface Task {
   kind: Kind;
   ref?: string;
   cluster?: string;
-  // The original source entries remain available for transparent grouping
-  // and for migration. Only the resulting Task is a checkable quest.
+  // Linked subtopics and supporting details stay nested under their main task.
+  // sourceIds retains the complete source mapping for migration and traceability.
   id?: string;
   members?: { ref: string; title: string }[];
   sourceIds?: string[];

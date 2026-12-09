@@ -5445,7 +5445,7 @@
             "id": "organs-d02-theory-006",
             "title": "Dissect and identify parotid region (facial nerve branches, Stensen's duct).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d02-theory-006",
             "sourceIds": [
               "organs-d02-theory-006"
@@ -5456,7 +5456,7 @@
             "id": "organs-d02-theory-007",
             "title": "Dissect and identify submandibular triangle (gland, Wharton's duct, lingual nerve).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d02-theory-007",
             "sourceIds": [
               "organs-d02-theory-007"
@@ -5467,7 +5467,7 @@
             "id": "organs-d02-theory-008",
             "title": "Dissect and identify posterior pharynx (constrictors, Killian's gap).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d02-theory-008",
             "sourceIds": [
               "organs-d02-theory-008"
@@ -5539,7 +5539,7 @@
             "id": "organs-d03-theory-006",
             "title": "Dissect and identify isthmus of the fauces, palatoglossal and palatopharyngeal arches, tonsillar fossa, deep cervical nodes (jugulodigastric).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d03-theory-006",
             "sourceIds": [
               "organs-d03-theory-006"
@@ -5550,7 +5550,7 @@
             "id": "organs-d03-theory-008",
             "title": "Dissect and identify oesophagus through neck, thorax and diaphragm (relations, 3 constrictions).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d03-theory-008",
             "sourceIds": [
               "organs-d03-theory-008"
@@ -5810,7 +5810,7 @@
             "id": "organs-d06-theory-007",
             "title": "Dissect and identify liver (surfaces, lobes, ligaments, porta hepatis, IVC groove, ligamentum teres and venosum).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d06-theory-007",
             "sourceIds": [
               "organs-d06-theory-007"
@@ -5893,7 +5893,7 @@
             "id": "organs-d07-theory-008",
             "title": "Dissect and identify pancreas (head, neck, body, tail, duct, relations).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d07-theory-008",
             "sourceIds": [
               "organs-d07-theory-008"
@@ -5976,7 +5976,7 @@
             "id": "organs-d08-theory-008",
             "title": "Dissect and identify spleen in situ (left hypochondrium, ligaments).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d08-theory-008",
             "sourceIds": [
               "organs-d08-theory-008"
@@ -6203,7 +6203,7 @@
             "id": "organs-d11-theory-006",
             "title": "Dissect and identify trachea and the right and left main bronchi.",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d11-theory-006",
             "sourceIds": [
               "organs-d11-theory-006"
@@ -6214,7 +6214,7 @@
             "id": "organs-d11-theory-007",
             "title": "Dissect and identify lungs (lobes, fissures, hilum and root contents, surfaces).",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "ref": "organs-d11-theory-007",
             "sourceIds": [
               "organs-d11-theory-007"

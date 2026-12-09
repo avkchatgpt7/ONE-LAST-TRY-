@@ -66,19 +66,19 @@
           },
           {
             "id": "anat-d01-practical-017",
-            "title": "Identify 9 regions of the upper limb: regio deltoidea, brachii anterior, brachii posterior, cubiti anterior, cubiti posterior, antebrachii anterior, antebrachii posterior, dorsum manus, palma manus.",
+            "title": "Identify the nine regions of the upper limb: regio deltoidea, brachii anterior, brachii posterior, cubiti anterior, cubiti posterior, antebrachii anterior, antebrachii posterior, dorsum manus, palma manus.",
             "guide": "- [PHOTO] 9 regions of the upper limb: regio deltoidea, brachii anterior, brachii posterior, cubiti",
             "kind": "practical"
           },
           {
             "id": "anat-d01-practical-020",
-            "title": "Identify 8 regions of the lower limb: regio glutea, femoralis anterior, femoralis posterior, cruris anterior, cruris posterior, calcanea, dorsum pedis, planta pedis.",
+            "title": "Identify the eight regions of the lower limb: regio glutea, femoralis anterior, femoralis posterior, cruris anterior, cruris posterior, calcanea, dorsum pedis, planta pedis.",
             "guide": "- [PHOTO] 8 regions of the lower limb: regio glutea, femoralis anterior, femoralis posterior, cruris",
             "kind": "practical"
           },
           {
             "id": "anat-d01-practical-022",
-            "title": "Identify 3 parts of an opened joint: capsula, cartilago articularis, cavitas.",
+            "title": "Identify the three parts of an opened joint: capsula, cartilago articularis, cavitas.",
             "guide": "- [SPEC] 3 parts of an opened joint: capsula, cartilago articularis, cavitas.",
             "kind": "practical"
           },
@@ -90,7 +90,7 @@
           },
           {
             "id": "anat-d01-practical-024",
-            "title": "Identify Skin incision line: acromion, then epicondylus lateralis humeri, then processus styloideus radii (route, not a pin).",
+            "title": "Trace the upper-limb surface incision line: acromion, then epicondylus lateralis humeri, then processus styloideus radii (route, not a pin).",
             "guide": "- [PHOTO] Skin incision line: acromion, then epicondylus lateralis humeri, then processus",
             "kind": "practical"
           },
@@ -3414,19 +3414,19 @@
           },
           {
             "id": "organs-d02-theory-006",
-            "title": "Parotid region (facial nerve branches, Stensen's duct).",
+            "title": "Dissect and identify parotid region (facial nerve branches, Stensen's duct).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "organs-d02-theory-007",
-            "title": "Submandibular triangle (gland, Wharton's duct, lingual nerve).",
+            "title": "Dissect and identify submandibular triangle (gland, Wharton's duct, lingual nerve).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "organs-d02-theory-008",
-            "title": "Posterior pharynx (constrictors, Killian's gap).",
+            "title": "Dissect and identify posterior pharynx (constrictors, Killian's gap).",
             "guide": "",
             "kind": "practical"
           }
@@ -3468,15 +3468,15 @@
           },
           {
             "id": "organs-d03-theory-006",
-            "title": "Isthmus of the fauces, palatoglossal and palatopharyngeal arches, tonsillar fossa, deep cervical nodes (jugulodigastric).",
+            "title": "Dissect and identify isthmus of the fauces, palatoglossal and palatopharyngeal arches, tonsillar fossa, deep cervical nodes (jugulodigastric).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "organs-d03-theory-008",
-            "title": "Oesophagus through neck, thorax and diaphragm (relations, 3 constrictions).",
+            "title": "Dissect and identify oesophagus through neck, thorax and diaphragm (relations, 3 constrictions).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           }
         ]
       },
@@ -3624,9 +3624,9 @@
           },
           {
             "id": "organs-d06-theory-007",
-            "title": "Liver (surfaces, lobes, ligaments, porta hepatis, IVC groove, ligamentum teres and venosum).",
+            "title": "Dissect and identify liver (surfaces, lobes, ligaments, porta hepatis, IVC groove, ligamentum teres and venosum).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           }
         ]
       },
@@ -3672,9 +3672,9 @@
           },
           {
             "id": "organs-d07-theory-008",
-            "title": "Pancreas (head, neck, body, tail, duct, relations).",
+            "title": "Dissect and identify pancreas (head, neck, body, tail, duct, relations).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           }
         ]
       },
@@ -3720,9 +3720,9 @@
           },
           {
             "id": "organs-d08-theory-008",
-            "title": "Spleen in situ (left hypochondrium, ligaments).",
+            "title": "Dissect and identify spleen in situ (left hypochondrium, ligaments).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           }
         ]
       },
@@ -3852,15 +3852,15 @@
           },
           {
             "id": "organs-d11-theory-006",
-            "title": "Trachea and the right and left main bronchi.",
+            "title": "Dissect and identify trachea and the right and left main bronchi.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "organs-d11-theory-007",
-            "title": "Lungs (lobes, fissures, hilum and root contents, surfaces).",
+            "title": "Dissect and identify lungs (lobes, fissures, hilum and root contents, surfaces).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           }
         ]
       },
@@ -7908,27 +7908,27 @@
           },
           {
             "id": "neuro-d01-practical-018",
-            "title": "Practical (40 min), Dissection 1 and Practical 1 skull:",
+            "title": "Neuroanatomy specimen practical: orientation, skull fossae, dura mater",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d01-theory-019",
-            "title": "Revision of the skull. Find the anterior, middle and posterior cranial fossae on the internal base.",
+            "title": "Practical: Revision of the skull. Find the anterior, middle and posterior cranial fossae on the internal base.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d01-theory-021",
-            "title": "Landmarks: crista galli, cribriform plate, lesser wing of sphenoid, sella turcica, clivus, petrous ridge, foramen magnum.",
+            "title": "Practical: Landmarks: crista galli, cribriform plate, lesser wing of sphenoid, sella turcica, clivus, petrous ridge, foramen magnum.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d01-theory-023",
-            "title": "Mark where falx, tentorium and falx cerebelli attach.",
+            "title": "Practical: Mark where falx, tentorium and falx cerebelli attach.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d01-practical-024",
@@ -8046,37 +8046,37 @@
           },
           {
             "id": "neuro-d02-practical-021",
-            "title": "Practical (40 min), Dissection 1 and Practical 1:",
+            "title": "Neuroanatomy specimen practical: arachnoid, sinuses, basal arteries, foramen names",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d02-theory-022",
-            "title": "Clean the soft meninges on the basal surface of the brain (14 min).",
+            "title": "Practical: Clean the soft meninges on the basal surface of the brain (14 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d02-theory-023",
             "title": "Identify the vertebral arteries, basilar artery, internal carotid artery, their branches and the circle (5 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d02-theory-025",
-            "title": "Show the places where the cranial nerves appear at the base of the brain (3 min, first pass, positions only. The full table is Day 7).",
+            "title": "Practical: Show the places where the cranial nerves appear at the base of the brain (3 min, first pass, positions only. The full table is Day 7).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d02-theory-027",
-            "title": "Macro description of the meninges and the base of the brain (3 min, Rule 10).",
+            "title": "Practical: Macro description of the meninges and the base of the brain (3 min, Rule 10).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d02-practical-028",
-            "title": "Skull ladder rung 1 (10 min): recite foramen NAMES only, anterior to posterior (contents come later).",
+            "title": "Practical: Skull ladder rung 1 (10 min): recite foramen NAMES only, anterior to posterior (contents come later).",
             "guide": "",
             "kind": "practical"
           },
@@ -8202,39 +8202,39 @@
           },
           {
             "id": "neuro-d03-practical-022",
-            "title": "Practical (40 min), Dissection 3 and Practical 3 spinal cord:",
+            "title": "Neuroanatomy specimen practical: spinal cord i: form, envelopes, grey matter",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d03-practical-023",
-            "title": "Study the parts, meninges and blood supply on the specimen or model. Look at the external features. Include the macro description of the spinal cord (3 min, Rule 10).",
+            "title": "Practical: Study the parts, meninges and blood supply on the specimen or model. Look at the external features. Include the macro description of the spinal cord (3 min, Rule 10).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d03-theory-025",
-            "title": "Four cross-sections (cervical, thoracic, lumbar, sacral). Tell them apart by the amount of white vs grey matter, horn shape and presence of a lateral horn.",
+            "title": "Practical: Four cross-sections (cervical, thoracic, lumbar, sacral). Tell them apart by the amount of white vs grey matter, horn shape and presence of a lateral horn.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d03-slide-027",
-            "title": "Slide 6 (HE): butterfly of grey matter, large multipolar motor neurons in the anterior horn, central canal lined by ependyma, wide anterior fissure, white matter with myelinated fibres in cross-section, pia on the surface.",
+            "title": "Practical: Slide 6 (HE): butterfly of grey matter, large multipolar motor neurons in the anterior horn, central canal lined by ependyma, wide anterior fissure, white matter with myelinated fibres in cross-section, pia on the surface.",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d03-slide-030",
-            "title": "Slide 7 (AgNO3): neurofibrils in the cell bodies and processes, axons dark.",
+            "title": "Practical: Slide 7 (AgNO3): neurofibrils in the cell bodies and processes, axons dark.",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d03-theory-031",
-            "title": "Method: low power first, then high power. Draw and label each slide, then write the 4-line description (Rule 9).",
+            "title": "Practical: Method: low power first, then high power. Draw and label each slide, then write the 4-line description (Rule 9).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d03-drill-033",
@@ -8340,33 +8340,33 @@
           },
           {
             "id": "neuro-d04-practical-018",
-            "title": "Practical (40 min), Dissection 3 and Practical 3:",
+            "title": "Neuroanatomy specimen practical: spinal cord ii: white matter, spinal nerve, ganglion",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d04-practical-019",
-            "title": "Spinal nerves and the structure of grey and white matter on the specimen or model, and the reflex arc (15 min).",
+            "title": "Practical: Spinal nerves and the structure of grey and white matter on the specimen or model, and the reflex arc (15 min).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d04-slide-021",
-            "title": "Slide 8 (HE): large round pseudounipolar neurons, rings of satellite cells, capsule, fibre bundles between the cell groups.",
+            "title": "Practical: Slide 8 (HE): large round pseudounipolar neurons, rings of satellite cells, capsule, fibre bundles between the cell groups.",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d04-slide-023",
-            "title": "Slide 9 (AgNO3): neurons with neurofibrils, the stem process of the neuron.",
+            "title": "Practical: Slide 9 (AgNO3): neurons with neurofibrils, the stem process of the neuron.",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d04-theory-024",
             "title": "Draw each slide and write the 4-line description (Rule 9).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d04-drill-025",
@@ -8466,39 +8466,39 @@
           },
           {
             "id": "neuro-d05-practical-025",
-            "title": "Practical (40 min), Dissection 3 and Practical 3:",
+            "title": "Neuroanatomy specimen practical: medulla oblongata, ix, x (level 1), xi, xii",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d05-theory-026",
-            "title": "Examine the basal surface of the medulla on the left half of the brain. Point to the nuclei positions and to the exits of IX, X, XI and XII (12 min).",
+            "title": "Practical: Examine the basal surface of the medulla on the left half of the brain. Point to the nuclei positions and to the exits of IX, X, XI and XII (12 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d05-theory-028",
-            "title": "Medulla in cross-section at 3 levels: pyramidal decussation, sensory decussation, mid- olive (11 min, including thread 1).",
+            "title": "Practical: Medulla in cross-section at 3 levels: pyramidal decussation, sensory decussation, mid- olive (11 min, including thread 1).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d05-drill-030",
-            "title": "○ Pathway thread 1 (4 min): on the sensory decussation section, point to the internal arcuate fibres and the medial lemniscus. On the olive-level section, point to the spinal trigeminal tract and nucleus and say \"face pain and temperature end here\". Tied together on Day 18.",
+            "title": "Practical: ○ Pathway thread 1 (4 min): on the sensory decussation section, point to the internal arcuate fibres and the medial lemniscus. On the olive-level section, point to the spinal trigeminal tract and nucleus and say \"face pain and temperature end here\". Tied together on Day 18.",
             "guide": "",
-            "kind": "drill"
+            "kind": "practical"
           },
           {
             "id": "neuro-d05-practical-034",
-            "title": "Skull ladder: foramen magnum, hypoglossal canal, jugular foramen (5 min).",
+            "title": "Practical: Skull ladder: foramen magnum, hypoglossal canal, jugular foramen (5 min).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d05-theory-035",
-            "title": "Start the master table of the 12 cranial nerves (7 min). Columns: nerve, type, nucleus, exit from the brain, skull opening. Add rows IX, X, XI, XII.",
+            "title": "Practical: Start the master table of the 12 cranial nerves (7 min). Columns: nerve, type, nucleus, exit from the brain, skull opening. Add rows IX, X, XI, XII.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d05-practical-037",
@@ -8628,37 +8628,37 @@
           },
           {
             "id": "neuro-d06-practical-020",
-            "title": "Practical (40 min), Dissection 3 and Practical 3:",
+            "title": "Neuroanatomy specimen practical: pons, v, vi, vii, viii (level 1)",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d06-theory-021",
-            "title": "Examine the basal surface of the pons on the left half of the brain (8 min).",
+            "title": "Practical: Examine the basal surface of the pons on the left half of the brain (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d06-theory-022",
-            "title": "Show where the nuclei lie and where V to VIII exit (8 min).",
+            "title": "Practical: Show where the nuclei lie and where V to VIII exit (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d06-theory-023",
-            "title": "Cross-sections at mid-pons and the pontomedullary junction (11 min, including thread 2).",
+            "title": "Practical: Cross-sections at mid-pons and the pontomedullary junction (11 min, including thread 2).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d06-drill-024",
-            "title": "○ Pathway thread 2 (5 min): on the pontomedullary section, point to the cochlear nuclei, vestibular nuclei, trapezoid body and principal sensory nucleus of V. Say that VIII enters at the cerebellopontine angle. Tied together on Days 18 and 20.",
+            "title": "Practical: ○ Pathway thread 2 (5 min): on the pontomedullary section, point to the cochlear nuclei, vestibular nuclei, trapezoid body and principal sensory nucleus of V. Say that VIII enters at the cerebellopontine angle. Tied together on Days 18 and 20.",
             "guide": "",
-            "kind": "drill"
+            "kind": "practical"
           },
           {
             "id": "neuro-d06-practical-027",
-            "title": "Skull ladder: foramina rotundum and ovale, internal acoustic meatus (8 min).",
+            "title": "Practical: Skull ladder: foramina rotundum and ovale, internal acoustic meatus (8 min).",
             "guide": "",
             "kind": "practical"
           },
@@ -8778,45 +8778,45 @@
           },
           {
             "id": "neuro-d07-practical-017",
-            "title": "Practical (40 min), Dissection 3 and Practical 3:",
+            "title": "Neuroanatomy specimen practical: midbrain, iii, iv, whole brainstem consolidation",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d07-practical-018",
-            "title": "Prepare III and IV on the specimen. Show pedunculus cerebri and tectum. Show the red nucleus, substantia nigra, superior and inferior colliculi, and the ascending and descending tracts in cross-section at the inferior and superior colliculus levels (14 min).",
+            "title": "Practical: Prepare III and IV on the specimen. Show pedunculus cerebri and tectum. Show the red nucleus, substantia nigra, superior and inferior colliculi, and the ascending and descending tracts in cross-section at the inferior and superior colliculus levels (14 min).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d07-practical-021",
-            "title": "Skull ladder: superior orbital fissure, optic canal (3 min). Then skull pin drill (5 min):",
+            "title": "Practical: Skull ladder: superior orbital fissure, optic canal (3 min). Then skull pin drill (5 min):",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d07-theory-022",
-            "title": "every foramen learned so far, with contents.",
+            "title": "Practical: every foramen learned so far, with contents.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d07-theory-023",
-            "title": "All cranial nerve exits on the base of the brain (4 min).",
+            "title": "Practical: All cranial nerve exits on the base of the brain (4 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d07-theory-024",
-            "title": "Sagittal incision through the brainstem. Separate the right half and distinguish midbrain, pons and medulla (6 min).",
+            "title": "Practical: Sagittal incision through the brainstem. Separate the right half and distinguish midbrain, pons and medulla (6 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d07-theory-026",
-            "title": "Cross-sections ladder, 8 levels, with the 3 key structures at each (8 min).",
+            "title": "Practical: Cross-sections ladder, 8 levels, with the 3 key structures at each (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d07-drill-027",
@@ -8892,7 +8892,7 @@
           },
           {
             "id": "neuro-d08-practical-011",
-            "title": "Practical (40 min), Dissection 2 and Practical 2 cerebellum part:",
+            "title": "Neuroanatomy specimen practical: cerebellum i: surface and cortex",
             "guide": "",
             "kind": "practical"
           },
@@ -8904,33 +8904,33 @@
           },
           {
             "id": "neuro-d08-slide-014",
-            "title": "Slide 4 (HE): folia, pale molecular layer with few cells, a single row of large flask-shaped",
+            "title": "Practical: Slide 4 (HE): folia, pale molecular layer with few cells, a single row of large flask-shaped",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d08-theory-015",
-            "title": "Purkinje cells, dense granular layer, white matter core.",
+            "title": "Practical: Purkinje cells, dense granular layer, white matter core.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d08-slide-016",
-            "title": "Slide 5 (AgNO3): Purkinje cells with flat espalier dendritic trees, basket fibres around the",
+            "title": "Practical: Slide 5 (AgNO3): Purkinje cells with flat espalier dendritic trees, basket fibres around the",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d08-theory-017",
-            "title": "Purkinje cell bodies.",
+            "title": "Practical: Purkinje cell bodies.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d08-theory-018",
             "title": "Draw both slides and write the 4-line descriptions (Rule 9).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d08-drill-019",
@@ -9024,33 +9024,33 @@
           },
           {
             "id": "neuro-d09-practical-018",
-            "title": "Practical (40 min), Dissection 2 and Practical 2:",
+            "title": "Neuroanatomy specimen practical: cerebellum ii and fourth ventricle",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d09-theory-019",
-            "title": "Open the 4th ventricle with a sagittal section through the vermis.",
+            "title": "Practical: Open the 4th ventricle with a sagittal section through the vermis.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d09-theory-020",
-            "title": "Remove the right hemisphere by cutting the peduncles.",
+            "title": "Practical: Remove the right hemisphere by cutting the peduncles.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d09-theory-021",
-            "title": "Distinguish the individual parts of the floor.",
+            "title": "Practical: Distinguish the individual parts of the floor.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d09-theory-022",
-            "title": "Horizontal sections of the right hemisphere: cortex, corpus medullare, nuclei.",
+            "title": "Practical: Horizontal sections of the right hemisphere: cortex, corpus medullare, nuclei.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d09-drill-023",
@@ -9132,21 +9132,21 @@
           },
           {
             "id": "neuro-d10-practical-013",
-            "title": "Practical (40 min), Dissection 2 and Practical 2 diencephalon part:",
+            "title": "Neuroanatomy specimen practical: diencephalon i: thalamus, epithalamus, metathalamus",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d10-theory-014",
-            "title": "Thalamus on sagittal and horizontal sections. Epithalamus and metathalamus on the specimen.",
+            "title": "Practical: Thalamus on sagittal and horizontal sections. Epithalamus and metathalamus on the specimen.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d10-theory-016",
             "title": "Locate the parts of the diencephalon: thalamus, epithalamus, hypothalamus, metathalamus.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d10-practical-018",
@@ -9204,7 +9204,7 @@
           },
           {
             "id": "neuro-d11-practical-011",
-            "title": "Practical (40 min), Dissection 2 and Practical 2: present the tela choroidea and plexus choroideus of the 3rd ventricle. Study its walls: adhesio interthalamica, aqueductus cerebri, hypothalamus and mammillary bodies on the midline view.",
+            "title": "Neuroanatomy specimen practical: diencephalon ii: hypothalamus, subthalamus, third ventricle",
             "guide": "",
             "kind": "practical"
           },
@@ -9276,33 +9276,33 @@
           },
           {
             "id": "neuro-d12-practical-012",
-            "title": "Practical (40 min), Dissection 1 and Practical 1 telencephalon surface:",
+            "title": "Neuroanatomy specimen practical: cortex i: sulci and gyri",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d12-theory-013",
-            "title": "Overview of the brain, with the macro description of the cerebrum (7 min, including 3 min for Rule 10).",
+            "title": "Practical: Overview of the brain, with the macro description of the cerebrum (7 min, including 3 min for Rule 10).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d12-theory-015",
-            "title": "Study the sulci and gyri on the superolateral and inferior surfaces of the left hemisphere (10 min).",
+            "title": "Practical: Study the sulci and gyri on the superolateral and inferior surfaces of the left hemisphere (10 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d12-theory-017",
-            "title": "Remove the frontal, parietal and temporal opercula to see the insula (8 min).",
+            "title": "Practical: Remove the frontal, parietal and temporal opercula to see the insula (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d12-theory-018",
-            "title": "Horizontal sections of the right hemisphere down to the level of the corpus callosum, to see the sulci and gyri on the medial surface of the left hemisphere, first pass (7 min).",
+            "title": "Practical: Horizontal sections of the right hemisphere down to the level of the corpus callosum, to see the sulci and gyri on the medial surface of the left hemisphere, first pass (7 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d12-practical-020",
@@ -9384,39 +9384,39 @@
           },
           {
             "id": "neuro-d13-practical-014",
-            "title": "Practical (40 min), Dissection 1 and Practical:",
+            "title": "Neuroanatomy specimen practical: cortex ii: microscopy, localization, asymmetry",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d13-slide-015",
-            "title": "Slide 1 (HE): cortex layers and pyramidal cells.",
+            "title": "Practical: Slide 1 (HE): cortex layers and pyramidal cells.",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d13-slide-016",
-            "title": "Slide 2 (AgNO3): silver-stained pyramidal neurons with apical dendrites.",
+            "title": "Practical: Slide 2 (AgNO3): silver-stained pyramidal neurons with apical dendrites.",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d13-slide-017",
-            "title": "Slide 3 (Au sublimate): astrocytes with their processes.",
+            "title": "Practical: Slide 3 (Au sublimate): astrocytes with their processes.",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d13-theory-018",
             "title": "Draw each slide and write the 4-line description (Rule 9).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d13-theory-019",
-            "title": "Dynamic localization of functions and hemispheric lateralization: mark the areas on the specimen, then label the localization map from memory.",
+            "title": "Practical: Dynamic localization of functions and hemispheric lateralization: mark the areas on the specimen, then label the localization map from memory.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d13-drill-021",
@@ -9480,39 +9480,39 @@
           },
           {
             "id": "neuro-d14-practical-012",
-            "title": "Practical (40 min), Dissections 1 and 2, Practical 1 and 2:",
+            "title": "Neuroanatomy specimen practical: corpus callosum, commissures, lateral ventricle, csf",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d14-theory-013",
-            "title": "Examine the entire upper surface of the corpus callosum, the indusium griseum, and the striae longitudinales medialis and lateralis (8 min).",
+            "title": "Practical: Examine the entire upper surface of the corpus callosum, the indusium griseum, and the striae longitudinales medialis and lateralis (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d14-theory-015",
-            "title": "Open the right lateral ventricle. Distinguish cornu anterior, pars centralis, cornu posterior.",
+            "title": "Practical: Open the right lateral ventricle. Distinguish cornu anterior, pars centralis, cornu posterior.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d14-theory-016",
             "title": "Demonstrate the plexus choroideus and the interventricular foramen (12 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d14-theory-017",
-            "title": "Open the left lateral ventricle and cut the truncus of the corpus callosum (5 min).",
+            "title": "Practical: Open the left lateral ventricle and cut the truncus of the corpus callosum (5 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d14-theory-018",
-            "title": "Medial surface revisit (10 min).",
+            "title": "Practical: Medial surface revisit (10 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d14-practical-019",
@@ -9570,33 +9570,33 @@
           },
           {
             "id": "neuro-d15-practical-011",
-            "title": "Practical (40 min), Dissections 1 and 2, Practical 1 and 2:",
+            "title": "Neuroanatomy specimen practical: limbic system, hippocampus, fornix",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d15-theory-012",
-            "title": "Open the cornu inferior: pes hippocampi, trigonum collaterale, calcar avis, gyrus fasciolaris, gyrus dentatus (12 min).",
+            "title": "Practical: Open the cornu inferior: pes hippocampi, trigonum collaterale, calcar avis, gyrus fasciolaris, gyrus dentatus (12 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d15-theory-014",
             "title": "Demonstrate the fornix and its parts: columnae fornicis, corpus, crura (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d15-theory-015",
-            "title": "Make a median incision through the splenium corporis callosi and the arch. Make a second transverse incision through the right side of the corpus fornicis. Separate the right part of the fornix along with parts of the occipital and temporal lobes of the right hemisphere (8 min).",
+            "title": "Practical: Make a median incision through the splenium corporis callosi and the arch. Make a second transverse incision through the right side of the corpus fornicis. Separate the right part of the fornix along with parts of the occipital and temporal lobes of the right hemisphere (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d15-theory-019",
             "title": "Demonstrate the parahippocampal gyrus and the medial and lateral occipitotemporal gyri. Study the limbic lobe (7 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d15-practical-021",
@@ -9684,27 +9684,27 @@
           },
           {
             "id": "neuro-d16-practical-014",
-            "title": "Practical (40 min), Dissection 1 and Practical 1 and 2:",
+            "title": "Neuroanatomy specimen practical: white matter and internal capsule",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d16-theory-015",
-            "title": "Present the fibrous systems of the white matter by unravelling the left hemisphere: fibrae arcuatae, fasciculus longitudinalis superior, fasciculus longitudinalis inferior (15 min).",
+            "title": "Practical: Present the fibrous systems of the white matter by unravelling the left hemisphere: fibrae arcuatae, fasciculus longitudinalis superior, fasciculus longitudinalis inferior (15 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d16-theory-017",
-            "title": "Make the fasciculus uncinatus, radiatio optica and cingulum on the medial surface of the left hemisphere (12 min).",
+            "title": "Practical: Make the fasciculus uncinatus, radiatio optica and cingulum on the medial surface of the left hemisphere (12 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d16-theory-019",
-            "title": "Horizontal section: internal capsule with its limbs (13 min).",
+            "title": "Practical: Horizontal section: internal capsule with its limbs (13 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d16-drill-020",
@@ -9768,27 +9768,27 @@
           },
           {
             "id": "neuro-d17-practical-012",
-            "title": "Practical (40 min), Dissection 2 and Practical 2:",
+            "title": "Neuroanatomy specimen practical: basal nuclei and cerebral veins",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d17-theory-013",
-            "title": "Make horizontal incisions through the right hemisphere to demonstrate the corpus striatum, capsula interna et externa, putamen and claustrum (15 min).",
+            "title": "Practical: Make horizontal incisions through the right hemisphere to demonstrate the corpus striatum, capsula interna et externa, putamen and claustrum (15 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d17-theory-015",
-            "title": "Separate the frontal part of the right hemisphere to show the nucleus caudatus, the lateral wall of the 3rd ventricle and the rhinencephalon (13 min).",
+            "title": "Practical: Separate the frontal part of the right hemisphere to show the nucleus caudatus, the lateral wall of the 3rd ventricle and the rhinencephalon (13 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d17-theory-017",
-            "title": "Study the extrapyramidal system, rhinencephalon, commissura anterior, area subcallosa, gyrus paraterminalis and lobus pyriformis (12 min).",
+            "title": "Practical: Study the extrapyramidal system, rhinencephalon, commissura anterior, area subcallosa, gyrus paraterminalis and lobus pyriformis (12 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d17-drill-019",
@@ -9876,7 +9876,7 @@
           },
           {
             "id": "neuro-d18-practical-020",
-            "title": "Practical (40 min):",
+            "title": "Neuroanatomy specimen practical: pathways i: sensory (touch, deep sensation, pain, temperature,",
             "guide": "",
             "kind": "practical"
           },
@@ -9884,13 +9884,13 @@
             "id": "neuro-d18-theory-021",
             "title": "Trace each pathway on the cord, medulla, pons, midbrain, thalamus, capsule and cortex images from Days 3-17 (25 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d18-theory-023",
-            "title": "Compare the body pathways with the face pathway (10 min).",
+            "title": "Practical: Compare the body pathways with the face pathway (10 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d18-practical-024",
@@ -9990,7 +9990,7 @@
           },
           {
             "id": "neuro-d19-practical-016",
-            "title": "Practical (40 min):",
+            "title": "Neuroanatomy specimen practical: pathways ii: motor (pyramidal, oculomotor, extrapyramidal)",
             "guide": "",
             "kind": "practical"
           },
@@ -9998,25 +9998,25 @@
             "id": "neuro-d19-theory-017",
             "title": "Trace the corticospinal tract through all levels, drawing it from cortex to anterior horn as you go (12 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d19-theory-019",
             "title": "Trace the horizontal gaze pathway on the pons section and draw the circuit (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d19-practical-020",
-            "title": "Review the basal nuclei, red nucleus and nigra on specimens (10 min).",
+            "title": "Practical: Review the basal nuclei, red nucleus and nigra on specimens (10 min).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d19-theory-021",
-            "title": "Place each descending tract on a cord section (10 min).",
+            "title": "Practical: Place each descending tract on a cord section (10 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d19-drill-022",
@@ -10098,7 +10098,7 @@
           },
           {
             "id": "neuro-d20-practical-014",
-            "title": "Practical (40 min):",
+            "title": "Neuroanatomy specimen practical: auditory and vestibular routes, senses sheet",
             "guide": "",
             "kind": "practical"
           },
@@ -10106,19 +10106,19 @@
             "id": "neuro-d20-theory-015",
             "title": "Trace both routes on the brainstem sections. Locate the inferior colliculus, medial geniculate body and sublenticular fibres (12 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d20-theory-017",
-            "title": "Check the exits of VII, IX and X on the base of the brain and on the skull (Level 1 only, 8 min).",
+            "title": "Practical: Check the exits of VII, IX and X on the base of the brain and on the skull (Level 1 only, 8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d20-theory-019",
-            "title": "Build a one-page senses sheet: smell, taste (solitary nucleus to VPM to insula), vision (six stations), hearing and balance. Each is receptor, nerve, nuclei, thalamus, cortex (20 min).",
+            "title": "Practical: Build a one-page senses sheet: smell, taste (solitary nucleus to VPM to insula), vision (six stations), hearing and balance. Each is receptor, nerve, nuclei, thalamus, cortex (20 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d20-drill-022",
@@ -10206,57 +10206,57 @@
           },
           {
             "id": "neuro-d21-practical-010",
-            "title": "Practical and mock (63 min):",
+            "title": "Neuroanatomy specimen practical: arterial territories, skull and pin check, mock",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d21-practical-011",
-            "title": "Skull ladder, full recheck including the external base and orbit, run as a skull pin test with contents (8 min).",
+            "title": "Practical: Skull ladder, full recheck including the external base and orbit, run as a skull pin test with contents (8 min).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d21-theory-013",
-            "title": "Brain base: all cranial nerve exits and the circle of Willis, run as a meninges and base pin test, plus the macro description of the meninges (8 min).",
+            "title": "Practical: Brain base: all cranial nerve exits and the circle of Willis, run as a meninges and base pin test, plus the macro description of the meninges (8 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d21-practical-015",
-            "title": "Sulci and gyri pin test on the specimen (4 min), plus the macro description of the cerebrum (3 min).",
+            "title": "Practical: Sulci and gyri pin test on the specimen (4 min), plus the macro description of the cerebrum (3 min).",
             "guide": "",
             "kind": "practical"
           },
           {
             "id": "neuro-d21-theory-017",
-            "title": "Macro descriptions of the cerebellum and the medulla spinalis, 3 min each (6 min).",
+            "title": "Practical: Macro descriptions of the cerebellum and the medulla spinalis, 3 min each (6 min).",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d21-slide-018",
-            "title": "Slide identification drill, slides 1 to 9, 90 seconds each, with a 1-line description each (14 min).",
+            "title": "Practical: Slide identification drill, slides 1 to 9, 90 seconds each, with a 1-line description each (14 min).",
             "guide": "",
-            "kind": "slide"
+            "kind": "practical"
           },
           {
             "id": "neuro-d21-theory-020",
-            "title": "Timed 20 min CNS essay on the internal capsule or cerebellum, using the five headings.",
+            "title": "Practical: Timed 20 min CNS essay on the internal capsule or cerebellum, using the five headings.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d21-theory-021",
-            "title": "Catch-up (7 min): clear any spillover items from earlier days.",
+            "title": "Practical: Catch-up (7 min): clear any spillover items from earlier days.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d21-theory-022",
-            "title": "Output (5 min): Write your weak list (maximum 10 items). These go into Part 2 warm- ups.",
+            "title": "Practical: Output (5 min): Write your weak list (maximum 10 items). These go into Part 2 warm- ups.",
             "guide": "",
-            "kind": "theory"
+            "kind": "practical"
           },
           {
             "id": "neuro-d21-drill-024",

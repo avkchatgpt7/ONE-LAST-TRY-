@@ -6,16 +6,16 @@ import type { Kind, Subject, Task } from "./types";
 export * from "./types";
 
 export const SUBJECTS: Subject[] = [anatomy, bulgarian, organs, micro, neuro, social];
-export const NIGHTS = 25;
-export const START = new Date(2026, 11, 6);
+export const NIGHTS = 21;
+export const START = new Date(2026, 11, 9);
 
-export const dateOf = (day: number) => new Date(2026, 11, day + 5);
+export const dateOf = (day: number) => new Date(2026, 11, day + 8);
 export const fmtDate = (d: Date) =>
   d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }).toUpperCase().replace(/,/g, "");
 
 export function campaignClock(now = new Date()) {
   const a = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  const diff = Math.round((a - Date.UTC(2026, 11, 6)) / 86400000) + 1;
+  const diff = Math.round((a - Date.UTC(2026, 11, 9)) / 86400000) + 1;
   return { night: Math.min(NIGHTS, Math.max(1, diff)), phase: diff < 1 ? "pre" : diff > NIGHTS ? "post" : "live", tminus: 1 - diff };
 }
 

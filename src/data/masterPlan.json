@@ -7003,42 +7003,26 @@
             "kind": "theory",
             "ref": "organs-d21-theory-011",
             "sourceIds": [
-              "organs-d21-theory-011"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-exam-012",
-            "title": "Repeat this cycle: practical mock (4 random slides), theory mock (one timed essay plus",
-            "guide": "",
-            "kind": "exam",
-            "ref": "organs-d21-exam-012",
-            "sourceIds": [
-              "organs-d21-exam-012"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-drill-013",
-            "title": "5 viva questions), Return list day, weak-spot day (mistake log and look-alike pairs), and sweep day (all 56 slides plus 8 topic blurts).",
-            "guide": "",
-            "kind": "drill",
-            "ref": "organs-d21-drill-013",
-            "sourceIds": [
-              "organs-d21-drill-013"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-exam-015",
-            "title": "The last two days before the practical exam should be mostly histology mocks, one per system.",
-            "guide": "",
-            "kind": "exam",
-            "ref": "organs-d21-exam-015",
-            "sourceIds": [
+              "organs-d21-theory-011",
+              "organs-d21-exam-012",
+              "organs-d21-drill-013",
               "organs-d21-exam-015"
             ],
-            "sourceRefs": []
+            "sourceRefs": [],
+            "members": [
+              {
+                "ref": "organs-d21-exam-012",
+                "title": "Repeat this cycle: practical mock (4 random slides), theory mock (one timed essay plus"
+              },
+              {
+                "ref": "organs-d21-drill-013",
+                "title": "5 viva questions), Return list day, weak-spot day (mistake log and look-alike pairs), and sweep day (all 56 slides plus 8 topic blurts)."
+              },
+              {
+                "ref": "organs-d21-exam-015",
+                "title": "The last two days before the practical exam should be mostly histology mocks, one per system."
+              }
+            ]
           },
           {
             "id": "organs-d21-theory-017",
@@ -7047,31 +7031,21 @@
             "kind": "theory",
             "ref": "organs-d21-theory-017",
             "sourceIds": [
-              "organs-d21-theory-017"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-theory-018",
-            "title": "Fullest days: 2, 5, 14 and 21. Day 1 may run to about 100 min because of the",
-            "guide": "",
-            "kind": "theory",
-            "ref": "organs-d21-theory-018",
-            "sourceIds": [
-              "organs-d21-theory-018"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-exam-019",
-            "title": "orientation. Checkpoint days also run about 100 min.",
-            "guide": "",
-            "kind": "exam",
-            "ref": "organs-d21-exam-019",
-            "sourceIds": [
+              "organs-d21-theory-017",
+              "organs-d21-theory-018",
               "organs-d21-exam-019"
             ],
-            "sourceRefs": []
+            "sourceRefs": [],
+            "members": [
+              {
+                "ref": "organs-d21-theory-018",
+                "title": "Fullest days: 2, 5, 14 and 21. Day 1 may run to about 100 min because of the"
+              },
+              {
+                "ref": "organs-d21-exam-019",
+                "title": "orientation. Checkpoint days also run about 100 min."
+              }
+            ]
           },
           {
             "id": "organs-d21-theory-022",
@@ -7080,108 +7054,56 @@
             "kind": "theory",
             "ref": "organs-d21-theory-022",
             "sourceIds": [
-              "organs-d21-theory-022"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-theory-023",
-            "title": "○ Slide 13 (appendix) and Slide 16 (liver Van Gieson) come a day after their topics.",
-            "guide": "",
-            "kind": "theory",
-            "ref": "organs-d21-theory-023",
-            "sourceIds": [
-              "organs-d21-theory-023"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-drill-024",
-            "title": "Pair them with Slide 12 and Slides 14 and 15 in that day's warm-up.",
-            "guide": "",
-            "kind": "drill",
-            "ref": "organs-d21-drill-024",
-            "sourceIds": [
-              "organs-d21-drill-024"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-theory-025",
-            "title": "○ Slides 23 and 24 (adult lung) come on Day 9, two days before topic 66. This is deliberate. The adult lung is seen first, so the fetal lung slides (25, 26) on Day 11 make sense.",
-            "guide": "",
-            "kind": "theory",
-            "ref": "organs-d21-theory-025",
-            "sourceIds": [
-              "organs-d21-theory-025"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-hands",
-            "title": "Slide 52. Thyroid gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "ref": "organs-d21-theory-003",
-            "sourceIds": [
-              "organs-d21-theory-003"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-theory-004",
-            "title": "Slide 53. Suprarenal gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "ref": "organs-d21-theory-004",
-            "sourceIds": [
-              "organs-d21-theory-004"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-theory-005",
-            "title": "Slide 54. Suprarenal gland - Azan.",
-            "guide": "",
-            "kind": "slide",
-            "ref": "organs-d21-theory-005",
-            "sourceIds": [
-              "organs-d21-theory-005"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-practical-020",
-            "title": "If you fall behind: cut dissection to 10 min and keep the slides and the theory skeleton.",
-            "guide": "",
-            "kind": "practical",
-            "ref": "organs-d21-practical-020",
-            "sourceIds": [
-              "organs-d21-practical-020"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-practical-021",
-            "title": "Skipped dissection items go on the Return list, not into the next day.",
-            "guide": "",
-            "kind": "practical",
-            "ref": "organs-d21-practical-021",
-            "sourceIds": [
-              "organs-d21-practical-021"
-            ],
-            "sourceRefs": []
-          },
-          {
-            "id": "organs-d21-practical-028",
-            "title": "No lab access: use an atlas or dissection video for the same structures.",
-            "guide": "",
-            "kind": "practical",
-            "ref": "organs-d21-practical-028",
-            "sourceIds": [
+              "organs-d21-theory-022",
+              "organs-d21-theory-023",
+              "organs-d21-drill-024",
+              "organs-d21-theory-025",
+              "organs-d21-theory-003",
+              "organs-d21-theory-004",
+              "organs-d21-theory-005",
+              "organs-d21-practical-020",
+              "organs-d21-practical-021",
               "organs-d21-practical-028"
             ],
-            "sourceRefs": []
+            "sourceRefs": [],
+            "members": [
+              {
+                "ref": "organs-d21-theory-023",
+                "title": "○ Slide 13 (appendix) and Slide 16 (liver Van Gieson) come a day after their topics."
+              },
+              {
+                "ref": "organs-d21-drill-024",
+                "title": "Pair them with Slide 12 and Slides 14 and 15 in that day's warm-up."
+              },
+              {
+                "ref": "organs-d21-theory-025",
+                "title": "○ Slides 23 and 24 (adult lung) come on Day 9, two days before topic 66. This is deliberate. The adult lung is seen first, so the fetal lung slides (25, 26) on Day 11 make sense."
+              },
+              {
+                "ref": "organs-d21-theory-003",
+                "title": "Slide 52. Thyroid gland - HE."
+              },
+              {
+                "ref": "organs-d21-theory-004",
+                "title": "Slide 53. Suprarenal gland - HE."
+              },
+              {
+                "ref": "organs-d21-theory-005",
+                "title": "Slide 54. Suprarenal gland - Azan."
+              },
+              {
+                "ref": "organs-d21-practical-020",
+                "title": "If you fall behind: cut dissection to 10 min and keep the slides and the theory skeleton."
+              },
+              {
+                "ref": "organs-d21-practical-021",
+                "title": "Skipped dissection items go on the Return list, not into the next day."
+              },
+              {
+                "ref": "organs-d21-practical-028",
+                "title": "No lab access: use an atlas or dissection video for the same structures."
+              }
+            ]
           }
         ]
       }

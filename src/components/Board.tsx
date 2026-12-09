@@ -176,7 +176,7 @@ export function TaskBoard({ save, d, subject, onToggle, dispatch, onGrade }: {
         </div>
       )}
 
-      <div className="study-tabs" aria-label="Dossier views">{([['quests', 'Objectives'], ['brief', 'Night briefing'], ['notes', 'Recall & notes']] as const).map(([value, label]) => <button key={value} className={tab === value ? 'selected' : ''} onClick={() => setTab(value)} aria-pressed={tab === value}>{label}{value === 'notes' && openNotes > 0 && <small>{openNotes}</small>}</button>)}</div>
+      <div className="study-tabs" aria-label="Dossier views">{([['quests', 'Tasks'], ['brief', 'Night briefing'], ['notes', 'Recall & notes']] as const).map(([value, label]) => <button key={value} className={tab === value ? 'selected' : ''} onClick={() => setTab(value)} aria-pressed={tab === value}>{label}{value === 'notes' && openNotes > 0 && <small>{openNotes}</small>}</button>)}</div>
       {tab === "brief" && <DayBriefing subject={subject} day={day} />}
       {tab === "notes" && <RevisionQueue key={subject.id} save={save} subject={subject} dispatch={dispatch} onGrade={onGrade} />}
       {tab === "quests" && <>{due.length > 0 && <button className="recall-alert" onClick={() => setTab("notes")}>{due.length} flagged {due.length === 1 ? "topic" : "topics"} due for recall. Review before new material.</button>}

@@ -1,4 +1,4 @@
-const CACHE = "gotham-protocol-12-v7";
+const CACHE = "gotham-protocol-12-v8";
 const CORE = ["./", "./index.html", "./sw.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {

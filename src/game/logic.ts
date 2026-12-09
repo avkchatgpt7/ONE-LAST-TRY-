@@ -43,7 +43,7 @@ export function migrateLegacy(old: Save): Save {
     const matches = stable.get(ref);
     // A merged quest is not completed merely because one of its members was
     // previously checked. Single-topic matches migrate unambiguously.
-    if (matches?.length === 1 && validCompletion(c)) next.done[matches[0]] = c;
+    if (matches?.length === 1 && (TASK_INDEX.get(matches[0])?.task.members?.length ?? 1) <= 1 && validCompletion(c)) next.done[matches[0]] = c;
   }
   next.migrated = Object.keys(next.done).length;
   next.day = Math.max(1, Math.min(NIGHTS, (old.day || 1) - 1));

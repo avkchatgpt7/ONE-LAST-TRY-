@@ -60,8 +60,9 @@ function TaskRow({ task, hue, idx, done, mask, onToggle }: {
   task: Task; hue: string; idx: number; mask?: number;
   done: Completion | undefined; onToggle: (i: number, kind: Kind, x: number, y: number) => void;
 }) {
-  const members = task.members?.length ?? 1;
-  const isBundle = members > 1;
+  const detailCount = task.members?.length ?? 0;
+  const studyUnits = detailCount + 1;
+  const hasDetails = detailCount > 0;
   const [float, setFloat] = useState<{ xp: number; key: number } | null>(null);
   const floatTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const wasDone = useRef(!!done);
@@ -83,7 +84,7 @@ function TaskRow({ task, hue, idx, done, mask, onToggle }: {
           onClick={(e) => { const r = e.currentTarget.getBoundingClientRect(); onToggle(idx, task.kind, r.left + r.width / 2, r.top + r.height / 2); }}
           aria-pressed={!!done}
           aria-label={done ? `Unsecure: ${task.title}` : `Secure: ${task.title}`}
-          title={isBundle ? `One combined quest: finish all ${members} included parts` : done ? "Mark this quest incomplete" : "Mark this quest complete after studying"}
+          title={hasDetails ? `Main task with ${detailCount} linked details` : done ? "Mark this quest incomplete" : "Mark this quest complete after studying"}
           className={`btn-press clip-notch-sm shrink-0 w-10 h-10 sm:w-11 sm:h-11 flex items-center justify-center border-2 transition-colors ${
             done ? "border-volt bg-volt/20 text-ice" : "border-volt/35 bg-abyss/60 text-dim hover:border-volt hover:text-ice"}`}
         >
@@ -96,20 +97,20 @@ function TaskRow({ task, hue, idx, done, mask, onToggle }: {
           </p>
           <div className="mt-1 flex flex-wrap items-center gap-1.5">
             <span className={`font-tech text-[9px] tracking-[0.12em] border px-1.5 py-0.5 ${KIND_CLS[task.kind]}`}>{KIND_LABEL[task.kind]} / {task.ref}</span>
-            {isBundle && <span className="quest-bundle-label" title="Finish every listed part before securing this quest."><Icon name="layers" size={11} />{task.cluster}</span>}
+            {hasDetails && <span className="quest-bundle-label" title="Open to see the linked subtopics and supporting details."><Icon name="layers" size={11} />MORE INFO · {detailCount}</span>}
             <span className={`font-tech text-[10px] ${done ? "text-ice" : "text-dim"}`}>
-              {done ? `+${done.xp} XP` : `+${taskBaseXp(task.kind, members)} XP`}
+              {done ? `+${done.xp} XP` : `+${taskBaseXp(task.kind, studyUnits)} XP`}
             </span>
-            {task.cluster && !isBundle && <span className="font-tech text-[9px] text-dim">CLUSTER {task.cluster}</span>}
+            
             {mask !== undefined && mask !== 7 && <span className={`review-status ${gateColour(mask)}`}>{gateColour(mask)} / recall</span>}
           </div>
         </div>
       </div>
 
-      {isBundle && task.members && (
+      {hasDetails && task.members && (
         <details className="border-t border-line/70 px-3 py-2.5">
           <summary className="cursor-pointer select-none font-tech text-[10px] tracking-[0.16em] text-ice/80 hover:text-ice">
-            VIEW INCLUDED OBJECTIVES ({members})
+            MORE INFO · {detailCount} LINKED DETAILS
           </summary>
           <ul className="mt-2 grid gap-1.5 pl-4 list-disc text-xs leading-relaxed text-dim">
             {task.members.map((member, memberIndex) => (
@@ -150,7 +151,7 @@ export function TaskBoard({ save, d, subject, onToggle, dispatch, onGrade }: {
             </p>
             <h2 className="font-display font-bold text-2xl sm:text-3xl text-steel tracking-wide leading-tight mt-1">{plan.title}</h2>
             <p className="text-sm text-dim italic mt-1">{subject.tag}</p>
-            {plan.tasks.some(t => (t.members?.length ?? 1) > 1) && <p className="board-grouping-note"><Icon name="layers" size={12} />{subject.id === "organs" ? "Related slides share one check on the set's final study day." : subject.id === "bg" ? "Grammar + vocabulary share one check." : subject.id === "anat" ? "Related topics are clubbed. Practicals stay separate." : "Related theory is clubbed. Practicals stay separate."}</p>}
+            {plan.tasks.some(t => (t.members?.length ?? 0) > 0) && <p className="board-grouping-note"><Icon name="layers" size={12} />Every main topic, theory item and practical has its own task. Subtopics and supporting details are tucked inside MORE INFO.</p>}
           </div>
           <div className="board-meter flex items-center gap-3">
             <span className={`font-tech text-[10px] tracking-[0.18em] border px-2 py-1 ${tone.cls}`}>{tone.label}</span>

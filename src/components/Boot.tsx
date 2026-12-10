@@ -44,7 +44,7 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
             <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> APPLIED SCIENCES DIVISION <span className="kicker-slash">/</span> PART 01</div>
             <h1 className="entrance enter-2"><span>GOTHAM</span><strong>PROTOCOL</strong></h1>
             <p className="hero-copy entrance enter-3">Twenty-one levels. Six subjects. One mission.</p>
-            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-09">09 DEC</time><span className="date-rule" /><time dateTime="2026-12-29">29 DEC 2026</time></div>
+            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-10">10 DEC</time><span className="date-rule" /><time dateTime="2026-12-30">30 DEC 2026</time></div>
             <div className="hero-actions entrance enter-4">
               <button className="deploy-button" onClick={() => onStart()}><Icon name="play" size={14} /><span>{resume ? "Resume" : "Initiate"} level {number(save.day)}</span><Icon className="deploy-arrow" name="arrow" size={17} /></button>
               <button className="brief-button" onClick={() => onPanel("briefing")}><Icon name="file" size={16} />Mission briefing</button>

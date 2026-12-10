@@ -21,9 +21,9 @@ export interface Save {
   records: { best: number; nights: NightRecord[]; campaigns: number };
 }
 
-export const SAVE_KEY = "gotham-protocol-one-last-try-20261203-v1";
+export const SAVE_KEY = "gotham-protocol-one-last-try-20261210-v2";
 export function freshSave(campaigns = 1): Save {
-  return { v: 3, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
+  return { v: 4, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
 }
 const validCompletion = (c: Completion) => c && Number.isFinite(c.at) && Number.isFinite(c.xp) && c.xp >= 0;
 export function migrateLegacy(old: Save): Save {
@@ -56,35 +56,10 @@ export function migrateLegacy(old: Save): Save {
 export function loadSave(): Save {
   try {
     const raw = localStorage.getItem(SAVE_KEY);
-    if (!raw) {
-      const previousCampaign = localStorage.getItem("gotham-protocol-p1-20261201-v1");
-      if (previousCampaign) {
-        const old = JSON.parse(previousCampaign) as Save;
-        return migrateLegacy(old);
-      }
-      const previous = localStorage.getItem("gotham-protocol-p1-14-v2");
-      if (previous) {
-        const old = JSON.parse(previous) as Save;
-        const next = freshSave((old.records?.campaigns || 1) + 1);
-        next.muted = Boolean(old.muted);
-        next.vigil = Math.max(0, Number(old.vigil) || 0);
-        next.records.best = old.records?.best || 0;
-        next.records.nights = (old.records?.nights || []).map(n => ({ ...n, legacy: true }));
-        return next;
-      }
-      const legacy = localStorage.getItem("gotham-protocol-v1");
-      if (!legacy) return freshSave();
-      const old = JSON.parse(legacy) as Save;
-      const next = freshSave((old.records?.campaigns || 1) + 1);
-      next.muted = Boolean(old.muted);
-      next.vigil = Math.max(0, Number(old.vigil) || 0);
-      next.records.best = old.records?.best || 0;
-      next.records.nights = (old.records?.nights || []).map(n => ({ ...n, legacy: true }));
-      return next;
-    }
+    if (!raw) return freshSave();
     const s = JSON.parse(raw) as Save;
-    if (!s || s.v !== 3 || !s.done) return freshSave();
-    const done = Object.fromEntries(Object.entries(s.done).filter(([id, c]) => validCompletion(c) && (TASK_INDEX.has(id) || /^tri:(neuro|anat|micro|bg|organs|social):([1-9]|1\d|2[0-5])$/.test(id))));
+    if (!s || s.v !== 4 || !s.done) return freshSave();
+    const done = Object.fromEntries(Object.entries(s.done).filter(([id, c]) => validCompletion(c) && (TASK_INDEX.has(id) || /^tri:(neuro|anat|micro|bg|organs|social):([1-9]|1\\d|2[0-5])$/.test(id))));
     return { ...freshSave(), ...s, done, notes: Array.isArray(s.notes) ? s.notes : [], gates: s.gates || {}, day: Math.min(NIGHTS, Math.max(1, Math.floor(s.day) || 1)), records: { ...freshSave().records, ...s.records } };
   } catch { return freshSave(); }
 }

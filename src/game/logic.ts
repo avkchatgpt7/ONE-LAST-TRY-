@@ -104,7 +104,7 @@ export type Action =
   | { type: "reset" }
   | { type: "hydrate"; save: Save };
 
-export function partOneComplete(s: Save) {
+export function partOneComplete(_s: Save) {
   return true;
 }
 

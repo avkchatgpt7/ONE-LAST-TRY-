@@ -3,7 +3,7 @@
 - Source of truth: uploaded `17 day Plan.docx`.
 - Campaign dates: 14–30 December 2026 (17 days).
 - Subjects: Anatomy, Bulgarian, Internal Organs & Histology, Microbiology, Neuroanatomy, Social Medicine.
-- Generated catalogue: 1,027 independently checkable tasks with unique stable subject/day/task IDs.
+- Generated catalogue: 1,020 independently checkable tasks with unique stable subject/day/task IDs.
 - Every subject has 17 daily plans and a daily subject overview.
 - Main theory, practical/dissection, laboratory, slide, recall and assessment items are separate tasks. Supporting subtopics and explanations are nested under MORE INFO.
 - Anatomy has 62 separately listed theory topics. Microbiology has 104 theory atoms and 30 practicals. Internal Organs & Histology has 42 theory topics and 56 numbered slide tasks.

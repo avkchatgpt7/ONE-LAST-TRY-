@@ -11391,9 +11391,27 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ORIENTATION, SKULL FOSSAE, DURA MATER, DURAL SINUSES",
+            "title": "TOPIC 122 — Development and general organisation of the nervous system.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d01-t003-detail-01",
+                "title": "CNS vs PNS, and somatic vs autonomic."
+              },
+              {
+                "ref": "neuro-d01-t003-detail-02",
+                "title": "Neural tube to five vesicles to adult parts: telencephalon, diencephalon, mesencephalon, metencephalon (pons and cerebellum), myelencephalon (medulla)."
+              },
+              {
+                "ref": "neuro-d01-t003-detail-03",
+                "title": "Cavities become ventricles. Alar plate is sensory and basal plate is motor. Neural crest gives ganglia."
+              },
+              {
+                "ref": "neuro-d01-t003-detail-04",
+                "title": "Phylogenesis in one line: nerve net, ganglia, tube, then cortex expansion (archicortex, paleocortex, neocortex)."
+              }
+            ],
             "id": "neuro-d01-t003",
             "ref": "neuro-d01-ref003",
             "sourceIds": [
@@ -11404,9 +11422,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ORIENTATION, SKULL FOSSAE, DURA MATER, DURAL SINUSES",
+            "title": "TOPIC 149 — Meninges (dura mater part).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d01-t004-detail-01",
+                "title": "Periosteal and meningeal layers, with sinuses between them."
+              },
+              {
+                "ref": "neuro-d01-t004-detail-02",
+                "title": "Falx cerebri, tentorium cerebelli (with its incisure), falx cerebelli, diaphragma sellae."
+              },
+              {
+                "ref": "neuro-d01-t004-detail-03",
+                "title": "Cavum trigeminale (a dura pocket holding the trigeminal ganglion)."
+              }
+            ],
             "id": "neuro-d01-t004",
             "ref": "neuro-d01-ref004",
             "sourceIds": [
@@ -11417,25 +11449,21 @@
             ]
           },
           {
-            "title": "TOPIC 122 — Development and general organisation of the nervous system.",
+            "title": "TOPIC 152 — Venous drainage of the brain, Level 1 (dural sinuses).",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d01-t005-detail-01",
-                "title": "CNS vs PNS, and somatic vs autonomic."
+                "title": "Superior sagittal, inferior sagittal, straight, confluence, transverse, sigmoid, then internal jugular vein."
               },
               {
                 "ref": "neuro-d01-t005-detail-02",
-                "title": "Neural tube to five vesicles to adult parts: telencephalon, diencephalon, mesencephalon, metencephalon (pons and cerebellum), myelencephalon (medulla)."
+                "title": "Cavernous sinus: internal carotid artery and VI inside it. III, IV, V1 and V2 in its lateral wall."
               },
               {
                 "ref": "neuro-d01-t005-detail-03",
-                "title": "Cavities become ventricles. Alar plate is sensory and basal plate is motor. Neural crest gives ganglia."
-              },
-              {
-                "ref": "neuro-d01-t005-detail-04",
-                "title": "Phylogenesis in one line: nerve net, ganglia, tube, then cortex expansion (archicortex, paleocortex, neocortex)."
+                "title": "Superior and inferior petrosal sinuses, occipital sinus."
               }
             ],
             "id": "neuro-d01-t005",
@@ -11448,21 +11476,17 @@
             ]
           },
           {
-            "title": "TOPIC 149 — Meninges (dura mater part).",
+            "title": "Practical / dissection — 122 Development (20 + 12)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d01-t006-detail-01",
-                "title": "Periosteal and meningeal layers, with sinuses between them."
+                "title": "On a sagittal brain or model, point to the adult derivative of each vesicle."
               },
               {
                 "ref": "neuro-d01-t006-detail-02",
-                "title": "Falx cerebri, tentorium cerebelli (with its incisure), falx cerebelli, diaphragma sellae."
-              },
-              {
-                "ref": "neuro-d01-t006-detail-03",
-                "title": "Cavum trigeminale (a dura pocket holding the trigeminal ganglion)."
+                "title": "Draw the tube-to-vesicles page."
               }
             ],
             "id": "neuro-d01-t006",
@@ -11475,21 +11499,25 @@
             ]
           },
           {
-            "title": "TOPIC 152 — Venous drainage of the brain, Level 1 (dural sinuses).",
+            "title": "Practical / dissection — 149 Dura mater and skull fossae (20 + 18)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d01-t007-detail-01",
-                "title": "Superior sagittal, inferior sagittal, straight, confluence, transverse, sigmoid, then internal jugular vein."
+                "title": "Find the anterior, middle and posterior cranial fossae on the internal base."
               },
               {
                 "ref": "neuro-d01-t007-detail-02",
-                "title": "Cavernous sinus: internal carotid artery and VI inside it. III, IV, V1 and V2 in its lateral wall."
+                "title": "Landmarks: crista galli, cribriform plate, lesser wing of sphenoid, sella turcica, clivus, petrous ridge, foramen magnum."
               },
               {
                 "ref": "neuro-d01-t007-detail-03",
-                "title": "Superior and inferior petrosal sinuses, occipital sinus."
+                "title": "Mark where falx, tentorium and falx cerebelli attach."
+              },
+              {
+                "ref": "neuro-d01-t007-detail-04",
+                "title": "On the dura specimen, show falx, tentorium with its incisure, falx cerebelli, diaphragma sellae and cavum trigeminale."
               }
             ],
             "id": "neuro-d01-t007",
@@ -11502,17 +11530,25 @@
             ]
           },
           {
-            "title": "Practical / dissection — 122 Development (20 + 12)",
+            "title": "Practical / dissection — 152 Level 1, dural sinuses (12 + 23)",
             "guide": "",
             "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d01-t008-detail-01",
-                "title": "On a sagittal brain or model, point to the adult derivative of each vesicle."
+                "title": "Trace the sinus grooves on the skull: sagittal groove, transverse and sigmoid sulci, jugular foramen."
               },
               {
                 "ref": "neuro-d01-t008-detail-02",
-                "title": "Draw the tube-to-vesicles page."
+                "title": "Open the sinuses on the dura specimen."
+              },
+              {
+                "ref": "neuro-d01-t008-detail-03",
+                "title": "Do the cavernous sinus on the atlas."
+              },
+              {
+                "ref": "neuro-d01-t008-detail-04",
+                "title": "Pin lane: 10 pins on fossae, landmarks and dural folds."
               }
             ],
             "id": "neuro-d01-t008",
@@ -11525,25 +11561,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 149 Dura mater and skull fossae (20 + 18)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d01-t009-detail-01",
-                "title": "Find the anterior, middle and posterior cranial fossae on the internal base."
-              },
-              {
-                "ref": "neuro-d01-t009-detail-02",
-                "title": "Landmarks: crista galli, cribriform plate, lesser wing of sphenoid, sella turcica, clivus, petrous ridge, foramen magnum."
-              },
-              {
-                "ref": "neuro-d01-t009-detail-03",
-                "title": "Mark where falx, tentorium and falx cerebelli attach."
-              },
-              {
-                "ref": "neuro-d01-t009-detail-04",
-                "title": "On the dura specimen, show falx, tentorium with its incisure, falx cerebelli, diaphragma sellae and cavum trigeminale."
+                "title": "Output (12 min):"
               }
             ],
             "id": "neuro-d01-t009",
@@ -11553,56 +11577,6 @@
             ],
             "sourceRefs": [
               "neuro-d01-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 152 Level 1, dural sinuses (12 + 23)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d01-t010-detail-01",
-                "title": "Trace the sinus grooves on the skull: sagittal groove, transverse and sigmoid sulci, jugular foramen."
-              },
-              {
-                "ref": "neuro-d01-t010-detail-02",
-                "title": "Open the sinuses on the dura specimen."
-              },
-              {
-                "ref": "neuro-d01-t010-detail-03",
-                "title": "Do the cavernous sinus on the atlas."
-              },
-              {
-                "ref": "neuro-d01-t010-detail-04",
-                "title": "Pin lane: 10 pins on fossae, landmarks and dural folds."
-              }
-            ],
-            "id": "neuro-d01-t010",
-            "ref": "neuro-d01-ref010",
-            "sourceIds": [
-              "neuro-d01-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d01-ref010"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d01-t011-detail-01",
-                "title": "Output (12 min):"
-              }
-            ],
-            "id": "neuro-d01-t011",
-            "ref": "neuro-d01-ref011",
-            "sourceIds": [
-              "neuro-d01-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d01-ref011"
             ]
           }
         ]
@@ -11650,9 +11624,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ARACHNOID, PIA, CISTERNS, BASAL ARTERIES, CRANIAL NERVE EXITS, SPINAL CORD FORM",
+            "title": "TOPIC 149 — Meninges (arachnoid, pia).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d02-t003-detail-01",
+                "title": "Epidural, subdural and subarachnoid spaces and what lies in each."
+              },
+              {
+                "ref": "neuro-d02-t003-detail-02",
+                "title": "Arachnoid, pia, arachnoid granulations."
+              },
+              {
+                "ref": "neuro-d02-t003-detail-03",
+                "title": "Cisterns: cerebellomedullary (cisterna magna), pontine, interpeduncular, chiasmatic, ambient, quadrigeminal, lumbar."
+              }
+            ],
             "id": "neuro-d02-t003",
             "ref": "neuro-d02-ref003",
             "sourceIds": [
@@ -11663,7 +11651,7 @@
             ]
           },
           {
-            "title": "TOPIC 149 — Meninges (arachnoid, pia).",
+            "title": "TOPIC 150 — Cerebrospinal fluid, Level 1 (spaces and cisterns).",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -11690,21 +11678,25 @@
             ]
           },
           {
-            "title": "TOPIC 150 — Cerebrospinal fluid, Level 1 (spaces and cisterns).",
+            "title": "TOPIC 151 — Arterial supply of the brain, Level 1.",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d02-t005-detail-01",
-                "title": "Epidural, subdural and subarachnoid spaces and what lies in each."
+                "title": "Vertebral arteries (through the transverse foramina and foramen magnum) join to form the basilar artery at the pontomedullary junction."
               },
               {
                 "ref": "neuro-d02-t005-detail-02",
-                "title": "Arachnoid, pia, arachnoid granulations."
+                "title": "Internal carotid artery: carotid canal, cavernous part, branches (ophthalmic, posterior communicating, anterior choroidal, anterior and middle cerebral)."
               },
               {
                 "ref": "neuro-d02-t005-detail-03",
-                "title": "Cisterns: cerebellomedullary (cisterna magna), pontine, interpeduncular, chiasmatic, ambient, quadrigeminal, lumbar."
+                "title": "Circle of Willis: anterior communicating, anterior cerebral, internal carotid, posterior communicating, posterior cerebral, basilar."
+              },
+              {
+                "ref": "neuro-d02-t005-detail-04",
+                "title": "Read Appendix 2 once (10 min): the exit point of each of the 12 cranial nerves. This is a first pass, and the full table comes on Day 6."
               }
             ],
             "id": "neuro-d02-t005",
@@ -11717,25 +11709,33 @@
             ]
           },
           {
-            "title": "TOPIC 151 — Arterial supply of the brain, Level 1.",
+            "title": "TOPIC 123 — Spinal cord: external form, envelopes and blood supply.",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d02-t006-detail-01",
-                "title": "Vertebral arteries (through the transverse foramina and foramen magnum) join to form the basilar artery at the pontomedullary junction."
+                "title": "About 45 cm long, 31 segments (8 C, 12 T, 5 L, 5 S, 1 Co)."
               },
               {
                 "ref": "neuro-d02-t006-detail-02",
-                "title": "Internal carotid artery: carotid canal, cavernous part, branches (ophthalmic, posterior communicating, anterior choroidal, anterior and middle cerebral)."
+                "title": "Cervical and lumbar enlargements. Conus medullaris ends at L1-L2 in the adult. Filum terminale and cauda equina."
               },
               {
                 "ref": "neuro-d02-t006-detail-03",
-                "title": "Circle of Willis: anterior communicating, anterior cerebral, internal carotid, posterior communicating, posterior cerebral, basilar."
+                "title": "Median fissure, posterior median sulcus and the lateral sulci where the roots attach."
               },
               {
                 "ref": "neuro-d02-t006-detail-04",
-                "title": "Read Appendix 2 once (10 min): the exit point of each of the 12 cranial nerves. This is a first pass, and the full table comes on Day 6."
+                "title": "Meninges and spaces. The subarachnoid space reaches S2. Lumbar puncture is at L3-L4 or L4-L5."
+              },
+              {
+                "ref": "neuro-d02-t006-detail-05",
+                "title": "Denticulate ligaments."
+              },
+              {
+                "ref": "neuro-d02-t006-detail-06",
+                "title": "Blood supply: one anterior spinal artery, two posterior spinal arteries, radicular arteries, the great radicular artery (lower thoracic or upper lumbar). Veins drain to the internal vertebral plexus."
               }
             ],
             "id": "neuro-d02-t006",
@@ -11748,33 +11748,13 @@
             ]
           },
           {
-            "title": "TOPIC 123 — Spinal cord: external form, envelopes and blood supply.",
+            "title": "Practical / dissection — 149 and 150 Level 1, spaces and cisterns (13 + 10)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d02-t007-detail-01",
-                "title": "About 45 cm long, 31 segments (8 C, 12 T, 5 L, 5 S, 1 Co)."
-              },
-              {
-                "ref": "neuro-d02-t007-detail-02",
-                "title": "Cervical and lumbar enlargements. Conus medullaris ends at L1-L2 in the adult. Filum terminale and cauda equina."
-              },
-              {
-                "ref": "neuro-d02-t007-detail-03",
-                "title": "Median fissure, posterior median sulcus and the lateral sulci where the roots attach."
-              },
-              {
-                "ref": "neuro-d02-t007-detail-04",
-                "title": "Meninges and spaces. The subarachnoid space reaches S2. Lumbar puncture is at L3-L4 or L4-L5."
-              },
-              {
-                "ref": "neuro-d02-t007-detail-05",
-                "title": "Denticulate ligaments."
-              },
-              {
-                "ref": "neuro-d02-t007-detail-06",
-                "title": "Blood supply: one anterior spinal artery, two posterior spinal arteries, radicular arteries, the great radicular artery (lower thoracic or upper lumbar). Veins drain to the internal vertebral plexus."
+                "title": "Identify arachnoid, pia, the subarachnoid space and the cisterns on the specimen or atlas."
               }
             ],
             "id": "neuro-d02-t007",
@@ -11787,13 +11767,21 @@
             ]
           },
           {
-            "title": "Practical / dissection — 149 and 150 Level 1, spaces and cisterns (13 + 10)",
+            "title": "Practical / dissection — 151 Level 1, basal arteries, plus the exit points of the 12 cranial nerves (25 + 27)",
             "guide": "",
             "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d02-t008-detail-01",
-                "title": "Identify arachnoid, pia, the subarachnoid space and the cisterns on the specimen or atlas."
+                "title": "Minutes 1-14: clean the soft meninges on the base of the brain. Identify the vertebral arteries, basilar artery, internal carotid artery, their branches and the circle."
+              },
+              {
+                "ref": "neuro-d02-t008-detail-02",
+                "title": "Minutes 15-20: find all 12 nerve stumps or exits on the base."
+              },
+              {
+                "ref": "neuro-d02-t008-detail-03",
+                "title": "Minutes 21-27: skull ladder rung 1. Recite foramen NAMES only, anterior to posterior, and add the carotid canal and foramen spinosum beside their arteries. (A second names-only round is in the Day 3 warm-up.)"
               }
             ],
             "id": "neuro-d02-t008",
@@ -11806,21 +11794,17 @@
             ]
           },
           {
-            "title": "Practical / dissection — 151 Level 1, basal arteries, plus the exit points of the 12 cranial nerves (25 + 27)",
+            "title": "Practical / dissection — 123 Spinal cord: form, envelopes, blood supply (20 + 10)",
             "guide": "",
             "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d02-t009-detail-01",
-                "title": "Minutes 1-14: clean the soft meninges on the base of the brain. Identify the vertebral arteries, basilar artery, internal carotid artery, their branches and the circle."
+                "title": "External features on the specimen or model: enlargements, conus, filum, cauda equina, fissures and sulci, denticulate ligaments, meninges."
               },
               {
                 "ref": "neuro-d02-t009-detail-02",
-                "title": "Minutes 15-20: find all 12 nerve stumps or exits on the base."
-              },
-              {
-                "ref": "neuro-d02-t009-detail-03",
-                "title": "Minutes 21-27: skull ladder rung 1. Recite foramen NAMES only, anterior to posterior, and add the carotid canal and foramen spinosum beside their arteries. (A second names-only round is in the Day 3 warm-up.)"
+                "title": "Link: the anterior spinal artery arises from the vertebral arteries you just cleaned."
               }
             ],
             "id": "neuro-d02-t009",
@@ -11833,17 +11817,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 123 Spinal cord: form, envelopes, blood supply (20 + 10)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d02-t010-detail-01",
-                "title": "External features on the specimen or model: enlargements, conus, filum, cauda equina, fissures and sulci, denticulate ligaments, meninges."
-              },
-              {
-                "ref": "neuro-d02-t010-detail-02",
-                "title": "Link: the anterior spinal artery arises from the vertebral arteries you just cleaned."
+                "title": "Output (15 min):"
               }
             ],
             "id": "neuro-d02-t010",
@@ -11853,25 +11833,6 @@
             ],
             "sourceRefs": [
               "neuro-d02-ref010"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d02-t011-detail-01",
-                "title": "Output (15 min):"
-              }
-            ],
-            "id": "neuro-d02-t011",
-            "ref": "neuro-d02-ref011",
-            "sourceIds": [
-              "neuro-d02-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d02-ref011"
             ]
           }
         ]
@@ -11919,9 +11880,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — SPINAL CORD II: GREY MATTER, WHITE MATTER, SPINAL NERVE, GANGLION (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "TOPIC 124 — Spinal cord: grey matter.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d03-t003-detail-01",
+                "title": "H-shaped grey matter: anterior horn (motor), posterior horn (sensory), lateral horn (T1-L2 sympathetic, S2-S4 parasympathetic)."
+              },
+              {
+                "ref": "neuro-d03-t003-detail-02",
+                "title": "Nuclei: substantia gelatinosa, nucleus proprius, nucleus thoracicus (Clarke, C8-L3), intermediolateral nucleus, medial and lateral motor groups, phrenic nucleus (C3-C5)."
+              },
+              {
+                "ref": "neuro-d03-t003-detail-03",
+                "title": "Grey commissure and central canal."
+              }
+            ],
             "id": "neuro-d03-t003",
             "ref": "neuro-d03-ref003",
             "sourceIds": [
@@ -11932,9 +11907,27 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — SPINAL CORD II: GREY MATTER, WHITE MATTER, SPINAL NERVE, GANGLION (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "TOPIC 125 — Spinal cord: white matter (funiculi and tracts).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d03-t004-detail-01",
+                "title": "Dorsal funiculus: fasciculus gracilis (medial) and cuneatus (lateral, above T6)."
+              },
+              {
+                "ref": "neuro-d03-t004-detail-02",
+                "title": "Lateral funiculus: lateral corticospinal, rubrospinal, lateral spinothalamic, anterior and posterior spinocerebellar, reticulospinal."
+              },
+              {
+                "ref": "neuro-d03-t004-detail-03",
+                "title": "Ventral funiculus: anterior corticospinal, vestibulospinal, tectospinal, anterior spinothalamic, medial longitudinal fasciculus."
+              },
+              {
+                "ref": "neuro-d03-t004-detail-04",
+                "title": "Rule: ascending tracts are sensory, descending tracts are motor."
+              }
+            ],
             "id": "neuro-d03-t004",
             "ref": "neuro-d03-ref004",
             "sourceIds": [
@@ -11945,9 +11938,27 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — SPINAL CORD II: GREY MATTER, WHITE MATTER, SPINAL NERVE, GANGLION (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "TOPIC 153 — Spinal nerves and spinal ganglion. Slides 6, 7, 8, 9.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d03-t005-detail-01",
+                "title": "Dorsal root (sensory, with the spinal ganglion) plus ventral root (motor) form the mixed spinal nerve in the intervertebral foramen."
+              },
+              {
+                "ref": "neuro-d03-t005-detail-02",
+                "title": "Division into dorsal ramus, ventral ramus, meningeal ramus and rami communicantes (white T1-L2, grey to all)."
+              },
+              {
+                "ref": "neuro-d03-t005-detail-03",
+                "title": "Dermatome and myotome."
+              },
+              {
+                "ref": "neuro-d03-t005-detail-04",
+                "title": "Spinal ganglion neurons are pseudounipolar and come from the neural crest. There are no synapses in the ganglion."
+              }
+            ],
             "id": "neuro-d03-t005",
             "ref": "neuro-d03-ref005",
             "sourceIds": [
@@ -11958,21 +11969,25 @@
             ]
           },
           {
-            "title": "TOPIC 124 — Spinal cord: grey matter.",
+            "title": "Practical / dissection — 124 Grey matter (20 + 16)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d03-t006-detail-01",
-                "title": "H-shaped grey matter: anterior horn (motor), posterior horn (sensory), lateral horn (T1-L2 sympathetic, S2-S4 parasympathetic)."
+                "title": "Four cross-sections (cervical, thoracic, lumbar, sacral). Tell them apart by the amount of white vs grey matter, horn shape and presence of a lateral horn."
               },
               {
                 "ref": "neuro-d03-t006-detail-02",
-                "title": "Nuclei: substantia gelatinosa, nucleus proprius, nucleus thoracicus (Clarke, C8-L3), intermediolateral nucleus, medial and lateral motor groups, phrenic nucleus (C3-C5)."
+                "title": "Slide 6 (HE): butterfly of grey matter, large multipolar motor neurons in the anterior horn, central canal lined by ependyma, wide anterior fissure, white matter with myelinated fibres in cross-section, pia on the surface."
               },
               {
                 "ref": "neuro-d03-t006-detail-03",
-                "title": "Grey commissure and central canal."
+                "title": "Slide 7 (AgNO3): neurofibrils in the cell bodies and processes, axons dark."
+              },
+              {
+                "ref": "neuro-d03-t006-detail-04",
+                "title": "Method: low power first, then high power. Draw and label each slide using the slide description formula."
               }
             ],
             "id": "neuro-d03-t006",
@@ -11985,25 +12000,13 @@
             ]
           },
           {
-            "title": "TOPIC 125 — Spinal cord: white matter (funiculi and tracts).",
+            "title": "Practical / dissection — 125 White matter, locate only (20 + 9)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d03-t007-detail-01",
-                "title": "Dorsal funiculus: fasciculus gracilis (medial) and cuneatus (lateral, above T6)."
-              },
-              {
-                "ref": "neuro-d03-t007-detail-02",
-                "title": "Lateral funiculus: lateral corticospinal, rubrospinal, lateral spinothalamic, anterior and posterior spinocerebellar, reticulospinal."
-              },
-              {
-                "ref": "neuro-d03-t007-detail-03",
-                "title": "Ventral funiculus: anterior corticospinal, vestibulospinal, tectospinal, anterior spinothalamic, medial longitudinal fasciculus."
-              },
-              {
-                "ref": "neuro-d03-t007-detail-04",
-                "title": "Rule: ascending tracts are sensory, descending tracts are motor."
+                "title": "Place each tract on the section from Pair 1 (locate only)."
               }
             ],
             "id": "neuro-d03-t007",
@@ -12016,25 +12019,25 @@
             ]
           },
           {
-            "title": "TOPIC 153 — Spinal nerves and spinal ganglion. Slides 6, 7, 8, 9.",
+            "title": "Practical / dissection — 153 Spinal nerves and spinal ganglion (20 + 20)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d03-t008-detail-01",
-                "title": "Dorsal root (sensory, with the spinal ganglion) plus ventral root (motor) form the mixed spinal nerve in the intervertebral foramen."
+                "title": "Spinal nerves on the specimen or model, and the reflex arc."
               },
               {
                 "ref": "neuro-d03-t008-detail-02",
-                "title": "Division into dorsal ramus, ventral ramus, meningeal ramus and rami communicantes (white T1-L2, grey to all)."
+                "title": "Slide 8 (HE): large round pseudounipolar neurons, rings of satellite cells, capsule, fibre bundles between the cell groups."
               },
               {
                 "ref": "neuro-d03-t008-detail-03",
-                "title": "Dermatome and myotome."
+                "title": "Slide 9 (AgNO3): neurons with neurofibrils, the stem process of the neuron."
               },
               {
                 "ref": "neuro-d03-t008-detail-04",
-                "title": "Spinal ganglion neurons are pseudounipolar and come from the neural crest. There are no synapses in the ganglion."
+                "title": "Pin lane: 10 pins on cord levels and funiculi."
               }
             ],
             "id": "neuro-d03-t008",
@@ -12047,25 +12050,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 124 Grey matter (20 + 16)",
+            "title": "Split-session schedule",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d03-t009-detail-01",
-                "title": "Four cross-sections (cervical, thoracic, lumbar, sacral). Tell them apart by the amount of white vs grey matter, horn shape and presence of a lateral horn."
-              },
-              {
-                "ref": "neuro-d03-t009-detail-02",
-                "title": "Slide 6 (HE): butterfly of grey matter, large multipolar motor neurons in the anterior horn, central canal lined by ependyma, wide anterior fissure, white matter with myelinated fibres in cross-section, pia on the surface."
-              },
-              {
-                "ref": "neuro-d03-t009-detail-03",
-                "title": "Slide 7 (AgNO3): neurofibrils in the cell bodies and processes, axons dark."
-              },
-              {
-                "ref": "neuro-d03-t009-detail-04",
-                "title": "Method: low power first, then high power. Draw and label each slide using the slide description formula."
+                "title": "Split: Session 1 = warm-up, Pair 1, Pair 2 (about 75 min). Session 2 = Pair 3, Output, Close (about 65 min)."
               }
             ],
             "id": "neuro-d03-t009",
@@ -12078,13 +12069,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 125 White matter, locate only (20 + 9)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d03-t010-detail-01",
-                "title": "Place each tract on the section from Pair 1 (locate only)."
+                "title": "Output (15 min):"
               }
             ],
             "id": "neuro-d03-t010",
@@ -12094,75 +12085,6 @@
             ],
             "sourceRefs": [
               "neuro-d03-ref010"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 153 Spinal nerves and spinal ganglion (20 + 20)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d03-t011-detail-01",
-                "title": "Spinal nerves on the specimen or model, and the reflex arc."
-              },
-              {
-                "ref": "neuro-d03-t011-detail-02",
-                "title": "Slide 8 (HE): large round pseudounipolar neurons, rings of satellite cells, capsule, fibre bundles between the cell groups."
-              },
-              {
-                "ref": "neuro-d03-t011-detail-03",
-                "title": "Slide 9 (AgNO3): neurons with neurofibrils, the stem process of the neuron."
-              },
-              {
-                "ref": "neuro-d03-t011-detail-04",
-                "title": "Pin lane: 10 pins on cord levels and funiculi."
-              }
-            ],
-            "id": "neuro-d03-t011",
-            "ref": "neuro-d03-ref011",
-            "sourceIds": [
-              "neuro-d03-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d03-ref011"
-            ]
-          },
-          {
-            "title": "Split-session schedule",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d03-t012-detail-01",
-                "title": "Split: Session 1 = warm-up, Pair 1, Pair 2 (about 75 min). Session 2 = Pair 3, Output, Close (about 65 min)."
-              }
-            ],
-            "id": "neuro-d03-t012",
-            "ref": "neuro-d03-ref012",
-            "sourceIds": [
-              "neuro-d03-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d03-ref012"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d03-t013-detail-01",
-                "title": "Output (15 min):"
-              }
-            ],
-            "id": "neuro-d03-t013",
-            "ref": "neuro-d03-ref013",
-            "sourceIds": [
-              "neuro-d03-ref013"
-            ],
-            "sourceRefs": [
-              "neuro-d03-ref013"
             ]
           }
         ]
@@ -12210,9 +12132,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MEDULLA OBLONGATA AND CRANIAL NERVES IX, X, XI, XII (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "TOPIC 126 — Medulla oblongata.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d04-t003-detail-01",
+                "title": "External: pyramids, decussation of pyramids, anterior median fissure, preolivary sulcus (XII), olive, postolivary sulcus (IX, X, XI), gracile and cuneate tubercles, inferior cerebellar peduncle, lower floor of the 4th ventricle."
+              },
+              {
+                "ref": "neuro-d04-t003-detail-02",
+                "title": "Internal levels: pyramidal decussation, sensory decussation (internal arcuate fibres to medial lemniscus), olivary level."
+              },
+              {
+                "ref": "neuro-d04-t003-detail-03",
+                "title": "Nuclei: gracile, cuneate, inferior olive, hypoglossal, dorsal motor of X, nucleus ambiguus, solitary nucleus, spinal trigeminal nucleus."
+              }
+            ],
             "id": "neuro-d04-t003",
             "ref": "neuro-d04-ref003",
             "sourceIds": [
@@ -12223,9 +12159,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MEDULLA OBLONGATA AND CRANIAL NERVES IX, X, XI, XII (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "TOPIC 177 — Accessory (XI) and hypoglossal (XII) nerves.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d04-t004-detail-01",
+                "title": "XI: cranial root (nucleus ambiguus, joins vagus) and spinal root (C1-C5/6, enters through foramen magnum, leaves by the jugular foramen). Supplies sternocleidomastoid and trapezius."
+              },
+              {
+                "ref": "neuro-d04-t004-detail-02",
+                "title": "XII: tongue muscles except palatoglossus. Exits the hypoglossal canal. Lesion makes the tongue deviate to the side of the lesion."
+              }
+            ],
             "id": "neuro-d04-t004",
             "ref": "neuro-d04-ref004",
             "sourceIds": [
@@ -12236,9 +12182,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MEDULLA OBLONGATA AND CRANIAL NERVES IX, X, XI, XII (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "TOPIC 175 — Glossopharyngeal nerve (IX), Level 1.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d04-t005-detail-01",
+                "title": "IX nuclei are ambiguus (stylopharyngeus), inferior salivatory (parotid), solitary (taste, carotid sinus) and spinal trigeminal. It exits the postolivary sulcus and leaves through the jugular foramen."
+              },
+              {
+                "ref": "neuro-d04-t005-detail-02",
+                "title": "X nuclei are dorsal motor (viscera), ambiguus (pharynx and larynx), solitary, spinal trigeminal. It exits the postolivary sulcus and leaves through the jugular foramen."
+              }
+            ],
             "id": "neuro-d04-t005",
             "ref": "neuro-d04-ref005",
             "sourceIds": [
@@ -12249,21 +12205,17 @@
             ]
           },
           {
-            "title": "TOPIC 126 — Medulla oblongata.",
+            "title": "TOPIC 176 — Vagus nerve (X), Level 1.",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d04-t006-detail-01",
-                "title": "External: pyramids, decussation of pyramids, anterior median fissure, preolivary sulcus (XII), olive, postolivary sulcus (IX, X, XI), gracile and cuneate tubercles, inferior cerebellar peduncle, lower floor of the 4th ventricle."
+                "title": "IX nuclei are ambiguus (stylopharyngeus), inferior salivatory (parotid), solitary (taste, carotid sinus) and spinal trigeminal. It exits the postolivary sulcus and leaves through the jugular foramen."
               },
               {
                 "ref": "neuro-d04-t006-detail-02",
-                "title": "Internal levels: pyramidal decussation, sensory decussation (internal arcuate fibres to medial lemniscus), olivary level."
-              },
-              {
-                "ref": "neuro-d04-t006-detail-03",
-                "title": "Nuclei: gracile, cuneate, inferior olive, hypoglossal, dorsal motor of X, nucleus ambiguus, solitary nucleus, spinal trigeminal nucleus."
+                "title": "X nuclei are dorsal motor (viscera), ambiguus (pharynx and larynx), solitary, spinal trigeminal. It exits the postolivary sulcus and leaves through the jugular foramen."
               }
             ],
             "id": "neuro-d04-t006",
@@ -12276,17 +12228,17 @@
             ]
           },
           {
-            "title": "TOPIC 177 — Accessory (XI) and hypoglossal (XII) nerves.",
+            "title": "Practical / dissection — 126 Medulla oblongata (22 + 16)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d04-t007-detail-01",
-                "title": "XI: cranial root (nucleus ambiguus, joins vagus) and spinal root (C1-C5/6, enters through foramen magnum, leaves by the jugular foramen). Supplies sternocleidomastoid and trapezius."
+                "title": "Medulla on the brain base."
               },
               {
                 "ref": "neuro-d04-t007-detail-02",
-                "title": "XII: tongue muscles except palatoglossus. Exits the hypoglossal canal. Lesion makes the tongue deviate to the side of the lesion."
+                "title": "Cross-sections at 3 levels: pyramidal decussation, sensory decussation, mid-olive."
               }
             ],
             "id": "neuro-d04-t007",
@@ -12299,17 +12251,17 @@
             ]
           },
           {
-            "title": "TOPIC 175 — Glossopharyngeal nerve (IX), Level 1.",
+            "title": "Practical / dissection — 177 XI and XII (18 + 10)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d04-t008-detail-01",
-                "title": "IX nuclei are ambiguus (stylopharyngeus), inferior salivatory (parotid), solitary (taste, carotid sinus) and spinal trigeminal. It exits the postolivary sulcus and leaves through the jugular foramen."
+                "title": "Find the XII rootlets in the preolivary sulcus and XI in the postolivary sulcus."
               },
               {
                 "ref": "neuro-d04-t008-detail-02",
-                "title": "X nuclei are dorsal motor (viscera), ambiguus (pharynx and larynx), solitary, spinal trigeminal. It exits the postolivary sulcus and leaves through the jugular foramen."
+                "title": "Skull ladder: foramen magnum, hypoglossal canal, jugular foramen."
               }
             ],
             "id": "neuro-d04-t008",
@@ -12322,17 +12274,21 @@
             ]
           },
           {
-            "title": "TOPIC 176 — Vagus nerve (X), Level 1.",
+            "title": "Practical / dissection — 175 and 176 Level 1, IX and X (24 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d04-t009-detail-01",
-                "title": "IX nuclei are ambiguus (stylopharyngeus), inferior salivatory (parotid), solitary (taste, carotid sinus) and spinal trigeminal. It exits the postolivary sulcus and leaves through the jugular foramen."
+                "title": "Show IX, X and XI together in the postolivary sulcus on the base."
               },
               {
                 "ref": "neuro-d04-t009-detail-02",
-                "title": "X nuclei are dorsal motor (viscera), ambiguus (pharynx and larynx), solitary, spinal trigeminal. It exits the postolivary sulcus and leaves through the jugular foramen."
+                "title": "Trace each to the jugular foramen on the skull."
+              },
+              {
+                "ref": "neuro-d04-t009-detail-03",
+                "title": "Pin lane: 10 pins on medulla, sulci and exits."
               }
             ],
             "id": "neuro-d04-t009",
@@ -12345,17 +12301,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 126 Medulla oblongata (22 + 16)",
+            "title": "Split-session schedule",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d04-t010-detail-01",
-                "title": "Medulla on the brain base."
-              },
-              {
-                "ref": "neuro-d04-t010-detail-02",
-                "title": "Cross-sections at 3 levels: pyramidal decussation, sensory decussation, mid-olive."
+                "title": "Split: Session 1 = warm-up, Pair 1, Pair 2 (about 76 min). Session 2 = Pair 3, Output, Close (about 64 min)."
               }
             ],
             "id": "neuro-d04-t010",
@@ -12368,17 +12320,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 177 XI and XII (18 + 10)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d04-t011-detail-01",
-                "title": "Find the XII rootlets in the preolivary sulcus and XI in the postolivary sulcus."
-              },
-              {
-                "ref": "neuro-d04-t011-detail-02",
-                "title": "Skull ladder: foramen magnum, hypoglossal canal, jugular foramen."
+                "title": "Output (11 min):"
               }
             ],
             "id": "neuro-d04-t011",
@@ -12388,71 +12336,6 @@
             ],
             "sourceRefs": [
               "neuro-d04-ref011"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 175 and 176 Level 1, IX and X (24 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d04-t012-detail-01",
-                "title": "Show IX, X and XI together in the postolivary sulcus on the base."
-              },
-              {
-                "ref": "neuro-d04-t012-detail-02",
-                "title": "Trace each to the jugular foramen on the skull."
-              },
-              {
-                "ref": "neuro-d04-t012-detail-03",
-                "title": "Pin lane: 10 pins on medulla, sulci and exits."
-              }
-            ],
-            "id": "neuro-d04-t012",
-            "ref": "neuro-d04-ref012",
-            "sourceIds": [
-              "neuro-d04-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d04-ref012"
-            ]
-          },
-          {
-            "title": "Split-session schedule",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d04-t013-detail-01",
-                "title": "Split: Session 1 = warm-up, Pair 1, Pair 2 (about 76 min). Session 2 = Pair 3, Output, Close (about 64 min)."
-              }
-            ],
-            "id": "neuro-d04-t013",
-            "ref": "neuro-d04-ref013",
-            "sourceIds": [
-              "neuro-d04-ref013"
-            ],
-            "sourceRefs": [
-              "neuro-d04-ref013"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d04-t014-detail-01",
-                "title": "Output (11 min):"
-              }
-            ],
-            "id": "neuro-d04-t014",
-            "ref": "neuro-d04-ref014",
-            "sourceIds": [
-              "neuro-d04-ref014"
-            ],
-            "sourceRefs": [
-              "neuro-d04-ref014"
             ]
           }
         ]
@@ -12500,9 +12383,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — PONS, V TO VIII (LEVEL 1), FLOOR OF THE FOURTH VENTRICLE",
+            "title": "TOPIC 127 — Pons.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d05-t003-detail-01",
+                "title": "Basal part: pontine nuclei, transverse pontocerebellar fibres, corticospinal bundles. Tegmentum: nuclei, medial lemniscus, trapezoid body."
+              },
+              {
+                "ref": "neuro-d05-t003-detail-02",
+                "title": "Middle cerebellar peduncle."
+              },
+              {
+                "ref": "neuro-d05-t003-detail-03",
+                "title": "Exits: V from the lateral pons, VI, VII and VIII at the pontomedullary junction."
+              }
+            ],
             "id": "neuro-d05-t003",
             "ref": "neuro-d05-ref003",
             "sourceIds": [
@@ -12513,9 +12410,35 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — PONS, V TO VIII (LEVEL 1), FLOOR OF THE FOURTH VENTRICLE",
+            "title": "TOPIC 168 — Trigeminal nerve (V), Level 1.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d05-t004-detail-01",
+                "title": "V nuclei: motor, principal sensory, spinal, mesencephalic."
+              },
+              {
+                "ref": "neuro-d05-t004-detail-02",
+                "title": "Three divisions with their foramina (V1 superior orbital fissure, V2 rotundum, V3 ovale)."
+              },
+              {
+                "ref": "neuro-d05-t004-detail-03",
+                "title": "Components: sensory and motor to the muscles of mastication."
+              },
+              {
+                "ref": "neuro-d05-t004-detail-04",
+                "title": "VI: nucleus in pons, exits between pons and pyramid, supplies lateral rectus, through the superior orbital fissure."
+              },
+              {
+                "ref": "neuro-d05-t004-detail-05",
+                "title": "VII: motor nucleus, superior salivatory nucleus, solitary nucleus. Internal acoustic meatus to stylomastoid foramen."
+              },
+              {
+                "ref": "neuro-d05-t004-detail-06",
+                "title": "VIII: exits at the cerebellopontine angle (label only today; the full route is on Day 14)."
+              }
+            ],
             "id": "neuro-d05-t004",
             "ref": "neuro-d05-ref004",
             "sourceIds": [
@@ -12526,9 +12449,35 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — PONS, V TO VIII (LEVEL 1), FLOOR OF THE FOURTH VENTRICLE",
+            "title": "TOPIC 172 — Facial nerve (VII), Level 1.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d05-t005-detail-01",
+                "title": "V nuclei: motor, principal sensory, spinal, mesencephalic."
+              },
+              {
+                "ref": "neuro-d05-t005-detail-02",
+                "title": "Three divisions with their foramina (V1 superior orbital fissure, V2 rotundum, V3 ovale)."
+              },
+              {
+                "ref": "neuro-d05-t005-detail-03",
+                "title": "Components: sensory and motor to the muscles of mastication."
+              },
+              {
+                "ref": "neuro-d05-t005-detail-04",
+                "title": "VI: nucleus in pons, exits between pons and pyramid, supplies lateral rectus, through the superior orbital fissure."
+              },
+              {
+                "ref": "neuro-d05-t005-detail-05",
+                "title": "VII: motor nucleus, superior salivatory nucleus, solitary nucleus. Internal acoustic meatus to stylomastoid foramen."
+              },
+              {
+                "ref": "neuro-d05-t005-detail-06",
+                "title": "VIII: exits at the cerebellopontine angle (label only today; the full route is on Day 14)."
+              }
+            ],
             "id": "neuro-d05-t005",
             "ref": "neuro-d05-ref005",
             "sourceIds": [
@@ -12539,21 +12488,33 @@
             ]
           },
           {
-            "title": "TOPIC 127 — Pons.",
+            "title": "TOPIC 167 — Abducent nerve (VI) only. VIII exit as label only.",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d05-t006-detail-01",
-                "title": "Basal part: pontine nuclei, transverse pontocerebellar fibres, corticospinal bundles. Tegmentum: nuclei, medial lemniscus, trapezoid body."
+                "title": "V nuclei: motor, principal sensory, spinal, mesencephalic."
               },
               {
                 "ref": "neuro-d05-t006-detail-02",
-                "title": "Middle cerebellar peduncle."
+                "title": "Three divisions with their foramina (V1 superior orbital fissure, V2 rotundum, V3 ovale)."
               },
               {
                 "ref": "neuro-d05-t006-detail-03",
-                "title": "Exits: V from the lateral pons, VI, VII and VIII at the pontomedullary junction."
+                "title": "Components: sensory and motor to the muscles of mastication."
+              },
+              {
+                "ref": "neuro-d05-t006-detail-04",
+                "title": "VI: nucleus in pons, exits between pons and pyramid, supplies lateral rectus, through the superior orbital fissure."
+              },
+              {
+                "ref": "neuro-d05-t006-detail-05",
+                "title": "VII: motor nucleus, superior salivatory nucleus, solitary nucleus. Internal acoustic meatus to stylomastoid foramen."
+              },
+              {
+                "ref": "neuro-d05-t006-detail-06",
+                "title": "VIII: exits at the cerebellopontine angle (label only today; the full route is on Day 14)."
               }
             ],
             "id": "neuro-d05-t006",
@@ -12566,33 +12527,21 @@
             ]
           },
           {
-            "title": "TOPIC 168 — Trigeminal nerve (V), Level 1.",
+            "title": "TOPIC 130 — Fourth ventricle (rhomboid fossa).",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d05-t007-detail-01",
-                "title": "V nuclei: motor, principal sensory, spinal, mesencephalic."
+                "title": "Floor (rhomboid fossa): median sulcus, sulcus limitans, medial eminence, facial colliculus, hypoglossal and vagal trigones, vestibular area, striae medullares, obex."
               },
               {
                 "ref": "neuro-d05-t007-detail-02",
-                "title": "Three divisions with their foramina (V1 superior orbital fissure, V2 rotundum, V3 ovale)."
+                "title": "Roof: superior medullary velum, inferior medullary velum, tela choroidea."
               },
               {
                 "ref": "neuro-d05-t007-detail-03",
-                "title": "Components: sensory and motor to the muscles of mastication."
-              },
-              {
-                "ref": "neuro-d05-t007-detail-04",
-                "title": "VI: nucleus in pons, exits between pons and pyramid, supplies lateral rectus, through the superior orbital fissure."
-              },
-              {
-                "ref": "neuro-d05-t007-detail-05",
-                "title": "VII: motor nucleus, superior salivatory nucleus, solitary nucleus. Internal acoustic meatus to stylomastoid foramen."
-              },
-              {
-                "ref": "neuro-d05-t007-detail-06",
-                "title": "VIII: exits at the cerebellopontine angle (label only today; the full route is on Day 14)."
+                "title": "Apertures: median (Magendie) and lateral (Luschka)."
               }
             ],
             "id": "neuro-d05-t007",
@@ -12605,33 +12554,21 @@
             ]
           },
           {
-            "title": "TOPIC 172 — Facial nerve (VII), Level 1.",
+            "title": "Practical / dissection — 127 Pons (18 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d05-t008-detail-01",
-                "title": "V nuclei: motor, principal sensory, spinal, mesencephalic."
+                "title": "Pons on the base of the brain."
               },
               {
                 "ref": "neuro-d05-t008-detail-02",
-                "title": "Three divisions with their foramina (V1 superior orbital fissure, V2 rotundum, V3 ovale)."
+                "title": "Cross-sections at mid-pons and the pontomedullary junction."
               },
               {
                 "ref": "neuro-d05-t008-detail-03",
-                "title": "Components: sensory and motor to the muscles of mastication."
-              },
-              {
-                "ref": "neuro-d05-t008-detail-04",
-                "title": "VI: nucleus in pons, exits between pons and pyramid, supplies lateral rectus, through the superior orbital fissure."
-              },
-              {
-                "ref": "neuro-d05-t008-detail-05",
-                "title": "VII: motor nucleus, superior salivatory nucleus, solitary nucleus. Internal acoustic meatus to stylomastoid foramen."
-              },
-              {
-                "ref": "neuro-d05-t008-detail-06",
-                "title": "VIII: exits at the cerebellopontine angle (label only today; the full route is on Day 14)."
+                "title": "Mark where V to VIII exit."
               }
             ],
             "id": "neuro-d05-t008",
@@ -12644,33 +12581,17 @@
             ]
           },
           {
-            "title": "TOPIC 167 — Abducent nerve (VI) only. VIII exit as label only.",
+            "title": "Practical / dissection — 168 Level 1 (V) and 172 and 167 Level 1 (VI, VII, VIII label) (22 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d05-t009-detail-01",
-                "title": "V nuclei: motor, principal sensory, spinal, mesencephalic."
+                "title": "Show the V, VI, VII and VIII exits on the base and on the skull."
               },
               {
                 "ref": "neuro-d05-t009-detail-02",
-                "title": "Three divisions with their foramina (V1 superior orbital fissure, V2 rotundum, V3 ovale)."
-              },
-              {
-                "ref": "neuro-d05-t009-detail-03",
-                "title": "Components: sensory and motor to the muscles of mastication."
-              },
-              {
-                "ref": "neuro-d05-t009-detail-04",
-                "title": "VI: nucleus in pons, exits between pons and pyramid, supplies lateral rectus, through the superior orbital fissure."
-              },
-              {
-                "ref": "neuro-d05-t009-detail-05",
-                "title": "VII: motor nucleus, superior salivatory nucleus, solitary nucleus. Internal acoustic meatus to stylomastoid foramen."
-              },
-              {
-                "ref": "neuro-d05-t009-detail-06",
-                "title": "VIII: exits at the cerebellopontine angle (label only today; the full route is on Day 14)."
+                "title": "Skull ladder: foramina rotundum and ovale, internal acoustic meatus."
               }
             ],
             "id": "neuro-d05-t009",
@@ -12683,21 +12604,21 @@
             ]
           },
           {
-            "title": "TOPIC 130 — Fourth ventricle (rhomboid fossa).",
+            "title": "Practical / dissection — 130 Fourth ventricle (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d05-t010-detail-01",
-                "title": "Floor (rhomboid fossa): median sulcus, sulcus limitans, medial eminence, facial colliculus, hypoglossal and vagal trigones, vestibular area, striae medullares, obex."
+                "title": "Study the floor on an atlas, a model or a pre-prosected brainstem (the cerebellum is NOT removed in your own specimen until Day 7)."
               },
               {
                 "ref": "neuro-d05-t010-detail-02",
-                "title": "Roof: superior medullary velum, inferior medullary velum, tela choroidea."
+                "title": "Map the Day 4 and Day 5 nuclei onto the floor. The roof and the cut peduncles on the real specimen come on Day 7."
               },
               {
                 "ref": "neuro-d05-t010-detail-03",
-                "title": "Apertures: median (Magendie) and lateral (Luschka)."
+                "title": "Pin lane: 10 pins on pons, floor and nerve exits."
               }
             ],
             "id": "neuro-d05-t010",
@@ -12710,21 +12631,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 127 Pons (18 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d05-t011-detail-01",
-                "title": "Pons on the base of the brain."
-              },
-              {
-                "ref": "neuro-d05-t011-detail-02",
-                "title": "Cross-sections at mid-pons and the pontomedullary junction."
-              },
-              {
-                "ref": "neuro-d05-t011-detail-03",
-                "title": "Mark where V to VIII exit."
+                "title": "Output (14 min):"
               }
             ],
             "id": "neuro-d05-t011",
@@ -12734,75 +12647,6 @@
             ],
             "sourceRefs": [
               "neuro-d05-ref011"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 168 Level 1 (V) and 172 and 167 Level 1 (VI, VII, VIII label) (22 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d05-t012-detail-01",
-                "title": "Show the V, VI, VII and VIII exits on the base and on the skull."
-              },
-              {
-                "ref": "neuro-d05-t012-detail-02",
-                "title": "Skull ladder: foramina rotundum and ovale, internal acoustic meatus."
-              }
-            ],
-            "id": "neuro-d05-t012",
-            "ref": "neuro-d05-ref012",
-            "sourceIds": [
-              "neuro-d05-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d05-ref012"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 130 Fourth ventricle (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d05-t013-detail-01",
-                "title": "Study the floor on an atlas, a model or a pre-prosected brainstem (the cerebellum is NOT removed in your own specimen until Day 7)."
-              },
-              {
-                "ref": "neuro-d05-t013-detail-02",
-                "title": "Map the Day 4 and Day 5 nuclei onto the floor. The roof and the cut peduncles on the real specimen come on Day 7."
-              },
-              {
-                "ref": "neuro-d05-t013-detail-03",
-                "title": "Pin lane: 10 pins on pons, floor and nerve exits."
-              }
-            ],
-            "id": "neuro-d05-t013",
-            "ref": "neuro-d05-ref013",
-            "sourceIds": [
-              "neuro-d05-ref013"
-            ],
-            "sourceRefs": [
-              "neuro-d05-ref013"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d05-t014-detail-01",
-                "title": "Output (14 min):"
-              }
-            ],
-            "id": "neuro-d05-t014",
-            "ref": "neuro-d05-ref014",
-            "sourceIds": [
-              "neuro-d05-ref014"
-            ],
-            "sourceRefs": [
-              "neuro-d05-ref014"
             ]
           }
         ]
@@ -12850,9 +12694,27 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MIDBRAIN, III, IV, WHOLE BRAINSTEM CONSOLIDATION, BUILD THE SECTION STACK",
+            "title": "TOPIC 131 — Midbrain (mesencephalon).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d06-t003-detail-01",
+                "title": "Pedunculus cerebri: crus cerebri, substantia nigra, tegmentum. Tectum: superior and inferior colliculi."
+              },
+              {
+                "ref": "neuro-d06-t003-detail-02",
+                "title": "Aqueduct with periaqueductal grey."
+              },
+              {
+                "ref": "neuro-d06-t003-detail-03",
+                "title": "Nuclei: oculomotor, trochlear, mesencephalic V, red nucleus, substantia nigra."
+              },
+              {
+                "ref": "neuro-d06-t003-detail-04",
+                "title": "Decussation of the superior cerebellar peduncles at the inferior colliculus level."
+              }
+            ],
             "id": "neuro-d06-t003",
             "ref": "neuro-d06-ref003",
             "sourceIds": [
@@ -12863,9 +12725,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MIDBRAIN, III, IV, WHOLE BRAINSTEM CONSOLIDATION, BUILD THE SECTION STACK",
+            "title": "TOPIC 167 — Oculomotor (III) and trochlear (IV) nerves. Whole-brainstem consolidation, master table of the 12 cranial nerves.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d06-t004-detail-01",
+                "title": "III: exits in the interpeduncular fossa. Supplies 4 extraocular muscles plus levator palpebrae. Edinger-Westphal parasympathetic fibres go to the ciliary ganglion."
+              },
+              {
+                "ref": "neuro-d06-t004-detail-02",
+                "title": "IV: the only nerve leaving dorsally, below the inferior colliculus. Fully crossed. Supplies superior oblique."
+              },
+              {
+                "ref": "neuro-d06-t004-detail-03",
+                "title": "Both pass through the superior orbital fissure, with VI."
+              }
+            ],
             "id": "neuro-d06-t004",
             "ref": "neuro-d06-ref004",
             "sourceIds": [
@@ -12876,9 +12752,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MIDBRAIN, III, IV, WHOLE BRAINSTEM CONSOLIDATION, BUILD THE SECTION STACK",
+            "title": "Practical / dissection — 131 Midbrain (22 + 17)",
             "guide": "",
             "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d06-t005-detail-01",
+                "title": "Cross-sections at the inferior and superior colliculus levels."
+              },
+              {
+                "ref": "neuro-d06-t005-detail-02",
+                "title": "Study pedunculus cerebri, tectum, red nucleus, substantia nigra, colliculi and the ascending and descending tracts."
+              }
+            ],
             "id": "neuro-d06-t005",
             "ref": "neuro-d06-ref005",
             "sourceIds": [
@@ -12889,25 +12775,17 @@
             ]
           },
           {
-            "title": "TOPIC 131 — Midbrain (mesencephalon).",
+            "title": "Practical / dissection — 167 III and IV (18 + 12)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d06-t006-detail-01",
-                "title": "Pedunculus cerebri: crus cerebri, substantia nigra, tegmentum. Tectum: superior and inferior colliculi."
+                "title": "Prepare III and IV on the specimen."
               },
               {
                 "ref": "neuro-d06-t006-detail-02",
-                "title": "Aqueduct with periaqueductal grey."
-              },
-              {
-                "ref": "neuro-d06-t006-detail-03",
-                "title": "Nuclei: oculomotor, trochlear, mesencephalic V, red nucleus, substantia nigra."
-              },
-              {
-                "ref": "neuro-d06-t006-detail-04",
-                "title": "Decussation of the superior cerebellar peduncles at the inferior colliculus level."
+                "title": "Skull ladder: superior orbital fissure, optic canal."
               }
             ],
             "id": "neuro-d06-t006",
@@ -12920,21 +12798,25 @@
             ]
           },
           {
-            "title": "TOPIC 167 — Oculomotor (III) and trochlear (IV) nerves. Whole-brainstem consolidation, master table of the 12 cranial nerves.",
+            "title": "Practical / dissection — Whole-brainstem consolidation and the section stack (16 + 20)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d06-t007-detail-01",
-                "title": "III: exits in the interpeduncular fossa. Supplies 4 extraocular muscles plus levator palpebrae. Edinger-Westphal parasympathetic fibres go to the ciliary ganglion."
+                "title": "All cranial nerve exits on the base of the brain."
               },
               {
                 "ref": "neuro-d06-t007-detail-02",
-                "title": "IV: the only nerve leaving dorsally, below the inferior colliculus. Fully crossed. Supplies superior oblique."
+                "title": "Sagittal section of the brainstem: separate midbrain, pons and medulla."
               },
               {
                 "ref": "neuro-d06-t007-detail-03",
-                "title": "Both pass through the superior orbital fissure, with VI."
+                "title": "Cross-sections ladder, 8 levels, with the 3 key structures at each. Draw or print each level as an outline sheet: this is your SECTION STACK (Appendix 4). Sheets 9 and 10 are added on Days 9 and 12."
+              },
+              {
+                "ref": "neuro-d06-t007-detail-04",
+                "title": "Pin lane: 10 pins on midbrain, III, IV and the ladder."
               }
             ],
             "id": "neuro-d06-t007",
@@ -12947,17 +12829,17 @@
             ]
           },
           {
-            "title": "Practical / dissection — 131 Midbrain (22 + 17)",
+            "title": "Neuroanatomy consolidation — Whole-brainstem consolidation and the section stack (16 + 20)",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d06-t008-detail-01",
-                "title": "Cross-sections at the inferior and superior colliculus levels."
+                "title": "Build the master table of the 12 cranial nerves. Columns: nerve, type, nucleus, exit from the brain, skull opening."
               },
               {
                 "ref": "neuro-d06-t008-detail-02",
-                "title": "Study pedunculus cerebri, tectum, red nucleus, substantia nigra, colliculi and the ascending and descending tracts."
+                "title": "I and II go in as placeholders."
               }
             ],
             "id": "neuro-d06-t008",
@@ -12970,17 +12852,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 167 III and IV (18 + 12)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d06-t009-detail-01",
-                "title": "Prepare III and IV on the specimen."
-              },
-              {
-                "ref": "neuro-d06-t009-detail-02",
-                "title": "Skull ladder: superior orbital fissure, optic canal."
+                "title": "Output (15 min):"
               }
             ],
             "id": "neuro-d06-t009",
@@ -12990,79 +12868,6 @@
             ],
             "sourceRefs": [
               "neuro-d06-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — Whole-brainstem consolidation and the section stack (16 + 20)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d06-t010-detail-01",
-                "title": "All cranial nerve exits on the base of the brain."
-              },
-              {
-                "ref": "neuro-d06-t010-detail-02",
-                "title": "Sagittal section of the brainstem: separate midbrain, pons and medulla."
-              },
-              {
-                "ref": "neuro-d06-t010-detail-03",
-                "title": "Cross-sections ladder, 8 levels, with the 3 key structures at each. Draw or print each level as an outline sheet: this is your SECTION STACK (Appendix 4). Sheets 9 and 10 are added on Days 9 and 12."
-              },
-              {
-                "ref": "neuro-d06-t010-detail-04",
-                "title": "Pin lane: 10 pins on midbrain, III, IV and the ladder."
-              }
-            ],
-            "id": "neuro-d06-t010",
-            "ref": "neuro-d06-ref010",
-            "sourceIds": [
-              "neuro-d06-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d06-ref010"
-            ]
-          },
-          {
-            "title": "Neuroanatomy consolidation — Whole-brainstem consolidation and the section stack (16 + 20)",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d06-t011-detail-01",
-                "title": "Build the master table of the 12 cranial nerves. Columns: nerve, type, nucleus, exit from the brain, skull opening."
-              },
-              {
-                "ref": "neuro-d06-t011-detail-02",
-                "title": "I and II go in as placeholders."
-              }
-            ],
-            "id": "neuro-d06-t011",
-            "ref": "neuro-d06-ref011",
-            "sourceIds": [
-              "neuro-d06-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d06-ref011"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d06-t012-detail-01",
-                "title": "Output (15 min):"
-              }
-            ],
-            "id": "neuro-d06-t012",
-            "ref": "neuro-d06-ref012",
-            "sourceIds": [
-              "neuro-d06-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d06-ref012"
             ]
           }
         ]
@@ -13110,9 +12915,31 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CEREBELLUM",
+            "title": "TOPIC 128 — Cerebellum: external morphology and cortical structure.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d07-t003-detail-01",
+                "title": "External morphology (10 min): vermis, hemispheres, lobes (anterior, posterior, flocculonodular), primary fissure, tonsils. Phylogenetic parts: archicerebellum (vestibulo), paleocerebellum (spino), neocerebellum (cerebro)."
+              },
+              {
+                "ref": "neuro-d07-t003-detail-02",
+                "title": "Three layers: molecular, Purkinje cell layer, granular layer."
+              },
+              {
+                "ref": "neuro-d07-t003-detail-03",
+                "title": "Cells: Purkinje, basket, stellate, granule, Golgi."
+              },
+              {
+                "ref": "neuro-d07-t003-detail-04",
+                "title": "Inputs: climbing fibres (from the inferior olive) and mossy fibres (everything else)."
+              },
+              {
+                "ref": "neuro-d07-t003-detail-05",
+                "title": "The Purkinje cell is the only output of the cortex, and it is inhibitory."
+              }
+            ],
             "id": "neuro-d07-t003",
             "ref": "neuro-d07-ref003",
             "sourceIds": [
@@ -13123,9 +12950,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CEREBELLUM",
+            "title": "TOPIC 129 — Cerebellum: white matter, peduncles and nuclei. (130 Fourth ventricle roof is revisited here, with the real specimen.) Slides 4, 5.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d07-t004-detail-01",
+                "title": "Corpus medullare and the three peduncles. Inferior carries inputs from the cord, olive and vestibular system. Middle is pontocerebellar and afferent only. Superior is mainly efferent to the red nucleus and thalamus."
+              },
+              {
+                "ref": "neuro-d07-t004-detail-02",
+                "title": "Nuclei, lateral to medial: dentate, emboliform, globose, fastigial."
+              }
+            ],
             "id": "neuro-d07-t004",
             "ref": "neuro-d07-ref004",
             "sourceIds": [
@@ -13136,9 +12973,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CEREBELLUM",
+            "title": "Practical / dissection — 128 External morphology and cortical layers (22 + 16)",
             "guide": "",
             "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d07-t005-detail-01",
+                "title": "External morphology on the specimen."
+              },
+              {
+                "ref": "neuro-d07-t005-detail-02",
+                "title": "Slide 4 (HE): folia, pale molecular layer with few cells, a single row of large flask-shaped Purkinje cells, dense granular layer, white matter core."
+              }
+            ],
             "id": "neuro-d07-t005",
             "ref": "neuro-d07-ref005",
             "sourceIds": [
@@ -13149,29 +12996,17 @@
             ]
           },
           {
-            "title": "TOPIC 128 — Cerebellum: external morphology and cortical structure.",
+            "title": "Practical / dissection — 128 Afferents and the circuit (18 + 12)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d07-t006-detail-01",
-                "title": "External morphology (10 min): vermis, hemispheres, lobes (anterior, posterior, flocculonodular), primary fissure, tonsils. Phylogenetic parts: archicerebellum (vestibulo), paleocerebellum (spino), neocerebellum (cerebro)."
+                "title": "Slide 5 (AgNO3): Purkinje cells with flat espalier dendritic trees, basket fibres around the Purkinje cell bodies."
               },
               {
                 "ref": "neuro-d07-t006-detail-02",
-                "title": "Three layers: molecular, Purkinje cell layer, granular layer."
-              },
-              {
-                "ref": "neuro-d07-t006-detail-03",
-                "title": "Cells: Purkinje, basket, stellate, granule, Golgi."
-              },
-              {
-                "ref": "neuro-d07-t006-detail-04",
-                "title": "Inputs: climbing fibres (from the inferior olive) and mossy fibres (everything else)."
-              },
-              {
-                "ref": "neuro-d07-t006-detail-05",
-                "title": "The Purkinje cell is the only output of the cortex, and it is inhibitory."
+                "title": "Draw and describe both slides with the slide description formula."
               }
             ],
             "id": "neuro-d07-t006",
@@ -13184,17 +13019,25 @@
             ]
           },
           {
-            "title": "TOPIC 129 — Cerebellum: white matter, peduncles and nuclei. (130 Fourth ventricle roof is revisited here, with the real specimen.) Slides 4, 5.",
+            "title": "Practical / dissection — 129 Peduncles and nuclei (20 + 17)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d07-t007-detail-01",
-                "title": "Corpus medullare and the three peduncles. Inferior carries inputs from the cord, olive and vestibular system. Middle is pontocerebellar and afferent only. Superior is mainly efferent to the red nucleus and thalamus."
+                "title": "Open the 4th ventricle with a sagittal section through the vermis."
               },
               {
                 "ref": "neuro-d07-t007-detail-02",
-                "title": "Nuclei, lateral to medial: dentate, emboliform, globose, fastigial."
+                "title": "Remove the right hemisphere by cutting the peduncles. Now the real floor and roof appear on your specimen: confirm them against the Day 5 atlas or model (velum, tela choroidea, floor, cut peduncles)."
+              },
+              {
+                "ref": "neuro-d07-t007-detail-03",
+                "title": "Horizontal sections: cortex, corpus medullare, nuclei."
+              },
+              {
+                "ref": "neuro-d07-t007-detail-04",
+                "title": "Pin lane: 10 pins on cerebellar parts."
               }
             ],
             "id": "neuro-d07-t007",
@@ -13207,17 +13050,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 128 External morphology and cortical layers (22 + 16)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d07-t008-detail-01",
-                "title": "External morphology on the specimen."
-              },
-              {
-                "ref": "neuro-d07-t008-detail-02",
-                "title": "Slide 4 (HE): folia, pale molecular layer with few cells, a single row of large flask-shaped Purkinje cells, dense granular layer, white matter core."
+                "title": "Output (15 min):"
               }
             ],
             "id": "neuro-d07-t008",
@@ -13227,79 +13066,6 @@
             ],
             "sourceRefs": [
               "neuro-d07-ref008"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 128 Afferents and the circuit (18 + 12)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d07-t009-detail-01",
-                "title": "Slide 5 (AgNO3): Purkinje cells with flat espalier dendritic trees, basket fibres around the Purkinje cell bodies."
-              },
-              {
-                "ref": "neuro-d07-t009-detail-02",
-                "title": "Draw and describe both slides with the slide description formula."
-              }
-            ],
-            "id": "neuro-d07-t009",
-            "ref": "neuro-d07-ref009",
-            "sourceIds": [
-              "neuro-d07-ref009"
-            ],
-            "sourceRefs": [
-              "neuro-d07-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 129 Peduncles and nuclei (20 + 17)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d07-t010-detail-01",
-                "title": "Open the 4th ventricle with a sagittal section through the vermis."
-              },
-              {
-                "ref": "neuro-d07-t010-detail-02",
-                "title": "Remove the right hemisphere by cutting the peduncles. Now the real floor and roof appear on your specimen: confirm them against the Day 5 atlas or model (velum, tela choroidea, floor, cut peduncles)."
-              },
-              {
-                "ref": "neuro-d07-t010-detail-03",
-                "title": "Horizontal sections: cortex, corpus medullare, nuclei."
-              },
-              {
-                "ref": "neuro-d07-t010-detail-04",
-                "title": "Pin lane: 10 pins on cerebellar parts."
-              }
-            ],
-            "id": "neuro-d07-t010",
-            "ref": "neuro-d07-ref010",
-            "sourceIds": [
-              "neuro-d07-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d07-ref010"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d07-t011-detail-01",
-                "title": "Output (15 min):"
-              }
-            ],
-            "id": "neuro-d07-t011",
-            "ref": "neuro-d07-ref011",
-            "sourceIds": [
-              "neuro-d07-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d07-ref011"
             ]
           }
         ]
@@ -13347,13 +13113,29 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — DIENCEPHALON: THALAMUS, EPITHALAMUS, METATHALAMUS, SUBTHALAMUS, HYPOTHALAMUS",
+            "title": "TOPIC 132 — Thalamus, epithalamus and metathalamus.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d08-t003-detail-01",
-                "title": "Thalamus on sagittal and horizontal sections."
+                "title": "Nuclear groups (anterior, medial, lateral, intralaminar, reticular)."
+              },
+              {
+                "ref": "neuro-d08-t003-detail-02",
+                "title": "Relay nuclei: VPL (body), VPM (face), VL and VA (motor), pulvinar."
+              },
+              {
+                "ref": "neuro-d08-t003-detail-03",
+                "title": "Links: anterior to limbic, mediodorsal to prefrontal."
+              },
+              {
+                "ref": "neuro-d08-t003-detail-04",
+                "title": "Epithalamus: pineal, habenular nuclei and commissure, posterior commissure, stria medullaris."
+              },
+              {
+                "ref": "neuro-d08-t003-detail-05",
+                "title": "Metathalamus: lateral geniculate body (vision) and medial geniculate body (hearing)."
               }
             ],
             "id": "neuro-d08-t003",
@@ -13366,13 +13148,21 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — DIENCEPHALON: THALAMUS, EPITHALAMUS, METATHALAMUS, SUBTHALAMUS, HYPOTHALAMUS",
+            "title": "TOPIC 133 — Hypothalamus and subthalamus.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d08-t004-detail-01",
-                "title": "Show both on the specimen."
+                "title": "Subthalamus (subthalamic nucleus, zona incerta)."
+              },
+              {
+                "ref": "neuro-d08-t004-detail-02",
+                "title": "Hypothalamus regions and nuclei: supraoptic and paraventricular (ADH, oxytocin), suprachiasmatic (rhythm), preoptic, ventromedial, dorsomedial, arcuate (infundibular), mammillary."
+              },
+              {
+                "ref": "neuro-d08-t004-detail-03",
+                "title": "Link to the pituitary through the infundibulum."
               }
             ],
             "id": "neuro-d08-t004",
@@ -13385,9 +13175,15 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — DIENCEPHALON: THALAMUS, EPITHALAMUS, METATHALAMUS, SUBTHALAMUS, HYPOTHALAMUS",
+            "title": "Practical / dissection — 132 Thalamus (25 + 15)",
             "guide": "",
             "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d08-t005-detail-01",
+                "title": "Thalamus on sagittal and horizontal sections."
+              }
+            ],
             "id": "neuro-d08-t005",
             "ref": "neuro-d08-ref005",
             "sourceIds": [
@@ -13398,29 +13194,13 @@
             ]
           },
           {
-            "title": "TOPIC 132 — Thalamus, epithalamus and metathalamus.",
+            "title": "Practical / dissection — 132 Epithalamus and metathalamus (15 + 10)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d08-t006-detail-01",
-                "title": "Nuclear groups (anterior, medial, lateral, intralaminar, reticular)."
-              },
-              {
-                "ref": "neuro-d08-t006-detail-02",
-                "title": "Relay nuclei: VPL (body), VPM (face), VL and VA (motor), pulvinar."
-              },
-              {
-                "ref": "neuro-d08-t006-detail-03",
-                "title": "Links: anterior to limbic, mediodorsal to prefrontal."
-              },
-              {
-                "ref": "neuro-d08-t006-detail-04",
-                "title": "Epithalamus: pineal, habenular nuclei and commissure, posterior commissure, stria medullaris."
-              },
-              {
-                "ref": "neuro-d08-t006-detail-05",
-                "title": "Metathalamus: lateral geniculate body (vision) and medial geniculate body (hearing)."
+                "title": "Show both on the specimen."
               }
             ],
             "id": "neuro-d08-t006",
@@ -13433,21 +13213,17 @@
             ]
           },
           {
-            "title": "TOPIC 133 — Hypothalamus and subthalamus.",
+            "title": "Practical / dissection — 133 Subthalamus and hypothalamus (22 + 18)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d08-t007-detail-01",
-                "title": "Subthalamus (subthalamic nucleus, zona incerta)."
+                "title": "Hypothalamus, optic chiasm, infundibulum, tuber cinereum and mammillary bodies on the midline view."
               },
               {
                 "ref": "neuro-d08-t007-detail-02",
-                "title": "Hypothalamus regions and nuclei: supraoptic and paraventricular (ADH, oxytocin), suprachiasmatic (rhythm), preoptic, ventromedial, dorsomedial, arcuate (infundibular), mammillary."
-              },
-              {
-                "ref": "neuro-d08-t007-detail-03",
-                "title": "Link to the pituitary through the infundibulum."
+                "title": "Pin lane: 10 pins on diencephalon."
               }
             ],
             "id": "neuro-d08-t007",
@@ -13460,13 +13236,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 132 Thalamus (25 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d08-t008-detail-01",
-                "title": "Thalamus on sagittal and horizontal sections."
+                "title": "Output (9 min):"
               }
             ],
             "id": "neuro-d08-t008",
@@ -13476,67 +13252,6 @@
             ],
             "sourceRefs": [
               "neuro-d08-ref008"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 132 Epithalamus and metathalamus (15 + 10)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d08-t009-detail-01",
-                "title": "Show both on the specimen."
-              }
-            ],
-            "id": "neuro-d08-t009",
-            "ref": "neuro-d08-ref009",
-            "sourceIds": [
-              "neuro-d08-ref009"
-            ],
-            "sourceRefs": [
-              "neuro-d08-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 133 Subthalamus and hypothalamus (22 + 18)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d08-t010-detail-01",
-                "title": "Hypothalamus, optic chiasm, infundibulum, tuber cinereum and mammillary bodies on the midline view."
-              },
-              {
-                "ref": "neuro-d08-t010-detail-02",
-                "title": "Pin lane: 10 pins on diencephalon."
-              }
-            ],
-            "id": "neuro-d08-t010",
-            "ref": "neuro-d08-ref010",
-            "sourceIds": [
-              "neuro-d08-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d08-ref010"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d08-t011-detail-01",
-                "title": "Output (9 min):"
-              }
-            ],
-            "id": "neuro-d08-t011",
-            "ref": "neuro-d08-ref011",
-            "sourceIds": [
-              "neuro-d08-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d08-ref011"
             ]
           }
         ]
@@ -13584,9 +13299,27 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CEREBRAL HEMISPHERES: SULCI, GYRI AND LOCALIZATION OF FUNCTION",
+            "title": "TOPIC 135 — Cerebral hemispheres: sulci and gyri.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d09-t003-detail-01",
+                "title": "Lobes: frontal, parietal, temporal, occipital, insula, limbic."
+              },
+              {
+                "ref": "neuro-d09-t003-detail-02",
+                "title": "Lateral surface: central and lateral sulci. Precentral and postcentral gyri. Frontal gyri including Broca (pars opercularis and triangularis). Temporal gyri including the transverse gyri of Heschl. Parietal lobules (supramarginal and angular gyri)."
+              },
+              {
+                "ref": "neuro-d09-t003-detail-03",
+                "title": "Inferior surface: orbital gyri, olfactory sulcus, gyrus rectus, collateral sulcus, parahippocampal gyrus, uncus, medial and lateral occipitotemporal gyri."
+              },
+              {
+                "ref": "neuro-d09-t003-detail-04",
+                "title": "Medial surface, first pass (last 10 min): cingulate gyrus, paracentral lobule, precuneus, cuneus, calcarine sulcus, lingual gyrus. It is revisited on Day 10 with the corpus callosum."
+              }
+            ],
             "id": "neuro-d09-t003",
             "ref": "neuro-d09-ref003",
             "sourceIds": [
@@ -13597,9 +13330,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CEREBRAL HEMISPHERES: SULCI, GYRI AND LOCALIZATION OF FUNCTION",
+            "title": "TOPIC 137 — Functional localization in the cortex and hemispheric asymmetry.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d09-t004-detail-01",
+                "title": "Area 4 (motor), 6 (premotor), 3-1-2 (somatosensory), 41 and 42 (auditory), 17 (visual), 44 and 45 (Broca), 22 (Wernicke), 8 (frontal eye field)."
+              },
+              {
+                "ref": "neuro-d09-t004-detail-02",
+                "title": "Left hemisphere dominates language. Callosal disconnection."
+              }
+            ],
             "id": "neuro-d09-t004",
             "ref": "neuro-d09-ref004",
             "sourceIds": [
@@ -13610,9 +13353,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CEREBRAL HEMISPHERES: SULCI, GYRI AND LOCALIZATION OF FUNCTION",
+            "title": "Practical / dissection — 135 Lateral surface (20 + 15)",
             "guide": "",
             "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d09-t005-detail-01",
+                "title": "Overview of the brain."
+              },
+              {
+                "ref": "neuro-d09-t005-detail-02",
+                "title": "Sulci and gyri on the superolateral surface of the left hemisphere."
+              },
+              {
+                "ref": "neuro-d09-t005-detail-03",
+                "title": "Remove the frontal, parietal and temporal opercula to see the insula."
+              }
+            ],
             "id": "neuro-d09-t005",
             "ref": "neuro-d09-ref005",
             "sourceIds": [
@@ -13623,25 +13380,17 @@
             ]
           },
           {
-            "title": "TOPIC 135 — Cerebral hemispheres: sulci and gyri.",
+            "title": "Practical / dissection — 135 Inferior surface and medial surface first pass (20 + 12)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d09-t006-detail-01",
-                "title": "Lobes: frontal, parietal, temporal, occipital, insula, limbic."
+                "title": "Inferior surface of the left hemisphere."
               },
               {
                 "ref": "neuro-d09-t006-detail-02",
-                "title": "Lateral surface: central and lateral sulci. Precentral and postcentral gyri. Frontal gyri including Broca (pars opercularis and triangularis). Temporal gyri including the transverse gyri of Heschl. Parietal lobules (supramarginal and angular gyri)."
-              },
-              {
-                "ref": "neuro-d09-t006-detail-03",
-                "title": "Inferior surface: orbital gyri, olfactory sulcus, gyrus rectus, collateral sulcus, parahippocampal gyrus, uncus, medial and lateral occipitotemporal gyri."
-              },
-              {
-                "ref": "neuro-d09-t006-detail-04",
-                "title": "Medial surface, first pass (last 10 min): cingulate gyrus, paracentral lobule, precuneus, cuneus, calcarine sulcus, lingual gyrus. It is revisited on Day 10 with the corpus callosum."
+                "title": "Medial surface (identified after the horizontal sections of the right hemisphere)."
               }
             ],
             "id": "neuro-d09-t006",
@@ -13654,17 +13403,21 @@
             ]
           },
           {
-            "title": "TOPIC 137 — Functional localization in the cortex and hemispheric asymmetry.",
+            "title": "Practical / dissection — 137 Localization and lateralization (20 + 18)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d09-t007-detail-01",
-                "title": "Area 4 (motor), 6 (premotor), 3-1-2 (somatosensory), 41 and 42 (auditory), 17 (visual), 44 and 45 (Broca), 22 (Wernicke), 8 (frontal eye field)."
+                "title": "Label the localization map on the lateral and medial gyri."
               },
               {
                 "ref": "neuro-d09-t007-detail-02",
-                "title": "Left hemisphere dominates language. Callosal disconnection."
+                "title": "Study dynamic localization and hemispheric lateralization on the specimen."
+              },
+              {
+                "ref": "neuro-d09-t007-detail-03",
+                "title": "Pin lane: 15 pins on gyri and sulci."
               }
             ],
             "id": "neuro-d09-t007",
@@ -13677,21 +13430,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 135 Lateral surface (20 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d09-t008-detail-01",
-                "title": "Overview of the brain."
-              },
-              {
-                "ref": "neuro-d09-t008-detail-02",
-                "title": "Sulci and gyri on the superolateral surface of the left hemisphere."
-              },
-              {
-                "ref": "neuro-d09-t008-detail-03",
-                "title": "Remove the frontal, parietal and temporal opercula to see the insula."
+                "title": "Output (14 min):"
               }
             ],
             "id": "neuro-d09-t008",
@@ -13701,75 +13446,6 @@
             ],
             "sourceRefs": [
               "neuro-d09-ref008"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 135 Inferior surface and medial surface first pass (20 + 12)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d09-t009-detail-01",
-                "title": "Inferior surface of the left hemisphere."
-              },
-              {
-                "ref": "neuro-d09-t009-detail-02",
-                "title": "Medial surface (identified after the horizontal sections of the right hemisphere)."
-              }
-            ],
-            "id": "neuro-d09-t009",
-            "ref": "neuro-d09-ref009",
-            "sourceIds": [
-              "neuro-d09-ref009"
-            ],
-            "sourceRefs": [
-              "neuro-d09-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 137 Localization and lateralization (20 + 18)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d09-t010-detail-01",
-                "title": "Label the localization map on the lateral and medial gyri."
-              },
-              {
-                "ref": "neuro-d09-t010-detail-02",
-                "title": "Study dynamic localization and hemispheric lateralization on the specimen."
-              },
-              {
-                "ref": "neuro-d09-t010-detail-03",
-                "title": "Pin lane: 15 pins on gyri and sulci."
-              }
-            ],
-            "id": "neuro-d09-t010",
-            "ref": "neuro-d09-ref010",
-            "sourceIds": [
-              "neuro-d09-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d09-ref010"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d09-t011-detail-01",
-                "title": "Output (14 min):"
-              }
-            ],
-            "id": "neuro-d09-t011",
-            "ref": "neuro-d09-ref011",
-            "sourceIds": [
-              "neuro-d09-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d09-ref011"
             ]
           }
         ]
@@ -13817,9 +13493,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ALL VENTRICLES, CORPUS CALLOSUM, CSF CIRCULATION (CHECKPOINT DAY)",
+            "title": "TOPIC 141 — Commissures and corpus callosum (callosum part).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d10-t003-detail-01",
+                "title": "141 (10 min): rostrum, genu, truncus, splenium. Indusium griseum with medial and lateral longitudinal striae. Forceps minor and major. Anterior, posterior, habenular commissures."
+              },
+              {
+                "ref": "neuro-d10-t003-detail-02",
+                "title": "142 (20 min): anterior horn, central part, atrium, posterior horn, inferior horn. Relations: caudate head, septum pellucidum, thalamus, hippocampus. Choroid plexus and interventricular foramen."
+              }
+            ],
             "id": "neuro-d10-t003",
             "ref": "neuro-d10-ref003",
             "sourceIds": [
@@ -13830,9 +13516,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ALL VENTRICLES, CORPUS CALLOSUM, CSF CIRCULATION (CHECKPOINT DAY)",
+            "title": "TOPIC 142 — Lateral ventricle.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d10-t004-detail-01",
+                "title": "141 (10 min): rostrum, genu, truncus, splenium. Indusium griseum with medial and lateral longitudinal striae. Forceps minor and major. Anterior, posterior, habenular commissures."
+              },
+              {
+                "ref": "neuro-d10-t004-detail-02",
+                "title": "142 (20 min): anterior horn, central part, atrium, posterior horn, inferior horn. Relations: caudate head, septum pellucidum, thalamus, hippocampus. Choroid plexus and interventricular foramen."
+              }
+            ],
             "id": "neuro-d10-t004",
             "ref": "neuro-d10-ref004",
             "sourceIds": [
@@ -13843,9 +13539,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ALL VENTRICLES, CORPUS CALLOSUM, CSF CIRCULATION (CHECKPOINT DAY)",
+            "title": "TOPIC 134 — Third ventricle.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d10-t005-detail-01",
+                "title": "Walls: lateral (thalamus, hypothalamus), anterior (lamina terminalis, anterior commissure), floor (chiasm, infundibulum, tuber cinereum, mammillary bodies), roof (tela choroidea), posterior (pineal, aqueduct)."
+              },
+              {
+                "ref": "neuro-d10-t005-detail-02",
+                "title": "Adhesio interthalamica."
+              }
+            ],
             "id": "neuro-d10-t005",
             "ref": "neuro-d10-ref005",
             "sourceIds": [
@@ -13856,17 +13562,17 @@
             ]
           },
           {
-            "title": "TOPIC 141 — Commissures and corpus callosum (callosum part).",
+            "title": "TOPIC 150 — Cerebrospinal fluid circulation (full).",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "neuro-d10-t006-detail-01",
-                "title": "141 (10 min): rostrum, genu, truncus, splenium. Indusium griseum with medial and lateral longitudinal striae. Forceps minor and major. Anterior, posterior, habenular commissures."
+                "title": "Choroid plexus, lateral ventricle, interventricular foramen, 3rd ventricle, aqueduct, 4th ventricle, apertures, cisterns, arachnoid granulations, superior sagittal sinus."
               },
               {
                 "ref": "neuro-d10-t006-detail-02",
-                "title": "142 (20 min): anterior horn, central part, atrium, posterior horn, inferior horn. Relations: caudate head, septum pellucidum, thalamus, hippocampus. Choroid plexus and interventricular foramen."
+                "title": "Hydrocephalus."
               }
             ],
             "id": "neuro-d10-t006",
@@ -13879,19 +13585,9 @@
             ]
           },
           {
-            "title": "TOPIC 142 — Lateral ventricle.",
+            "title": "TOPIC 135 — Medial surface (revisit).",
             "guide": "",
             "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d10-t007-detail-01",
-                "title": "141 (10 min): rostrum, genu, truncus, splenium. Indusium griseum with medial and lateral longitudinal striae. Forceps minor and major. Anterior, posterior, habenular commissures."
-              },
-              {
-                "ref": "neuro-d10-t007-detail-02",
-                "title": "142 (20 min): anterior horn, central part, atrium, posterior horn, inferior horn. Relations: caudate head, septum pellucidum, thalamus, hippocampus. Choroid plexus and interventricular foramen."
-              }
-            ],
             "id": "neuro-d10-t007",
             "ref": "neuro-d10-ref007",
             "sourceIds": [
@@ -13902,17 +13598,21 @@
             ]
           },
           {
-            "title": "TOPIC 134 — Third ventricle.",
+            "title": "Practical / dissection — 141 Corpus callosum and 142 Lateral ventricle (30 + 20)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d10-t008-detail-01",
-                "title": "Walls: lateral (thalamus, hypothalamus), anterior (lamina terminalis, anterior commissure), floor (chiasm, infundibulum, tuber cinereum, mammillary bodies), roof (tela choroidea), posterior (pineal, aqueduct)."
+                "title": "Examine the upper surface of the callosum, the indusium griseum and the striae."
               },
               {
                 "ref": "neuro-d10-t008-detail-02",
-                "title": "Adhesio interthalamica."
+                "title": "Cut the truncus."
+              },
+              {
+                "ref": "neuro-d10-t008-detail-03",
+                "title": "Open the lateral ventricle: horns, central part, choroid plexus, foramen."
               }
             ],
             "id": "neuro-d10-t008",
@@ -13925,17 +13625,17 @@
             ]
           },
           {
-            "title": "TOPIC 150 — Cerebrospinal fluid circulation (full).",
+            "title": "Practical / dissection — 134 Third ventricle (18 + 12)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d10-t009-detail-01",
-                "title": "Choroid plexus, lateral ventricle, interventricular foramen, 3rd ventricle, aqueduct, 4th ventricle, apertures, cisterns, arachnoid granulations, superior sagittal sinus."
+                "title": "Tela choroidea and plexus of the 3rd ventricle, walls, adhesio interthalamica, aqueduct."
               },
               {
                 "ref": "neuro-d10-t009-detail-02",
-                "title": "Hydrocephalus."
+                "title": "Medial surface revisit."
               }
             ],
             "id": "neuro-d10-t009",
@@ -13948,9 +13648,19 @@
             ]
           },
           {
-            "title": "TOPIC 135 — Medial surface (revisit).",
+            "title": "Practical / dissection — 150 CSF full circulation (10 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d10-t010-detail-01",
+                "title": "Follow the CSF route on the specimens from the lateral ventricle to the cisterns."
+              },
+              {
+                "ref": "neuro-d10-t010-detail-02",
+                "title": "(Pin lane replaced by the checkpoint today.)"
+              }
+            ],
             "id": "neuro-d10-t010",
             "ref": "neuro-d10-ref010",
             "sourceIds": [
@@ -13961,21 +13671,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 141 Corpus callosum and 142 Lateral ventricle (30 + 20)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d10-t011-detail-01",
-                "title": "Examine the upper surface of the callosum, the indusium griseum and the striae."
-              },
-              {
-                "ref": "neuro-d10-t011-detail-02",
-                "title": "Cut the truncus."
-              },
-              {
-                "ref": "neuro-d10-t011-detail-03",
-                "title": "Open the lateral ventricle: horns, central part, choroid plexus, foramen."
+                "title": "Output (16 min):"
               }
             ],
             "id": "neuro-d10-t011",
@@ -13985,71 +13687,6 @@
             ],
             "sourceRefs": [
               "neuro-d10-ref011"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 134 Third ventricle (18 + 12)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d10-t012-detail-01",
-                "title": "Tela choroidea and plexus of the 3rd ventricle, walls, adhesio interthalamica, aqueduct."
-              },
-              {
-                "ref": "neuro-d10-t012-detail-02",
-                "title": "Medial surface revisit."
-              }
-            ],
-            "id": "neuro-d10-t012",
-            "ref": "neuro-d10-ref012",
-            "sourceIds": [
-              "neuro-d10-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d10-ref012"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 150 CSF full circulation (10 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d10-t013-detail-01",
-                "title": "Follow the CSF route on the specimens from the lateral ventricle to the cisterns."
-              },
-              {
-                "ref": "neuro-d10-t013-detail-02",
-                "title": "(Pin lane replaced by the checkpoint today.)"
-              }
-            ],
-            "id": "neuro-d10-t013",
-            "ref": "neuro-d10-ref013",
-            "sourceIds": [
-              "neuro-d10-ref013"
-            ],
-            "sourceRefs": [
-              "neuro-d10-ref013"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d10-t014-detail-01",
-                "title": "Output (16 min):"
-              }
-            ],
-            "id": "neuro-d10-t014",
-            "ref": "neuro-d10-ref014",
-            "sourceIds": [
-              "neuro-d10-ref014"
-            ],
-            "sourceRefs": [
-              "neuro-d10-ref014"
             ]
           }
         ]
@@ -14097,9 +13734,27 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CORTEX MICROSCOPY, LIMBIC SYSTEM, FORNIX",
+            "title": "TOPIC 136 — Cerebral cortex: microscopic structure (cyto- and myeloarchitecture).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d11-t003-detail-01",
+                "title": "Six cortical layers (molecular, external granular, external pyramidal, internal granular, internal pyramidal with Betz cells, multiform)."
+              },
+              {
+                "ref": "neuro-d11-t003-detail-02",
+                "title": "Motor cortex has thick layer V and thin IV (agranular). Sensory cortex has thick layer IV (granular)."
+              },
+              {
+                "ref": "neuro-d11-t003-detail-03",
+                "title": "Myeloarchitecture: external and internal bands of Baillarger, and the line of Gennari in the visual cortex."
+              },
+              {
+                "ref": "neuro-d11-t003-detail-04",
+                "title": "Archi-, paleo- and neocortex."
+              }
+            ],
             "id": "neuro-d11-t003",
             "ref": "neuro-d11-ref003",
             "sourceIds": [
@@ -14110,9 +13765,31 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CORTEX MICROSCOPY, LIMBIC SYSTEM, FORNIX",
+            "title": "TOPIC 140 — Limbic system and rhinencephalon.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d11-t004-detail-01",
+                "title": "Limbic lobe (subcallosal, cingulate, isthmus, parahippocampal gyrus, uncus)."
+              },
+              {
+                "ref": "neuro-d11-t004-detail-02",
+                "title": "Hippocampal formation: hippocampus, dentate gyrus, subiculum. Compare its 3-layer archicortex with the 6-layer neocortex."
+              },
+              {
+                "ref": "neuro-d11-t004-detail-03",
+                "title": "Amygdala, septal nuclei."
+              },
+              {
+                "ref": "neuro-d11-t004-detail-04",
+                "title": "Olfactory structures: bulb, tract, trigone, anterior perforated substance, piriform cortex (central route only; the full organ is in Part 2)."
+              },
+              {
+                "ref": "neuro-d11-t004-detail-05",
+                "title": "Anterior commissure, area subcallosa, paraterminalis gyrus, piriform lobe."
+              }
+            ],
             "id": "neuro-d11-t004",
             "ref": "neuro-d11-ref004",
             "sourceIds": [
@@ -14123,9 +13800,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — CORTEX MICROSCOPY, LIMBIC SYSTEM, FORNIX",
+            "title": "TOPIC 141 — Fornix. Slides 1, 2, 3.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d11-t005-detail-01",
+                "title": "Fimbria, crus, body, columns."
+              },
+              {
+                "ref": "neuro-d11-t005-detail-02",
+                "title": "Papez circuit: hippocampus, fornix, mammillary body, mammillothalamic tract, anterior thalamic nucleus, cingulate gyrus, parahippocampal gyrus, back to hippocampus."
+              }
+            ],
             "id": "neuro-d11-t005",
             "ref": "neuro-d11-ref005",
             "sourceIds": [
@@ -14136,25 +13823,25 @@
             ]
           },
           {
-            "title": "TOPIC 136 — Cerebral cortex: microscopic structure (cyto- and myeloarchitecture).",
+            "title": "Practical / dissection — 136 Cortical layers and slides (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d11-t006-detail-01",
-                "title": "Six cortical layers (molecular, external granular, external pyramidal, internal granular, internal pyramidal with Betz cells, multiform)."
+                "title": "Slide 1 (HE): cortex layers and pyramidal cells."
               },
               {
                 "ref": "neuro-d11-t006-detail-02",
-                "title": "Motor cortex has thick layer V and thin IV (agranular). Sensory cortex has thick layer IV (granular)."
+                "title": "Slide 2 (AgNO3): silver-stained pyramidal neurons with apical dendrites."
               },
               {
                 "ref": "neuro-d11-t006-detail-03",
-                "title": "Myeloarchitecture: external and internal bands of Baillarger, and the line of Gennari in the visual cortex."
+                "title": "Slide 3 (Au sublimate): astrocytes with their processes."
               },
               {
                 "ref": "neuro-d11-t006-detail-04",
-                "title": "Archi-, paleo- and neocortex."
+                "title": "Describe each with the slide description formula."
               }
             ],
             "id": "neuro-d11-t006",
@@ -14167,29 +13854,17 @@
             ]
           },
           {
-            "title": "TOPIC 140 — Limbic system and rhinencephalon.",
+            "title": "Practical / dissection — 140 Limbic system (25 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d11-t007-detail-01",
-                "title": "Limbic lobe (subcallosal, cingulate, isthmus, parahippocampal gyrus, uncus)."
+                "title": "Open the inferior horn: pes hippocampi, collateral trigone, calcar avis, gyrus fasciolaris, gyrus dentatus."
               },
               {
                 "ref": "neuro-d11-t007-detail-02",
-                "title": "Hippocampal formation: hippocampus, dentate gyrus, subiculum. Compare its 3-layer archicortex with the 6-layer neocortex."
-              },
-              {
-                "ref": "neuro-d11-t007-detail-03",
-                "title": "Amygdala, septal nuclei."
-              },
-              {
-                "ref": "neuro-d11-t007-detail-04",
-                "title": "Olfactory structures: bulb, tract, trigone, anterior perforated substance, piriform cortex (central route only; the full organ is in Part 2)."
-              },
-              {
-                "ref": "neuro-d11-t007-detail-05",
-                "title": "Anterior commissure, area subcallosa, paraterminalis gyrus, piriform lobe."
+                "title": "Parahippocampal and occipitotemporal gyri, limbic lobe."
               }
             ],
             "id": "neuro-d11-t007",
@@ -14202,17 +13877,21 @@
             ]
           },
           {
-            "title": "TOPIC 141 — Fornix. Slides 1, 2, 3.",
+            "title": "Practical / dissection — 141 Fornix (15 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d11-t008-detail-01",
-                "title": "Fimbria, crus, body, columns."
+                "title": "Fornix: columns, body, crura."
               },
               {
                 "ref": "neuro-d11-t008-detail-02",
-                "title": "Papez circuit: hippocampus, fornix, mammillary body, mammillothalamic tract, anterior thalamic nucleus, cingulate gyrus, parahippocampal gyrus, back to hippocampus."
+                "title": "Make the median incision through the splenium and the transverse incision through the right fornix body, then separate the right fornix with parts of the occipital and temporal lobes."
+              },
+              {
+                "ref": "neuro-d11-t008-detail-03",
+                "title": "Pin lane: 10 pins on limbic structures."
               }
             ],
             "id": "neuro-d11-t008",
@@ -14225,25 +13904,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 136 Cortical layers and slides (20 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d11-t009-detail-01",
-                "title": "Slide 1 (HE): cortex layers and pyramidal cells."
-              },
-              {
-                "ref": "neuro-d11-t009-detail-02",
-                "title": "Slide 2 (AgNO3): silver-stained pyramidal neurons with apical dendrites."
-              },
-              {
-                "ref": "neuro-d11-t009-detail-03",
-                "title": "Slide 3 (Au sublimate): astrocytes with their processes."
-              },
-              {
-                "ref": "neuro-d11-t009-detail-04",
-                "title": "Describe each with the slide description formula."
+                "title": "Output (19 min):"
               }
             ],
             "id": "neuro-d11-t009",
@@ -14253,75 +13920,6 @@
             ],
             "sourceRefs": [
               "neuro-d11-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 140 Limbic system (25 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d11-t010-detail-01",
-                "title": "Open the inferior horn: pes hippocampi, collateral trigone, calcar avis, gyrus fasciolaris, gyrus dentatus."
-              },
-              {
-                "ref": "neuro-d11-t010-detail-02",
-                "title": "Parahippocampal and occipitotemporal gyri, limbic lobe."
-              }
-            ],
-            "id": "neuro-d11-t010",
-            "ref": "neuro-d11-ref010",
-            "sourceIds": [
-              "neuro-d11-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d11-ref010"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 141 Fornix (15 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d11-t011-detail-01",
-                "title": "Fornix: columns, body, crura."
-              },
-              {
-                "ref": "neuro-d11-t011-detail-02",
-                "title": "Make the median incision through the splenium and the transverse incision through the right fornix body, then separate the right fornix with parts of the occipital and temporal lobes."
-              },
-              {
-                "ref": "neuro-d11-t011-detail-03",
-                "title": "Pin lane: 10 pins on limbic structures."
-              }
-            ],
-            "id": "neuro-d11-t011",
-            "ref": "neuro-d11-ref011",
-            "sourceIds": [
-              "neuro-d11-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d11-ref011"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d11-t012-detail-01",
-                "title": "Output (19 min):"
-              }
-            ],
-            "id": "neuro-d11-t012",
-            "ref": "neuro-d11-ref012",
-            "sourceIds": [
-              "neuro-d11-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d11-ref012"
             ]
           }
         ]
@@ -14369,9 +13967,31 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — WHITE MATTER, INTERNAL CAPSULE, BASAL NUCLEI (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "TOPIC 138 — White matter of the hemispheres and the internal capsule.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d12-t003-detail-01",
+                "title": "Association fibres: arcuate, superior and inferior longitudinal, uncinate, cingulum."
+              },
+              {
+                "ref": "neuro-d12-t003-detail-02",
+                "title": "Commissural fibres: callosal, anterior commissure."
+              },
+              {
+                "ref": "neuro-d12-t003-detail-03",
+                "title": "Projection fibres: corona radiata, internal capsule."
+              },
+              {
+                "ref": "neuro-d12-t003-detail-04",
+                "title": "Anterior limb (frontopontine, anterior thalamic radiation), genu (corticonuclear), posterior limb (corticospinal, sensory fibres), retrolenticular part (optic radiation), sublenticular part (auditory radiation)."
+              },
+              {
+                "ref": "neuro-d12-t003-detail-05",
+                "title": "Blood supply: lenticulostriate arteries, anterior choroidal artery, recurrent artery of Heubner. A capsular stroke gives a dense contralateral hemiplegia."
+              }
+            ],
             "id": "neuro-d12-t003",
             "ref": "neuro-d12-ref003",
             "sourceIds": [
@@ -14382,9 +14002,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — WHITE MATTER, INTERNAL CAPSULE, BASAL NUCLEI (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "TOPIC 139 — Basal nuclei.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d12-t004-detail-01",
+                "title": "Caudate (head, body, tail), putamen, globus pallidus (external and internal), claustrum, amygdala, nucleus accumbens."
+              },
+              {
+                "ref": "neuro-d12-t004-detail-02",
+                "title": "Striatum vs lentiform nucleus."
+              },
+              {
+                "ref": "neuro-d12-t004-detail-03",
+                "title": "Relations to the internal and external capsules and the lateral ventricle. Blood supply."
+              }
+            ],
             "id": "neuro-d12-t004",
             "ref": "neuro-d12-ref004",
             "sourceIds": [
@@ -14395,9 +14029,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — WHITE MATTER, INTERNAL CAPSULE, BASAL NUCLEI (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
+            "title": "Practical / dissection — 138 Association, commissural and projection fibres (20 + 13)",
             "guide": "",
             "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d12-t005-detail-01",
+                "title": "Unravel the left hemisphere: arcuate fibres, superior and inferior longitudinal fasciculi."
+              },
+              {
+                "ref": "neuro-d12-t005-detail-02",
+                "title": "Uncinate fasciculus, optic radiation and cingulum on the medial surface."
+              }
+            ],
             "id": "neuro-d12-t005",
             "ref": "neuro-d12-ref005",
             "sourceIds": [
@@ -14408,29 +14052,13 @@
             ]
           },
           {
-            "title": "TOPIC 138 — White matter of the hemispheres and the internal capsule.",
+            "title": "Practical / dissection — 138 Internal capsule (20 + 7)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d12-t006-detail-01",
-                "title": "Association fibres: arcuate, superior and inferior longitudinal, uncinate, cingulum."
-              },
-              {
-                "ref": "neuro-d12-t006-detail-02",
-                "title": "Commissural fibres: callosal, anterior commissure."
-              },
-              {
-                "ref": "neuro-d12-t006-detail-03",
-                "title": "Projection fibres: corona radiata, internal capsule."
-              },
-              {
-                "ref": "neuro-d12-t006-detail-04",
-                "title": "Anterior limb (frontopontine, anterior thalamic radiation), genu (corticonuclear), posterior limb (corticospinal, sensory fibres), retrolenticular part (optic radiation), sublenticular part (auditory radiation)."
-              },
-              {
-                "ref": "neuro-d12-t006-detail-05",
-                "title": "Blood supply: lenticulostriate arteries, anterior choroidal artery, recurrent artery of Heubner. A capsular stroke gives a dense contralateral hemiplegia."
+                "title": "Horizontal section: identify the internal capsule with its limbs."
               }
             ],
             "id": "neuro-d12-t006",
@@ -14443,21 +14071,21 @@
             ]
           },
           {
-            "title": "TOPIC 139 — Basal nuclei.",
+            "title": "Practical / dissection — 139 Basal nuclei (25 + 20)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d12-t007-detail-01",
-                "title": "Caudate (head, body, tail), putamen, globus pallidus (external and internal), claustrum, amygdala, nucleus accumbens."
+                "title": "Horizontal incisions: corpus striatum, capsules, putamen, claustrum. (This is the same cut as Pair 2, now read for the nuclei.)"
               },
               {
                 "ref": "neuro-d12-t007-detail-02",
-                "title": "Striatum vs lentiform nucleus."
+                "title": "Remove the frontal part of the right hemisphere: caudate nucleus, lateral wall of the 3rd ventricle, rhinencephalon, anterior commissure, area subcallosa, gyrus paraterminalis, lobus pyriformis."
               },
               {
                 "ref": "neuro-d12-t007-detail-03",
-                "title": "Relations to the internal and external capsules and the lateral ventricle. Blood supply."
+                "title": "Pin lane: 10 pins on capsule and nuclei."
               }
             ],
             "id": "neuro-d12-t007",
@@ -14470,17 +14098,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 138 Association, commissural and projection fibres (20 + 13)",
+            "title": "Split-session schedule",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d12-t008-detail-01",
-                "title": "Unravel the left hemisphere: arcuate fibres, superior and inferior longitudinal fasciculi."
-              },
-              {
-                "ref": "neuro-d12-t008-detail-02",
-                "title": "Uncinate fasciculus, optic radiation and cingulum on the medial surface."
+                "title": "Split: Session 1 = warm-up, Pair 1, Pair 2 (about 70 min). Session 2 = Pair 3, Output, Close (about 70 min)."
               }
             ],
             "id": "neuro-d12-t008",
@@ -14493,13 +14117,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 138 Internal capsule (20 + 7)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d12-t009-detail-01",
-                "title": "Horizontal section: identify the internal capsule with its limbs."
+                "title": "Output (17 min):"
               }
             ],
             "id": "neuro-d12-t009",
@@ -14509,71 +14133,6 @@
             ],
             "sourceRefs": [
               "neuro-d12-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 139 Basal nuclei (25 + 20)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d12-t010-detail-01",
-                "title": "Horizontal incisions: corpus striatum, capsules, putamen, claustrum. (This is the same cut as Pair 2, now read for the nuclei.)"
-              },
-              {
-                "ref": "neuro-d12-t010-detail-02",
-                "title": "Remove the frontal part of the right hemisphere: caudate nucleus, lateral wall of the 3rd ventricle, rhinencephalon, anterior commissure, area subcallosa, gyrus paraterminalis, lobus pyriformis."
-              },
-              {
-                "ref": "neuro-d12-t010-detail-03",
-                "title": "Pin lane: 10 pins on capsule and nuclei."
-              }
-            ],
-            "id": "neuro-d12-t010",
-            "ref": "neuro-d12-ref010",
-            "sourceIds": [
-              "neuro-d12-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d12-ref010"
-            ]
-          },
-          {
-            "title": "Split-session schedule",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d12-t011-detail-01",
-                "title": "Split: Session 1 = warm-up, Pair 1, Pair 2 (about 70 min). Session 2 = Pair 3, Output, Close (about 70 min)."
-              }
-            ],
-            "id": "neuro-d12-t011",
-            "ref": "neuro-d12-ref011",
-            "sourceIds": [
-              "neuro-d12-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d12-ref011"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d12-t012-detail-01",
-                "title": "Output (17 min):"
-              }
-            ],
-            "id": "neuro-d12-t012",
-            "ref": "neuro-d12-ref012",
-            "sourceIds": [
-              "neuro-d12-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d12-ref012"
             ]
           }
         ]
@@ -14621,9 +14180,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ASCENDING SOMATOSENSORY PATHWAYS",
+            "title": "TOPIC 143 — Pathways of touch and pressure (dorsal column).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d13-t003-detail-01",
+                "title": "The template: receptor, 1st neuron in a ganglion, 2nd neuron, decussation, thalamus, cortex. Learn it once, then only the variations."
+              },
+              {
+                "ref": "neuro-d13-t003-detail-02",
+                "title": "143: dorsal column (gracile and cuneate fasciculi), nuclei, internal arcuate fibres, medial lemniscus, VPL, posterior limb of the capsule, postcentral gyrus. Anterior spinothalamic tract for crude touch."
+              }
+            ],
             "id": "neuro-d13-t003",
             "ref": "neuro-d13-ref003",
             "sourceIds": [
@@ -14634,9 +14203,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ASCENDING SOMATOSENSORY PATHWAYS",
+            "title": "TOPIC 146 — Proprioceptive pathways (conscious and unconscious).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d13-t004-detail-01",
+                "title": "Conscious proprioception follows the dorsal column."
+              },
+              {
+                "ref": "neuro-d13-t004-detail-02",
+                "title": "Unconscious proprioception goes in the spinocerebellar tracts (posterior is uncrossed through the inferior peduncle, anterior is crossed through the superior peduncle)."
+              }
+            ],
             "id": "neuro-d13-t004",
             "ref": "neuro-d13-ref004",
             "sourceIds": [
@@ -14647,9 +14226,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ASCENDING SOMATOSENSORY PATHWAYS",
+            "title": "TOPIC 144 — Pain and temperature pathway.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d13-t005-detail-01",
+                "title": "Lateral spinothalamic tract, 2nd neuron crosses in the anterior white commissure, VPL, cortex."
+              },
+              {
+                "ref": "neuro-d13-t005-detail-02",
+                "title": "Spinoreticular and spinotectal tracts."
+              },
+              {
+                "ref": "neuro-d13-t005-detail-03",
+                "title": "Cord hemisection (Brown-Sequard)."
+              }
+            ],
             "id": "neuro-d13-t005",
             "ref": "neuro-d13-ref005",
             "sourceIds": [
@@ -14660,17 +14253,17 @@
             ]
           },
           {
-            "title": "TOPIC 143 — Pathways of touch and pressure (dorsal column).",
+            "title": "Practical / dissection — The template and 143 Touch and pressure (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d13-t006-detail-01",
-                "title": "The template: receptor, 1st neuron in a ganglion, 2nd neuron, decussation, thalamus, cortex. Learn it once, then only the variations."
+                "title": "Trace it in blue on sheets 1 to 8 and 10 of the stack, then on sheet 9 (cortex)."
               },
               {
                 "ref": "neuro-d13-t006-detail-02",
-                "title": "143: dorsal column (gracile and cuneate fasciculi), nuclei, internal arcuate fibres, medial lemniscus, VPL, posterior limb of the capsule, postcentral gyrus. Anterior spinothalamic tract for crude touch."
+                "title": "Confirm the medial lemniscus on the dissected medulla (sensory decussation and mid-olive) and the posterior limb on the horizontal section."
               }
             ],
             "id": "neuro-d13-t006",
@@ -14683,17 +14276,17 @@
             ]
           },
           {
-            "title": "TOPIC 146 — Proprioceptive pathways (conscious and unconscious).",
+            "title": "Practical / dissection — 146 Proprioception (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d13-t007-detail-01",
-                "title": "Conscious proprioception follows the dorsal column."
+                "title": "Trace both in green on the cord sheets, the medulla sheet and the cerebellar peduncle sheets."
               },
               {
                 "ref": "neuro-d13-t007-detail-02",
-                "title": "Unconscious proprioception goes in the spinocerebellar tracts (posterior is uncrossed through the inferior peduncle, anterior is crossed through the superior peduncle)."
+                "title": "Confirm the inferior and superior peduncles on the dissected brainstem and cerebellum."
               }
             ],
             "id": "neuro-d13-t007",
@@ -14706,21 +14299,17 @@
             ]
           },
           {
-            "title": "TOPIC 144 — Pain and temperature pathway.",
+            "title": "Practical / dissection — 144 Pain and temperature (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d13-t008-detail-01",
-                "title": "Lateral spinothalamic tract, 2nd neuron crosses in the anterior white commissure, VPL, cortex."
+                "title": "Trace in red on the stack. Mark the anterior white commissure on the cord sheet and the spinal lemniscus in the medulla, pons and midbrain sheets."
               },
               {
                 "ref": "neuro-d13-t008-detail-02",
-                "title": "Spinoreticular and spinotectal tracts."
-              },
-              {
-                "ref": "neuro-d13-t008-detail-03",
-                "title": "Cord hemisection (Brown-Sequard)."
+                "title": "Pin lane: 10 pins on cord levels, medulla and the sensory pathway landmarks."
               }
             ],
             "id": "neuro-d13-t008",
@@ -14733,17 +14322,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — The template and 143 Touch and pressure (20 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d13-t009-detail-01",
-                "title": "Trace it in blue on sheets 1 to 8 and 10 of the stack, then on sheet 9 (cortex)."
-              },
-              {
-                "ref": "neuro-d13-t009-detail-02",
-                "title": "Confirm the medial lemniscus on the dissected medulla (sensory decussation and mid-olive) and the posterior limb on the horizontal section."
+                "title": "Output (14 min):"
               }
             ],
             "id": "neuro-d13-t009",
@@ -14753,71 +14338,6 @@
             ],
             "sourceRefs": [
               "neuro-d13-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 146 Proprioception (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d13-t010-detail-01",
-                "title": "Trace both in green on the cord sheets, the medulla sheet and the cerebellar peduncle sheets."
-              },
-              {
-                "ref": "neuro-d13-t010-detail-02",
-                "title": "Confirm the inferior and superior peduncles on the dissected brainstem and cerebellum."
-              }
-            ],
-            "id": "neuro-d13-t010",
-            "ref": "neuro-d13-ref010",
-            "sourceIds": [
-              "neuro-d13-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d13-ref010"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 144 Pain and temperature (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d13-t011-detail-01",
-                "title": "Trace in red on the stack. Mark the anterior white commissure on the cord sheet and the spinal lemniscus in the medulla, pons and midbrain sheets."
-              },
-              {
-                "ref": "neuro-d13-t011-detail-02",
-                "title": "Pin lane: 10 pins on cord levels, medulla and the sensory pathway landmarks."
-              }
-            ],
-            "id": "neuro-d13-t011",
-            "ref": "neuro-d13-ref011",
-            "sourceIds": [
-              "neuro-d13-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d13-ref011"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d13-t012-detail-01",
-                "title": "Output (14 min):"
-              }
-            ],
-            "id": "neuro-d13-t012",
-            "ref": "neuro-d13-ref012",
-            "sourceIds": [
-              "neuro-d13-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d13-ref012"
             ]
           }
         ]
@@ -14865,9 +14385,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — SENSORY PATHWAYS OF THE HEAD: TRIGEMINAL, AUDITORY, VESTIBULAR (CHECKPOINT DAY)",
+            "title": "TOPIC 145 — Trigeminal sensory pathways.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d14-t003-detail-01",
+                "title": "Trigeminal ganglion, principal sensory nucleus (touch), spinal nucleus (pain and temperature), mesencephalic nucleus (proprioception)."
+              },
+              {
+                "ref": "neuro-d14-t003-detail-02",
+                "title": "Trigeminothalamic tracts to VPM."
+              }
+            ],
             "id": "neuro-d14-t003",
             "ref": "neuro-d14-ref003",
             "sourceIds": [
@@ -14878,9 +14408,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — SENSORY PATHWAYS OF THE HEAD: TRIGEMINAL, AUDITORY, VESTIBULAR (CHECKPOINT DAY)",
+            "title": "TOPIC 173 — Auditory pathway.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d14-t004-detail-01",
+                "title": "Spiral ganglion, cochlear nerve, dorsal and ventral cochlear nuclei, trapezoid body, superior olive, lateral lemniscus, inferior colliculus, medial geniculate body, auditory radiation, areas 41 and 42."
+              },
+              {
+                "ref": "neuro-d14-t004-detail-02",
+                "title": "Bilateral representation."
+              },
+              {
+                "ref": "neuro-d14-t004-detail-03",
+                "title": "The receptor organs (cochlea and labyrinth) are in Part 2."
+              }
+            ],
             "id": "neuro-d14-t004",
             "ref": "neuro-d14-ref004",
             "sourceIds": [
@@ -14891,9 +14435,15 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — SENSORY PATHWAYS OF THE HEAD: TRIGEMINAL, AUDITORY, VESTIBULAR (CHECKPOINT DAY)",
+            "title": "TOPIC 174 — Vestibular pathway.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d14-t005-detail-01",
+                "title": "Vestibular ganglion, four vestibular nuclei, vestibulospinal tract, MLF, flocculonodular lobe, thalamus and cortex."
+              }
+            ],
             "id": "neuro-d14-t005",
             "ref": "neuro-d14-ref005",
             "sourceIds": [
@@ -14904,17 +14454,17 @@
             ]
           },
           {
-            "title": "TOPIC 145 — Trigeminal sensory pathways.",
+            "title": "Practical / dissection — 145 Trigeminal pathways (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d14-t006-detail-01",
-                "title": "Trigeminal ganglion, principal sensory nucleus (touch), spinal nucleus (pain and temperature), mesencephalic nucleus (proprioception)."
+                "title": "Trace in orange on the pons and medulla sheets and confirm the spinal trigeminal tract and nucleus on the dissected medulla."
               },
               {
                 "ref": "neuro-d14-t006-detail-02",
-                "title": "Trigeminothalamic tracts to VPM."
+                "title": "Compare the body pathways (Day 13) with the face pathway. Write the one-line comparison table here."
               }
             ],
             "id": "neuro-d14-t006",
@@ -14927,21 +14477,17 @@
             ]
           },
           {
-            "title": "TOPIC 173 — Auditory pathway.",
+            "title": "Practical / dissection — 173 Auditory route (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d14-t007-detail-01",
-                "title": "Spiral ganglion, cochlear nerve, dorsal and ventral cochlear nuclei, trapezoid body, superior olive, lateral lemniscus, inferior colliculus, medial geniculate body, auditory radiation, areas 41 and 42."
+                "title": "Trace in yellow on the stack. Locate the trapezoid body (pons), the inferior colliculus (midbrain) and the medial geniculate body."
               },
               {
                 "ref": "neuro-d14-t007-detail-02",
-                "title": "Bilateral representation."
-              },
-              {
-                "ref": "neuro-d14-t007-detail-03",
-                "title": "The receptor organs (cochlea and labyrinth) are in Part 2."
+                "title": "On the dissected brain locate the inferior colliculus, medial geniculate body and sublenticular fibres."
               }
             ],
             "id": "neuro-d14-t007",
@@ -14954,13 +14500,21 @@
             ]
           },
           {
-            "title": "TOPIC 174 — Vestibular pathway.",
+            "title": "Practical / dissection — 174 Vestibular connections (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d14-t008-detail-01",
-                "title": "Vestibular ganglion, four vestibular nuclei, vestibulospinal tract, MLF, flocculonodular lobe, thalamus and cortex."
+                "title": "Trace in brown on the stack and revisit the VIII exit (the Day 5 label, now with the full route)."
+              },
+              {
+                "ref": "neuro-d14-t008-detail-02",
+                "title": "Draw the vestibular connections on the sheet as the tracing exercise."
+              },
+              {
+                "ref": "neuro-d14-t008-detail-03",
+                "title": "(Pin lane replaced by the checkpoint today.)"
               }
             ],
             "id": "neuro-d14-t008",
@@ -14973,17 +14527,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 145 Trigeminal pathways (20 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d14-t009-detail-01",
-                "title": "Trace in orange on the pons and medulla sheets and confirm the spinal trigeminal tract and nucleus on the dissected medulla."
-              },
-              {
-                "ref": "neuro-d14-t009-detail-02",
-                "title": "Compare the body pathways (Day 13) with the face pathway. Write the one-line comparison table here."
+                "title": "Output (18 min):"
               }
             ],
             "id": "neuro-d14-t009",
@@ -14993,75 +14543,6 @@
             ],
             "sourceRefs": [
               "neuro-d14-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 173 Auditory route (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d14-t010-detail-01",
-                "title": "Trace in yellow on the stack. Locate the trapezoid body (pons), the inferior colliculus (midbrain) and the medial geniculate body."
-              },
-              {
-                "ref": "neuro-d14-t010-detail-02",
-                "title": "On the dissected brain locate the inferior colliculus, medial geniculate body and sublenticular fibres."
-              }
-            ],
-            "id": "neuro-d14-t010",
-            "ref": "neuro-d14-ref010",
-            "sourceIds": [
-              "neuro-d14-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d14-ref010"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 174 Vestibular connections (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d14-t011-detail-01",
-                "title": "Trace in brown on the stack and revisit the VIII exit (the Day 5 label, now with the full route)."
-              },
-              {
-                "ref": "neuro-d14-t011-detail-02",
-                "title": "Draw the vestibular connections on the sheet as the tracing exercise."
-              },
-              {
-                "ref": "neuro-d14-t011-detail-03",
-                "title": "(Pin lane replaced by the checkpoint today.)"
-              }
-            ],
-            "id": "neuro-d14-t011",
-            "ref": "neuro-d14-ref011",
-            "sourceIds": [
-              "neuro-d14-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d14-ref011"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d14-t012-detail-01",
-                "title": "Output (18 min):"
-              }
-            ],
-            "id": "neuro-d14-t012",
-            "ref": "neuro-d14-ref012",
-            "sourceIds": [
-              "neuro-d14-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d14-ref012"
             ]
           }
         ]
@@ -15109,9 +14590,35 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MOTOR PATHWAYS: PYRAMIDAL, OCULOMOTOR, BASAL GANGLIA CIRCUIT",
+            "title": "TOPIC 147 — Pyramidal system and oculomotor pathways.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d15-t003-detail-01",
+                "title": "Area 4, corona radiata, capsule, cerebral peduncle, pons, medullary pyramid, decussation, lateral corticospinal tract."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-02",
+                "title": "Anterior corticospinal tract."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-03",
+                "title": "Corticonuclear fibres and bilateral innervation."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-04",
+                "title": "Upper vs lower motor neuron signs."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-05",
+                "title": "Frontal eye field (area 8), superior colliculus, PPRF, MLF, nuclei of III, IV, VI."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-06",
+                "title": "Pupillary light reflex, accommodation, vestibulo-ocular reflex."
+              }
+            ],
             "id": "neuro-d15-t003",
             "ref": "neuro-d15-ref003",
             "sourceIds": [
@@ -15122,9 +14629,23 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MOTOR PATHWAYS: PYRAMIDAL, OCULOMOTOR, BASAL GANGLIA CIRCUIT",
+            "title": "TOPIC 148 — Extrapyramidal system (first half).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d15-t004-detail-01",
+                "title": "Striatum, pallidum, subthalamic nucleus, substantia nigra, thalamus (VA and VL), motor cortex."
+              },
+              {
+                "ref": "neuro-d15-t004-detail-02",
+                "title": "Direct and indirect pathways."
+              },
+              {
+                "ref": "neuro-d15-t004-detail-03",
+                "title": "Parkinson disease, Huntington disease, hemiballismus."
+              }
+            ],
             "id": "neuro-d15-t004",
             "ref": "neuro-d15-ref004",
             "sourceIds": [
@@ -15135,9 +14656,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — MOTOR PATHWAYS: PYRAMIDAL, OCULOMOTOR, BASAL GANGLIA CIRCUIT",
+            "title": "Practical / dissection — 147 Pyramidal system (20 + 15)",
             "guide": "",
             "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d15-t005-detail-01",
+                "title": "Trace in purple on all stack sheets from cortex to cord."
+              },
+              {
+                "ref": "neuro-d15-t005-detail-02",
+                "title": "On the dissected brain, touch each station in order: corona radiata, posterior limb, crus (middle three fifths), pontine bundles, pyramid, decussation."
+              }
+            ],
             "id": "neuro-d15-t005",
             "ref": "neuro-d15-ref005",
             "sourceIds": [
@@ -15148,33 +14679,17 @@
             ]
           },
           {
-            "title": "TOPIC 147 — Pyramidal system and oculomotor pathways.",
+            "title": "Practical / dissection — 147 Oculomotor system (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d15-t006-detail-01",
-                "title": "Area 4, corona radiata, capsule, cerebral peduncle, pons, medullary pyramid, decussation, lateral corticospinal tract."
+                "title": "Trace the horizontal gaze pathway on the pons sheet and the midbrain sheet."
               },
               {
                 "ref": "neuro-d15-t006-detail-02",
-                "title": "Anterior corticospinal tract."
-              },
-              {
-                "ref": "neuro-d15-t006-detail-03",
-                "title": "Corticonuclear fibres and bilateral innervation."
-              },
-              {
-                "ref": "neuro-d15-t006-detail-04",
-                "title": "Upper vs lower motor neuron signs."
-              },
-              {
-                "ref": "neuro-d15-t006-detail-05",
-                "title": "Frontal eye field (area 8), superior colliculus, PPRF, MLF, nuclei of III, IV, VI."
-              },
-              {
-                "ref": "neuro-d15-t006-detail-06",
-                "title": "Pupillary light reflex, accommodation, vestibulo-ocular reflex."
+                "title": "Confirm the MLF position near the midline of the dissected pons and the colliculi on the midbrain."
               }
             ],
             "id": "neuro-d15-t006",
@@ -15187,21 +14702,17 @@
             ]
           },
           {
-            "title": "TOPIC 148 — Extrapyramidal system (first half).",
+            "title": "Practical / dissection — 148 Basal ganglia circuits (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d15-t007-detail-01",
-                "title": "Striatum, pallidum, subthalamic nucleus, substantia nigra, thalamus (VA and VL), motor cortex."
+                "title": "Review the basal nuclei (Day 12 horizontal section), red nucleus and nigra (Day 6 midbrain section) on the specimens."
               },
               {
                 "ref": "neuro-d15-t007-detail-02",
-                "title": "Direct and indirect pathways."
-              },
-              {
-                "ref": "neuro-d15-t007-detail-03",
-                "title": "Parkinson disease, Huntington disease, hemiballismus."
+                "title": "Pin lane: 10 pins on capsule, nuclei and midbrain."
               }
             ],
             "id": "neuro-d15-t007",
@@ -15214,17 +14725,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 147 Pyramidal system (20 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d15-t008-detail-01",
-                "title": "Trace in purple on all stack sheets from cortex to cord."
-              },
-              {
-                "ref": "neuro-d15-t008-detail-02",
-                "title": "On the dissected brain, touch each station in order: corona radiata, posterior limb, crus (middle three fifths), pontine bundles, pyramid, decussation."
+                "title": "Output (16 min):"
               }
             ],
             "id": "neuro-d15-t008",
@@ -15234,71 +14741,6 @@
             ],
             "sourceRefs": [
               "neuro-d15-ref008"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 147 Oculomotor system (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d15-t009-detail-01",
-                "title": "Trace the horizontal gaze pathway on the pons sheet and the midbrain sheet."
-              },
-              {
-                "ref": "neuro-d15-t009-detail-02",
-                "title": "Confirm the MLF position near the midline of the dissected pons and the colliculi on the midbrain."
-              }
-            ],
-            "id": "neuro-d15-t009",
-            "ref": "neuro-d15-ref009",
-            "sourceIds": [
-              "neuro-d15-ref009"
-            ],
-            "sourceRefs": [
-              "neuro-d15-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 148 Basal ganglia circuits (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d15-t010-detail-01",
-                "title": "Review the basal nuclei (Day 12 horizontal section), red nucleus and nigra (Day 6 midbrain section) on the specimens."
-              },
-              {
-                "ref": "neuro-d15-t010-detail-02",
-                "title": "Pin lane: 10 pins on capsule, nuclei and midbrain."
-              }
-            ],
-            "id": "neuro-d15-t010",
-            "ref": "neuro-d15-ref010",
-            "sourceIds": [
-              "neuro-d15-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d15-ref010"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d15-t011-detail-01",
-                "title": "Output (16 min):"
-              }
-            ],
-            "id": "neuro-d15-t011",
-            "ref": "neuro-d15-ref011",
-            "sourceIds": [
-              "neuro-d15-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d15-ref011"
             ]
           }
         ]
@@ -15346,9 +14788,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — EXTRAPYRAMIDAL SYSTEM (SECOND HALF), CRANIAL NERVES LEVEL 2, THE SENSES SHEET",
+            "title": "TOPIC 148 — Extrapyramidal system (second half).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d16-t003-detail-01",
+                "title": "Rubrospinal, reticulospinal, vestibulospinal and tectospinal tracts."
+              },
+              {
+                "ref": "neuro-d16-t003-detail-02",
+                "title": "Cerebellar loop: cortex, pons, cerebellum, dentate, red nucleus, thalamus, cortex."
+              }
+            ],
             "id": "neuro-d16-t003",
             "ref": "neuro-d16-ref003",
             "sourceIds": [
@@ -15359,9 +14811,9 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — EXTRAPYRAMIDAL SYSTEM (SECOND HALF), CRANIAL NERVES LEVEL 2, THE SENSES SHEET",
+            "title": "TOPIC 172 — Facial nerve (VII), Level 2.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
             "id": "neuro-d16-t004",
             "ref": "neuro-d16-ref004",
             "sourceIds": [
@@ -15372,9 +14824,9 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — EXTRAPYRAMIDAL SYSTEM (SECOND HALF), CRANIAL NERVES LEVEL 2, THE SENSES SHEET",
+            "title": "TOPIC 175 — Glossopharyngeal nerve (IX), Level 2.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
             "id": "neuro-d16-t005",
             "ref": "neuro-d16-ref005",
             "sourceIds": [
@@ -15385,19 +14837,9 @@
             ]
           },
           {
-            "title": "TOPIC 148 — Extrapyramidal system (second half).",
+            "title": "TOPIC 176 — Vagus nerve (X), Level 2.",
             "guide": "",
             "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d16-t006-detail-01",
-                "title": "Rubrospinal, reticulospinal, vestibulospinal and tectospinal tracts."
-              },
-              {
-                "ref": "neuro-d16-t006-detail-02",
-                "title": "Cerebellar loop: cortex, pons, cerebellum, dentate, red nucleus, thalamus, cortex."
-              }
-            ],
             "id": "neuro-d16-t006",
             "ref": "neuro-d16-ref006",
             "sourceIds": [
@@ -15408,7 +14850,7 @@
             ]
           },
           {
-            "title": "TOPIC 172 — Facial nerve (VII), Level 2.",
+            "title": "TOPIC 168 — Trigeminal nerve (V), Level 2.",
             "guide": "",
             "kind": "theory",
             "id": "neuro-d16-t007",
@@ -15421,9 +14863,19 @@
             ]
           },
           {
-            "title": "TOPIC 175 — Glossopharyngeal nerve (IX), Level 2.",
+            "title": "Practical / dissection — 148 Descending extrapyramidal tracts and cerebellar loop (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d16-t008-detail-01",
+                "title": "Place each descending tract on the cord sheets in its own colour (pink family: Appendix 4) and trace the origin on the midbrain, pons and medulla sheets."
+              },
+              {
+                "ref": "neuro-d16-t008-detail-02",
+                "title": "Confirm red nucleus, tectum, reticular formation and vestibular nuclei on the dissected brainstem; trace the cerebellar loop on the cut peduncles from Day 7."
+              }
+            ],
             "id": "neuro-d16-t008",
             "ref": "neuro-d16-ref008",
             "sourceIds": [
@@ -15434,9 +14886,19 @@
             ]
           },
           {
-            "title": "TOPIC 176 — Vagus nerve (X), Level 2.",
+            "title": "Practical / dissection — VII and IX Level 2 (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d16-t009-detail-01",
+                "title": "Trace VII and IX on the base of the brain and the skull."
+              },
+              {
+                "ref": "neuro-d16-t009-detail-02",
+                "title": "Skull ladder: internal acoustic meatus, stylomastoid foramen, jugular foramen."
+              }
+            ],
             "id": "neuro-d16-t009",
             "ref": "neuro-d16-ref009",
             "sourceIds": [
@@ -15447,9 +14909,19 @@
             ]
           },
           {
-            "title": "TOPIC 168 — Trigeminal nerve (V), Level 2.",
+            "title": "Neuroanatomy consolidation — VII and IX Level 2 (20 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "neuro-d16-t010-detail-01",
+                "title": "VII: internal acoustic meatus, facial canal, geniculate ganglion, greater petrosal nerve, nerve to stapedius, chorda tympani (taste, submandibular and sublingual glands), stylomastoid foramen, parotid plexus branches."
+              },
+              {
+                "ref": "neuro-d16-t010-detail-02",
+                "title": "IX: tympanic nerve, lesser petrosal nerve, otic ganglion, carotid sinus nerve, pharyngeal and lingual branches."
+              }
+            ],
             "id": "neuro-d16-t010",
             "ref": "neuro-d16-ref010",
             "sourceIds": [
@@ -15460,17 +14932,21 @@
             ]
           },
           {
-            "title": "Practical / dissection — 148 Descending extrapyramidal tracts and cerebellar loop (20 + 15)",
+            "title": "Practical / dissection — X and V Level 2 (20 + 15)",
             "guide": "",
             "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d16-t011-detail-01",
-                "title": "Place each descending tract on the cord sheets in its own colour (pink family: Appendix 4) and trace the origin on the midbrain, pons and medulla sheets."
+                "title": "Trace X and V on the base and skull."
               },
               {
                 "ref": "neuro-d16-t011-detail-02",
-                "title": "Confirm red nucleus, tectum, reticular formation and vestibular nuclei on the dissected brainstem; trace the cerebellar loop on the cut peduncles from Day 7."
+                "title": "One-page senses sheet: smell, taste (solitary nucleus to VPM to insula), vision (six stations), hearing and balance. Each is receptor, nerve, nuclei, thalamus, cortex."
+              },
+              {
+                "ref": "neuro-d16-t011-detail-03",
+                "title": "Pin lane: 10 pins on nerve exits and foramina."
               }
             ],
             "id": "neuro-d16-t011",
@@ -15483,17 +14959,17 @@
             ]
           },
           {
-            "title": "Practical / dissection — VII and IX Level 2 (20 + 15)",
+            "title": "Neuroanatomy consolidation — X and V Level 2 (20 + 15)",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d16-t012-detail-01",
-                "title": "Trace VII and IX on the base of the brain and the skull."
+                "title": "X: jugular and nodose ganglia, auricular, pharyngeal, superior laryngeal, recurrent laryngeal, cardiac and thoracic branches, vagal trunks."
               },
               {
                 "ref": "neuro-d16-t012-detail-02",
-                "title": "Skull ladder: internal acoustic meatus, stylomastoid foramen, jugular foramen."
+                "title": "168 Level 2: V central pathway (Day 14). Cross-check the peripheral branches in Part 2."
               }
             ],
             "id": "neuro-d16-t012",
@@ -15506,17 +14982,13 @@
             ]
           },
           {
-            "title": "Neuroanatomy consolidation — VII and IX Level 2 (20 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
             "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d16-t013-detail-01",
-                "title": "VII: internal acoustic meatus, facial canal, geniculate ganglion, greater petrosal nerve, nerve to stapedius, chorda tympani (taste, submandibular and sublingual glands), stylomastoid foramen, parotid plexus branches."
-              },
-              {
-                "ref": "neuro-d16-t013-detail-02",
-                "title": "IX: tympanic nerve, lesser petrosal nerve, otic ganglion, carotid sinus nerve, pharyngeal and lingual branches."
+                "title": "Output (17 min):"
               }
             ],
             "id": "neuro-d16-t013",
@@ -15526,75 +14998,6 @@
             ],
             "sourceRefs": [
               "neuro-d16-ref013"
-            ]
-          },
-          {
-            "title": "Practical / dissection — X and V Level 2 (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d16-t014-detail-01",
-                "title": "Trace X and V on the base and skull."
-              },
-              {
-                "ref": "neuro-d16-t014-detail-02",
-                "title": "One-page senses sheet: smell, taste (solitary nucleus to VPM to insula), vision (six stations), hearing and balance. Each is receptor, nerve, nuclei, thalamus, cortex."
-              },
-              {
-                "ref": "neuro-d16-t014-detail-03",
-                "title": "Pin lane: 10 pins on nerve exits and foramina."
-              }
-            ],
-            "id": "neuro-d16-t014",
-            "ref": "neuro-d16-ref014",
-            "sourceIds": [
-              "neuro-d16-ref014"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref014"
-            ]
-          },
-          {
-            "title": "Neuroanatomy consolidation — X and V Level 2 (20 + 15)",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d16-t015-detail-01",
-                "title": "X: jugular and nodose ganglia, auricular, pharyngeal, superior laryngeal, recurrent laryngeal, cardiac and thoracic branches, vagal trunks."
-              },
-              {
-                "ref": "neuro-d16-t015-detail-02",
-                "title": "168 Level 2: V central pathway (Day 14). Cross-check the peripheral branches in Part 2."
-              }
-            ],
-            "id": "neuro-d16-t015",
-            "ref": "neuro-d16-ref015",
-            "sourceIds": [
-              "neuro-d16-ref015"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref015"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d16-t016-detail-01",
-                "title": "Output (17 min):"
-              }
-            ],
-            "id": "neuro-d16-t016",
-            "ref": "neuro-d16-ref016",
-            "sourceIds": [
-              "neuro-d16-ref016"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref016"
             ]
           }
         ]
@@ -15642,9 +15045,27 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ARTERIAL TERRITORIES, CEREBRAL VEINS, FULL PIN CIRCUIT",
+            "title": "TOPIC 151 — Arterial supply of the brain, Level 2.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d17-t003-detail-01",
+                "title": "Cortical territories: anterior, middle and posterior cerebral arteries."
+              },
+              {
+                "ref": "neuro-d17-t003-detail-02",
+                "title": "Deep branches: lenticulostriate, anterior choroidal, thalamoperforating."
+              },
+              {
+                "ref": "neuro-d17-t003-detail-03",
+                "title": "Posterior circulation: PICA, AICA, superior cerebellar, pontine branches, labyrinthine artery."
+              },
+              {
+                "ref": "neuro-d17-t003-detail-04",
+                "title": "Brainstem syndromes (medial and lateral medullary)."
+              }
+            ],
             "id": "neuro-d17-t003",
             "ref": "neuro-d17-ref003",
             "sourceIds": [
@@ -15655,9 +15076,19 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ARTERIAL TERRITORIES, CEREBRAL VEINS, FULL PIN CIRCUIT",
+            "title": "TOPIC 152 — Venous drainage of the brain, Level 2 (cerebral veins).",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d17-t004-detail-01",
+                "title": "Superficial veins (superior cerebral, superficial middle cerebral, anastomotic veins of Trolard and Labbe)."
+              },
+              {
+                "ref": "neuro-d17-t004-detail-02",
+                "title": "Deep veins (internal cerebral, basal vein, great cerebral vein of Galen, to the straight sinus). The deep veins drain the basal nuclei and thalamus."
+              }
+            ],
             "id": "neuro-d17-t004",
             "ref": "neuro-d17-ref004",
             "sourceIds": [
@@ -15668,13 +15099,17 @@
             ]
           },
           {
-            "title": "Neuroanatomy specimen practical — ARTERIAL TERRITORIES, CEREBRAL VEINS, FULL PIN CIRCUIT",
+            "title": "Practical / dissection — 151 Level 2 cortical and deep territories (15 + 15)",
             "guide": "",
             "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d17-t005-detail-01",
-                "title": "trace the veins to the sinuses."
+                "title": "Colour the territories on lateral and medial brain images (use the Day 9 cortex sheet)."
+              },
+              {
+                "ref": "neuro-d17-t005-detail-02",
+                "title": "Link to Day 12: capsule and basal nuclei supply (use the Day 12 horizontal sheet)."
               }
             ],
             "id": "neuro-d17-t005",
@@ -15687,25 +15122,13 @@
             ]
           },
           {
-            "title": "TOPIC 151 — Arterial supply of the brain, Level 2.",
+            "title": "Practical / dissection — 151 Level 2 posterior circulation (15 + 15)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d17-t006-detail-01",
-                "title": "Cortical territories: anterior, middle and posterior cerebral arteries."
-              },
-              {
-                "ref": "neuro-d17-t006-detail-02",
-                "title": "Deep branches: lenticulostriate, anterior choroidal, thalamoperforating."
-              },
-              {
-                "ref": "neuro-d17-t006-detail-03",
-                "title": "Posterior circulation: PICA, AICA, superior cerebellar, pontine branches, labyrinthine artery."
-              },
-              {
-                "ref": "neuro-d17-t006-detail-04",
-                "title": "Brainstem syndromes (medial and lateral medullary)."
+                "title": "Place each artery on the brainstem sections and the base of the brain."
               }
             ],
             "id": "neuro-d17-t006",
@@ -15718,17 +15141,13 @@
             ]
           },
           {
-            "title": "TOPIC 152 — Venous drainage of the brain, Level 2 (cerebral veins).",
+            "title": "Practical / dissection — 152 Level 2 cerebral veins (15 + 10)",
             "guide": "",
-            "kind": "theory",
+            "kind": "practical",
             "members": [
               {
                 "ref": "neuro-d17-t007-detail-01",
-                "title": "Superficial veins (superior cerebral, superficial middle cerebral, anastomotic veins of Trolard and Labbe)."
-              },
-              {
-                "ref": "neuro-d17-t007-detail-02",
-                "title": "Deep veins (internal cerebral, basal vein, great cerebral vein of Galen, to the straight sinus). The deep veins drain the basal nuclei and thalamus."
+                "title": "trace the veins to the sinuses."
               }
             ],
             "id": "neuro-d17-t007",
@@ -15741,17 +15160,17 @@
             ]
           },
           {
-            "title": "Practical / dissection — 151 Level 2 cortical and deep territories (15 + 15)",
+            "title": "Neuroanatomy consolidation — Full pin circuit (20 practical)",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d17-t008-detail-01",
-                "title": "Colour the territories on lateral and medial brain images (use the Day 9 cortex sheet)."
+                "title": "Skull ladder, full recheck including the external base and orbit (10 min)."
               },
               {
                 "ref": "neuro-d17-t008-detail-02",
-                "title": "Link to Day 12: capsule and basal nuclei supply (use the Day 12 horizontal sheet)."
+                "title": "Brain base: all cranial nerve exits and the circle of Willis (10 min)."
               }
             ],
             "id": "neuro-d17-t008",
@@ -15764,13 +15183,13 @@
             ]
           },
           {
-            "title": "Practical / dissection — 151 Level 2 posterior circulation (15 + 15)",
+            "title": "Neuroanatomy daily output and viva",
             "guide": "",
-            "kind": "practical",
+            "kind": "drill",
             "members": [
               {
                 "ref": "neuro-d17-t009-detail-01",
-                "title": "Place each artery on the brainstem sections and the base of the brain."
+                "title": "Output (10 min):"
               }
             ],
             "id": "neuro-d17-t009",
@@ -15780,67 +15199,6 @@
             ],
             "sourceRefs": [
               "neuro-d17-ref009"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 152 Level 2 cerebral veins (15 + 10)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d17-t010-detail-01",
-                "title": "trace the veins to the sinuses."
-              }
-            ],
-            "id": "neuro-d17-t010",
-            "ref": "neuro-d17-ref010",
-            "sourceIds": [
-              "neuro-d17-ref010"
-            ],
-            "sourceRefs": [
-              "neuro-d17-ref010"
-            ]
-          },
-          {
-            "title": "Neuroanatomy consolidation — Full pin circuit (20 practical)",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d17-t011-detail-01",
-                "title": "Skull ladder, full recheck including the external base and orbit (10 min)."
-              },
-              {
-                "ref": "neuro-d17-t011-detail-02",
-                "title": "Brain base: all cranial nerve exits and the circle of Willis (10 min)."
-              }
-            ],
-            "id": "neuro-d17-t011",
-            "ref": "neuro-d17-ref011",
-            "sourceIds": [
-              "neuro-d17-ref011"
-            ],
-            "sourceRefs": [
-              "neuro-d17-ref011"
-            ]
-          },
-          {
-            "title": "Neuroanatomy daily output and viva",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "neuro-d17-t012-detail-01",
-                "title": "Output (10 min):"
-              }
-            ],
-            "id": "neuro-d17-t012",
-            "ref": "neuro-d17-ref012",
-            "sourceIds": [
-              "neuro-d17-ref012"
-            ],
-            "sourceRefs": [
-              "neuro-d17-ref012"
             ]
           }
         ]
@@ -17589,7 +16947,7 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Part I closure — redraw the study-design ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -17608,9 +16966,9 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Part I mixed MCQ set — Topics 1–13",
             "guide": "",
-            "kind": "drill",
+            "kind": "exam",
             "members": [
               {
                 "ref": "social-d08-t006-detail-01",
@@ -17627,7 +16985,7 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Fundamental theory answer — exam structure",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -17643,25 +17001,6 @@
             ],
             "sourceRefs": [
               "social-d08-ref007"
-            ]
-          },
-          {
-            "title": "PART II: THE PRACTICE OF PUBLIC HEALTH (DAYS 9-18)",
-            "guide": "",
-            "kind": "exam",
-            "members": [
-              {
-                "ref": "social-d08-t008-detail-01",
-                "title": "PART II: THE PRACTICE OF PUBLIC HEALTH (DAYS 9-18)"
-              }
-            ],
-            "id": "social-d08-t008",
-            "ref": "social-d08-ref008",
-            "sourceIds": [
-              "social-d08-ref008"
-            ],
-            "sourceRefs": [
-              "social-d08-ref008"
             ]
           }
         ]
@@ -17876,22 +17215,6 @@
               {
                 "ref": "social-d10-t003-detail-01",
                 "title": "bank MCQs on Topic 23."
-              },
-              {
-                "ref": "social-d10-t003-detail-02",
-                "title": "TOPIC 22 LEFTOVERS"
-              },
-              {
-                "ref": "social-d10-t003-detail-03",
-                "title": "- Epidemiological transition."
-              },
-              {
-                "ref": "social-d10-t003-detail-04",
-                "title": "- Finish the numbers card (key figures from your slides) and the DALY formula box."
-              },
-              {
-                "ref": "social-d10-t003-detail-05",
-                "title": "- Do any remaining Topic 22 MCQs."
               }
             ],
             "id": "social-d10-t003",
@@ -17923,7 +17246,7 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Epidemiology retention — formulas and study-design comparison",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -17942,9 +17265,9 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Epidemiology retrieval MCQs — Topics 5–10",
             "guide": "",
-            "kind": "drill",
+            "kind": "exam",
             "members": [
               {
                 "ref": "social-d10-t006-detail-01",
@@ -17980,9 +17303,9 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Part I mixed MCQ closure — Topics 13–20",
             "guide": "",
-            "kind": "drill",
+            "kind": "exam",
             "members": [
               {
                 "ref": "social-d10-t008-detail-01",
@@ -17996,6 +17319,37 @@
             ],
             "sourceRefs": [
               "social-d10-ref008"
+            ]
+          },
+          {
+            "title": "Topic 22 leftovers — epidemiological transition, numbers card and DALY formula",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "social-d10-t009-detail-01",
+                "title": "TOPIC 22 LEFTOVERS"
+              },
+              {
+                "ref": "social-d10-t009-detail-02",
+                "title": "- Epidemiological transition."
+              },
+              {
+                "ref": "social-d10-t009-detail-03",
+                "title": "- Finish the numbers card (key figures from your slides) and the DALY formula box."
+              },
+              {
+                "ref": "social-d10-t009-detail-04",
+                "title": "- Do any remaining Topic 22 MCQs."
+              }
+            ],
+            "id": "social-d10-t009",
+            "ref": "social-d10-ref009",
+            "sourceIds": [
+              "social-d10-ref009"
+            ],
+            "sourceRefs": [
+              "social-d10-ref009"
             ]
           }
         ]
@@ -19408,7 +18762,7 @@
             ]
           },
           {
-            "title": "PART II PRE-CLOSURE",
+            "title": "Part II pre-closure checkpoint",
             "guide": "",
             "kind": "exam",
             "members": [
@@ -19427,9 +18781,9 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Part II mixed MCQ pre-closure — Topics 21–36",
             "guide": "",
-            "kind": "drill",
+            "kind": "exam",
             "members": [
               {
                 "ref": "social-d17-t008-detail-01",
@@ -19446,7 +18800,7 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Full written answer — practice of public health",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -19544,7 +18898,7 @@
             ]
           },
           {
-            "title": "PART II CLOSURE",
+            "title": "Part II final closure checkpoint",
             "guide": "",
             "kind": "exam",
             "members": [
@@ -19563,9 +18917,9 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Part II mixed MCQ closure — Topics 21–41",
             "guide": "",
-            "kind": "drill",
+            "kind": "exam",
             "members": [
               {
                 "ref": "social-d18-t005-detail-01",
@@ -19582,7 +18936,7 @@
             ]
           },
           {
-            "title": "Social Medicine cumulative practice",
+            "title": "Fundamental theory outline — 5-minute response",
             "guide": "",
             "kind": "drill",
             "members": [

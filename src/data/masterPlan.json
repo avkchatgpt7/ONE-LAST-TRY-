@@ -614,8 +614,8 @@
             ]
           },
           {
-            "title": "Checkpoint pins — 20 cold pins: 14 from Days 2–3 and 6 from Day 1",
-            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss.",
+            "title": "CHECKPOINT / 20 cold pins — 14 pins from Days 2–3 and 6 from Day 1",
+            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes: 14 pins from Days 2–3 and 6 from Day 1. Log every miss, repair Latin spelling and make an image-occlusion card.",
             "kind": "exam",
             "id": "gotham-17d-anat-d04-t002",
             "ref": "anat-d04-ref002",
@@ -629,6 +629,10 @@
               {
                 "ref": "anat-d4-t2-moreinfo",
                 "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
+              },
+              {
+                "ref": "anat-d04-t009-detail-01",
+                "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
               }
             ]
           },
@@ -717,25 +721,6 @@
             ]
           },
           {
-            "title": "Anatomy checkpoint — 20 timed pins (Day 4)",
-            "guide": "",
-            "kind": "exam",
-            "members": [
-              {
-                "ref": "anat-d04-t009-detail-01",
-                "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
-              }
-            ],
-            "id": "gotham-17d-anat-d04-t007",
-            "ref": "anat-d04-ref009",
-            "sourceIds": [
-              "anat-d04-ref009"
-            ],
-            "sourceRefs": [
-              "anat-d04-ref009"
-            ]
-          },
-          {
             "title": "Practical pin-lab / Checkpoint pin sweep",
             "guide": "",
             "kind": "practical",
@@ -745,7 +730,7 @@
                 "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
               }
             ],
-            "id": "gotham-17d-anat-d04-t008",
+            "id": "gotham-17d-anat-d04-t007",
             "ref": "anat-d04-ref010",
             "sourceIds": [
               "anat-d04-ref010"
@@ -764,7 +749,7 @@
                 "title": "humerus distal end (trochlea, capitulum, epicondyli, fossa coronoidea, olecrani, radialis), ulna and radius proximal ends (incisura trochlearis, olecranon, processus coronoideus, incisura radialis, caput radii, tuberositas radii), articulatio humeroulnaris, humeroradialis and radioulnaris proximalis, ligamenta collateralia, lig. anulare radii, membrana interossea, articulatio radioulnaris distalis, pronation and supination axis, Ro-anatomy."
               }
             ],
-            "id": "gotham-17d-anat-d04-t009",
+            "id": "gotham-17d-anat-d04-t008",
             "ref": "anat-d05-ref002",
             "sourceIds": [
               "anat-d05-ref002"
@@ -777,7 +762,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / Anatomy spaced-recall ladder\nEXAM: Checkpoint pins — 20 cold pins: 14 from Days 2–3 and 6 from Day 1\nTHEORY: TOPIC 37 — Muscles of the arm. Arm fascia.\nPRACTICAL: Practical / Arm compartments, fascia and neurovascular grooves\nTHEORY: TOPIC 224 — Regio brachii anterior.\nTHEORY: TOPIC 225 — Regio brachii posterior.\nEXAM: Anatomy checkpoint — 20 timed pins (Day 4)\nPRACTICAL: Practical pin-lab / Checkpoint pin sweep\nTHEORY: TOPIC 15 — Elbow joint. Connections of the bones of the forearm."
+            "DRILL: Recall / Anatomy spaced-recall ladder\nEXAM: CHECKPOINT / 20 cold pins — 14 pins from Days 2–3 and 6 from Day 1\nTHEORY: TOPIC 37 — Muscles of the arm. Arm fascia.\nPRACTICAL: Practical / Arm compartments, fascia and neurovascular grooves\nTHEORY: TOPIC 224 — Regio brachii anterior.\nTHEORY: TOPIC 225 — Regio brachii posterior.\nPRACTICAL: Practical pin-lab / Checkpoint pin sweep\nTHEORY: TOPIC 15 — Elbow joint. Connections of the bones of the forearm."
           ],
           [
             "Recall and retrieval",
@@ -789,7 +774,7 @@
           ],
           [
             "Output and close",
-            "Checkpoint pins — 20 cold pins: 14 from Days 2–3 and 6 from Day 1; Anatomy checkpoint — 20 timed pins (Day 4)"
+            "CHECKPOINT / 20 cold pins — 14 pins from Days 2–3 and 6 from Day 1"
           ]
         ],
         "recall": "",
@@ -1297,8 +1282,8 @@
             ]
           },
           {
-            "title": "Checkpoint pins — 20 cold pins: 14 from Days 4–7 and 6 from Days 1–3",
-            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss.",
+            "title": "CHECKPOINT / 20 cold pins — 14 pins from Days 4–7 and 6 from Days 1–3",
+            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes: 14 pins from Days 4–7 and 6 from Days 1–3. Log every miss, repair Latin spelling and make an image-occlusion card.",
             "kind": "exam",
             "id": "gotham-17d-anat-d08-t002",
             "ref": "anat-d08-ref002",
@@ -1312,6 +1297,10 @@
               {
                 "ref": "anat-d8-t2-moreinfo",
                 "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
+              },
+              {
+                "ref": "anat-d08-t007-detail-01",
+                "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
               }
             ]
           },
@@ -1335,25 +1324,6 @@
             ]
           },
           {
-            "title": "Anatomy checkpoint — 20 timed pins (Day 8)",
-            "guide": "",
-            "kind": "exam",
-            "members": [
-              {
-                "ref": "anat-d08-t007-detail-01",
-                "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
-              }
-            ],
-            "id": "gotham-17d-anat-d08-t004",
-            "ref": "anat-d08-ref007",
-            "sourceIds": [
-              "anat-d08-ref007"
-            ],
-            "sourceRefs": [
-              "anat-d08-ref007"
-            ]
-          },
-          {
             "title": "Practical pin-lab / Checkpoint pin sweep",
             "guide": "",
             "kind": "practical",
@@ -1363,7 +1333,7 @@
                 "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
               }
             ],
-            "id": "gotham-17d-anat-d08-t005",
+            "id": "gotham-17d-anat-d08-t004",
             "ref": "anat-d08-ref008",
             "sourceIds": [
               "anat-d08-ref008"
@@ -1382,7 +1352,7 @@
                 "title": "femur proximal end (caput, fovea, collum, trochanter major and minor, linea intertrochanterica, crista intertrochanterica, linea aspera), acetabulum, labrum, lig. transversum, lig. capitis femoris, ligamenta iliofemorale, pubofemorale and ischiofemorale, zona orbicularis, movements and muscles, blood supply of the femoral head, Ro-anatomy."
               }
             ],
-            "id": "gotham-17d-anat-d08-t006",
+            "id": "gotham-17d-anat-d08-t005",
             "ref": "anat-d09-ref003",
             "sourceIds": [
               "anat-d09-ref003"
@@ -1401,7 +1371,7 @@
                 "title": "anterior and posterior trunk, branches (a. umbilicalis, a. obturatoria, a. vesicalis inferior, a. rectalis media, a. uterina or a. ductus deferentis, a. pudenda interna, a. glutea inferior, a. iliolumbalis, aa. sacrales laterales, a. glutea superior), anastomoses."
               }
             ],
-            "id": "gotham-17d-anat-d08-t007",
+            "id": "gotham-17d-anat-d08-t006",
             "ref": "anat-d09-ref006",
             "sourceIds": [
               "anat-d09-ref006"
@@ -1414,7 +1384,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / Anatomy spaced-recall ladder\nEXAM: Checkpoint pins — 20 cold pins: 14 from Days 4–7 and 6 from Days 1–3\nTHEORY: TOPIC 18 — Connections of the pelvis bones. Form and dimensions of the pelvis.\nEXAM: Anatomy checkpoint — 20 timed pins (Day 8)\nPRACTICAL: Practical pin-lab / Checkpoint pin sweep\nTHEORY: TOPIC 19 — Hip joint.\nTHEORY: TOPIC 106 — Internal iliac artery."
+            "DRILL: Recall / Anatomy spaced-recall ladder\nEXAM: CHECKPOINT / 20 cold pins — 14 pins from Days 4–7 and 6 from Days 1–3\nTHEORY: TOPIC 18 — Connections of the pelvis bones. Form and dimensions of the pelvis.\nPRACTICAL: Practical pin-lab / Checkpoint pin sweep\nTHEORY: TOPIC 19 — Hip joint.\nTHEORY: TOPIC 106 — Internal iliac artery."
           ],
           [
             "Recall and retrieval",
@@ -1426,7 +1396,7 @@
           ],
           [
             "Output and close",
-            "Checkpoint pins — 20 cold pins: 14 from Days 4–7 and 6 from Days 1–3; Anatomy checkpoint — 20 timed pins (Day 8)"
+            "CHECKPOINT / 20 cold pins — 14 pins from Days 4–7 and 6 from Days 1–3"
           ]
         ],
         "recall": "",
@@ -1949,8 +1919,8 @@
             ]
           },
           {
-            "title": "Checkpoint pins — 20 cold pins: 14 from Days 8–11 and 6 from Days 1–7",
-            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss.",
+            "title": "CHECKPOINT / 20 cold pins — 14 pins from Days 8–11 and 6 from Days 1–7",
+            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes: 14 pins from Days 8–11 and 6 from Days 1–7. Log every miss, repair Latin spelling and make an image-occlusion card.",
             "kind": "exam",
             "id": "gotham-17d-anat-d12-t002",
             "ref": "anat-d12-ref002",
@@ -1964,6 +1934,10 @@
               {
                 "ref": "anat-d12-t2-moreinfo",
                 "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
+              },
+              {
+                "ref": "anat-d12-t008-detail-01",
+                "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
               }
             ]
           },
@@ -1987,25 +1961,6 @@
             ]
           },
           {
-            "title": "Anatomy checkpoint — 20 timed pins (Day 12)",
-            "guide": "",
-            "kind": "exam",
-            "members": [
-              {
-                "ref": "anat-d12-t008-detail-01",
-                "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
-              }
-            ],
-            "id": "gotham-17d-anat-d12-t004",
-            "ref": "anat-d12-ref008",
-            "sourceIds": [
-              "anat-d12-ref008"
-            ],
-            "sourceRefs": [
-              "anat-d12-ref008"
-            ]
-          },
-          {
             "title": "Practical pin-lab / Checkpoint pin sweep",
             "guide": "",
             "kind": "practical",
@@ -2015,7 +1970,7 @@
                 "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
               }
             ],
-            "id": "gotham-17d-anat-d12-t005",
+            "id": "gotham-17d-anat-d12-t004",
             "ref": "anat-d12-ref009",
             "sourceIds": [
               "anat-d12-ref009"
@@ -2038,7 +1993,7 @@
                 "title": "n. tibialis, a. tibialis posterior, n. suralis, nn. cutanei surae medialis and lateralis, v. saphena parva and magna."
               }
             ],
-            "id": "gotham-17d-anat-d12-t006",
+            "id": "gotham-17d-anat-d12-t005",
             "ref": "anat-d13-ref003",
             "sourceIds": [
               "anat-d13-ref003"
@@ -2057,7 +2012,7 @@
                 "title": "tarsal bones (talus, calcaneus, os naviculare, os cuboideum, ossa cuneiformia), articulatio subtalaris and talocalcaneonavicularis, ligamentum calcaneonaviculare plantare, inversion and eversion."
               }
             ],
-            "id": "gotham-17d-anat-d12-t007",
+            "id": "gotham-17d-anat-d12-t006",
             "ref": "anat-d13-ref004",
             "sourceIds": [
               "anat-d13-ref004"
@@ -2076,7 +2031,7 @@
                 "title": "articulatio calcaneocuboidea, Chopart and Lisfranc lines, intertarsal and tarsometatarsal joints, metatarsophalangeal and interphalangeal joints, arches of the foot and their supports (ligamentum plantare longum)."
               }
             ],
-            "id": "gotham-17d-anat-d12-t008",
+            "id": "gotham-17d-anat-d12-t007",
             "ref": "anat-d13-ref005",
             "sourceIds": [
               "anat-d13-ref005"
@@ -2089,7 +2044,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / Anatomy spaced-recall ladder\nEXAM: Checkpoint pins — 20 cold pins: 14 from Days 8–11 and 6 from Days 1–7\nTHEORY: TOPIC 21 — Connections of the leg bones. Ankle joint.\nEXAM: Anatomy checkpoint — 20 timed pins (Day 12)\nPRACTICAL: Practical pin-lab / Checkpoint pin sweep\nTHEORY: TOPIC 235 — Regio cruris.\nTHEORY: TOPIC 22 — Talocalcaneonavicular joint.\nTHEORY: TOPIC 23 — Semi-mobile joints of the foot. Joints of the toes."
+            "DRILL: Recall / Anatomy spaced-recall ladder\nEXAM: CHECKPOINT / 20 cold pins — 14 pins from Days 8–11 and 6 from Days 1–7\nTHEORY: TOPIC 21 — Connections of the leg bones. Ankle joint.\nPRACTICAL: Practical pin-lab / Checkpoint pin sweep\nTHEORY: TOPIC 235 — Regio cruris.\nTHEORY: TOPIC 22 — Talocalcaneonavicular joint.\nTHEORY: TOPIC 23 — Semi-mobile joints of the foot. Joints of the toes."
           ],
           [
             "Recall and retrieval",
@@ -2101,7 +2056,7 @@
           ],
           [
             "Output and close",
-            "Checkpoint pins — 20 cold pins: 14 from Days 8–11 and 6 from Days 1–7; Anatomy checkpoint — 20 timed pins (Day 12)"
+            "CHECKPOINT / 20 cold pins — 14 pins from Days 8–11 and 6 from Days 1–7"
           ]
         ],
         "recall": "",
@@ -2476,8 +2431,8 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "title": "Checkpoint pins — 20 cold pins: 14 from Days 12–14 and 6 from Days 1–11",
-            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss.",
+            "title": "CHECKPOINT / 20 cold pins — 14 pins from Days 12–14 and 6 from Days 1–11",
+            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes: 14 pins from Days 12–14 and 6 from Days 1–11. Log every miss, repair Latin spelling and make an image-occlusion card.",
             "kind": "exam",
             "id": "gotham-17d-anat-d15-t001",
             "ref": "anat-d14-ref002",
@@ -2491,26 +2446,11 @@
               {
                 "ref": "anat-d15-t1-moreinfo",
                 "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
-              }
-            ]
-          },
-          {
-            "title": "Anatomy checkpoint — 20 timed pins (Day 15)",
-            "guide": "",
-            "kind": "exam",
-            "members": [
+              },
               {
                 "ref": "anat-d14-t009-detail-01",
                 "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
               }
-            ],
-            "id": "gotham-17d-anat-d15-t002",
-            "ref": "anat-d14-ref009",
-            "sourceIds": [
-              "anat-d14-ref009"
-            ],
-            "sourceRefs": [
-              "anat-d14-ref009"
             ]
           },
           {
@@ -2523,7 +2463,7 @@
                 "title": "8 min blank-page recall of yesterday's topics; 12 min cards from the 3-, 7- and 14-day tiers plus the Anki due queue. The 3-day tier starts Day 4, 7-day tier Day 8, 14-day tier Day 15."
               }
             ],
-            "id": "gotham-17d-anat-d15-t003",
+            "id": "gotham-17d-anat-d15-t002",
             "ref": "anat-d16-ref001",
             "sourceIds": [
               "anat-d16-ref001"
@@ -2542,7 +2482,7 @@
                 "title": "a. coronaria dextra and sinistra, ramus interventricularis anterior, ramus circumflexus, ramus interventricularis posterior, coronary dominance, sinus coronarius and cardiac veins, plexus cardiacus and cardiac nerves, SA node, AV node, bundle of His, Purkinje fibres."
               }
             ],
-            "id": "gotham-17d-anat-d15-t004",
+            "id": "gotham-17d-anat-d15-t003",
             "ref": "anat-d16-ref004",
             "sourceIds": [
               "anat-d16-ref004"
@@ -2561,7 +2501,7 @@
                 "title": "truncus pulmonalis, aa. pulmonales, vv. pulmonales, lig. arteriosum, bronchial arteries, small circulation pathway."
               }
             ],
-            "id": "gotham-17d-anat-d15-t005",
+            "id": "gotham-17d-anat-d15-t004",
             "ref": "anat-d16-ref005",
             "sourceIds": [
               "anat-d16-ref005"
@@ -2580,7 +2520,7 @@
                 "title": "tunica intima, media and adventitia (layers only), elastic, muscular and mixed arteries, vein valves, capillary types, microcirculation, vasa vasorum, anastomoses and collateral circulation."
               }
             ],
-            "id": "gotham-17d-anat-d15-t006",
+            "id": "gotham-17d-anat-d15-t005",
             "ref": "anat-d16-ref006",
             "sourceIds": [
               "anat-d16-ref006"
@@ -2593,7 +2533,7 @@
             "title": "Output / Cardiac conduction-system essay skeleton",
             "guide": "",
             "kind": "drill",
-            "id": "gotham-17d-anat-d15-t007",
+            "id": "gotham-17d-anat-d15-t006",
             "ref": "anat-d16-ref007",
             "sourceIds": [
               "anat-d16-ref007"
@@ -2618,7 +2558,7 @@
                 "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
               }
             ],
-            "id": "gotham-17d-anat-d15-t008",
+            "id": "gotham-17d-anat-d15-t007",
             "ref": "anat-d16-ref008",
             "sourceIds": [
               "anat-d16-ref008"
@@ -2631,7 +2571,7 @@
         "brief": [
           [
             "Today's route",
-            "EXAM: Checkpoint pins — 20 cold pins: 14 from Days 12–14 and 6 from Days 1–11\nEXAM: Anatomy checkpoint — 20 timed pins (Day 15)\nDRILL: Recall / Anatomy spaced-recall ladder\nTHEORY: TOPIC 92 — Blood supply and innervation of the heart. Impulse-conducting system.\nTHEORY: TOPIC 94 — Vessels of the pulmonary circulation.\nTHEORY: TOPIC 93 — Structure of the blood vessel wall. Arteries, veins, capillaries.\nDRILL: Output / Cardiac conduction-system essay skeleton\nPRACTICAL: Practical pin-lab / Checkpoint pin sweep"
+            "EXAM: CHECKPOINT / 20 cold pins — 14 pins from Days 12–14 and 6 from Days 1–11\nDRILL: Recall / Anatomy spaced-recall ladder\nTHEORY: TOPIC 92 — Blood supply and innervation of the heart. Impulse-conducting system.\nTHEORY: TOPIC 94 — Vessels of the pulmonary circulation.\nTHEORY: TOPIC 93 — Structure of the blood vessel wall. Arteries, veins, capillaries.\nDRILL: Output / Cardiac conduction-system essay skeleton\nPRACTICAL: Practical pin-lab / Checkpoint pin sweep"
           ],
           [
             "Recall and retrieval",
@@ -2643,7 +2583,7 @@
           ],
           [
             "Output and close",
-            "Checkpoint pins — 20 cold pins: 14 from Days 12–14 and 6 from Days 1–11; Anatomy checkpoint — 20 timed pins (Day 15); Output / Cardiac conduction-system essay skeleton"
+            "CHECKPOINT / 20 cold pins — 14 pins from Days 12–14 and 6 from Days 1–11; Output / Cardiac conduction-system essay skeleton"
           ]
         ],
         "recall": "",
@@ -3151,7 +3091,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d01-t010-detail-01",
@@ -3171,7 +3111,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S1W1 — «Как се казвате? / Аз съм студент»\nTHEORY: S1W2 — «Запознаване / Какъв сте по народност?»\nTHEORY: S1W3 — «В стаята / Имаш ли тетрадка?»\nTHEORY: S1W4 — «Къде е чантата? / Дай молива!»\nDRILL: Alphabet, basic grammar tables and vocabulary pages 1–2\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 1–6\nEXAM: Night self-test / five questions"
+            "THEORY: S1W1 — «Как се казвате? / Аз съм студент»\nTHEORY: S1W2 — «Запознаване / Какъв сте по народност?»\nTHEORY: S1W3 — «В стаята / Имаш ли тетрадка?»\nTHEORY: S1W4 — «Къде е чантата? / Дай молива!»\nDRILL: Alphabet, basic grammar tables and vocabulary pages 1–2\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 1–6\nDRILL: Night self-test / five questions"
           ],
           [
             "Recall and retrieval",
@@ -3352,7 +3292,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d02-t012-detail-01",
@@ -3391,7 +3331,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S1W5 — «Колко е часът? / Какво е времето днес?»\nTHEORY: S1W6 — «Пред календара / В България има четири сезона»\nTHEORY: S1W8 (p: plural of masculine nouns) — «Стаята на Калина / Какво правиш?»\nTHEORY: S1W9 — «Какво има в апартамента / стаята ти?»\nDRILL: Present tense, noun forms and vocabulary pages 3–4\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 7–12\nEXAM: Night self-test / five questions\nTHEORY: S1W7 — «Яна търси студентското общежитие / Къде живееш? Какъв е адресът ти?»"
+            "THEORY: S1W5 — «Колко е часът? / Какво е времето днес?»\nTHEORY: S1W6 — «Пред календара / В България има четири сезона»\nTHEORY: S1W8 (p: plural of masculine nouns) — «Стаята на Калина / Какво правиш?»\nTHEORY: S1W9 — «Какво има в апартамента / стаята ти?»\nDRILL: Present tense, noun forms and vocabulary pages 3–4\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 7–12\nDRILL: Night self-test / five questions\nTHEORY: S1W7 — «Яна търси студентското общежитие / Къде живееш? Какъв е адресът ти?»"
           ],
           [
             "Recall and retrieval",
@@ -3530,7 +3470,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d03-t011-detail-01",
@@ -3626,7 +3566,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S1W13 — «В сладкарницата / Моля, дайте ми…!»\nTHEORY: S1W12 — «На закуска / Търся преподавателката»\nTHEORY: S1W14 — «Какво мога / искам / трябва да правя? / Гладен съм. Започвам да ям»\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 13–18\nEXAM: Night self-test / five questions\nTHEORY: S1W10 — «Стаята на Калина и Росица / Познаваш ли го?»\nTHEORY: S1W11 (p: relative pronouns) — «На прозореца / Студентът, който минава, е Асен»\nTHEORY: S2W1 — «Граматичен преговор / На обяд в стола»\nDRILL: Pronouns, articles, requests and vocabulary pages 5–6"
+            "THEORY: S1W13 — «В сладкарницата / Моля, дайте ми…!»\nTHEORY: S1W12 — «На закуска / Търся преподавателката»\nTHEORY: S1W14 — «Какво мога / искам / трябва да правя? / Гладен съм. Започвам да ям»\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 13–18\nDRILL: Night self-test / five questions\nTHEORY: S1W10 — «Стаята на Калина и Росица / Познаваш ли го?»\nTHEORY: S1W11 (p: relative pronouns) — «На прозореца / Студентът, който минава, е Асен»\nTHEORY: S2W1 — «Граматичен преговор / На обяд в стола»\nDRILL: Pronouns, articles, requests and vocabulary pages 5–6"
           ],
           [
             "Recall and retrieval",
@@ -3765,7 +3705,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d04-t010-detail-01",
@@ -3861,7 +3801,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S2W3 — «В супермаркета / Колко килограма искате?»\nTHEORY: S2W6 (p: reflexives) — «Явор и Румяна / Мия си ръцете»\nTHEORY: S2W7 — «Сутрин / Тест»\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 19–24\nEXAM: Night self-test / five questions\nTHEORY: S2W2 — «На покупки / Трябва да купя»\nTHEORY: S2W4 — «Боян е болен / Части на човешкото тяло»\nTHEORY: S2W5 — «Боли ме… / Не мога да спя»\nDRILL: Past СЪМ, body parts and vocabulary pages 7–8"
+            "THEORY: S2W3 — «В супермаркета / Колко килограма искате?»\nTHEORY: S2W6 (p: reflexives) — «Явор и Румяна / Мия си ръцете»\nTHEORY: S2W7 — «Сутрин / Тест»\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 19–24\nDRILL: Night self-test / five questions\nTHEORY: S2W2 — «На покупки / Трябва да купя»\nTHEORY: S2W4 — «Боян е болен / Части на човешкото тяло»\nTHEORY: S2W5 — «Боли ме… / Не мога да спя»\nDRILL: Past СЪМ, body parts and vocabulary pages 7–8"
           ],
           [
             "Recall and retrieval",
@@ -4095,7 +4035,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d05-t011-detail-01",
@@ -4115,7 +4055,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S2W8 (p: countable form) — «В куриерския офис / Колко листа искаш?»\nTHEORY: S2W9 (p: masculine-personal numerals) — «В книжарницата / В стаята има двама студенти»\nTHEORY: S2W11 — «Отивам в университета, защото… / Чета в библиотеката, когато нямам лекции»\nTHEORY: S2W14 — «Как мога да отида до…? / Влизам в университета»\nTHEORY: S2W13 — «Момичето, което харесвам / Боян говори с нея»\nTHEORY: S2W10 — «Среща / Ще бъдеш ли там?»\nTHEORY: S2W12 — «Какво ѝ каза? / Аз я попитах как е»\nEXAM: Semester 1–2 checkpoint and spoken prompts\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 25–30\nEXAM: Night self-test / five questions"
+            "THEORY: S2W8 (p: countable form) — «В куриерския офис / Колко листа искаш?»\nTHEORY: S2W9 (p: masculine-personal numerals) — «В книжарницата / В стаята има двама студенти»\nTHEORY: S2W11 — «Отивам в университета, защото… / Чета в библиотеката, когато нямам лекции»\nTHEORY: S2W14 — «Как мога да отида до…? / Влизам в университета»\nTHEORY: S2W13 — «Момичето, което харесвам / Боян говори с нея»\nTHEORY: S2W10 — «Среща / Ще бъдеш ли там?»\nTHEORY: S2W12 — «Какво ѝ каза? / Аз я попитах как е»\nEXAM: Semester 1–2 checkpoint and spoken prompts\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 25–30\nDRILL: Night self-test / five questions"
           ],
           [
             "Recall and retrieval",
@@ -4301,7 +4241,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d06-t008-detail-01",
@@ -4409,7 +4349,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S3W1 — «Граматичен преговор / Иди в магазина»\nTHEORY: S3W2 — «Яна излиза / Не мога да дойда»\nTHEORY: S3W3 — «Първо работата – после удоволствията / Щом стана, започвам да уча»\nDRILL: Semester 3 grammar references and exam conspectus\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 1–6\nEXAM: Night self-test / five questions\nTHEORY: S3W4 — «Искаш ли да отидем на кино? / Не идвай сега! Ела утре!»\nTHEORY: S3W5 — «Режимът на Яна / Не говорете, а пишете!»\nDRILL: Medical vocabulary / people and places\nDRILL: Mini written task / Bulgarian"
+            "THEORY: S3W1 — «Граматичен преговор / Иди в магазина»\nTHEORY: S3W2 — «Яна излиза / Не мога да дойда»\nTHEORY: S3W3 — «Първо работата – после удоволствията / Щом стана, започвам да уча»\nDRILL: Semester 3 grammar references and exam conspectus\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 1–6\nDRILL: Night self-test / five questions\nTHEORY: S3W4 — «Искаш ли да отидем на кино? / Не идвай сега! Ела утре!»\nTHEORY: S3W5 — «Режимът на Яна / Не говорете, а пишете!»\nDRILL: Medical vocabulary / people and places\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -4605,7 +4545,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d09-t009-detail-01",
@@ -4644,7 +4584,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S3W6 — «Пред киното / Не ти казах, защо не исках»\nTHEORY: S3W7 — «Какво прави вчера? Какво ще правиш утре?»\nTHEORY: S3W8 — «Яна закъснява / Четох 4 часа, прочетох 40 страници»\nTHEORY: S3W9 — «След филма / Всеки ден идвам, но вчера не дойдох»\nDRILL: Medical vocabulary / symptoms\nDRILL: Past simple grammar references and exam conspectus\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 7–12\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
+            "THEORY: S3W6 — «Пред киното / Не ти казах, защо не исках»\nTHEORY: S3W7 — «Какво прави вчера? Какво ще правиш утре?»\nTHEORY: S3W8 — «Яна закъснява / Четох 4 часа, прочетох 40 страници»\nTHEORY: S3W9 — «След филма / Всеки ден идвам, но вчера не дойдох»\nDRILL: Medical vocabulary / symptoms\nDRILL: Past simple grammar references and exam conspectus\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 7–12\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -4859,7 +4799,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d10-t006-detail-01",
@@ -4917,7 +4857,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S3W13 — «На легло / Вземайте лекарствата редовно!»\nTHEORY: S3W10 — «Човек трябва да бъде искрен / Не можах да говоря с Асен»\nTHEORY: S3W11 (p: telling a story) — «Всички дойдоха, само тя не дойде / Нека да влезе!»\nTHEORY: S3W12 — «При лекаря / Лошо ми е»\nTHEORY: S3W14 — «Бърза помощ / Мене ме боли стомахът»\nDRILL: Medical vocabulary / history terms\nEXAM: Semester checkpoint — written mini-test and spoken prompts\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 13–18\nEXAM: Night self-test / five questions\nDRILL: Medical vocabulary / five new diagnostic and care terms\nDRILL: Mini written task / Bulgarian"
+            "THEORY: S3W13 — «На легло / Вземайте лекарствата редовно!»\nTHEORY: S3W10 — «Човек трябва да бъде искрен / Не можах да говоря с Асен»\nTHEORY: S3W11 (p: telling a story) — «Всички дойдоха, само тя не дойде / Нека да влезе!»\nTHEORY: S3W12 — «При лекаря / Лошо ми е»\nTHEORY: S3W14 — «Бърза помощ / Мене ме боли стомахът»\nDRILL: Medical vocabulary / history terms\nEXAM: Semester checkpoint — written mini-test and spoken prompts\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 13–18\nDRILL: Night self-test / five questions\nDRILL: Medical vocabulary / five new diagnostic and care terms\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -5037,7 +4977,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d11-t007-detail-01",
@@ -5089,7 +5029,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: S3W15 — «Подготовка за тест / Тест»\nDRILL: Semester 1–3 mock and ☆ carry-over list\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 19–24\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian\nDRILL: Carry-over clearance / clear all ☆ units and redo S2W11"
+            "THEORY: S3W15 — «Подготовка за тест / Тест»\nDRILL: Semester 1–3 mock and ☆ carry-over list\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 19–24\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian\nDRILL: Carry-over clearance / clear all ☆ units and redo S2W11"
           ],
           [
             "Recall and retrieval",
@@ -5247,7 +5187,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d12-t007-detail-01",
@@ -5286,7 +5226,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: W1 — «Минало свършено време – преговор / Органи и системи на човешкото тяло»\nTHEORY: W2 — «В кабинета на лекаря по вътрешни болести / Въпроси за снемане на анамнеза»\nDRILL: Medical vocabulary / organs and systems\nDRILL: Semester 4 grammar references — Weeks 1–2\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 25–30\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
+            "THEORY: W1 — «Минало свършено време – преговор / Органи и системи на човешкото тяло»\nTHEORY: W2 — «В кабинета на лекаря по вътрешни болести / Въпроси за снемане на анамнеза»\nDRILL: Medical vocabulary / organs and systems\nDRILL: Semester 4 grammar references — Weeks 1–2\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 25–30\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -5444,7 +5384,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d13-t007-detail-01",
@@ -5483,7 +5423,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: W3 — «Боян отива на изпит / Боян беше на изпит»\nTHEORY: W4 — «Всичко е направено / Пациентът ще бъде приет»\nDRILL: Medical vocabulary / hospital procedures\nDRILL: Semester 4 grammar references — Weeks 3–4\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 1–6\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
+            "THEORY: W3 — «Боян отива на изпит / Боян беше на изпит»\nTHEORY: W4 — «Всичко е направено / Пациентът ще бъде приет»\nDRILL: Medical vocabulary / hospital procedures\nDRILL: Semester 4 grammar references — Weeks 3–4\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 1–6\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -5641,7 +5581,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d14-t007-detail-01",
@@ -5680,7 +5620,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: W5 — «Кой знае повече? / Страдателен залог с възвратни форми»\nTHEORY: W6 — «Покана за конференция / Защо няма да можеш да дойдеш?»\nDRILL: Medical vocabulary / medicines\nDRILL: Semester 4 grammar references — Weeks 5–6\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 7–12\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
+            "THEORY: W5 — «Кой знае повече? / Страдателен залог с възвратни форми»\nTHEORY: W6 — «Покана за конференция / Защо няма да можеш да дойдеш?»\nDRILL: Medical vocabulary / medicines\nDRILL: Semester 4 grammar references — Weeks 5–6\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 7–12\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -5838,7 +5778,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d15-t007-detail-01",
@@ -5877,7 +5817,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: W7 — «Бронхит / Апендицит»\nTHEORY: W8 — «Граматичен преговор / Тест»\nDRILL: Medical vocabulary / verbal nouns\nDRILL: Semester 4 grammar references — Weeks 7–8\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 13–18\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
+            "THEORY: W7 — «Бронхит / Апендицит»\nTHEORY: W8 — «Граматичен преговор / Тест»\nDRILL: Medical vocabulary / verbal nouns\nDRILL: Semester 4 grammar references — Weeks 7–8\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 13–18\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -6035,7 +5975,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d16-t007-detail-01",
@@ -6074,7 +6014,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: W9 — «Отиваме на екскурзия / Минало неопределено време»\nTHEORY: W10 — «На Рила / Моята студентска група»\nDRILL: Medical vocabulary / infection\nDRILL: Semester 4 grammar references — Weeks 9–10\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 19–24\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
+            "THEORY: W9 — «Отиваме на екскурзия / Минало неопределено време»\nTHEORY: W10 — «На Рила / Моята студентска група»\nDRILL: Medical vocabulary / infection\nDRILL: Semester 4 grammar references — Weeks 9–10\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 19–24\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -6232,7 +6172,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d17-t007-detail-01",
@@ -6271,7 +6211,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: W11 — «Днес Боян има рожден ден / Минало неопределено време за заключение и догадка»\nTHEORY: W12 — «Честит рожден ден, Бояне! / Непряка реч с минало неопределено време»\nDRILL: Medical vocabulary / doctor's verbs\nDRILL: Semester 4 grammar references — Weeks 11–12\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 25–30\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
+            "THEORY: W11 — «Днес Боян има рожден ден / Минало неопределено време за заключение и догадка»\nTHEORY: W12 — «Честит рожден ден, Бояне! / Непряка реч с минало неопределено време»\nDRILL: Medical vocabulary / doctor's verbs\nDRILL: Semester 4 grammar references — Weeks 11–12\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 25–30\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -6391,7 +6331,7 @@
           {
             "title": "Night self-test / five questions",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "bg-d18-t006-detail-01",
@@ -6430,7 +6370,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: W13 — «Трудно е да си лекар / Гостоприемна България»\nDRILL: Medical vocabulary / emergency\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 31–36\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
+            "THEORY: W13 — «Трудно е да си лекар / Гостоприемна България»\nDRILL: Medical vocabulary / emergency\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / Questions 31–36\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian"
           ],
           [
             "Recall and retrieval",
@@ -6491,13 +6431,21 @@
             ]
           },
           {
-            "title": "Bulgarian full-syllabus written mock and viva",
-            "guide": "",
+            "title": "Full Bulgarian written and oral mock — W15",
+            "guide": "Written mock: transformations (present to past, direct to reported, active to passive) and a short narrative. Oral mock: full anamnesis dialogue as doctor and patient. Recap all 130 medical words.",
             "kind": "exam",
             "members": [
               {
                 "ref": "bg-d18-t002-detail-01",
                 "title": "* Write a full mock covering the 20-topic synopsis, then do a full viva."
+              },
+              {
+                "ref": "bg-d17-mock1",
+                "title": "Complete the written transformations and short narrative under exam conditions."
+              },
+              {
+                "ref": "bg-d17-mock2",
+                "title": "Perform the complete anamnesis dialogue in both roles; recap all 130 medical words."
               }
             ],
             "id": "gotham-17d-bg-d17-t003",
@@ -6582,7 +6530,7 @@
           },
           {
             "title": "Night self-test / five questions",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "bg-D17-SELFTEST",
             "guide": "Answer five self-test questions and log any grammar, vocabulary, pronunciation or word-order errors.",
             "members": [
@@ -6618,29 +6566,12 @@
               }
             ],
             "id": "gotham-17d-bg-d17-t011"
-          },
-          {
-            "title": "Full Bulgarian written and oral mock — W15",
-            "kind": "exam",
-            "ref": "bg-D17-FULL-MOCK",
-            "guide": "Written mock: transformations (present to past, direct to reported, active to passive) and a short narrative. Oral mock: full anamnesis dialogue as doctor and patient.",
-            "members": [
-              {
-                "ref": "bg-d17-mock1",
-                "title": "Complete the written transformations and short narrative under exam conditions."
-              },
-              {
-                "ref": "bg-d17-mock2",
-                "title": "Perform the complete anamnesis dialogue in both roles; recap all 130 medical words."
-              }
-            ],
-            "id": "gotham-17d-bg-d17-t012"
           }
         ],
         "brief": [
           [
             "Today's route",
-            "THEORY: W14 — «Разходка из България / Словообразуване»\nTHEORY: W15 — «Подготовка за изпит»\nEXAM: Bulgarian full-syllabus written mock and viva\nDRILL: Medical vocabulary / word families and 130-word recap\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nDRILL: Grammar tables, vocabulary pages and exam-conspectus items — Semester 4 Week 14\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / random-order role-play Q1–30\nEXAM: Night self-test / five questions\nDRILL: Mini written task / Bulgarian\nDRILL: Medical vocabulary / word families and 130-word recap\nEXAM: Full Bulgarian written and oral mock — W15"
+            "THEORY: W14 — «Разходка из България / Словообразуване»\nTHEORY: W15 — «Подготовка за изпит»\nEXAM: Full Bulgarian written and oral mock — W15\nDRILL: Medical vocabulary / word families and 130-word recap\nDRILL: Recall / Bulgarian units — 1-, 3- and 7-day retrieval\nDRILL: Grammar tables, vocabulary pages and exam-conspectus items — Semester 4 Week 14\nPRACTICAL: Speaking and reading / daily Bulgarian production\nDRILL: Medical Bulgarian viva / random-order role-play Q1–30\nDRILL: Night self-test / five questions\nDRILL: Mini written task / Bulgarian\nDRILL: Medical vocabulary / word families and 130-word recap"
           ],
           [
             "Recall and retrieval",
@@ -6652,7 +6583,7 @@
           ],
           [
             "Output and close",
-            "Bulgarian full-syllabus written mock and viva; Medical vocabulary / word families and 130-word recap; Grammar tables, vocabulary pages and exam-conspectus items — Semester 4 Week 14; Medical Bulgarian viva / random-order role-play Q1–30; Night self-test / five questions; Mini written task / Bulgarian; Medical vocabulary / word families and 130-word recap; Full Bulgarian written and oral mock — W15"
+            "Full Bulgarian written and oral mock — W15; Medical vocabulary / word families and 130-word recap; Grammar tables, vocabulary pages and exam-conspectus items — Semester 4 Week 14; Medical Bulgarian viva / random-order role-play Q1–30; Night self-test / five questions; Mini written task / Bulgarian; Medical vocabulary / word families and 130-word recap"
           ]
         ],
         "recall": "",
@@ -8332,9 +8263,9 @@
             ]
           },
           {
-            "title": "Histology checkpoint — cumulative slide and topic test",
-            "guide": "",
-            "kind": "exam",
+            "title": "Look-alike slide drill — Day 7 topic pair",
+            "guide": "Compare the day's look-alike slides. Name the stain, identify the distinguishing diagnostic feature and explain why the alternative is incorrect.",
+            "kind": "drill",
             "members": [
               {
                 "ref": "organs-d07-t001-detail-01",
@@ -8549,7 +8480,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / 1-, 3- and 7-day topic and slide retrieval\nEXAM: Histology checkpoint — cumulative slide and topic test\nTHEORY: TOPIC 62 — External nose. Nasal cavity. Paranasal sinuses.\nTHEORY: TOPIC 63 — Larynx - cartilaginous skeleton. Principal structure.\nSLIDE: Slide 19. Lateral wall of the nasal cavity - HE.\nSLIDE: Slide 20. Epiglottis - HE.\nSLIDE: Slide 21. Larynx - HE.\nPRACTICAL: Dissection — Sagittal head section\nPRACTICAL: Dissection — Laryngeal cartilages on a larynx specimen.\nTHEORY: TOPIC 64 — Larynx - skeletal and proper muscles. Laryngeal cavity.\nPRACTICAL: Dissection — Opened larynx (vestibule, ventricle, vocal folds) and intrinsic muscles with the recurrent laryngeal nerve."
+            "DRILL: Recall / 1-, 3- and 7-day topic and slide retrieval\nDRILL: Look-alike slide drill — Day 7 topic pair\nTHEORY: TOPIC 62 — External nose. Nasal cavity. Paranasal sinuses.\nTHEORY: TOPIC 63 — Larynx - cartilaginous skeleton. Principal structure.\nSLIDE: Slide 19. Lateral wall of the nasal cavity - HE.\nSLIDE: Slide 20. Epiglottis - HE.\nSLIDE: Slide 21. Larynx - HE.\nPRACTICAL: Dissection — Sagittal head section\nPRACTICAL: Dissection — Laryngeal cartilages on a larynx specimen.\nTHEORY: TOPIC 64 — Larynx - skeletal and proper muscles. Laryngeal cavity.\nPRACTICAL: Dissection — Opened larynx (vestibule, ventricle, vocal folds) and intrinsic muscles with the recurrent laryngeal nerve."
           ],
           [
             "Recall and retrieval",
@@ -8561,7 +8492,7 @@
           ],
           [
             "Output and close",
-            "Histology checkpoint — cumulative slide and topic test"
+            "Look-alike slide drill — Day 7 topic pair"
           ]
         ],
         "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
@@ -9930,9 +9861,9 @@
             ]
           },
           {
-            "title": "Histology checkpoint — cumulative slide and topic test",
-            "guide": "",
-            "kind": "exam",
+            "title": "Look-alike slide drill — Day 13 topic pair",
+            "guide": "Compare the day's look-alike slides. Name the stain, identify the distinguishing diagnostic feature and explain why the alternative is incorrect.",
+            "kind": "drill",
             "members": [
               {
                 "ref": "organs-d13-t001-detail-01",
@@ -10158,7 +10089,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / 1-, 3- and 7-day topic and slide retrieval\nEXAM: Histology checkpoint — cumulative slide and topic test\nPRACTICAL: Dissection — (9 min) Overview of the pelvis.\nPRACTICAL: Dissection — (9 min) Male pelvis\nTHEORY: TOPIC 79 — Uterus.\nSLIDE: Slide 47. Uterus - HE.\nPRACTICAL: Dissection — Uterus\nTHEORY: TOPIC 80 — Vagina. External female genitals.\nTHEORY: TOPIC 81 — Perineum. Muscles and fascias.\nSLIDE: Slide 48. Vagina - HE.\nPRACTICAL: Dissection — Vagina (fornices, relations) and vulva (labia, clitoris, vestibular glands).\nPRACTICAL: Dissection — Perineum"
+            "DRILL: Recall / 1-, 3- and 7-day topic and slide retrieval\nDRILL: Look-alike slide drill — Day 13 topic pair\nPRACTICAL: Dissection — (9 min) Overview of the pelvis.\nPRACTICAL: Dissection — (9 min) Male pelvis\nTHEORY: TOPIC 79 — Uterus.\nSLIDE: Slide 47. Uterus - HE.\nPRACTICAL: Dissection — Uterus\nTHEORY: TOPIC 80 — Vagina. External female genitals.\nTHEORY: TOPIC 81 — Perineum. Muscles and fascias.\nSLIDE: Slide 48. Vagina - HE.\nPRACTICAL: Dissection — Vagina (fornices, relations) and vulva (labia, clitoris, vestibular glands).\nPRACTICAL: Dissection — Perineum"
           ],
           [
             "Recall and retrieval",
@@ -10170,7 +10101,7 @@
           ],
           [
             "Output and close",
-            "Histology checkpoint — cumulative slide and topic test"
+            "Look-alike slide drill — Day 13 topic pair"
           ]
         ],
         "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
@@ -12692,9 +12623,9 @@
             ]
           },
           {
-            "title": "Microbiology mock examination — Day 7",
-            "guide": "",
-            "kind": "exam",
+            "title": "Evening MCQ set — Day 7 content",
+            "guide": "Complete the prescribed 20-question evening MCQ set from today's content; correct every error in the error log.",
+            "kind": "drill",
             "members": [
               {
                 "ref": "micro-d07-t012-detail-01",
@@ -12923,7 +12854,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Scheduled microbiology recall — Day 4\nDRILL: Review — assigned practice\nDRILL: Matrix — assigned practice\nDRILL: Images — assigned practice\nEXAM: Microbiology mock examination — Day 7\nTHEORY: T60 — B. anthracis and B. cereus\nLAB: P15 — Diagnosis of anthrax\nTHEORY: T55 — C. diphtheriae\nLAB: P16 — Diagnosis of diphtheria\nTHEORY: T56 — Listeria monocytogenes\nLAB: P18 — Diagnosis of Listeria\nTHEORY: T61 — C. perfringens and histotoxic clostridia\nLAB: P28 — Diagnosis of C. perfringens\nTHEORY: T62 — C. tetani\nTHEORY: T63 — C. botulinum\nTHEORY: T64 — C. difficile"
+            "DRILL: Scheduled microbiology recall — Day 4\nDRILL: Review — assigned practice\nDRILL: Matrix — assigned practice\nDRILL: Images — assigned practice\nDRILL: Evening MCQ set — Day 7 content\nTHEORY: T60 — B. anthracis and B. cereus\nLAB: P15 — Diagnosis of anthrax\nTHEORY: T55 — C. diphtheriae\nLAB: P16 — Diagnosis of diphtheria\nTHEORY: T56 — Listeria monocytogenes\nLAB: P18 — Diagnosis of Listeria\nTHEORY: T61 — C. perfringens and histotoxic clostridia\nLAB: P28 — Diagnosis of C. perfringens\nTHEORY: T62 — C. tetani\nTHEORY: T63 — C. botulinum\nTHEORY: T64 — C. difficile"
           ],
           [
             "Recall and retrieval",
@@ -12935,7 +12866,7 @@
           ],
           [
             "Output and close",
-            "Review — assigned practice; Matrix — assigned practice; Images — assigned practice; Microbiology mock examination — Day 7"
+            "Review — assigned practice; Matrix — assigned practice; Images — assigned practice; Evening MCQ set — Day 7 content"
           ]
         ],
         "recall": "",
@@ -14202,9 +14133,9 @@
             ]
           },
           {
-            "title": "Microbiology mock examination — Day 12",
-            "guide": "",
-            "kind": "exam",
+            "title": "Evening MCQ set — Day 12 content",
+            "guide": "Complete the prescribed 20-question evening MCQ set from today's content; correct every error in the error log.",
+            "kind": "drill",
             "members": [
               {
                 "ref": "micro-d12-t012-detail-01",
@@ -14323,7 +14254,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Scheduled microbiology recall — Day 9 and Day 5\nTHEORY: T72 — General properties of viruses (light virology introduction)\nDRILL: Review — assigned practice\nDRILL: Matrix — assigned practice\nDRILL: Images — assigned practice\nEXAM: Microbiology mock examination — Day 12\nTHEORY: T65 — T. pallidum\nTHEORY: T66 — Borrelia: B. recurrentis, B. burgdorferi\nTHEORY: T67 — Leptospira\nTHEORY: T68 — Mycoplasma and Ureaplasma\nTHEORY: T69 — Chlamydia"
+            "DRILL: Scheduled microbiology recall — Day 9 and Day 5\nTHEORY: T72 — General properties of viruses (light virology introduction)\nDRILL: Review — assigned practice\nDRILL: Matrix — assigned practice\nDRILL: Images — assigned practice\nDRILL: Evening MCQ set — Day 12 content\nTHEORY: T65 — T. pallidum\nTHEORY: T66 — Borrelia: B. recurrentis, B. burgdorferi\nTHEORY: T67 — Leptospira\nTHEORY: T68 — Mycoplasma and Ureaplasma\nTHEORY: T69 — Chlamydia"
           ],
           [
             "Recall and retrieval",
@@ -14335,7 +14266,7 @@
           ],
           [
             "Output and close",
-            "Review — assigned practice; Matrix — assigned practice; Images — assigned practice; Microbiology mock examination — Day 12"
+            "Review — assigned practice; Matrix — assigned practice; Images — assigned practice; Evening MCQ set — Day 12 content"
           ]
         ],
         "recall": "",
@@ -15370,9 +15301,9 @@
             ]
           },
           {
-            "title": "Microbiology mock examination — Day 17",
-            "guide": "",
-            "kind": "exam",
+            "title": "Evening MCQ set — final-day content",
+            "guide": "Complete the final 30 mixed MCQs on syndromic diagnosis and the organism map.",
+            "kind": "drill",
             "members": [
               {
                 "ref": "micro-d17-t008-detail-01",
@@ -15544,7 +15475,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: T97 — Gastrointestinal tract infections (the diarrhea capstone)\nDRILL: Scheduled microbiology recall — Day 14, Days 10 and 11, plus Days 5–6\nTHEORY: T94 — Respiratory tract infections\nTHEORY: T96 — Sexually transmitted infections\nTHEORY: T98 — Wound infections\nDRILL: Review — assigned practice\nDRILL: Images — assigned practice\nEXAM: Microbiology mock examination — Day 17\nDRILL: Consolidation — 2. Flashcards for Days 15 and 16, each with a flowchart redraw.\nDRILL: Consolidation — 3. Tail MCQs: 6 each from Days 12, 13, 14, 15 and 16.\nDRILL: Consolidation — 5. Matrix sweep (+14) for Days 7-10, redrawn from memory.\nDRILL: Consolidation — 6. Thread matrices: sexually transmitted infections; congenital infections; vaccines (organism, type, schedule); drug of choice by organism; biosafety levels.\nDRILL: Consolidation — 7. Final practical viva: 10 practicals chosen from your Red and Amber list, plus 3 random ones, each answered aloud with its flowchart and a 30-second summary.\nDRILL: Consolidation — 8. Full image-set review (one image per organism group) and a 5-vignette drill.\nDRILL: Consolidation — 9. Two timed essays, 15 minutes each: F influenza virus: antigenic variation, epidemiology, diagnosis, prevention; F oncogenic viruses: EBV, HPV, HBV and mechanisms of transformation. Skip them or write skeletons if you are tired.\nDRILL: Consolidation — 10. Redo only Red and Amber topics. Keep the evening light and sleep early."
+            "THEORY: T97 — Gastrointestinal tract infections (the diarrhea capstone)\nDRILL: Scheduled microbiology recall — Day 14, Days 10 and 11, plus Days 5–6\nTHEORY: T94 — Respiratory tract infections\nTHEORY: T96 — Sexually transmitted infections\nTHEORY: T98 — Wound infections\nDRILL: Review — assigned practice\nDRILL: Images — assigned practice\nDRILL: Evening MCQ set — final-day content\nDRILL: Consolidation — 2. Flashcards for Days 15 and 16, each with a flowchart redraw.\nDRILL: Consolidation — 3. Tail MCQs: 6 each from Days 12, 13, 14, 15 and 16.\nDRILL: Consolidation — 5. Matrix sweep (+14) for Days 7-10, redrawn from memory.\nDRILL: Consolidation — 6. Thread matrices: sexually transmitted infections; congenital infections; vaccines (organism, type, schedule); drug of choice by organism; biosafety levels.\nDRILL: Consolidation — 7. Final practical viva: 10 practicals chosen from your Red and Amber list, plus 3 random ones, each answered aloud with its flowchart and a 30-second summary.\nDRILL: Consolidation — 8. Full image-set review (one image per organism group) and a 5-vignette drill.\nDRILL: Consolidation — 9. Two timed essays, 15 minutes each: F influenza virus: antigenic variation, epidemiology, diagnosis, prevention; F oncogenic viruses: EBV, HPV, HBV and mechanisms of transformation. Skip them or write skeletons if you are tired.\nDRILL: Consolidation — 10. Redo only Red and Amber topics. Keep the evening light and sleep early."
           ],
           [
             "Recall and retrieval",
@@ -15556,7 +15487,7 @@
           ],
           [
             "Output and close",
-            "Review — assigned practice; Images — assigned practice; Microbiology mock examination — Day 17; Consolidation — 2. Flashcards for Days 15 and 16, each with a flowchart redraw.; Consolidation — 3. Tail MCQs: 6 each from Days 12, 13, 14, 15 and 16.; Consolidation — 5. Matrix sweep (+14) for Days 7-10, redrawn from memory.; Consolidation — 6. Thread matrices: sexually transmitted infections; congenital infections; vaccines (organism, type, schedule); drug of choice by organism; biosafety levels.; Consolidation — 7. Final practical viva: 10 practicals chosen from your Red and Amber list, plus 3 random ones, each answered aloud with its flowchart and a 30-second summary.; Consolidation — 8. Full image-set review (one image per organism group) and a 5-vignette drill.; Consolidation — 9. Two timed essays, 15 minutes each: F influenza virus: antigenic variation, epidemiology, diagnosis, prevention; F oncogenic viruses: EBV, HPV, HBV and mechanisms of transformation. Skip them or write skeletons if you are tired.; Consolidation — 10. Redo only Red and Amber topics. Keep the evening light and sleep early."
+            "Review — assigned practice; Images — assigned practice; Evening MCQ set — final-day content; Consolidation — 2. Flashcards for Days 15 and 16, each with a flowchart redraw.; Consolidation — 3. Tail MCQs: 6 each from Days 12, 13, 14, 15 and 16.; Consolidation — 5. Matrix sweep (+14) for Days 7-10, redrawn from memory.; Consolidation — 6. Thread matrices: sexually transmitted infections; congenital infections; vaccines (organism, type, schedule); drug of choice by organism; biosafety levels.; Consolidation — 7. Final practical viva: 10 practicals chosen from your Red and Amber list, plus 3 random ones, each answered aloud with its flowchart and a 30-second summary.; Consolidation — 8. Full image-set review (one image per organism group) and a 5-vignette drill.; Consolidation — 9. Two timed essays, 15 minutes each: F influenza virus: antigenic variation, epidemiology, diagnosis, prevention; F oncogenic viruses: EBV, HPV, HBV and mechanisms of transformation. Skip them or write skeletons if you are tired.; Consolidation — 10. Redo only Red and Amber topics. Keep the evening light and sleep early."
           ]
         ],
         "recall": "",
@@ -20029,7 +19960,7 @@
           {
             "title": "Question-bank practice — Topic 1",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d01-t003-detail-01",
@@ -20102,7 +20033,7 @@
           {
             "title": "Question-bank practice — Topic 2",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d01-t006-detail-01",
@@ -20179,7 +20110,7 @@
           {
             "title": "Question-bank practice — Topic 3",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d01-t009-detail-01",
@@ -20199,7 +20130,7 @@
         "brief": [
           [
             "Today's route",
-            "THEORY: TOPIC 1 — Social medicine as a science. Subject matter. The disciplines of sociology, demography, epidemiology, statistics and their relation to social medicine. Descriptive and prescriptive parts of social medicine. Methods of social medicine. (Half)\nDRILL: Written output — Topic 1\nEXAM: Question-bank practice — Topic 1\nTHEORY: TOPIC 2 — The concept of health and disease. Dimensions of health. Positive health. Social determinants of health and disease. Socio-medical approach for studying social determinants of health on individual level. (Full)\nDRILL: Written output — Topic 2\nEXAM: Question-bank practice — Topic 2\nTHEORY: TOPIC 3 — Sociological approaches in social medicine - sources and methods of collecting sociological data. Questionnaire design - questions and questionnaire formats. Self-administered questionnaire. (Half)\nDRILL: Written output — Topic 3\nEXAM: Question-bank practice — Topic 3"
+            "THEORY: TOPIC 1 — Social medicine as a science. Subject matter. The disciplines of sociology, demography, epidemiology, statistics and their relation to social medicine. Descriptive and prescriptive parts of social medicine. Methods of social medicine. (Half)\nDRILL: Written output — Topic 1\nDRILL: Question-bank practice — Topic 1\nTHEORY: TOPIC 2 — The concept of health and disease. Dimensions of health. Positive health. Social determinants of health and disease. Socio-medical approach for studying social determinants of health on individual level. (Full)\nDRILL: Written output — Topic 2\nDRILL: Question-bank practice — Topic 2\nTHEORY: TOPIC 3 — Sociological approaches in social medicine - sources and methods of collecting sociological data. Questionnaire design - questions and questionnaire formats. Self-administered questionnaire. (Half)\nDRILL: Written output — Topic 3\nDRILL: Question-bank practice — Topic 3"
           ],
           [
             "Recall and retrieval",
@@ -20297,7 +20228,7 @@
           {
             "title": "Question-bank practice — Topic 4",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d01-t012-detail-01",
@@ -20370,7 +20301,7 @@
           {
             "title": "Question-bank practice — Topic 5",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d02-t003-detail-01",
@@ -20439,7 +20370,7 @@
           {
             "title": "Question-bank practice — Topic 6",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d02-t006-detail-01",
@@ -20459,7 +20390,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 4 — Interview: types, methods of conducting, interview process. Sociological observation: types, advantages and disadvantages, observer roles. (Half)\nDRILL: Written output — Topic 4\nEXAM: Question-bank practice — Topic 4\nTHEORY: TOPIC 5 — Epidemiology - definition and scope of epidemiology. Achievements in epidemiology. Uses of epidemiology. Basic concepts - risk, risk factors, population at risk, rate, ratio, proportion. (Half)\nDRILL: Written output — Topic 5\nEXAM: Question-bank practice — Topic 5\nTHEORY: TOPIC 6 — Measuring health and disease. Measuring disease frequency - prevalence, incidence rate, cumulative incidence. Relationships between different measures. (Full)\nDRILL: Written output — Topic 6\nEXAM: Question-bank practice — Topic 6"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 4 — Interview: types, methods of conducting, interview process. Sociological observation: types, advantages and disadvantages, observer roles. (Half)\nDRILL: Written output — Topic 4\nDRILL: Question-bank practice — Topic 4\nTHEORY: TOPIC 5 — Epidemiology - definition and scope of epidemiology. Achievements in epidemiology. Uses of epidemiology. Basic concepts - risk, risk factors, population at risk, rate, ratio, proportion. (Half)\nDRILL: Written output — Topic 5\nDRILL: Question-bank practice — Topic 5\nTHEORY: TOPIC 6 — Measuring health and disease. Measuring disease frequency - prevalence, incidence rate, cumulative incidence. Relationships between different measures. (Full)\nDRILL: Written output — Topic 6\nDRILL: Question-bank practice — Topic 6"
           ],
           [
             "Recall and retrieval",
@@ -20553,7 +20484,7 @@
           {
             "title": "Question-bank practice — Topic 7",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d02-t009-detail-01",
@@ -20622,7 +20553,7 @@
           {
             "title": "Question-bank practice — Topic 8",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d03-t003-detail-01",
@@ -20642,7 +20573,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 7 — Comparing disease occurrence. Absolute comparison - risk difference, attributable fraction, population attributable risk. Relative comparison - relative risk, odds ratio. (Full)\nDRILL: Written output — Topic 7\nEXAM: Question-bank practice — Topic 7\nTHEORY: TOPIC 8 — Types of epidemiological studies - classification. Descriptive studies. Analytical studies (ecological and cross-sectional studies). (Half)\nDRILL: Written output — Topic 8\nEXAM: Question-bank practice — Topic 8"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 7 — Comparing disease occurrence. Absolute comparison - risk difference, attributable fraction, population attributable risk. Relative comparison - relative risk, odds ratio. (Full)\nDRILL: Written output — Topic 7\nDRILL: Question-bank practice — Topic 7\nTHEORY: TOPIC 8 — Types of epidemiological studies - classification. Descriptive studies. Analytical studies (ecological and cross-sectional studies). (Half)\nDRILL: Written output — Topic 8\nDRILL: Question-bank practice — Topic 8"
           ],
           [
             "Recall and retrieval",
@@ -20759,7 +20690,7 @@
           {
             "title": "Question-bank practice — Topic 9",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d03-t006-detail-01",
@@ -20840,7 +20771,7 @@
           {
             "title": "Question-bank practice — Topic 10",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d03-t009-detail-01",
@@ -20913,7 +20844,7 @@
           {
             "title": "Question-bank practice — Topic 12",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d04-t006-detail-01",
@@ -20933,7 +20864,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Theory outline (5 min): \"Cohort studies\" or \"Case-control studies\".\nDRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 9 — Cohort studies - types, design, conducting, advantages and disadvantages of cohort studies. Potential errors in cohort studies. (Full)\nDRILL: Written output — Topic 9\nEXAM: Question-bank practice — Topic 9\nTHEORY: TOPIC 10 — Case-control studies - types, design, conducting, advantages and disadvantages. Potential errors in case-control studies. (Full)\nDRILL: Written output — Topic 10\nEXAM: Question-bank practice — Topic 10\nTHEORY: TOPIC 12 — Causation in epidemiology. The concept of cause. Establishing the cause of disease. (Half)\nDRILL: Written output — Topic 12\nEXAM: Question-bank practice — Topic 12"
+            "DRILL: Theory outline (5 min): \"Cohort studies\" or \"Case-control studies\".\nDRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 9 — Cohort studies - types, design, conducting, advantages and disadvantages of cohort studies. Potential errors in cohort studies. (Full)\nDRILL: Written output — Topic 9\nDRILL: Question-bank practice — Topic 9\nTHEORY: TOPIC 10 — Case-control studies - types, design, conducting, advantages and disadvantages. Potential errors in case-control studies. (Full)\nDRILL: Written output — Topic 10\nDRILL: Question-bank practice — Topic 10\nTHEORY: TOPIC 12 — Causation in epidemiology. The concept of cause. Establishing the cause of disease. (Half)\nDRILL: Written output — Topic 12\nDRILL: Question-bank practice — Topic 12"
           ],
           [
             "Recall and retrieval",
@@ -21023,7 +20954,7 @@
           {
             "title": "Question-bank practice — Topic 11",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d04-t003-detail-01",
@@ -21096,7 +21027,7 @@
           {
             "title": "Question-bank practice — Topic 13",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d04-t009-detail-01",
@@ -21161,7 +21092,7 @@
           {
             "title": "Question-bank practice — Topic 14",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d05-t003-detail-01",
@@ -21181,7 +21112,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 11 — Experimental (interventional) epidemiological studies. Randomized controlled studies. Field trials. Community trials. (Half)\nDRILL: Written output — Topic 11\nEXAM: Question-bank practice — Topic 11\nTHEORY: TOPIC 13 — Demographic approach to health assessment. Population size and population composition by sex and residence. Population age structure - types, dependency ratios, medical and social consequences of population aging. (Full)\nDRILL: Written output — Topic 13\nEXAM: Question-bank practice — Topic 13\nTHEORY: TOPIC 14 — Fertility-related indicators: definitions of different indicators, assessment scales, worldwide trends. (Full)\nDRILL: Written output — Topic 14\nEXAM: Question-bank practice — Topic 14"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 11 — Experimental (interventional) epidemiological studies. Randomized controlled studies. Field trials. Community trials. (Half)\nDRILL: Written output — Topic 11\nDRILL: Question-bank practice — Topic 11\nTHEORY: TOPIC 13 — Demographic approach to health assessment. Population size and population composition by sex and residence. Population age structure - types, dependency ratios, medical and social consequences of population aging. (Full)\nDRILL: Written output — Topic 13\nDRILL: Question-bank practice — Topic 13\nTHEORY: TOPIC 14 — Fertility-related indicators: definitions of different indicators, assessment scales, worldwide trends. (Full)\nDRILL: Written output — Topic 14\nDRILL: Question-bank practice — Topic 14"
           ],
           [
             "Recall and retrieval",
@@ -21275,7 +21206,7 @@
           {
             "title": "Question-bank practice — Topic 15",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d05-t006-detail-01",
@@ -21368,7 +21299,7 @@
           {
             "title": "Question-bank practice / Topic 16 — Mortality indicators and standardization",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d06-t003-detail-01",
@@ -21458,7 +21389,7 @@
           {
             "title": "Question-bank practice — Topic 17",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d07-t003-detail-01",
@@ -21478,7 +21409,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 15 — Population reproduction rates - Total fertility rate, Gross reproduction rate, Net reproduction rate - definitions, worldwide trends, problems. (Half)\nDRILL: Written output — Topic 15\nEXAM: Question-bank practice — Topic 15\nTHEORY: TOPIC 16 — Mortality indicators and standardization.\nDRILL: Written output / Topic 16 — Mortality indicators and standardization\nEXAM: Question-bank practice / Topic 16 — Mortality indicators and standardization\nDRILL: Theory outline (5 min): \"Population structure and fertility indicators\" or \"Mortality indicators and standardisation\".\nTHEORY: TOPIC 17 — Infant mortality-related indicators - definitions of different indicators, scale, worldwide trends, leading causes of infant mortality in developed and developing countries. Under 5 mortality rate. (Full)\nDRILL: Written output — Topic 17\nEXAM: Question-bank practice — Topic 17"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 15 — Population reproduction rates - Total fertility rate, Gross reproduction rate, Net reproduction rate - definitions, worldwide trends, problems. (Half)\nDRILL: Written output — Topic 15\nDRILL: Question-bank practice — Topic 15\nTHEORY: TOPIC 16 — Mortality indicators and standardization.\nDRILL: Written output / Topic 16 — Mortality indicators and standardization\nDRILL: Question-bank practice / Topic 16 — Mortality indicators and standardization\nDRILL: Theory outline (5 min): \"Population structure and fertility indicators\" or \"Mortality indicators and standardisation\".\nTHEORY: TOPIC 17 — Infant mortality-related indicators - definitions of different indicators, scale, worldwide trends, leading causes of infant mortality in developed and developing countries. Under 5 mortality rate. (Full)\nDRILL: Written output — Topic 17\nDRILL: Question-bank practice — Topic 17"
           ],
           [
             "Recall and retrieval",
@@ -21572,7 +21503,7 @@
           {
             "title": "Question-bank practice — Topic 18",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d07-t006-detail-01",
@@ -21637,7 +21568,7 @@
           {
             "title": "Question-bank practice — Topic 19",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d07-t009-detail-01",
@@ -21702,7 +21633,7 @@
           {
             "title": "Question-bank practice — Topic 20",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d08-t003-detail-01",
@@ -21722,7 +21653,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 18 — Life expectancy - definition, life tables, worldwide trends. (Half)\nDRILL: Written output — Topic 18\nEXAM: Question-bank practice — Topic 18\nTHEORY: TOPIC 19 — Morbidity-related indicators: measures of morbidity - incidence, point and period prevalence, iceberg of morbidity. Factors influencing incidence and prevalence. (Half)\nDRILL: Written output — Topic 19\nEXAM: Question-bank practice — Topic 19\nTHEORY: TOPIC 20 — Morbidity - sources and methods of studying morbidity. International classification of diseases. (Half)\nDRILL: Written output — Topic 20\nEXAM: Question-bank practice — Topic 20"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 18 — Life expectancy - definition, life tables, worldwide trends. (Half)\nDRILL: Written output — Topic 18\nDRILL: Question-bank practice — Topic 18\nTHEORY: TOPIC 19 — Morbidity-related indicators: measures of morbidity - incidence, point and period prevalence, iceberg of morbidity. Factors influencing incidence and prevalence. (Half)\nDRILL: Written output — Topic 19\nDRILL: Question-bank practice — Topic 19\nTHEORY: TOPIC 20 — Morbidity - sources and methods of studying morbidity. International classification of diseases. (Half)\nDRILL: Written output — Topic 20\nDRILL: Question-bank practice — Topic 20"
           ],
           [
             "Recall and retrieval",
@@ -21839,7 +21770,7 @@
           {
             "title": "Question-bank practice — Topic 21",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d09-t003-detail-01",
@@ -21912,7 +21843,7 @@
           {
             "title": "Question-bank practice — Topic 22",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d09-t006-detail-01",
@@ -21981,7 +21912,7 @@
           {
             "title": "Question-bank practice — Topic 23",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d10-t003-detail-01",
@@ -22001,7 +21932,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nDRILL: Fundamental theory answer — exam structure\nTHEORY: TOPIC 21 — Communicable diseases - worldwide trends, leading causes of infectious morbidity. Global burden of infectious diseases. Principles of infectious disease control. (Full)\nDRILL: Written output — Topic 21\nEXAM: Question-bank practice — Topic 21\nTHEORY: TOPIC 22 — Major non-communicable diseases - significance for the population health, worldwide trends of CVD, cancer, COPD, accidents and diabetes. The burden of non-communicable diseases - DALYs. (Full, core only today)\nDRILL: Written output — Topic 22\nEXAM: Question-bank practice — Topic 22\nTHEORY: TOPIC 23 — Major determinants of non-communicable diseases - life style risk factors, environmental risks, biological and genetic factors, health care services factors. Dahlgren and Whitehead's social model of health. (Full)\nDRILL: Written output — Topic 23\nEXAM: Question-bank practice — Topic 23"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nDRILL: Fundamental theory answer — exam structure\nTHEORY: TOPIC 21 — Communicable diseases - worldwide trends, leading causes of infectious morbidity. Global burden of infectious diseases. Principles of infectious disease control. (Full)\nDRILL: Written output — Topic 21\nDRILL: Question-bank practice — Topic 21\nTHEORY: TOPIC 22 — Major non-communicable diseases - significance for the population health, worldwide trends of CVD, cancer, COPD, accidents and diabetes. The burden of non-communicable diseases - DALYs. (Full, core only today)\nDRILL: Written output — Topic 22\nDRILL: Question-bank practice — Topic 22\nTHEORY: TOPIC 23 — Major determinants of non-communicable diseases - life style risk factors, environmental risks, biological and genetic factors, health care services factors. Dahlgren and Whitehead's social model of health. (Full)\nDRILL: Written output — Topic 23\nDRILL: Question-bank practice — Topic 23"
           ],
           [
             "Recall and retrieval",
@@ -22095,7 +22026,7 @@
           {
             "title": "Question-bank practice — Topic 24",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d12-t009-detail-01",
@@ -22156,7 +22087,7 @@
           {
             "title": "Question-bank practice — Topic 25",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d13-t003-detail-01",
@@ -22233,7 +22164,7 @@
           {
             "title": "Question-bank practice — Topic 26",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d13-t006-detail-01",
@@ -22253,7 +22184,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 24 — Health care system as a social system - definitions of main terms (health system, health care, medical care), objectives, evolution, reforms. WHO approach to health systems assessment. (Full)\nDRILL: Written output — Topic 24\nEXAM: Question-bank practice — Topic 24\nTHEORY: TOPIC 25 — The concept of health care. Main characteristics of health care. Levels of health care. (Half)\nDRILL: Written output — Topic 25\nEXAM: Question-bank practice — Topic 25\nTHEORY: TOPIC 26 — Typology of health systems in developed countries. State monopoly system. Health insurance system. Health system of liberal pluralism. Reforms in health systems in UK and USA. (Full)\nDRILL: Written output — Topic 26\nEXAM: Question-bank practice — Topic 26"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 24 — Health care system as a social system - definitions of main terms (health system, health care, medical care), objectives, evolution, reforms. WHO approach to health systems assessment. (Full)\nDRILL: Written output — Topic 24\nDRILL: Question-bank practice — Topic 24\nTHEORY: TOPIC 25 — The concept of health care. Main characteristics of health care. Levels of health care. (Half)\nDRILL: Written output — Topic 25\nDRILL: Question-bank practice — Topic 25\nTHEORY: TOPIC 26 — Typology of health systems in developed countries. State monopoly system. Health insurance system. Health system of liberal pluralism. Reforms in health systems in UK and USA. (Full)\nDRILL: Written output — Topic 26\nDRILL: Question-bank practice — Topic 26"
           ],
           [
             "Recall and retrieval",
@@ -22335,7 +22266,7 @@
           {
             "title": "Epidemiology retrieval MCQs — Topics 5–10",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d10-t006-detail-01",
@@ -22400,7 +22331,7 @@
           {
             "title": "Question-bank practice — Topic 27",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d13-t009-detail-01",
@@ -22469,7 +22400,7 @@
           {
             "title": "Question-bank practice — Topic 28",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d14-t003-detail-01",
@@ -22534,7 +22465,7 @@
           {
             "title": "Question-bank practice — Topic 29",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d14-t006-detail-01",
@@ -22554,7 +22485,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nDRILL: Epidemiology retention drill — formulas, measures and study-design contrasts\nDRILL: Epidemiology retention — formulas and study-design comparison\nEXAM: Epidemiology retrieval MCQs — Topics 5–10\nTHEORY: TOPIC 27 — Health policy. Priorities of health policy in developed countries. (Half)\nDRILL: Written output — Topic 27\nEXAM: Question-bank practice — Topic 27\nTHEORY: TOPIC 28 — International health collaboration. World Health Organization. Other UN agencies. Millennium goals. (Full)\nDRILL: Written output — Topic 28\nEXAM: Question-bank practice — Topic 28\nTHEORY: TOPIC 29 — Development, main goal and basic targets of WHO global strategy \"Health for all in the 21 century\". (Half)\nDRILL: Written output — Topic 29\nEXAM: Question-bank practice — Topic 29"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nDRILL: Epidemiology retention drill — formulas, measures and study-design contrasts\nDRILL: Epidemiology retention — formulas and study-design comparison\nDRILL: Epidemiology retrieval MCQs — Topics 5–10\nTHEORY: TOPIC 27 — Health policy. Priorities of health policy in developed countries. (Half)\nDRILL: Written output — Topic 27\nDRILL: Question-bank practice — Topic 27\nTHEORY: TOPIC 28 — International health collaboration. World Health Organization. Other UN agencies. Millennium goals. (Full)\nDRILL: Written output — Topic 28\nDRILL: Question-bank practice — Topic 28\nTHEORY: TOPIC 29 — Development, main goal and basic targets of WHO global strategy \"Health for all in the 21 century\". (Half)\nDRILL: Written output — Topic 29\nDRILL: Question-bank practice — Topic 29"
           ],
           [
             "Recall and retrieval",
@@ -22648,7 +22579,7 @@
           {
             "title": "Question-bank practice — Topic 30",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d14-t009-detail-01",
@@ -22717,7 +22648,7 @@
           {
             "title": "Question-bank practice — Topic 31",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d15-t003-detail-01",
@@ -22790,7 +22721,7 @@
           {
             "title": "Question-bank practice — Topic 32",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d15-t006-detail-01",
@@ -22829,7 +22760,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 30 — Primary health care - definition, elements. WHO strategy for primary health care. Declaration of Alma-Ata. (Full)\nDRILL: Written output — Topic 30\nEXAM: Question-bank practice — Topic 30\nTHEORY: TOPIC 31 — Hospital care - mission, structure and goals. Assessment of utilization of hospital beds. Quality of hospital care. (Half)\nDRILL: Written output — Topic 31\nEXAM: Question-bank practice — Topic 31\nTHEORY: TOPIC 32 — Public health needs of specific population groups: mothers. Maternal mortality, family planning. Health services for mothers - antenatal, intranatal, postnatal care. Risk approach. Delivering health care to mothers. (Full)\nDRILL: Written output — Topic 32\nEXAM: Question-bank practice — Topic 32\nDRILL: Theory outline (5 min): \"Primary health care\" or \"Health system models\"."
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 30 — Primary health care - definition, elements. WHO strategy for primary health care. Declaration of Alma-Ata. (Full)\nDRILL: Written output — Topic 30\nDRILL: Question-bank practice — Topic 30\nTHEORY: TOPIC 31 — Hospital care - mission, structure and goals. Assessment of utilization of hospital beds. Quality of hospital care. (Half)\nDRILL: Written output — Topic 31\nDRILL: Question-bank practice — Topic 31\nTHEORY: TOPIC 32 — Public health needs of specific population groups: mothers. Maternal mortality, family planning. Health services for mothers - antenatal, intranatal, postnatal care. Risk approach. Delivering health care to mothers. (Full)\nDRILL: Written output — Topic 32\nDRILL: Question-bank practice — Topic 32\nDRILL: Theory outline (5 min): \"Primary health care\" or \"Health system models\"."
           ],
           [
             "Recall and retrieval",
@@ -22976,7 +22907,7 @@
           {
             "title": "Question-bank practice — Topic 33",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d16-t003-detail-01",
@@ -23049,7 +22980,7 @@
           {
             "title": "Question-bank practice — Topic 34",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d16-t006-detail-01",
@@ -23114,7 +23045,7 @@
           {
             "title": "Question-bank practice — Topic 35",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d17-t003-detail-01",
@@ -23134,7 +23065,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nDRILL: RETENTION DRILL (demography focus)\nDRILL: Social Medicine cumulative practice\nDRILL: Social Medicine cumulative practice\nTHEORY: TOPIC 33 — Public health needs of specific population groups: children and adolescents. Health problems of children and adolescents. Health services, community health and policies. (Half)\nDRILL: Written output — Topic 33\nEXAM: Question-bank practice — Topic 33\nTHEORY: TOPIC 34 — Public health needs of specific population groups: people with disabilities. Assessment. Measures of health and disability. Public health services and interventions. (Full)\nDRILL: Written output — Topic 34\nEXAM: Question-bank practice — Topic 34\nTHEORY: TOPIC 35 — Public health needs of specific population groups: older people. Health problems and health needs of older people. Health promotion and prevention. Public health implications of ageing. (Half)\nDRILL: Written output — Topic 35\nEXAM: Question-bank practice — Topic 35"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nDRILL: RETENTION DRILL (demography focus)\nDRILL: Social Medicine cumulative practice\nDRILL: Social Medicine cumulative practice\nTHEORY: TOPIC 33 — Public health needs of specific population groups: children and adolescents. Health problems of children and adolescents. Health services, community health and policies. (Half)\nDRILL: Written output — Topic 33\nDRILL: Question-bank practice — Topic 33\nTHEORY: TOPIC 34 — Public health needs of specific population groups: people with disabilities. Assessment. Measures of health and disability. Public health services and interventions. (Full)\nDRILL: Written output — Topic 34\nDRILL: Question-bank practice — Topic 34\nTHEORY: TOPIC 35 — Public health needs of specific population groups: older people. Health problems and health needs of older people. Health promotion and prevention. Public health implications of ageing. (Half)\nDRILL: Written output — Topic 35\nDRILL: Question-bank practice — Topic 35"
           ],
           [
             "Recall and retrieval",
@@ -23228,7 +23159,7 @@
           {
             "title": "Question-bank practice — Topic 38",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d11-t003-detail-01",
@@ -23297,7 +23228,7 @@
           {
             "title": "Question-bank practice — Topic 36",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d17-t006-detail-01",
@@ -23370,7 +23301,7 @@
           {
             "title": "Question-bank practice — Topic 37",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d18-t003-detail-01",
@@ -23390,7 +23321,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 38 — Prevention - scope and levels of prevention. Primordial prevention. Primary prevention - population and high risk strategy. (Full)\nDRILL: Written output — Topic 38\nEXAM: Question-bank practice — Topic 38\nTHEORY: TOPIC 36 — Public health needs of specific population groups: family health. Processes within families and health effects. Macro-level processes: demographic, technological, economic and political factors. Future challenges. (Half)\nDRILL: Written output — Topic 36\nEXAM: Question-bank practice — Topic 36\nTHEORY: TOPIC 37 — Needs assessment. Health inequalities. Impact of sex and gender on specific health problems. Gender and the delivery of health care. Socio-economic inequalities. Reducing health inequalities. (Full)\nDRILL: Written output — Topic 37\nEXAM: Question-bank practice — Topic 37"
+            "DRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 38 — Prevention - scope and levels of prevention. Primordial prevention. Primary prevention - population and high risk strategy. (Full)\nDRILL: Written output — Topic 38\nDRILL: Question-bank practice — Topic 38\nTHEORY: TOPIC 36 — Public health needs of specific population groups: family health. Processes within families and health effects. Macro-level processes: demographic, technological, economic and political factors. Future challenges. (Half)\nDRILL: Written output — Topic 36\nDRILL: Question-bank practice — Topic 36\nTHEORY: TOPIC 37 — Needs assessment. Health inequalities. Impact of sex and gender on specific health problems. Gender and the delivery of health care. Socio-economic inequalities. Reducing health inequalities. (Full)\nDRILL: Written output — Topic 37\nDRILL: Question-bank practice — Topic 37"
           ],
           [
             "Recall and retrieval",
@@ -23511,7 +23442,7 @@
           {
             "title": "Question-bank practice — Topic 39",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d11-t006-detail-01",
@@ -23580,7 +23511,7 @@
           {
             "title": "Question-bank practice — Topic 40",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d12-t003-detail-01",
@@ -23653,7 +23584,7 @@
           {
             "title": "Question-bank practice — Topic 41",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d12-t006-detail-01",
@@ -23711,7 +23642,7 @@
         "brief": [
           [
             "Today's route",
-            "DRILL: Theory outline (5 min): \"Screening\" or \"Levels of prevention\".\nDRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 39 — Secondary prevention - screening. Criteria for screening. Sensitivity, specificity and predictive values of screening test. Screening programmes. (Full)\nDRILL: Written output — Topic 39\nEXAM: Question-bank practice — Topic 39\nTHEORY: TOPIC 40 — Health promotion - definition, development of the concept and practice of health promotion, basic principles. (Half)\nDRILL: Written output — Topic 40\nEXAM: Question-bank practice — Topic 40\nTHEORY: TOPIC 41 — Health education - definition, objectives, content, principles. Communication in health education. Practice of health education. (Half)\nDRILL: Written output — Topic 41\nEXAM: Question-bank practice — Topic 41\nDRILL: RETENTION DRILL (mortality and morbidity focus)\nDRILL: Social Medicine cumulative practice"
+            "DRILL: Theory outline (5 min): \"Screening\" or \"Levels of prevention\".\nDRILL: Recall / R1 yesterday + R3 headings from three days ago\nTHEORY: TOPIC 39 — Secondary prevention - screening. Criteria for screening. Sensitivity, specificity and predictive values of screening test. Screening programmes. (Full)\nDRILL: Written output — Topic 39\nDRILL: Question-bank practice — Topic 39\nTHEORY: TOPIC 40 — Health promotion - definition, development of the concept and practice of health promotion, basic principles. (Half)\nDRILL: Written output — Topic 40\nDRILL: Question-bank practice — Topic 40\nTHEORY: TOPIC 41 — Health education - definition, objectives, content, principles. Communication in health education. Practice of health education. (Half)\nDRILL: Written output — Topic 41\nDRILL: Question-bank practice — Topic 41\nDRILL: RETENTION DRILL (mortality and morbidity focus)\nDRILL: Social Medicine cumulative practice"
           ],
           [
             "Recall and retrieval",
@@ -23774,7 +23705,7 @@
           {
             "title": "Part I mixed MCQ set — Topics 1–13",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "social-d08-t006-detail-01",
@@ -23851,7 +23782,7 @@
         "brief": [
           [
             "Today's route",
-            "EXAM: PART I CLOSURE\nDRILL: Part I closure — redraw the study-design ladder\nEXAM: Part I mixed MCQ set — Topics 1–13\nEXAM: Part I second closure checkpoint\nEXAM: Part I mixed MCQ closure — Topics 13–20\nEXAM: Part I consolidation (T1–T20)"
+            "EXAM: PART I CLOSURE\nDRILL: Part I closure — redraw the study-design ladder\nDRILL: Part I mixed MCQ set — Topics 1–13\nEXAM: Part I second closure checkpoint\nEXAM: Part I mixed MCQ closure — Topics 13–20\nEXAM: Part I consolidation (T1–T20)"
           ],
           [
             "Recall and retrieval",

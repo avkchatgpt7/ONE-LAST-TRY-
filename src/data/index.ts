@@ -6,16 +6,16 @@ import type { Kind, Subject, Task } from "./types";
 export * from "./types";
 
 export const SUBJECTS: Subject[] = [anatomy, bulgarian, organs, micro, neuro, social];
-export const NIGHTS = 18;
-export const START = new Date(2026, 11, 13);
+export const NIGHTS = 17;
+export const START = new Date(2026, 11, 14);
 
-export const dateOf = (day: number) => new Date(2026, 11, day + 12);
+export const dateOf = (day: number) => new Date(2026, 11, day + 13);
 export const fmtDate = (d: Date) =>
   d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }).toUpperCase().replace(/,/g, "");
 
 export function campaignClock(now = new Date()) {
   const a = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  const diff = Math.round((a - Date.UTC(2026, 11, 13)) / 86400000) + 1;
+  const diff = Math.round((a - Date.UTC(2026, 11, 14)) / 86400000) + 1;
   return { night: Math.min(NIGHTS, Math.max(1, diff)), phase: diff < 1 ? "pre" : diff > NIGHTS ? "post" : "live", tminus: 1 - diff };
 }
 
@@ -48,7 +48,7 @@ export function recallAssessment(sid: string, day: number) {
 
 export const TRIAGE: { sid: string; title: string; guide: string }[] = [
   { sid: "neuro", title: "Neuroanatomy · three-gate review", guide: "Use the day's cumulative recall schedule, then re-test amber and red topics. Recall 80% of the key points, redraw the diagram and explain the sequence aloud for 2-3 minutes." },
-  { sid: "anat", title: "Anatomy · pin recall", guide: "Log misses as identification, Latin, orientation or relationship errors. Five pins is the emergency minimum. Checkpoints fall on Days 4, 8, 12 and 14; Day 18 is the 45-pin full mock." },
+  { sid: "anat", title: "Anatomy · pin recall", guide: "Log misses as identification, Latin, orientation or relationship errors. Five pins is the emergency minimum. Checkpoints fall on Days 4, 8, 12 and 15; Day 17 is the 45-pin full mock." },
   { sid: "micro", title: "Microbiology · retrieval and error log", guide: "Start with scheduled retrieval, rehearse the listed practicals and revisit recorded errors. Finish with eight MCQ stems, the day's essay outline and a blank-page summary." },
   { sid: "bg", title: "Bulgarian · recall + speaking", guide: "Recall earlier days with no rereading, read aloud in whole phrases, then 5 self-test questions before sleep. Repeated errors → red list. Log one win." },
   { sid: "organs", title: "Organs & Histology · revision queue", guide: "Closed-book recall per today's schedule, diagrams from memory. Every failed item enters the revision queue. If the day overruns, move only the diagram step. Never cut sleep." },

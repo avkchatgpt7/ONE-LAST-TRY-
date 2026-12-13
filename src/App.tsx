@@ -76,7 +76,7 @@ export default function App() {
     const t = Date.now();
     if (grade !== undefined && grade !== 7) {
       dispatch({ type: "assess", id, mask: grade, at: t, xp: 0 });
-      sfx("tap"); pushToast({ kind: "info", name: "RECALL QUEUED", desc: meta.day === NIGHTS ? "Saved to your Part 2 handoff." : `This topic returns in Night ${meta.day + 1}'s recall. No extra quest added.` });
+      sfx("tap"); pushToast({ kind: "info", name: "RECALL QUEUED", desc: meta.day === NIGHTS ? "Saved to your final revision queue." : `This topic returns in Night ${meta.day + 1}'s recall. No extra quest added.` });
       return;
     }
     const chain = t < combo.until ? combo.chain + 1 : 1;
@@ -234,7 +234,7 @@ export default function App() {
       if (e.key === "Escape" || e.key.toLowerCase() === "p") { e.preventDefault(); pause(); return; }
       if (e.key === "ArrowLeft") { e.preventDefault(); goDay(save.day - 1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); goDay(save.day + 1); }
-      else if (e.key >= "1" && e.key <= "5") { setSid(SUBJECTS[Number(e.key) - 1].id); sfx("tap"); }
+      else if (e.key >= "1" && e.key <= "6") { setSid(SUBJECTS[Number(e.key) - 1].id); sfx("tap"); }
       else if (e.key === "f" || e.key === "F") { vigilRef.current?.toggle(); sfx("tap"); }
     };
     window.addEventListener("keydown", onKey);
@@ -262,7 +262,7 @@ export default function App() {
           </main>
           <footer className="relative z-10 pb-10 pt-4 text-center px-4">
             <p className="font-tech text-[9px] tracking-[0.24em] text-dim/70 leading-relaxed">
-              ONE LAST TRY / 13 DEC - 30 DEC 2026 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
+              ONE LAST TRY / 14 DEC - 30 DEC 2026 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
             </p>
           </footer>
         </div>

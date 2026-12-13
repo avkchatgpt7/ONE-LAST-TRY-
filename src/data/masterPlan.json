@@ -154,6 +154,12 @@
             ],
             "sourceRefs": [
               "anat-d01-ref008"
+            ],
+            "members": [
+              {
+                "ref": "anat-d1-t8-moreinfo",
+                "title": "teach aloud the ossification of a long bone and the joint classification."
+              }
             ]
           },
           {
@@ -326,6 +332,12 @@
             ],
             "sourceRefs": [
               "anat-d02-ref007"
+            ],
+            "members": [
+              {
+                "ref": "anat-d2-t5-moreinfo",
+                "title": "muscle table (origin, insertion, nerve, function); essay on the shoulder joint."
+              }
             ]
           },
           {
@@ -506,6 +518,12 @@
             ],
             "sourceRefs": [
               "anat-d03-ref008"
+            ],
+            "members": [
+              {
+                "ref": "anat-d3-t6-moreinfo",
+                "title": "draw the brachial plexus from memory."
+              }
             ]
           },
           {
@@ -606,6 +624,12 @@
             ],
             "sourceRefs": [
               "anat-d04-ref002"
+            ],
+            "members": [
+              {
+                "ref": "anat-d4-t2-moreinfo",
+                "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
+              }
             ]
           },
           {
@@ -847,6 +871,12 @@
             ],
             "sourceRefs": [
               "anat-d05-ref005"
+            ],
+            "members": [
+              {
+                "ref": "anat-d5-t4-moreinfo",
+                "title": "essay on the elbow joint; muscle table of the anterior forearm group."
+              }
             ]
           },
           {
@@ -1027,6 +1057,12 @@
             ],
             "sourceRefs": [
               "anat-d06-ref007"
+            ],
+            "members": [
+              {
+                "ref": "anat-d6-t5-moreinfo",
+                "title": "essay on the wrist joint."
+              }
             ]
           },
           {
@@ -1142,6 +1178,12 @@
             ],
             "sourceRefs": [
               "anat-d07-ref005"
+            ],
+            "members": [
+              {
+                "ref": "anat-d7-t3-moreinfo",
+                "title": "draw the palmar arches."
+              }
             ]
           },
           {
@@ -1265,6 +1307,12 @@
             ],
             "sourceRefs": [
               "anat-d08-ref002"
+            ],
+            "members": [
+              {
+                "ref": "anat-d8-t2-moreinfo",
+                "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
+              }
             ]
           },
           {
@@ -1437,6 +1485,12 @@
             ],
             "sourceRefs": [
               "anat-d09-ref007"
+            ],
+            "members": [
+              {
+                "ref": "anat-d9-t3-moreinfo",
+                "title": "essay on the hip joint; draw the internal iliac branches."
+              }
             ]
           },
           {
@@ -1598,6 +1652,12 @@
             ],
             "sourceRefs": [
               "anat-d10-ref005"
+            ],
+            "members": [
+              {
+                "ref": "anat-d10-t4-moreinfo",
+                "title": "draw the femoral triangle."
+              }
             ]
           },
           {
@@ -1740,6 +1800,12 @@
             ],
             "sourceRefs": [
               "anat-d11-ref005"
+            ],
+            "members": [
+              {
+                "ref": "anat-d11-t3-moreinfo",
+                "title": "essay on the knee joint."
+              }
             ]
           },
           {
@@ -1893,6 +1959,12 @@
             ],
             "sourceRefs": [
               "anat-d12-ref002"
+            ],
+            "members": [
+              {
+                "ref": "anat-d12-t2-moreinfo",
+                "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
+              }
             ]
           },
           {
@@ -2069,6 +2141,12 @@
             ],
             "sourceRefs": [
               "anat-d13-ref006"
+            ],
+            "members": [
+              {
+                "ref": "anat-d13-t2-moreinfo",
+                "title": "essay on the posterior leg compartment; essay on the arches of the foot."
+              }
             ]
           },
           {
@@ -2325,6 +2403,12 @@
             ],
             "sourceRefs": [
               "anat-d15-ref006"
+            ],
+            "members": [
+              {
+                "ref": "anat-d14-t6-moreinfo",
+                "title": "draw the heart and the 4 valves; compare upper and lower limb veins."
+              }
             ]
           },
           {
@@ -2402,6 +2486,12 @@
             ],
             "sourceRefs": [
               "anat-d14-ref002"
+            ],
+            "members": [
+              {
+                "ref": "anat-d15-t1-moreinfo",
+                "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
+              }
             ]
           },
           {
@@ -2510,6 +2600,12 @@
             ],
             "sourceRefs": [
               "anat-d16-ref007"
+            ],
+            "members": [
+              {
+                "ref": "anat-d15-t7-moreinfo",
+                "title": "essay on the conduction system."
+              }
             ]
           },
           {
@@ -2671,6 +2767,12 @@
             ],
             "sourceRefs": [
               "anat-d17-ref007"
+            ],
+            "members": [
+              {
+                "ref": "anat-d16-t6-moreinfo",
+                "title": "draw the aorta and its branches; draw the venous map."
+              }
             ]
           },
           {
@@ -6634,6 +6736,12 @@
             ],
             "sourceRefs": [
               "organs-d01-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d1-t3-moreinfo",
+                "title": "Anatomical planes and body regions. How to read a prosection (skin, fascia, muscle, organ layers)."
+              }
             ]
           },
           {
@@ -6647,6 +6755,12 @@
             ],
             "sourceRefs": [
               "organs-d01-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d1-t4-moreinfo",
+                "title": "Stains (HE, Azan, Van Gieson, Mucicarmin, PAF), epithelia types and the 5-question method."
+              }
             ]
           },
           {
@@ -6817,6 +6931,12 @@
             ],
             "sourceRefs": [
               "organs-d01-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d1-t12-moreinfo",
+                "title": "Set up your Return list, error log and 1/3/7/14-day recall boxes."
+              }
             ]
           }
         ],
@@ -11755,6 +11875,12 @@
             ],
             "sourceRefs": [
               "micro-d04-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d4-t3-moreinfo",
+                "title": "Scheduled microbiology recall — Day 1"
+              }
             ]
           },
           {
@@ -12106,6 +12232,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d5-t8-moreinfo",
+                "title": "Scheduled microbiology recall — Day 2"
+              }
             ]
           },
           {
@@ -12221,6 +12353,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t2-moreinfo",
+                "title": "Scheduled microbiology recall — Day 3"
+              }
             ]
           },
           {
@@ -12488,6 +12626,12 @@
             ],
             "sourceRefs": [
               "micro-d07-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t1-moreinfo",
+                "title": "Scheduled microbiology recall — Day 4"
+              }
             ]
           },
           {
@@ -12850,6 +12994,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t3-moreinfo",
+                "title": "Scheduled microbiology recall — Day 5 and Day 1"
+              }
             ]
           },
           {
@@ -13098,6 +13248,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t1-moreinfo",
+                "title": "Scheduled microbiology recall — Day 6 and Day 2"
+              }
             ]
           },
           {
@@ -13422,6 +13578,12 @@
             ],
             "sourceRefs": [
               "micro-d10-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t2-moreinfo",
+                "title": "Scheduled microbiology recall — Day 7 and Day 3"
+              }
             ]
           },
           {
@@ -13777,6 +13939,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t4-moreinfo",
+                "title": "Scheduled microbiology recall — Day 8 and Day 4"
+              }
             ]
           },
           {
@@ -13949,6 +14117,12 @@
             ],
             "sourceRefs": [
               "micro-d12-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t1-moreinfo",
+                "title": "Scheduled microbiology recall — Day 9 and Day 5"
+              }
             ]
           },
           {
@@ -14182,6 +14356,12 @@
             ],
             "sourceRefs": [
               "micro-d13-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t1-moreinfo",
+                "title": "Scheduled microbiology recall — Day 10 and Day 6"
+              }
             ]
           },
           {
@@ -14373,6 +14553,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t1-moreinfo",
+                "title": "Scheduled microbiology recall — Day 11 and Day 7"
+              }
             ]
           },
           {
@@ -14621,6 +14807,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t1-moreinfo",
+                "title": "Scheduled microbiology recall — Day 12 and Day 8, plus Days 1–2"
+              }
             ]
           },
           {
@@ -14812,6 +15004,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t2-moreinfo",
+                "title": "Scheduled microbiology recall — Day 13 and Day 9, plus Days 3–4"
+              }
             ]
           },
           {
@@ -15004,6 +15202,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t12-moreinfo",
+                "title": "Consolidation — 4. 30-question mini-mock on T93, T94, T96 and T98 plus mixed old Red items."
+              }
             ]
           }
         ],
@@ -15062,6 +15266,12 @@
             ],
             "sourceRefs": [
               "micro-d17-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t2-moreinfo",
+                "title": "Scheduled microbiology recall — Day 14, Days 10 and 11, plus Days 5–6"
+              }
             ]
           },
           {
@@ -15189,6 +15399,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t9-moreinfo",
+                "title": "Consolidation — 2. Flashcards for Days 15 and 16, each with a flowchart redraw."
+              }
             ]
           },
           {
@@ -15202,6 +15418,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t10-moreinfo",
+                "title": "Consolidation — 3. Tail MCQs: 6 each from Days 12, 13, 14, 15 and 16."
+              }
             ]
           },
           {
@@ -15215,6 +15437,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t11-moreinfo",
+                "title": "Consolidation — 5. Matrix sweep (+14) for Days 7-10, redrawn from memory."
+              }
             ]
           },
           {
@@ -15228,6 +15456,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t12-moreinfo",
+                "title": "Consolidation — 6. Thread matrices: sexually transmitted infections; congenital infections; vaccines (organism, type, schedule); drug of choice by organism; biosafety levels."
+              }
             ]
           },
           {
@@ -15241,6 +15475,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t13-moreinfo",
+                "title": "Consolidation — 7. Final practical viva: 10 practicals chosen from your Red and Amber list, plus 3 random ones, each answered aloud with its flowchart and a 30-second summary."
+              }
             ]
           },
           {
@@ -15254,6 +15494,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t14-moreinfo",
+                "title": "Consolidation — 8. Full image-set review (one image per organism group) and a 5-vignette drill."
+              }
             ]
           },
           {
@@ -15267,6 +15513,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref010"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t15-moreinfo",
+                "title": "Consolidation — 9. Two timed essays, 15 minutes each: F influenza virus: antigenic variation, epidemiology, diagnosis, prevention; F oncogenic viruses: EBV, HPV, HBV and mechanisms of transformation. Skip them or write skeletons if you are tired."
+              }
             ]
           },
           {
@@ -15280,6 +15532,12 @@
             ],
             "sourceRefs": [
               "micro-d18-ref011"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t16-moreinfo",
+                "title": "Consolidation — 10. Redo only Red and Amber topics. Keep the evening light and sleep early."
+              }
             ]
           }
         ],

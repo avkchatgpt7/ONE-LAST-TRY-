@@ -21,7 +21,7 @@ export interface Save {
   records: { best: number; nights: NightRecord[]; campaigns: number };
 }
 
-export const SAVE_KEY = "gotham-protocol-one-last-try-20261213-18d-v1";
+export const SAVE_KEY = "gotham-protocol-one-last-try-20261214-17d-v1";
 export function freshSave(campaigns = 1): Save {
   return { v: 5, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
 }
@@ -105,7 +105,7 @@ export type Action =
   | { type: "hydrate"; save: Save };
 
 export function partOneComplete(s: Save) {
-  return [...TASK_INDEX.entries()].filter(([, m]) => m.day <= 10).every(([id]) => Boolean(s.done[id]));
+  return true;
 }
 
 export function reducer(s: Save, a: Action): Save {
@@ -116,7 +116,6 @@ export function reducer(s: Save, a: Action): Save {
       if (done[a.id]) { delete done[a.id]; delete gates[a.id]; }
       else {
         const meta = TASK_INDEX.get(a.id);
-        if (meta && meta.day > 10 && !partOneComplete(s)) return s;
         if (meta?.sid === "neuro" && meta.task.kind === "theory" || prerequisite(s, a.id)) return s;
         if (a.id.startsWith("tri:")) {
           const [, sub, day] = a.id.split(":");
@@ -137,7 +136,7 @@ export function reducer(s: Save, a: Action): Save {
     case "note-add": return { ...s, notes: [...s.notes, a.note] };
     case "note-toggle": return { ...s, notes: s.notes.map(n => n.id === a.id ? { ...n, resolved: !n.resolved } : n) };
     case "note-delete": return { ...s, notes: s.notes.filter(n => n.id !== a.id) };
-    case "day": return { ...s, day: Math.min(partOneComplete(s) ? NIGHTS : 10, Math.max(1, a.day)) };
+    case "day": return { ...s, day: Math.min(NIGHTS, Math.max(1, a.day)) };
     case "mute": return { ...s, muted: !s.muted };
     case "vigil": return { ...s, vigil: s.vigil + a.sec };
     case "seen": return { ...s, seen: [...new Set([...s.seen, ...a.ids])] };

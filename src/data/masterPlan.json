@@ -426,6 +426,12 @@
             ],
             "sourceRefs": [
               "anat-d03-ref002"
+            ],
+            "members": [
+              {
+                "ref": "anat-d3-practical2-guide",
+                "title": "Identify on an unlabelled atlas or specimen, orient left versus right, say and spell the exact Latin name, and state one important relation."
+              }
             ]
           },
           {
@@ -2262,6 +2268,12 @@
             ],
             "sourceRefs": [
               "anat-d15-ref002"
+            ],
+            "members": [
+              {
+                "ref": "anat-d14-practical3-guide",
+                "title": "Identify on an unlabelled atlas or specimen, orient left versus right, say and spell the exact Latin name, and state one important relation."
+              }
             ]
           },
           {
@@ -2575,6 +2587,12 @@
             ],
             "sourceRefs": [
               "anat-d17-ref002"
+            ],
+            "members": [
+              {
+                "ref": "anat-d16-practical2-guide",
+                "title": "Identify on an unlabelled atlas or specimen, orient left versus right, say and spell the exact Latin name, and state one important relation."
+              }
             ]
           },
           {
@@ -6390,8 +6408,8 @@
             ]
           },
           {
-            "title": "Medical vocabulary / word families",
-            "guide": "Learn the day's ten medical words (five on Day 9), pronounce each clearly and use each in a sentence. Day 17 also recaps all 130 medical words.",
+            "title": "Medical vocabulary / word families and 130-word recap",
+            "guide": "Learn the word-family patterns and recap all 130 medical words.",
             "kind": "drill",
             "ref": "bg-D17-MEDICAL-VOCAB",
             "members": [
@@ -6680,6 +6698,20 @@
             ],
             "sourceRefs": [
               "organs-d01-ref008"
+            ],
+            "members": [
+              {
+                "ref": "organs-d1-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d1-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d1-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -6693,6 +6725,20 @@
             ],
             "sourceRefs": [
               "organs-d01-ref009"
+            ],
+            "members": [
+              {
+                "ref": "organs-d1-slide8-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d1-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d1-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -6744,6 +6790,20 @@
             ],
             "sourceRefs": [
               "organs-d10-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d1-slide11-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d1-slide11-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d1-slide11-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -6853,6 +6913,20 @@
             ],
             "sourceRefs": [
               "organs-d02-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d2-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d2-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d2-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -6866,6 +6940,20 @@
             ],
             "sourceRefs": [
               "organs-d02-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d2-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d2-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d2-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -6879,6 +6967,20 @@
             ],
             "sourceRefs": [
               "organs-d02-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d2-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d2-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d2-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -6968,6 +7070,20 @@
             ],
             "sourceRefs": [
               "organs-d03-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d2-slide11-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d2-slide11-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d2-slide11-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7083,6 +7199,20 @@
             ],
             "sourceRefs": [
               "organs-d03-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d3-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d3-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d3-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7096,6 +7226,20 @@
             ],
             "sourceRefs": [
               "organs-d03-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d3-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d3-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d3-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7109,6 +7253,20 @@
             ],
             "sourceRefs": [
               "organs-d03-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d3-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d3-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d3-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7179,6 +7337,20 @@
             ],
             "sourceRefs": [
               "organs-d04-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d3-slide10-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d3-slide10-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d3-slide10-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7192,6 +7364,20 @@
             ],
             "sourceRefs": [
               "organs-d04-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d3-slide11-stain",
+                "title": "Stain: Mucicarmin."
+              },
+              {
+                "ref": "organs-d3-slide11-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d3-slide11-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7307,6 +7493,20 @@
             ],
             "sourceRefs": [
               "organs-d04-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d4-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d4-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d4-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7320,6 +7520,20 @@
             ],
             "sourceRefs": [
               "organs-d04-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d4-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d4-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d4-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7390,6 +7604,20 @@
             ],
             "sourceRefs": [
               "organs-d05-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d4-slide9-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d4-slide9-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d4-slide9-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7403,6 +7631,20 @@
             ],
             "sourceRefs": [
               "organs-d05-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d4-slide10-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d4-slide10-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d4-slide10-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7416,6 +7658,20 @@
             ],
             "sourceRefs": [
               "organs-d05-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d4-slide11-stain",
+                "title": "Stain: stain specified in the slide title."
+              },
+              {
+                "ref": "organs-d4-slide11-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d4-slide11-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7512,6 +7768,20 @@
             ],
             "sourceRefs": [
               "organs-d05-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d5-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d5-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d5-slide3-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7563,6 +7833,12 @@
             ],
             "sourceRefs": [
               "organs-d06-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d5-topic6-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -7576,6 +7852,20 @@
             ],
             "sourceRefs": [
               "organs-d06-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d5-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d5-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d5-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7589,6 +7879,20 @@
             ],
             "sourceRefs": [
               "organs-d06-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d5-slide8-stain",
+                "title": "Stain: stain specified in the slide title."
+              },
+              {
+                "ref": "organs-d5-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d5-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7723,6 +8027,20 @@
             ],
             "sourceRefs": [
               "organs-d10-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d6-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d6-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7736,6 +8054,20 @@
             ],
             "sourceRefs": [
               "organs-d10-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-slide6-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d6-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d6-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7749,6 +8081,20 @@
             ],
             "sourceRefs": [
               "organs-d10-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d6-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d6-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7762,6 +8108,20 @@
             ],
             "sourceRefs": [
               "organs-d10-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-slide8-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d6-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d6-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7919,6 +8279,20 @@
             ],
             "sourceRefs": [
               "organs-d07-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d7-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d7-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d7-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7932,6 +8306,20 @@
             ],
             "sourceRefs": [
               "organs-d07-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d7-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d7-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d7-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -7945,6 +8333,20 @@
             ],
             "sourceRefs": [
               "organs-d07-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d7-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d7-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d7-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8117,6 +8519,20 @@
             ],
             "sourceRefs": [
               "organs-d08-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d8-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d8-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d8-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8130,6 +8546,20 @@
             ],
             "sourceRefs": [
               "organs-d08-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d8-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d8-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d8-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8143,6 +8573,20 @@
             ],
             "sourceRefs": [
               "organs-d08-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d8-slide6-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d8-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d8-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8213,6 +8657,20 @@
             ],
             "sourceRefs": [
               "organs-d09-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d8-slide10-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d8-slide10-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d8-slide10-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8226,6 +8684,20 @@
             ],
             "sourceRefs": [
               "organs-d09-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d8-slide11-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d8-slide11-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d8-slide11-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8322,6 +8794,12 @@
             ],
             "sourceRefs": [
               "organs-d11-ref001"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-topic3-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8335,6 +8813,12 @@
             ],
             "sourceRefs": [
               "organs-d11-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-topic4-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8348,6 +8832,12 @@
             ],
             "sourceRefs": [
               "organs-d11-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-topic5-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8361,6 +8851,20 @@
             ],
             "sourceRefs": [
               "organs-d11-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d9-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d9-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8374,6 +8878,20 @@
             ],
             "sourceRefs": [
               "organs-d11-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d9-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d9-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8387,6 +8905,20 @@
             ],
             "sourceRefs": [
               "organs-d11-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-slide8-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d9-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d9-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8521,6 +9053,20 @@
             ],
             "sourceRefs": [
               "organs-d09-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-slide2-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d10-slide2-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d10-slide2-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8534,6 +9080,20 @@
             ],
             "sourceRefs": [
               "organs-d09-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d10-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d10-slide3-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8547,6 +9107,20 @@
             ],
             "sourceRefs": [
               "organs-d09-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d10-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d10-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8560,6 +9134,20 @@
             ],
             "sourceRefs": [
               "organs-d09-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d10-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d10-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8611,6 +9199,12 @@
             ],
             "sourceRefs": [
               "organs-d12-ref001"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-topic8-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8624,6 +9218,12 @@
             ],
             "sourceRefs": [
               "organs-d12-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-topic9-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8705,6 +9305,12 @@
             ],
             "sourceRefs": [
               "organs-d12-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-topic2-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8718,6 +9324,12 @@
             ],
             "sourceRefs": [
               "organs-d12-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-topic3-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8731,6 +9343,20 @@
             ],
             "sourceRefs": [
               "organs-d12-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d11-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d11-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8744,6 +9370,20 @@
             ],
             "sourceRefs": [
               "organs-d12-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-slide5-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d11-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d11-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8757,6 +9397,20 @@
             ],
             "sourceRefs": [
               "organs-d12-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d11-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d11-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8789,6 +9443,12 @@
             ],
             "sourceRefs": [
               "organs-d13-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-topic8-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8802,6 +9462,20 @@
             ],
             "sourceRefs": [
               "organs-d13-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-slide9-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d11-slide9-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d11-slide9-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8879,6 +9553,12 @@
             ],
             "sourceRefs": [
               "organs-d13-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-topic2-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8892,6 +9572,20 @@
             ],
             "sourceRefs": [
               "organs-d13-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d12-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d12-slide3-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8924,6 +9618,12 @@
             ],
             "sourceRefs": [
               "organs-d14-ref001"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-topic5-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8937,6 +9637,12 @@
             ],
             "sourceRefs": [
               "organs-d14-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-topic6-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -8950,6 +9656,20 @@
             ],
             "sourceRefs": [
               "organs-d14-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d12-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d12-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8963,6 +9683,20 @@
             ],
             "sourceRefs": [
               "organs-d14-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-slide8-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d12-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d12-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -8976,6 +9710,20 @@
             ],
             "sourceRefs": [
               "organs-d14-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-slide9-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d12-slide9-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d12-slide9-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9129,6 +9877,12 @@
             ],
             "sourceRefs": [
               "organs-d14-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d13-topic5-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -9142,6 +9896,20 @@
             ],
             "sourceRefs": [
               "organs-d14-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d13-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d13-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d13-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9174,6 +9942,12 @@
             ],
             "sourceRefs": [
               "organs-d15-ref001"
+            ],
+            "members": [
+              {
+                "ref": "organs-d13-topic8-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -9187,6 +9961,12 @@
             ],
             "sourceRefs": [
               "organs-d15-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d13-topic9-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -9200,6 +9980,20 @@
             ],
             "sourceRefs": [
               "organs-d15-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d13-slide10-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d13-slide10-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d13-slide10-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9296,6 +10090,12 @@
             ],
             "sourceRefs": [
               "organs-d15-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-topic2-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -9309,6 +10109,20 @@
             ],
             "sourceRefs": [
               "organs-d15-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide3-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9322,6 +10136,20 @@
             ],
             "sourceRefs": [
               "organs-d15-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9354,6 +10182,12 @@
             ],
             "sourceRefs": [
               "organs-d16-ref001"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-topic6-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -9367,6 +10201,12 @@
             ],
             "sourceRefs": [
               "organs-d16-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-topic7-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -9380,6 +10220,20 @@
             ],
             "sourceRefs": [
               "organs-d16-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide8-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9393,6 +10247,20 @@
             ],
             "sourceRefs": [
               "organs-d16-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide9-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide9-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide9-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9489,6 +10357,12 @@
             ],
             "sourceRefs": [
               "organs-d16-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d15-topic2-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -9502,6 +10376,20 @@
             ],
             "sourceRefs": [
               "organs-d16-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d15-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d15-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d15-slide3-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9515,6 +10403,12 @@
             ],
             "sourceRefs": [
               "organs-d17-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d15-topic4-guide",
+                "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
             ]
           },
           {
@@ -9528,6 +10422,20 @@
             ],
             "sourceRefs": [
               "organs-d17-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d15-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d15-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d15-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9541,6 +10449,20 @@
             ],
             "sourceRefs": [
               "organs-d17-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d15-slide6-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d15-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d15-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
             ]
           },
           {
@@ -9926,6 +10848,12 @@
             ],
             "sourceRefs": [
               "micro-d01-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-1-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
             ]
           },
           {
@@ -9939,6 +10867,12 @@
             ],
             "sourceRefs": [
               "micro-d01-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-P1-guide",
+                "title": "Use supplied microscopy recordings to distinguish true movement from Brownian motion. Compare what bright-field, phase contrast and dark-field images reveal. State one limitation of an unstained image."
+              }
             ]
           },
           {
@@ -9952,6 +10886,12 @@
             ],
             "sourceRefs": [
               "micro-d01-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-2-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
             ]
           },
           {
@@ -9965,6 +10905,12 @@
             ],
             "sourceRefs": [
               "micro-d01-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-3A-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
             ]
           },
           {
@@ -9978,6 +10924,12 @@
             ],
             "sourceRefs": [
               "micro-d01-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-3B-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
             ]
           },
           {
@@ -9991,6 +10943,12 @@
             ],
             "sourceRefs": [
               "micro-d01-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-P2-guide",
+                "title": "On prepared teaching images, identify the stain and describe the appearance of cells. Explain how staining artefacts can mislead interpretation."
+              }
             ]
           },
           {
@@ -10004,6 +10962,12 @@
             ],
             "sourceRefs": [
               "micro-d01-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-4-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
             ]
           },
           {
@@ -10017,6 +10981,12 @@
             ],
             "sourceRefs": [
               "micro-d01-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-P3-guide",
+                "title": "Compare prepared acid-fast and spore-stained images. Describe the contrast, identify the visible structures and note a lookalike or artefact."
+              }
             ]
           },
           {
@@ -10106,6 +11076,12 @@
             ],
             "sourceRefs": [
               "micro-d02-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d1-t13-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -10119,6 +11095,12 @@
             ],
             "sourceRefs": [
               "micro-d02-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-6-guide",
+                "title": "Explain the phases on a supplied bacterial growth curve. Compare nutritional roles, respiration and fermentation conceptually."
+              }
             ]
           }
         ],
@@ -10177,6 +11159,12 @@
             ],
             "sourceRefs": [
               "micro-d02-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-7-guide",
+                "title": "Explain the phases on a supplied bacterial growth curve. Compare nutritional roles, respiration and fermentation conceptually."
+              }
             ]
           },
           {
@@ -10190,6 +11178,12 @@
             ],
             "sourceRefs": [
               "micro-d02-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-9-guide",
+                "title": "Contrast chromosome and plasmid, mutation and inheritance. Summarise the conceptual differences between transformation, transduction and conjugation."
+              }
             ]
           },
           {
@@ -10203,6 +11197,12 @@
             ],
             "sourceRefs": [
               "micro-d02-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-P4-guide",
+                "title": "Classify the media categories in your lab guide by purpose. Interpret supplied comparison images and explain why a negative report needs clinical context."
+              }
             ]
           },
           {
@@ -10216,6 +11216,12 @@
             ],
             "sourceRefs": [
               "micro-d02-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-8-guide",
+                "title": "Contrast chromosome and plasmid, mutation and inheritance. Summarise the conceptual differences between transformation, transduction and conjugation."
+              }
             ]
           },
           {
@@ -10229,6 +11235,12 @@
             ],
             "sourceRefs": [
               "micro-d02-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P5-guide",
+                "title": "Read a provided biochemical result table. Explain what a positive, negative or invalid control means, and distinguish observation from conclusion."
+              }
             ]
           },
           {
@@ -10242,6 +11254,12 @@
             ],
             "sourceRefs": [
               "micro-d02-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-P6-guide",
+                "title": "Match each rapid-test principle in your course to its clinical question. Interpret prepared results, including an inconclusive report."
+              }
             ]
           },
           {
@@ -10312,6 +11330,24 @@
             ],
             "sourceRefs": [
               "micro-d03-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d2-t11-detail1",
+                "title": "Chromosome"
+              },
+              {
+                "ref": "micro-d2-t11-detail2",
+                "title": "plasmids"
+              },
+              {
+                "ref": "micro-d2-t11-detail3",
+                "title": "phages"
+              },
+              {
+                "ref": "micro-d2-t11-detail4",
+                "title": "transposons"
+              }
             ]
           },
           {
@@ -10325,6 +11361,12 @@
             ],
             "sourceRefs": [
               "micro-d03-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-11-guide",
+                "title": "Map each drug class to cell-wall, protein, nucleic-acid, metabolic or membrane targets. Link selective toxicity to the structure studied on Day 1."
+              }
             ]
           },
           {
@@ -10338,6 +11380,12 @@
             ],
             "sourceRefs": [
               "micro-d03-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-12-guide",
+                "title": "Map each drug class to cell-wall, protein, nucleic-acid, metabolic or membrane targets. Link selective toxicity to the structure studied on Day 1."
+              }
             ]
           }
         ],
@@ -10396,6 +11444,12 @@
             ],
             "sourceRefs": [
               "micro-d03-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-25A-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
             ]
           },
           {
@@ -10409,6 +11463,12 @@
             ],
             "sourceRefs": [
               "micro-d03-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-25B-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
             ]
           },
           {
@@ -10498,6 +11558,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-13-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
             ]
           },
           {
@@ -10511,6 +11577,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-14-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
             ]
           },
           {
@@ -10524,6 +11596,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-15-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
             ]
           },
           {
@@ -10537,6 +11615,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-16-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
             ]
           },
           {
@@ -10550,6 +11634,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-18-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
             ]
           },
           {
@@ -10563,6 +11653,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-19-guide",
+                "title": "Map physical barriers, phagocytes and complement. Distinguish antigen, epitope, immunogen and hapten with a clinical example."
+              }
             ]
           },
           {
@@ -10576,6 +11672,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-P7-guide",
+                "title": "Compare the principles of agglutination, precipitation, ELISA and immunofluorescence. Interpret supplied paired antibody titres and distinguish a result from its clinical significance."
+              }
             ]
           }
         ],
@@ -10615,6 +11717,12 @@
             ],
             "sourceRefs": [
               "micro-d03-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-24-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
             ]
           },
           {
@@ -10628,6 +11736,12 @@
             ],
             "sourceRefs": [
               "micro-d03-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-P10-guide",
+                "title": "Distinguish cleaning, disinfection and sterilization. Compare physical and chemical controls, and explain what process indicators can and cannot demonstrate."
+              }
             ]
           },
           {
@@ -10654,6 +11768,12 @@
             ],
             "sourceRefs": [
               "micro-d04-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d4-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -10667,6 +11787,12 @@
             ],
             "sourceRefs": [
               "micro-d04-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d4-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -10737,6 +11863,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-20-guide",
+                "title": "Map physical barriers, phagocytes and complement. Distinguish antigen, epitope, immunogen and hapten with a clinical example."
+              }
             ]
           },
           {
@@ -10750,6 +11882,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-21-guide",
+                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
+              }
             ]
           },
           {
@@ -10763,6 +11901,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-22-guide",
+                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
+              }
             ]
           },
           {
@@ -10776,6 +11920,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-23-guide",
+                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
+              }
             ]
           }
         ],
@@ -10815,6 +11965,12 @@
             ],
             "sourceRefs": [
               "micro-d03-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-26-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
             ]
           },
           {
@@ -10828,6 +11984,12 @@
             ],
             "sourceRefs": [
               "micro-d04-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-27-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
             ]
           },
           {
@@ -10841,6 +12003,12 @@
             ],
             "sourceRefs": [
               "micro-d04-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-28-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
             ]
           },
           {
@@ -10854,6 +12022,12 @@
             ],
             "sourceRefs": [
               "micro-d04-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-29-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
             ]
           },
           {
@@ -10867,6 +12041,12 @@
             ],
             "sourceRefs": [
               "micro-d04-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P8-guide",
+                "title": "Read an instructor-provided dilution result and identify the MIC. Explain the role of the reported controls, distinguish MIC from MBC and use the course's interpretation guide."
+              }
             ]
           },
           {
@@ -10880,6 +12060,12 @@
             ],
             "sourceRefs": [
               "micro-d04-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-P9-guide",
+                "title": "Interpret zone measurements from a prepared example against the applicable reporting standard. Explain why zone size alone cannot compare different drugs."
+              }
             ]
           },
           {
@@ -10893,6 +12079,20 @@
             ],
             "sourceRefs": [
               "micro-d04-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d5-t7-detail1",
+                "title": "Antibiotic use"
+              },
+              {
+                "ref": "micro-d5-t7-detail2",
+                "title": "combinations"
+              },
+              {
+                "ref": "micro-d5-t7-detail3",
+                "title": "prophylaxis"
+              }
             ]
           },
           {
@@ -11002,6 +12202,12 @@
             ],
             "sourceRefs": [
               "micro-d05-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-17-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
             ]
           },
           {
@@ -11028,6 +12234,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11041,6 +12253,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P11-guide",
+                "title": "Interpret a supplied staphylococcal report, including the clinical significance of a coagulase-negative finding. Note what additional patient context is needed."
+              }
             ]
           },
           {
@@ -11054,6 +12272,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11067,6 +12291,12 @@
             ],
             "sourceRefs": [
               "micro-d06-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-P12-guide",
+                "title": "Interpret a course case with an antigen or serology result. Distinguish an acute infection result from evidence of prior exposure."
+              }
             ]
           },
           {
@@ -11137,6 +12367,12 @@
             ],
             "sourceRefs": [
               "micro-d07-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11150,6 +12386,12 @@
             ],
             "sourceRefs": [
               "micro-d07-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-P13-guide",
+                "title": "Use a prepared report to distinguish pneumococcus from viridans streptococci. State the diagnostic limitations of the reported finding."
+              }
             ]
           },
           {
@@ -11163,6 +12405,12 @@
             ],
             "sourceRefs": [
               "micro-d07-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t12-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11176,6 +12424,12 @@
             ],
             "sourceRefs": [
               "micro-d07-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t13-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11189,6 +12443,12 @@
             ],
             "sourceRefs": [
               "micro-d07-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-P14-guide",
+                "title": "Compare provided diagnostic reports and interpret them in the context of endocarditis. Explain why a single positive result is not the entire diagnosis."
+              }
             ]
           }
         ],
@@ -11317,6 +12577,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t6-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11330,6 +12596,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-P15-guide",
+                "title": "Use an instructor-provided case and reference-laboratory report. Explain the difference between suspicion and confirmation, biosafety responsibilities and the notification pathway. This objective requires no organism handling."
+              }
             ]
           },
           {
@@ -11343,6 +12615,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11356,6 +12634,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-P16-guide",
+                "title": "Interpret a provided report and explain the distinction between organism identification and confirmation of toxigenic disease. Review referral and public health follow-up."
+              }
             ]
           },
           {
@@ -11369,6 +12653,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11382,6 +12672,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P18-guide",
+                "title": "Interpret a provided NAAT or microscopy result in its clinical context. Compare the limits of the available report types."
+              }
             ]
           },
           {
@@ -11395,6 +12691,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t12-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11408,6 +12710,12 @@
             ],
             "sourceRefs": [
               "micro-d09-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-P28-guide",
+                "title": "Compare prepared teaching images and reports. Explain how the meaning of a Candida finding changes with the specimen site and the patient's clinical context."
+              }
             ]
           },
           {
@@ -11421,6 +12729,12 @@
             ],
             "sourceRefs": [
               "micro-d10-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t14-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11434,6 +12748,12 @@
             ],
             "sourceRefs": [
               "micro-d10-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t15-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11447,6 +12767,12 @@
             ],
             "sourceRefs": [
               "micro-d10-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t16-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           }
         ],
@@ -11486,6 +12812,12 @@
             ],
             "sourceRefs": [
               "micro-d07-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t1-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11499,6 +12831,12 @@
             ],
             "sourceRefs": [
               "micro-d07-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-P20-guide",
+                "title": "Interpret a supplied enteric diagnostic report, noting relevant look-alikes, uncertainty and appropriate clinical follow-up."
+              }
             ]
           },
           {
@@ -11525,6 +12863,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11538,6 +12882,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-P19-guide",
+                "title": "Read a teaching case and its diagnostic report. Explain how serotype and vaccination history affect interpretation."
+              }
             ]
           },
           {
@@ -11551,6 +12901,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t6-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11564,6 +12920,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-P21-guide",
+                "title": "Compare the evidential weight of provided clinical microbiology and serology reports. Explain the limitations of a single antibody titre."
+              }
             ]
           },
           {
@@ -11577,6 +12939,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11590,6 +12958,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P17-guide",
+                "title": "Interpret a supplied CSF and molecular diagnostic report. Discuss urgent clinical notification, uncertainty and the role of the accredited laboratory."
+              }
             ]
           },
           {
@@ -11603,6 +12977,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11788,6 +13168,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11801,6 +13187,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t6-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11814,6 +13206,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-P25-guide",
+                "title": "Interpret a supplied report in two different clinical contexts. Explain why a reported organism does not, by itself, establish disease."
+              }
             ]
           },
           {
@@ -11827,6 +13225,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11840,6 +13244,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11853,6 +13263,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P22-guide",
+                "title": "Interpret a published teaching case of enterocolitis. Compare clinical findings and reports across Salmonella, Shigella and E. coli."
+              }
             ]
           },
           {
@@ -11866,6 +13282,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t11-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11879,6 +13301,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-P23-guide",
+                "title": "Interpret provided urine and enteric case reports. Discuss clinical context, symptoms and the limitations of a numerical result alone."
+              }
             ]
           },
           {
@@ -11892,6 +13320,12 @@
             ],
             "sourceRefs": [
               "micro-d11-ref010"
+            ],
+            "members": [
+              {
+                "ref": "micro-P24-guide",
+                "title": "Interpret a supplied reference-laboratory report alongside a clinical case. Distinguish presumptive from confirmed findings and explain public health notification."
+              }
             ]
           },
           {
@@ -11905,6 +13339,12 @@
             ],
             "sourceRefs": [
               "micro-d12-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t14-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11918,6 +13358,12 @@
             ],
             "sourceRefs": [
               "micro-d12-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t15-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           }
         ],
@@ -11957,6 +13403,12 @@
             ],
             "sourceRefs": [
               "micro-d08-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t1-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11983,6 +13435,12 @@
             ],
             "sourceRefs": [
               "micro-d10-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -11996,6 +13454,20 @@
             ],
             "sourceRefs": [
               "micro-d10-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t4-detail1",
+                "title": "M. tuberculosis: tests"
+              },
+              {
+                "ref": "micro-d10-t4-detail2",
+                "title": "drugs"
+              },
+              {
+                "ref": "micro-d10-t4-detail3",
+                "title": "prevention"
+              }
             ]
           },
           {
@@ -12066,6 +13538,12 @@
             ],
             "sourceRefs": [
               "micro-d12-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12079,6 +13557,12 @@
             ],
             "sourceRefs": [
               "micro-d12-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12092,6 +13576,12 @@
             ],
             "sourceRefs": [
               "micro-d12-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12105,6 +13595,12 @@
             ],
             "sourceRefs": [
               "micro-d12-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P27-guide",
+                "title": "Interpret supplied smear, molecular and immune-test reports. Explain why a negative smear does not exclude TB and why latent infection tests alone do not diagnose active disease."
+              }
             ]
           },
           {
@@ -12118,6 +13614,16 @@
             ],
             "sourceRefs": [
               "micro-d13-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t12-detail1",
+                "title": "Vibrio: V. cholerae"
+              },
+              {
+                "ref": "micro-d10-t12-detail2",
+                "title": "V. parahaemolyticus"
+              }
             ]
           },
           {
@@ -12131,6 +13637,12 @@
             ],
             "sourceRefs": [
               "micro-d13-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-P26-guide",
+                "title": "Read an instructor-provided case and report. State which findings support the clinical diagnosis and which are insufficient alone."
+              }
             ]
           },
           {
@@ -12144,6 +13656,12 @@
             ],
             "sourceRefs": [
               "micro-d13-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t14-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12157,6 +13675,12 @@
             ],
             "sourceRefs": [
               "micro-d13-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t15-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           }
         ],
@@ -12196,6 +13720,12 @@
             ],
             "sourceRefs": [
               "micro-d10-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-p1-detail1",
+                "title": "Practical workflow: state the principle, identify the supplied material, describe the method at course level, interpret the expected result and name key limitations or pitfalls."
+              }
             ]
           },
           {
@@ -12209,6 +13739,12 @@
             ],
             "sourceRefs": [
               "micro-d10-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12222,6 +13758,12 @@
             ],
             "sourceRefs": [
               "micro-d10-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12305,6 +13847,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12318,6 +13866,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12331,6 +13885,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-p10-detail1",
+                "title": "Practical workflow: state the principle, identify the supplied material, describe the method at course level, interpret the expected result and name key limitations or pitfalls."
+              }
             ]
           },
           {
@@ -12402,6 +13962,12 @@
             ],
             "sourceRefs": [
               "micro-d12-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12491,6 +14057,12 @@
             ],
             "sourceRefs": [
               "micro-d13-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t7-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12504,6 +14076,16 @@
             ],
             "sourceRefs": [
               "micro-d13-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t8-detail1",
+                "title": "Borrelia: B. recurrentis"
+              },
+              {
+                "ref": "micro-d12-t8-detail2",
+                "title": "B. burgdorferi"
+              }
             ]
           },
           {
@@ -12517,6 +14099,12 @@
             ],
             "sourceRefs": [
               "micro-d13-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12530,6 +14118,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12543,6 +14137,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t11-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           }
         ],
@@ -12652,6 +14252,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12665,6 +14271,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t6-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12678,6 +14290,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t7-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12691,6 +14309,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12762,6 +14386,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12775,6 +14405,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref010"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12845,6 +14481,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t7-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12858,6 +14500,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12871,6 +14519,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12884,6 +14538,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12897,6 +14557,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t11-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12910,6 +14576,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t12-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           }
         ],
@@ -12962,6 +14634,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12975,6 +14653,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -12988,6 +14672,12 @@
             ],
             "sourceRefs": [
               "micro-d15-ref010"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13058,6 +14748,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           }
         ],
@@ -13097,6 +14793,12 @@
             ],
             "sourceRefs": [
               "micro-d14-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t1-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13123,6 +14825,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13136,6 +14844,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13149,6 +14863,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13162,6 +14882,20 @@
             ],
             "sourceRefs": [
               "micro-d16-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t6-detail1",
+                "title": "HIV diagnosis"
+              },
+              {
+                "ref": "micro-d16-t6-detail2",
+                "title": "treatment"
+              },
+              {
+                "ref": "micro-d16-t6-detail3",
+                "title": "prevention"
+              }
             ]
           },
           {
@@ -13175,6 +14909,12 @@
             ],
             "sourceRefs": [
               "micro-d16-ref010"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t7-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13245,6 +14985,12 @@
             ],
             "sourceRefs": [
               "micro-d17-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t11-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13297,6 +15043,12 @@
             ],
             "sourceRefs": [
               "micro-d13-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t1-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13323,6 +15075,12 @@
             ],
             "sourceRefs": [
               "micro-d17-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13336,6 +15094,12 @@
             ],
             "sourceRefs": [
               "micro-d17-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -13349,6 +15113,12 @@
             ],
             "sourceRefs": [
               "micro-d17-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           },
           {
@@ -16036,6 +17806,12 @@
             ],
             "sourceRefs": [
               "neuro-d10-ref007"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d10-topic7-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
             ]
           },
           {
@@ -16592,6 +18368,12 @@
             ],
             "sourceRefs": [
               "neuro-d16-ref004"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d12-topic12-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
             ]
           },
           {
@@ -17440,6 +19222,12 @@
             ],
             "sourceRefs": [
               "neuro-d16-ref005"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic3-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
             ]
           },
           {
@@ -17453,6 +19241,12 @@
             ],
             "sourceRefs": [
               "neuro-d16-ref006"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic4-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
             ]
           },
           {
@@ -17466,6 +19260,12 @@
             ],
             "sourceRefs": [
               "neuro-d16-ref007"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic5-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
             ]
           },
           {

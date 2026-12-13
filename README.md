@@ -1,12 +1,11 @@
 # One Last Try — Gotham Protocol
 
-A Batman-themed, six-subject study campaign with 25 levels, covering **3–27 December 2026**. The original Gotham Protocol interface, art direction, animation, audio, XP, ranks, focus tools, PWA support and study mechanics are retained.
+A Batman-themed, six-subject study campaign with 17 days, covering **14–30 December 2026**. The original Gotham Protocol interface, art direction, animation, audio, XP, ranks, focus tools, PWA support and study mechanics are retained.
 
 ## Campaign structure
-- **Part 1:** Levels 1–10, 3–12 December 2026.
-- **Part 2:** Levels 11–25, 13–27 December 2026. Part 2 is locked until every Part 1 task is completed.
+- **Campaign:** Day 1 is 14 December; Day 17 is 30 December 2026. All six subjects are available throughout.
 - **Subjects:** Anatomy, Bulgarian, Internal Organs & Histology, Microbiology, Neuroanatomy and Social Medicine.
-- **Atomic task catalogue:** 1,571 independently checkable tasks extracted into stable IDs from the uploaded `One Last Try .docx`. Tasks are not merged into broad subject/day checkboxes.
+- **Atomic task catalogue:** 1,031 independently checkable tasks mapped from the uploaded `17 day Plan.docx`. Tasks are not merged into broad subject/day checkboxes.
 
 ## Run locally
 ```sh

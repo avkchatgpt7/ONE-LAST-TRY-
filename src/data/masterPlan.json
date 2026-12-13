@@ -144,7 +144,7 @@
             ]
           },
           {
-            "title": "teach aloud the ossification of a long bone and the joint classification.",
+            "title": "Output / Teach-back: long-bone ossification and joint classification",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d01-t008",
@@ -246,7 +246,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -322,7 +322,7 @@
             ]
           },
           {
-            "title": "muscle table (origin, insertion, nerve, function); essay on the shoulder joint.",
+            "title": "Output / Shoulder-girdle muscle table and shoulder-joint essay",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d02-t005",
@@ -409,7 +409,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -508,7 +508,7 @@
             ]
           },
           {
-            "title": "draw the brachial plexus from memory.",
+            "title": "Output / Brachial plexus redraw from memory",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d03-t006",
@@ -595,7 +595,7 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -800,7 +800,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -861,7 +861,7 @@
             ]
           },
           {
-            "title": "essay on the elbow joint; muscle table of the anterior forearm group.",
+            "title": "Output / Elbow-joint essay and anterior forearm muscle table",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d05-t004",
@@ -967,7 +967,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -1047,7 +1047,7 @@
             ]
           },
           {
-            "title": "essay on the wrist joint.",
+            "title": "Output / Wrist-joint essay skeleton",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d06-t005",
@@ -1130,7 +1130,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -1168,7 +1168,7 @@
             ]
           },
           {
-            "title": "draw the palmar arches.",
+            "title": "Output / Palmar arches redraw from memory",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d07-t003",
@@ -1278,7 +1278,7 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -1437,7 +1437,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -1475,7 +1475,7 @@
             ]
           },
           {
-            "title": "essay on the hip joint; draw the internal iliac branches.",
+            "title": "Output / Hip-joint essay and internal iliac artery branch map",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d09-t003",
@@ -1600,7 +1600,7 @@
             ]
           },
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -1642,7 +1642,7 @@
             ]
           },
           {
-            "title": "draw the femoral triangle.",
+            "title": "Output / Femoral triangle redraw from memory",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d10-t004",
@@ -1748,7 +1748,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -1790,7 +1790,7 @@
             ]
           },
           {
-            "title": "essay on the knee joint.",
+            "title": "Output / Knee-joint essay skeleton",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d11-t003",
@@ -1930,7 +1930,7 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -2112,7 +2112,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -2131,7 +2131,7 @@
             ]
           },
           {
-            "title": "essay on the posterior leg compartment; essay on the arches of the foot.",
+            "title": "Output / Posterior leg compartment and foot-arch essay skeletons",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d13-t002",
@@ -2317,7 +2317,7 @@
             ]
           },
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -2393,7 +2393,7 @@
             ]
           },
           {
-            "title": "draw the heart and the 4 valves; compare upper and lower limb veins.",
+            "title": "Output / Heart and valve drawing; upper-vs-lower limb vein table",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d14-t006",
@@ -2514,7 +2514,7 @@
             ]
           },
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -2590,7 +2590,7 @@
             ]
           },
           {
-            "title": "essay on the conduction system.",
+            "title": "Output / Cardiac conduction-system essay skeleton",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d15-t007",
@@ -2654,7 +2654,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Anatomy spaced-recall ladder",
+            "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -2757,7 +2757,7 @@
             ]
           },
           {
-            "title": "draw the aorta and its branches; draw the venous map.",
+            "title": "Output / Aortic branch map and thoracic venous map",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-anat-d16-t006",

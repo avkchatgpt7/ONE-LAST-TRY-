@@ -5,7 +5,7 @@ A Batman-themed, six-subject study campaign with 17 days, covering **14–30 Dec
 ## Campaign structure
 - **Campaign:** Day 1 is 14 December; Day 17 is 30 December 2026. All six subjects are available throughout.
 - **Subjects:** Anatomy, Bulgarian, Internal Organs & Histology, Microbiology, Neuroanatomy and Social Medicine.
-- **Atomic task catalogue:** 1,031 independently checkable tasks mapped from the uploaded `17 day Plan.docx`. Tasks are not merged into broad subject/day checkboxes.
+- **Atomic task catalogue:** 1,027 independently checkable tasks mapped from the uploaded `17 day Plan.docx`. Tasks are not merged into broad subject/day checkboxes.
 
 ## Run locally
 ```sh

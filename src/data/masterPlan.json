@@ -10685,13 +10685,17 @@
             ]
           },
           {
-            "title": "Return-list clearance",
+            "title": "Return-list clearance and exit blurt",
             "guide": "",
             "kind": "drill",
             "members": [
               {
                 "ref": "organs-d18-t003-detail-01",
                 "title": "Everything deferred during the plan."
+              },
+              {
+                "ref": "organs-d17-t007-detail-01",
+                "title": "Return list clearance (20 min), plus the exit blurt (3 min)."
               }
             ],
             "id": "gotham-17d-organs-d16-t006",
@@ -10725,7 +10729,7 @@
           {
             "title": "Full 56-slide identification sweep",
             "guide": "",
-            "kind": "exam",
+            "kind": "drill",
             "members": [
               {
                 "ref": "organs-d18-t001-detail-01",
@@ -10739,25 +10743,6 @@
             ],
             "sourceRefs": [
               "organs-d18-ref001"
-            ]
-          },
-          {
-            "title": "Return-list clearance and exit blurt",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "organs-d17-t007-detail-01",
-                "title": "Return list clearance (20 min), plus the exit blurt (3 min)."
-              }
-            ],
-            "id": "gotham-17d-organs-d16-t009",
-            "ref": "organs-d17-ref007",
-            "sourceIds": [
-              "organs-d17-ref007"
-            ],
-            "sourceRefs": [
-              "organs-d17-ref007"
             ]
           }
         ],

@@ -11,7 +11,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Set up anatomy recall system and baseline",
+            "title": "Setup / Anki, tracker, atlas bookmarks and Latin spelling list",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -6843,7 +6843,7 @@
             ]
           },
           {
-            "title": "Set up your Return list, error log and 1/3/7/14-day recall boxes.",
+            "title": "Setup / Return list, error log and spaced-recall boxes",
             "guide": "",
             "kind": "drill",
             "id": "gotham-17d-organs-d01-t012",

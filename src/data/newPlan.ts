@@ -1,7 +1,7 @@
 import type { Subject } from "./types";
 import RAW from "./masterPlan.json";
 
-// Parsed directly from the user's One Last Try.docx master plan.
+// Parsed directly from the user's 18-day plan, beginning 13 December 2026.
 export const NEW_SUBJECTS: Subject[] = (RAW as unknown as Subject[]).map((subject) => ({
   ...subject,
   days: subject.days.map((day) => ({

@@ -2640,25 +2640,6 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d17-t008-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d16-004",
-            "ref": "anat-d17-ref008",
-            "sourceIds": [
-              "anat-d17-ref008"
-            ],
-            "sourceRefs": [
-              "anat-d17-ref008"
-            ]
-          },
-          {
             "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
             "kind": "drill",
@@ -2816,48 +2797,6 @@
               }
             ],
             "id": "anat-d16-012"
-          },
-          {
-            "title": "CHECKPOINT / 20 cold pins — 14 pins from Days 12–14 and 6 from Days 1–11",
-            "guide": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes: 14 pins from Days 12–14 and 6 from Days 1–11. Log every miss, repair Latin spelling and make an image-occlusion card.",
-            "kind": "exam",
-            "id": "anat-d4-011",
-            "ref": "anat-d14-ref002",
-            "sourceIds": [
-              "anat-d14-ref002"
-            ],
-            "sourceRefs": [
-              "anat-d14-ref002"
-            ],
-            "members": [
-              {
-                "ref": "anat-d15-t1-moreinfo",
-                "title": "Cold checkpoint before new learning. Complete 20 pins at one minute each with no notes; use the stated recent and earlier-day distribution. Log and repair every miss."
-              },
-              {
-                "ref": "anat-d14-t009-detail-01",
-                "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
-              }
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Checkpoint pin sweep",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d16-t008-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d15-004",
-            "ref": "anat-d16-ref008",
-            "sourceIds": [
-              "anat-d16-ref008"
-            ],
-            "sourceRefs": [
-              "anat-d16-ref008"
-            ]
           }
         ],
         "brief": [

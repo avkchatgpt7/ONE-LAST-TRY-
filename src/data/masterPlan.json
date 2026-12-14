@@ -11308,44 +11308,6 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T25A — Beta-lactams: classes",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d4-001",
-            "ref": "micro-d03-ref006",
-            "sourceIds": [
-              "micro-d03-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-25A-guide",
-                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
-              }
-            ]
-          },
-          {
-            "title": "T25B — Beta-lactams: coverage and toxicity",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d4-002",
-            "ref": "micro-d03-ref007",
-            "sourceIds": [
-              "micro-d03-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-25B-guide",
-                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
-              }
-            ]
-          },
-          {
             "title": "T24 — Antimicrobial principles; peptidoglycan-synthesis inhibitors",
             "guide": "",
             "kind": "theory",
@@ -11515,6 +11477,38 @@
                 "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
               }
             ]
+          },
+          {
+            "title": "T25 — Beta-lactam antibiotics",
+            "guide": "",
+            "kind": "theory",
+            "id": "micro-d4-001",
+            "ref": "micro-d03-ref006",
+            "sourceIds": [
+              "micro-d03-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d03-ref006",
+              "micro-d03-ref007"
+            ],
+            "members": [
+              {
+                "ref": "T25A-1",
+                "title": "Part A — Beta-lactam classes."
+              },
+              {
+                "ref": "T25A-2",
+                "title": "Part B — Coverage and toxicity."
+              },
+              {
+                "ref": "micro-25A-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              },
+              {
+                "ref": "micro-25B-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
+            ]
           }
         ],
         "brief": [
@@ -11557,44 +11551,6 @@
               {
                 "ref": "micro-P10-guide",
                 "title": "Distinguish cleaning, disinfection and sterilization. Compare physical and chemical controls, and explain what process indicators can and cannot demonstrate."
-              }
-            ]
-          },
-          {
-            "title": "T30A — Resistance mechanisms",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d5-002",
-            "ref": "micro-d04-ref005",
-            "sourceIds": [
-              "micro-d04-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d04-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d4-t4-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T30B — Genetic basis of resistance",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d5-003",
-            "ref": "micro-d04-ref006",
-            "sourceIds": [
-              "micro-d04-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d04-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d4-t5-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
           },
@@ -11813,6 +11769,38 @@
             ],
             "sourceRefs": [
               "micro-d05-ref012"
+            ]
+          },
+          {
+            "title": "T30 — Antimicrobial resistance",
+            "guide": "",
+            "kind": "theory",
+            "id": "micro-d5-002",
+            "ref": "micro-d04-ref005",
+            "sourceIds": [
+              "micro-d04-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d04-ref005",
+              "micro-d04-ref006"
+            ],
+            "members": [
+              {
+                "ref": "T30A-1",
+                "title": "Part A — Resistance mechanisms."
+              },
+              {
+                "ref": "T30A-2",
+                "title": "Part B — Genetic basis of resistance."
+              },
+              {
+                "ref": "micro-d4-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              },
+              {
+                "ref": "micro-d4-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
             ]
           }
         ],
@@ -16969,13 +16957,13 @@
                 "title": "Metathalamus: lateral geniculate body (vision) and medial geniculate body (hearing)."
               }
             ],
-            "id": "neuro-d8-004",
-            "ref": "neuro-d08-ref003",
+            "id": "neuro-d8-132-epithalamus",
+            "ref": "neuro-d08-ref003b",
             "sourceIds": [
               "neuro-d08-ref003"
             ],
             "sourceRefs": [
-              "neuro-d08-ref003"
+              "neuro-d08-ref003b"
             ]
           },
           {

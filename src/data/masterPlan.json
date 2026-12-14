@@ -4842,6 +4842,14 @@
               {
                 "ref": "bg-d11-t001-detail-01",
                 "title": "(Past simple revision / Organs and systems of the body)."
+              },
+              {
+                "ref": "bg-d12-ref003-linked",
+                "title": "Semester 4 grammar references — Weeks 1–2"
+              },
+              {
+                "ref": "bg-d12-t003-detail-01",
+                "title": "D§6. Y2-9, 11, 16."
               }
             ],
             "id": "bg-d9-008",
@@ -4916,25 +4924,6 @@
         "title": "DAY 10: Semester 4 W3–W4 — Reflexives and passive forms",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Semester 4 grammar references — Weeks 1–2",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d12-t003-detail-01",
-                "title": "D§6. Y2-9, 11, 16."
-              }
-            ],
-            "id": "bg-d10-002",
-            "ref": "bg-d12-ref003",
-            "sourceIds": [
-              "bg-d12-ref003"
-            ],
-            "sourceRefs": [
-              "bg-d12-ref003"
-            ]
-          },
           {
             "title": "Recall / Bulgarian units — 1-, 3- and 7-day retrieval",
             "guide": "",
@@ -5038,6 +5027,14 @@
               {
                 "ref": "bg-d12-t001-detail-01",
                 "title": "(Boyan goes to an exam / Boyan was at an exam). Reflexives, reflexive imperative, reported speech."
+              },
+              {
+                "ref": "bg-d13-ref003-linked",
+                "title": "Semester 4 grammar references — Weeks 3–4"
+              },
+              {
+                "ref": "bg-d13-t003-detail-01",
+                "title": "Y2-11, 12, 21."
               }
             ],
             "id": "bg-d10-008",
@@ -5112,25 +5109,6 @@
         "title": "DAY 11: Semester 4 W5–W6 — Passive voice and adverb clauses",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Semester 4 grammar references — Weeks 3–4",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d13-t003-detail-01",
-                "title": "Y2-11, 12, 21."
-              }
-            ],
-            "id": "bg-d11-002",
-            "ref": "bg-d13-ref003",
-            "sourceIds": [
-              "bg-d13-ref003"
-            ],
-            "sourceRefs": [
-              "bg-d13-ref003"
-            ]
-          },
           {
             "title": "Recall / Bulgarian units — 1-, 3- and 7-day retrieval",
             "guide": "",
@@ -5234,6 +5212,14 @@
               {
                 "ref": "bg-d13-t001-detail-01",
                 "title": "(Who knows more? / Passive with reflexive forms)."
+              },
+              {
+                "ref": "bg-d14-ref003-linked",
+                "title": "Semester 4 grammar references — Weeks 5–6"
+              },
+              {
+                "ref": "bg-d14-t003-detail-01",
+                "title": "Y2-15, 1."
               }
             ],
             "id": "bg-d11-008",
@@ -5308,25 +5294,6 @@
         "title": "DAY 12: Semester 4 W7–W8 — Bronchitis, appendicitis and grammar test",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Semester 4 grammar references — Weeks 5–6",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d14-t003-detail-01",
-                "title": "Y2-15, 1."
-              }
-            ],
-            "id": "bg-d12-002",
-            "ref": "bg-d14-ref003",
-            "sourceIds": [
-              "bg-d14-ref003"
-            ],
-            "sourceRefs": [
-              "bg-d14-ref003"
-            ]
-          },
           {
             "title": "Recall / Bulgarian units — 1-, 3- and 7-day retrieval",
             "guide": "",
@@ -5430,6 +5397,14 @@
               {
                 "ref": "bg-d14-t001-detail-01",
                 "title": "(Bronchitis / Appendicitis). Verbal nouns in -НЕ/-НИЕ."
+              },
+              {
+                "ref": "bg-d15-ref003-linked",
+                "title": "Semester 4 grammar references — Weeks 7–8"
+              },
+              {
+                "ref": "bg-d15-t003-detail-01",
+                "title": "D§4. Y2-7, 14, 3, 9."
               }
             ],
             "id": "bg-d12-008",
@@ -5504,25 +5479,6 @@
         "title": "DAY 13: Semester 4 W9–W10 — Perfect tenses and possessives",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Semester 4 grammar references — Weeks 7–8",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d15-t003-detail-01",
-                "title": "D§4. Y2-7, 14, 3, 9."
-              }
-            ],
-            "id": "bg-d13-002",
-            "ref": "bg-d15-ref003",
-            "sourceIds": [
-              "bg-d15-ref003"
-            ],
-            "sourceRefs": [
-              "bg-d15-ref003"
-            ]
-          },
           {
             "title": "Recall / Bulgarian units — 1-, 3- and 7-day retrieval",
             "guide": "",
@@ -5626,6 +5582,14 @@
               {
                 "ref": "bg-d15-t001-detail-01",
                 "title": "(We go on an excursion / Present perfect). Past active participle."
+              },
+              {
+                "ref": "bg-d16-ref003-linked",
+                "title": "Semester 4 grammar references — Weeks 9–10"
+              },
+              {
+                "ref": "bg-d16-t003-detail-01",
+                "title": "Y2-4, 7, 16, 20."
               }
             ],
             "id": "bg-d13-008",
@@ -5700,25 +5664,6 @@
         "title": "DAY 14: Semester 4 W11–W12 — Reported speech and wishes",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Semester 4 grammar references — Weeks 9–10",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d16-t003-detail-01",
-                "title": "Y2-4, 7, 16, 20."
-              }
-            ],
-            "id": "bg-d14-002",
-            "ref": "bg-d16-ref003",
-            "sourceIds": [
-              "bg-d16-ref003"
-            ],
-            "sourceRefs": [
-              "bg-d16-ref003"
-            ]
-          },
           {
             "title": "Recall / Bulgarian units — 1-, 3- and 7-day retrieval",
             "guide": "",
@@ -5822,6 +5767,14 @@
               {
                 "ref": "bg-d16-t001-detail-01",
                 "title": "(Boyan's birthday today / Present perfect for conclusion and guess). Both aspects, versus past simple."
+              },
+              {
+                "ref": "bg-d17-ref003-linked",
+                "title": "Semester 4 grammar references — Weeks 11–12"
+              },
+              {
+                "ref": "bg-d17-t003-detail-01",
+                "title": "Y2-8, 13, 2, 19."
               }
             ],
             "id": "bg-d14-008",
@@ -5896,25 +5849,6 @@
         "title": "DAY 15: Semester 4 W13 — Past perfect",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Semester 4 grammar references — Weeks 11–12",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d17-t003-detail-01",
-                "title": "Y2-8, 13, 2, 19."
-              }
-            ],
-            "id": "bg-d15-002",
-            "ref": "bg-d17-ref003",
-            "sourceIds": [
-              "bg-d17-ref003"
-            ],
-            "sourceRefs": [
-              "bg-d17-ref003"
-            ]
-          },
           {
             "title": "Recall / Bulgarian units — 1-, 3- and 7-day retrieval",
             "guide": "",

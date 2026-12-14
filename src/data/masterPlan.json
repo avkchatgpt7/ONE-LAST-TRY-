@@ -14048,7 +14048,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Mock 2 — 67 MCQs on Days 1–12",
+            "title": "Mock 2 — 67 MCQs on Theory Topics 1–68",
             "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
             "kind": "exam",
             "ref": "micro-D13-ASSESSMENT",
@@ -14167,25 +14167,6 @@
                 "ref": "micro-d12-t2-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
-            ]
-          },
-          {
-            "title": "Wake recall — previous-day retrieval",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d12-t009-detail-01",
-                "title": "Review: wake recall of Day 11. Flashcards: Day 9. MCQs: Day 5."
-              }
-            ],
-            "id": "micro-d12-006",
-            "ref": "micro-d12-ref009",
-            "sourceIds": [
-              "micro-d12-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref009"
             ]
           },
           {
@@ -15242,7 +15223,7 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "title": "Mock 3 — all topics through Day 15",
+            "title": "Mock 3 — 67 MCQs on Theory Topics 1–95",
             "kind": "exam",
             "ref": "micro-D16-MOCK3",
             "guide": "Complete the third cumulative mock covering all topics through Day 15. Mark immediately, repair every error and update the Red/Amber list.",
@@ -15255,7 +15236,7 @@
             "id": "micro-d16-005"
           },
           {
-            "title": "Comparison matrix — today's assigned contrasts",
+            "title": "Final thread-matrix sweep — sexually transmitted infections, congenital infections, vaccines, drug choice and biosafety",
             "guide": "",
             "kind": "drill",
             "members": [

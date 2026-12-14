@@ -15274,25 +15274,6 @@
             ]
           },
           {
-            "title": "Image identification — today's listed images",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-image-lane-d16",
-                "title": "Full image-set review: one image per organism group."
-              }
-            ],
-            "id": "micro-d16-004",
-            "ref": "micro-d16-ref013",
-            "sourceIds": [
-              "micro-d16-ref013"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref013"
-            ]
-          },
-          {
             "title": "T97 — Gastrointestinal tract infections (the diarrhea capstone)",
             "guide": "",
             "kind": "theory",
@@ -15556,6 +15537,10 @@
               {
                 "ref": "micro-image-lane-d16",
                 "title": "Full image-set review: one image per organism group."
+              },
+              {
+                "ref": "micro-image-lane-d16",
+                "title": "Full image-set review: one image per organism group."
               }
             ]
           },
@@ -15577,16 +15562,6 @@
             "ref": "micro-extra-ref-d16-23",
             "sourceRefs": [
               "micro-extra-ref-d16-23"
-            ]
-          },
-          {
-            "id": "micro-extra-d16-23",
-            "title": "Oral practical lane — Second pass: Red and Amber practicals among Practicals 21–30, then the eight weakest practicals overall.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
-            "kind": "lab",
-            "ref": "micro-oral-lane-d16",
-            "sourceRefs": [
-              "micro-oral-lane-d16"
             ]
           }
         ],

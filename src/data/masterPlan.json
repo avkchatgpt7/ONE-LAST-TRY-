@@ -15331,44 +15331,6 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d17-t006-detail-01",
-                "title": "Review: wake recall of Day 16. Flashcards: Day 14. MCQs: Days 10 and 11. Matrix sweep (+14): Days 5-6."
-              }
-            ],
-            "id": "micro-d16-010",
-            "ref": "micro-d17-ref006",
-            "sourceIds": [
-              "micro-d17-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d17-ref006"
-            ]
-          },
-          {
-            "title": "Images — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d17-t007-detail-01",
-                "title": "Images: sputum Gram stain (good vs bad sample); blood-culture bottle; STI syndromic chart; wound pathogen chart."
-              }
-            ],
-            "id": "micro-d16-011",
-            "ref": "micro-d17-ref007",
-            "sourceIds": [
-              "micro-d17-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d17-ref007"
-            ]
-          },
-          {
             "title": "10 MCQs — Theory Topics 96–98",
             "guide": "Complete the final 30 mixed MCQs on syndromic diagnosis and the organism map.",
             "kind": "drill",
@@ -15534,10 +15496,6 @@
               "micro-extra-ref-d16-21"
             ],
             "members": [
-              {
-                "ref": "micro-image-lane-d16",
-                "title": "Full image-set review: one image per organism group."
-              },
               {
                 "ref": "micro-image-lane-d16",
                 "title": "Full image-set review: one image per organism group."

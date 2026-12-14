@@ -9452,44 +9452,6 @@
             ]
           },
           {
-            "title": "Dissection — Ovary",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "organs-d14-t008-detail-01",
-                "title": "Ovary: suspensory, ovarian and proper ligaments, ovarian vessels, ureter relation."
-              }
-            ],
-            "id": "organs-d12-009",
-            "ref": "organs-d14-ref008",
-            "sourceIds": [
-              "organs-d14-ref008"
-            ],
-            "sourceRefs": [
-              "organs-d14-ref008"
-            ]
-          },
-          {
-            "title": "Dissection — Uterine tube",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "organs-d14-t009-detail-01",
-                "title": "Uterine tube: infundibulum, ampulla, isthmus, uterine part."
-              }
-            ],
-            "id": "organs-d12-010",
-            "ref": "organs-d14-ref009",
-            "sourceIds": [
-              "organs-d14-ref009"
-            ],
-            "sourceRefs": [
-              "organs-d14-ref009"
-            ]
-          },
-          {
             "title": "Dissection — (9 min) Male pelvis",
             "guide": "",
             "kind": "practical",
@@ -9731,6 +9693,44 @@
             "sourceIds": [
               "organs-D15-CHECKPOINT"
             ]
+          },
+          {
+            "title": "Dissection — Ovary",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "organs-d14-t008-detail-01",
+                "title": "Ovary: suspensory, ovarian and proper ligaments, ovarian vessels, ureter relation."
+              }
+            ],
+            "id": "organs-d12-009",
+            "ref": "organs-d14-ref008",
+            "sourceIds": [
+              "organs-d14-ref008"
+            ],
+            "sourceRefs": [
+              "organs-d14-ref008"
+            ]
+          },
+          {
+            "title": "Dissection — Uterine tube",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "organs-d14-t009-detail-01",
+                "title": "Uterine tube: infundibulum, ampulla, isthmus, uterine part."
+              }
+            ],
+            "id": "organs-d12-010",
+            "ref": "organs-d14-ref009",
+            "sourceIds": [
+              "organs-d14-ref009"
+            ],
+            "sourceRefs": [
+              "organs-d14-ref009"
+            ]
           }
         ],
         "brief": [
@@ -9885,63 +9885,6 @@
             ],
             "sourceIds": [
               "organs-D14-RECALL"
-            ]
-          },
-          {
-            "title": "Dissection — Breast and axilla",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "organs-d15-t009-detail-01",
-                "title": "Breast and axilla: lobes, suspensory ligaments, lymph drainage to axillary nodes."
-              }
-            ],
-            "id": "organs-d14-007",
-            "ref": "organs-d15-ref009",
-            "sourceIds": [
-              "organs-d15-ref009"
-            ],
-            "sourceRefs": [
-              "organs-d15-ref009"
-            ]
-          },
-          {
-            "title": "Dissection — Sella turcica with the pituitary and optic chiasm.",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "organs-d16-t007-detail-01",
-                "title": "Sella turcica with the pituitary and optic chiasm."
-              }
-            ],
-            "id": "organs-d14-008",
-            "ref": "organs-d16-ref007",
-            "sourceIds": [
-              "organs-d16-ref007"
-            ],
-            "sourceRefs": [
-              "organs-d16-ref007"
-            ]
-          },
-          {
-            "title": "Dissection — Pineal gland on a midsagittal brain.",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "organs-d16-t008-detail-01",
-                "title": "Pineal gland on a midsagittal brain."
-              }
-            ],
-            "id": "organs-d14-009",
-            "ref": "organs-d16-ref008",
-            "sourceIds": [
-              "organs-d16-ref008"
-            ],
-            "sourceRefs": [
-              "organs-d16-ref008"
             ]
           },
           {
@@ -10211,60 +10154,60 @@
             ]
           },
           {
-            "title": "Dissection — Suprarenal glands in situ",
+            "title": "Dissection — Breast and axilla",
             "guide": "",
             "kind": "practical",
             "members": [
               {
-                "ref": "organs-d17-t005-detail-01",
-                "title": "Suprarenal glands in situ: relations, vessels, right vein into IVC, left vein into left renal vein."
+                "ref": "organs-d15-t009-detail-01",
+                "title": "Breast and axilla: lobes, suspensory ligaments, lymph drainage to axillary nodes."
               }
             ],
-            "id": "organs-d15-009",
-            "ref": "organs-d17-ref005",
+            "id": "organs-d14-007",
+            "ref": "organs-d15-ref009",
             "sourceIds": [
-              "organs-d17-ref005"
+              "organs-d15-ref009"
             ],
             "sourceRefs": [
-              "organs-d17-ref005"
+              "organs-d15-ref009"
             ]
           },
           {
-            "title": "Dissection — Anterior neck",
+            "title": "Dissection — Sella turcica with the pituitary and optic chiasm.",
             "guide": "",
             "kind": "practical",
             "members": [
               {
-                "ref": "organs-d16-t009-detail-01",
-                "title": "Anterior neck: thyroid lobes and isthmus, superior and inferior thyroid arteries, recurrent laryngeal nerve, parathyroid positions."
+                "ref": "organs-d16-t007-detail-01",
+                "title": "Sella turcica with the pituitary and optic chiasm."
               }
             ],
-            "id": "organs-d15-010",
-            "ref": "organs-d16-ref009",
+            "id": "organs-d14-008",
+            "ref": "organs-d16-ref007",
             "sourceIds": [
-              "organs-d16-ref009"
+              "organs-d16-ref007"
             ],
             "sourceRefs": [
-              "organs-d16-ref009"
+              "organs-d16-ref007"
             ]
           },
           {
-            "title": "Endocrine integration map",
+            "title": "Dissection — Pineal gland on a midsagittal brain.",
             "guide": "",
-            "kind": "drill",
+            "kind": "practical",
             "members": [
               {
-                "ref": "organs-d17-t006-detail-01",
-                "title": "Endocrine integration (10 min): from memory, draw one map of the pituitary, pineal, thyroid, parathyroid, suprarenal, pancreatic islets and gonads, with the hormones, the stains (Slide 55 PAF, Slides 53 and 54) and the feedback loops."
+                "ref": "organs-d16-t008-detail-01",
+                "title": "Pineal gland on a midsagittal brain."
               }
             ],
-            "id": "organs-d15-011",
-            "ref": "organs-d17-ref006",
+            "id": "organs-d14-009",
+            "ref": "organs-d16-ref008",
             "sourceIds": [
-              "organs-d17-ref006"
+              "organs-d16-ref008"
             ],
             "sourceRefs": [
-              "organs-d17-ref006"
+              "organs-d16-ref008"
             ]
           }
         ],
@@ -10583,6 +10526,63 @@
             ],
             "sourceRefs": [
               "organs-d17-ref001"
+            ]
+          },
+          {
+            "title": "Dissection — Suprarenal glands in situ",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "organs-d17-t005-detail-01",
+                "title": "Suprarenal glands in situ: relations, vessels, right vein into IVC, left vein into left renal vein."
+              }
+            ],
+            "id": "organs-d15-009",
+            "ref": "organs-d17-ref005",
+            "sourceIds": [
+              "organs-d17-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d17-ref005"
+            ]
+          },
+          {
+            "title": "Dissection — Anterior neck",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "organs-d16-t009-detail-01",
+                "title": "Anterior neck: thyroid lobes and isthmus, superior and inferior thyroid arteries, recurrent laryngeal nerve, parathyroid positions."
+              }
+            ],
+            "id": "organs-d15-010",
+            "ref": "organs-d16-ref009",
+            "sourceIds": [
+              "organs-d16-ref009"
+            ],
+            "sourceRefs": [
+              "organs-d16-ref009"
+            ]
+          },
+          {
+            "title": "Endocrine integration map",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "organs-d17-t006-detail-01",
+                "title": "Endocrine integration (10 min): from memory, draw one map of the pituitary, pineal, thyroid, parathyroid, suprarenal, pancreatic islets and gonads, with the hormones, the stains (Slide 55 PAF, Slides 53 and 54) and the feedback loops."
+              }
+            ],
+            "id": "organs-d15-011",
+            "ref": "organs-d17-ref006",
+            "sourceIds": [
+              "organs-d17-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d17-ref006"
             ]
           }
         ],
@@ -15512,6 +15512,37 @@
             "sourceRefs": [
               "neuro-d02-ref007"
             ]
+          },
+          {
+            "title": "Practical / dissection — 149 Dura mater and skull fossae (20 + 18)",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d01-t007-detail-01",
+                "title": "Find the anterior, middle and posterior cranial fossae on the internal base."
+              },
+              {
+                "ref": "neuro-d01-t007-detail-02",
+                "title": "Landmarks: crista galli, cribriform plate, lesser wing of sphenoid, sella turcica, clivus, petrous ridge, foramen magnum."
+              },
+              {
+                "ref": "neuro-d01-t007-detail-03",
+                "title": "Mark where falx, tentorium and falx cerebelli attach."
+              },
+              {
+                "ref": "neuro-d01-t007-detail-04",
+                "title": "On the dura specimen, show falx, tentorium with its incisure, falx cerebelli, diaphragma sellae and cavum trigeminale."
+              }
+            ],
+            "id": "neuro-d1-007",
+            "ref": "neuro-d01-ref007",
+            "sourceIds": [
+              "neuro-d01-ref007"
+            ],
+            "sourceRefs": [
+              "neuro-d01-ref007"
+            ]
           }
         ],
         "brief": [
@@ -16452,45 +16483,6 @@
             ]
           },
           {
-            "title": "TOPIC 167 — Abducent nerve (VI) only. VIII exit as label only.",
-            "guide": "",
-            "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d05-t006-detail-01",
-                "title": "V nuclei: motor, principal sensory, spinal, mesencephalic."
-              },
-              {
-                "ref": "neuro-d05-t006-detail-02",
-                "title": "Three divisions with their foramina (V1 superior orbital fissure, V2 rotundum, V3 ovale)."
-              },
-              {
-                "ref": "neuro-d05-t006-detail-03",
-                "title": "Components: sensory and motor to the muscles of mastication."
-              },
-              {
-                "ref": "neuro-d05-t006-detail-04",
-                "title": "VI: nucleus in pons, exits between pons and pyramid, supplies lateral rectus, through the superior orbital fissure."
-              },
-              {
-                "ref": "neuro-d05-t006-detail-05",
-                "title": "VII: motor nucleus, superior salivatory nucleus, solitary nucleus. Internal acoustic meatus to stylomastoid foramen."
-              },
-              {
-                "ref": "neuro-d05-t006-detail-06",
-                "title": "VIII: exits at the cerebellopontine angle (label only today; the full route is on Day 14)."
-              }
-            ],
-            "id": "neuro-d5-006",
-            "ref": "neuro-d05-ref006",
-            "sourceIds": [
-              "neuro-d05-ref006"
-            ],
-            "sourceRefs": [
-              "neuro-d05-ref006"
-            ]
-          },
-          {
             "title": "Practical / dissection — 168 Level 1 (V) and 172 and 167 Level 1 (VI, VII, VIII label) (22 + 15)",
             "guide": "",
             "kind": "practical",
@@ -16564,33 +16556,6 @@
             ]
           },
           {
-            "title": "TOPIC 167 — Oculomotor (III) and trochlear (IV) nerves. Whole-brainstem consolidation, master table of the 12 cranial nerves.",
-            "guide": "",
-            "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d06-t004-detail-01",
-                "title": "III: exits in the interpeduncular fossa. Supplies 4 extraocular muscles plus levator palpebrae. Edinger-Westphal parasympathetic fibres go to the ciliary ganglion."
-              },
-              {
-                "ref": "neuro-d06-t004-detail-02",
-                "title": "IV: the only nerve leaving dorsally, below the inferior colliculus. Fully crossed. Supplies superior oblique."
-              },
-              {
-                "ref": "neuro-d06-t004-detail-03",
-                "title": "Both pass through the superior orbital fissure, with VI."
-              }
-            ],
-            "id": "neuro-d5-010",
-            "ref": "neuro-d06-ref004",
-            "sourceIds": [
-              "neuro-d06-ref004"
-            ],
-            "sourceRefs": [
-              "neuro-d06-ref004"
-            ]
-          },
-          {
             "title": "Practical / dissection — 131 Midbrain (22 + 17)",
             "guide": "",
             "kind": "practical",
@@ -16634,6 +16599,57 @@
             ],
             "sourceRefs": [
               "neuro-d06-ref006"
+            ]
+          },
+          {
+            "title": "TOPIC 167 — Oculomotor, trochlear and abducent nerves (III, IV and VI).",
+            "guide": "",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d05-t006-detail-01",
+                "title": "V nuclei: motor, principal sensory, spinal, mesencephalic."
+              },
+              {
+                "ref": "neuro-d05-t006-detail-02",
+                "title": "Three divisions with their foramina (V1 superior orbital fissure, V2 rotundum, V3 ovale)."
+              },
+              {
+                "ref": "neuro-d05-t006-detail-03",
+                "title": "Components: sensory and motor to the muscles of mastication."
+              },
+              {
+                "ref": "neuro-d05-t006-detail-04",
+                "title": "VI: nucleus in pons, exits between pons and pyramid, supplies lateral rectus, through the superior orbital fissure."
+              },
+              {
+                "ref": "neuro-d05-t006-detail-05",
+                "title": "VII: motor nucleus, superior salivatory nucleus, solitary nucleus. Internal acoustic meatus to stylomastoid foramen."
+              },
+              {
+                "ref": "neuro-d05-t006-detail-06",
+                "title": "VIII: exits at the cerebellopontine angle (label only today; the full route is on Day 14)."
+              },
+              {
+                "ref": "neuro-d06-t004-detail-01",
+                "title": "III: exits in the interpeduncular fossa. Supplies 4 extraocular muscles plus levator palpebrae. Edinger-Westphal parasympathetic fibres go to the ciliary ganglion."
+              },
+              {
+                "ref": "neuro-d06-t004-detail-02",
+                "title": "IV: the only nerve leaving dorsally, below the inferior colliculus. Fully crossed. Supplies superior oblique."
+              },
+              {
+                "ref": "neuro-d06-t004-detail-03",
+                "title": "Both pass through the superior orbital fissure, with VI."
+              }
+            ],
+            "id": "neuro-d5-006",
+            "ref": "neuro-d05-ref006",
+            "sourceIds": [
+              "neuro-d05-ref006"
+            ],
+            "sourceRefs": [
+              "neuro-d05-ref006"
             ]
           }
         ],
@@ -17041,6 +17057,22 @@
             ],
             "sourceRefs": [
               "neuro-d07-ref008"
+            ]
+          },
+          {
+            "title": "TOPIC 132 — Thalamus (first pass).",
+            "kind": "theory",
+            "guide": "Identify the thalamus as the first diencephalic component for this day's cerebellum and fourth-ventricle block.",
+            "ref": "neuro-d07-ref901",
+            "sourceRefs": [
+              "neuro-d07-ref901"
+            ],
+            "id": "neuro-d7-extra-ref901",
+            "members": [
+              {
+                "ref": "neuro-d07-ref901-m1",
+                "title": "Thalamus part — first pass."
+              }
             ]
           }
         ],
@@ -17579,37 +17611,6 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Practical / dissection — 149 Dura mater and skull fossae (20 + 18)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d01-t007-detail-01",
-                "title": "Find the anterior, middle and posterior cranial fossae on the internal base."
-              },
-              {
-                "ref": "neuro-d01-t007-detail-02",
-                "title": "Landmarks: crista galli, cribriform plate, lesser wing of sphenoid, sella turcica, clivus, petrous ridge, foramen magnum."
-              },
-              {
-                "ref": "neuro-d01-t007-detail-03",
-                "title": "Mark where falx, tentorium and falx cerebelli attach."
-              },
-              {
-                "ref": "neuro-d01-t007-detail-04",
-                "title": "On the dura specimen, show falx, tentorium with its incisure, falx cerebelli, diaphragma sellae and cavum trigeminale."
-              }
-            ],
-            "id": "neuro-d1-007",
-            "ref": "neuro-d01-ref007",
-            "sourceIds": [
-              "neuro-d01-ref007"
-            ],
-            "sourceRefs": [
-              "neuro-d01-ref007"
-            ]
-          },
-          {
             "title": "Dissection orientation — ALL VENTRICLES, CORPUS CALLOSUM, CSF CIRCULATION (CHECKPOINT DAY)",
             "guide": "",
             "kind": "practical",
@@ -18046,6 +18047,22 @@
             ],
             "sourceRefs": [
               "neuro-d11-ref008"
+            ]
+          },
+          {
+            "title": "TOPIC 138 — Association fibres.",
+            "kind": "theory",
+            "guide": "Describe the association fibres and connect the cortical regions they link.",
+            "ref": "neuro-d11-ref901",
+            "sourceRefs": [
+              "neuro-d11-ref901"
+            ],
+            "id": "neuro-d11-extra-ref901",
+            "members": [
+              {
+                "ref": "neuro-d11-ref901-m1",
+                "title": "Association fibres."
+              }
             ]
           }
         ],
@@ -18576,6 +18593,26 @@
             "sourceRefs": [
               "neuro-d14-ref006"
             ]
+          },
+          {
+            "title": "TOPIC 168 — Trigeminal nerve (V), central pathway and lesion cases.",
+            "kind": "theory",
+            "guide": "Trace the central trigeminal pathway and work through lesion cases.",
+            "ref": "neuro-d13-ref901",
+            "sourceRefs": [
+              "neuro-d13-ref901"
+            ],
+            "id": "neuro-d13-extra-ref901",
+            "members": [
+              {
+                "ref": "neuro-d13-ref901-m1",
+                "title": "Central pathway."
+              },
+              {
+                "ref": "neuro-d13-ref901-m2",
+                "title": "Lesion cases."
+              }
+            ]
           }
         ],
         "brief": [
@@ -18664,37 +18701,6 @@
             ]
           },
           {
-            "title": "TOPIC 147 — Pyramidal system.",
-            "guide": "",
-            "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d15-t003-detail-01",
-                "title": "Area 4, corona radiata, capsule, cerebral peduncle, pons, medullary pyramid, decussation, lateral corticospinal tract."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-02",
-                "title": "Anterior corticospinal tract."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-03",
-                "title": "Corticonuclear fibres and bilateral innervation."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-04",
-                "title": "Upper vs lower motor neuron signs."
-              }
-            ],
-            "id": "neuro-d14-004",
-            "ref": "neuro-d15-ref003",
-            "sourceIds": [
-              "neuro-d15-ref003"
-            ],
-            "sourceRefs": [
-              "neuro-d15-ref003"
-            ]
-          },
-          {
             "title": "Dissection orientation — MOTOR PATHWAYS: PYRAMIDAL, OCULOMOTOR, BASAL GANGLIA CIRCUIT",
             "guide": "",
             "kind": "practical",
@@ -18737,49 +18743,65 @@
             ]
           },
           {
-            "title": "Practical / dissection — 148 Basal ganglia circuits (20 + 15)",
+            "title": "Practical / dissection — 147 Oculomotor system (20 + 15)",
             "guide": "",
             "kind": "practical",
             "members": [
               {
-                "ref": "neuro-d15-t007-detail-01",
-                "title": "Review the basal nuclei (Day 12 horizontal section), red nucleus and nigra (Day 6 midbrain section) on the specimens."
+                "ref": "neuro-d15-t006-detail-01",
+                "title": "Trace the horizontal gaze pathway on the pons sheet and the midbrain sheet."
               },
               {
-                "ref": "neuro-d15-t007-detail-02",
-                "title": "Pin lane: 10 pins on capsule, nuclei and midbrain."
+                "ref": "neuro-d15-t006-detail-02",
+                "title": "Confirm the MLF position near the midline of the dissected pons and the colliculi on the midbrain."
               }
             ],
-            "id": "neuro-d14-007",
-            "ref": "neuro-d15-ref007",
+            "id": "neuro-d15-010",
+            "ref": "neuro-d15-ref006",
             "sourceIds": [
-              "neuro-d15-ref007"
+              "neuro-d15-ref006"
             ],
             "sourceRefs": [
-              "neuro-d15-ref007"
+              "neuro-d15-ref006"
             ]
           },
           {
-            "title": "Practical / dissection — 148 Descending extrapyramidal tracts and cerebellar loop (20 + 15)",
+            "title": "TOPIC 147 — Pyramidal system and oculomotor part.",
             "guide": "",
-            "kind": "practical",
+            "kind": "theory",
             "members": [
               {
-                "ref": "neuro-d16-t008-detail-01",
-                "title": "Place each descending tract on the cord sheets in its own colour (pink family: Appendix 4) and trace the origin on the midbrain, pons and medulla sheets."
+                "ref": "neuro-d15-t003-detail-01",
+                "title": "Area 4, corona radiata, capsule, cerebral peduncle, pons, medullary pyramid, decussation, lateral corticospinal tract."
               },
               {
-                "ref": "neuro-d16-t008-detail-02",
-                "title": "Confirm red nucleus, tectum, reticular formation and vestibular nuclei on the dissected brainstem; trace the cerebellar loop on the cut peduncles from Day 7."
+                "ref": "neuro-d15-t003-detail-02",
+                "title": "Anterior corticospinal tract."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-03",
+                "title": "Corticonuclear fibres and bilateral innervation."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-04",
+                "title": "Upper vs lower motor neuron signs."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-05",
+                "title": "Frontal eye field (area 8), superior colliculus, PPRF, MLF, nuclei of III, IV, VI."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-06",
+                "title": "Pupillary light reflex, accommodation, vestibulo-ocular reflex."
               }
             ],
-            "id": "neuro-d14-008",
-            "ref": "neuro-d16-ref008",
+            "id": "neuro-d14-004",
+            "ref": "neuro-d15-ref003",
             "sourceIds": [
-              "neuro-d16-ref008"
+              "neuro-d15-ref003"
             ],
             "sourceRefs": [
-              "neuro-d16-ref008"
+              "neuro-d15-ref003"
             ]
           }
         ],
@@ -18998,52 +19020,6 @@
             ]
           },
           {
-            "title": "TOPIC 147 — Oculomotor system.",
-            "guide": "",
-            "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d15-t003-detail-05",
-                "title": "Frontal eye field (area 8), superior colliculus, PPRF, MLF, nuclei of III, IV, VI."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-06",
-                "title": "Pupillary light reflex, accommodation, vestibulo-ocular reflex."
-              }
-            ],
-            "id": "neuro-d15-009",
-            "ref": "neuro-d15-ref003",
-            "sourceIds": [
-              "neuro-d15-ref003"
-            ],
-            "sourceRefs": [
-              "neuro-d15-ref003"
-            ]
-          },
-          {
-            "title": "Practical / dissection — 147 Oculomotor system (20 + 15)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d15-t006-detail-01",
-                "title": "Trace the horizontal gaze pathway on the pons sheet and the midbrain sheet."
-              },
-              {
-                "ref": "neuro-d15-t006-detail-02",
-                "title": "Confirm the MLF position near the midline of the dissected pons and the colliculi on the midbrain."
-              }
-            ],
-            "id": "neuro-d15-010",
-            "ref": "neuro-d15-ref006",
-            "sourceIds": [
-              "neuro-d15-ref006"
-            ],
-            "sourceRefs": [
-              "neuro-d15-ref006"
-            ]
-          },
-          {
             "title": "Neuroanatomy daily output and viva",
             "guide": "",
             "kind": "drill",
@@ -19060,6 +19036,52 @@
             ],
             "sourceRefs": [
               "neuro-d15-ref008"
+            ]
+          },
+          {
+            "title": "Practical / dissection — 148 Basal ganglia circuits (20 + 15)",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d15-t007-detail-01",
+                "title": "Review the basal nuclei (Day 12 horizontal section), red nucleus and nigra (Day 6 midbrain section) on the specimens."
+              },
+              {
+                "ref": "neuro-d15-t007-detail-02",
+                "title": "Pin lane: 10 pins on capsule, nuclei and midbrain."
+              }
+            ],
+            "id": "neuro-d14-007",
+            "ref": "neuro-d15-ref007",
+            "sourceIds": [
+              "neuro-d15-ref007"
+            ],
+            "sourceRefs": [
+              "neuro-d15-ref007"
+            ]
+          },
+          {
+            "title": "Practical / dissection — 148 Descending extrapyramidal tracts and cerebellar loop (20 + 15)",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d16-t008-detail-01",
+                "title": "Place each descending tract on the cord sheets in its own colour (pink family: Appendix 4) and trace the origin on the midbrain, pons and medulla sheets."
+              },
+              {
+                "ref": "neuro-d16-t008-detail-02",
+                "title": "Confirm red nucleus, tectum, reticular formation and vestibular nuclei on the dissected brainstem; trace the cerebellar loop on the cut peduncles from Day 7."
+              }
+            ],
+            "id": "neuro-d14-008",
+            "ref": "neuro-d16-ref008",
+            "sourceIds": [
+              "neuro-d16-ref008"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref008"
             ]
           }
         ],
@@ -19532,6 +19554,38 @@
             "sourceRefs": [
               "neuro-d17-ref007"
             ]
+          },
+          {
+            "title": "TOPIC 150 — Cerebrospinal fluid circulation (review).",
+            "kind": "drill",
+            "guide": "Review the full cerebrospinal fluid circulation without notes.",
+            "ref": "neuro-d16-ref901",
+            "sourceRefs": [
+              "neuro-d16-ref901"
+            ],
+            "id": "neuro-d16-extra-ref901",
+            "members": [
+              {
+                "ref": "neuro-d16-ref901-m1",
+                "title": "Review of the full CSF circulation."
+              }
+            ]
+          },
+          {
+            "title": "Neurohistology slide description — one full four-line description.",
+            "kind": "slide",
+            "guide": "Choose one slide from the mock pool and produce the complete four-line description without notes.",
+            "ref": "neuro-d16-ref902",
+            "sourceRefs": [
+              "neuro-d16-ref902"
+            ],
+            "id": "neuro-d16-extra-ref902",
+            "members": [
+              {
+                "ref": "neuro-d16-ref902-m1",
+                "title": "One full four-line description."
+              }
+            ]
           }
         ],
         "brief": [
@@ -19751,7 +19805,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: Sociological methods and epidemiology",
+        "title": "DAY 2: Sociological methods and data collection",
         "load": "Standard",
         "tasks": [
           {
@@ -19945,7 +19999,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 3: Disease occurrence and epidemiological studies",
+        "title": "DAY 3: Epidemiology, risk and basic measures",
         "load": "Heavy",
         "tasks": [
           {
@@ -20131,7 +20185,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 4: Cohort and case-control studies",
+        "title": "DAY 4: Comparing disease occurrence and study designs",
         "load": "Heavy",
         "tasks": [
           {
@@ -20332,7 +20386,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 5: Experimental studies and demography",
+        "title": "DAY 5: Cohort and case-control studies",
         "load": "Standard",
         "tasks": [
           {
@@ -20530,7 +20584,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: Fertility, mortality and population indicators",
+        "title": "DAY 6: Experimental epidemiology and demographic approach",
         "load": "Standard",
         "tasks": [
           {
@@ -20731,7 +20785,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 7: Life expectancy and morbidity",
+        "title": "DAY 7: Population structure and demographic indicators",
         "load": "Standard",
         "tasks": [
           {
@@ -20913,7 +20967,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 8: Communicable and non-communicable disease burden",
+        "title": "DAY 8: Reproduction rates, mortality and infant mortality",
         "load": "Heavy",
         "tasks": [
           {
@@ -21144,7 +21198,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 9: Health systems and health care",
+        "title": "DAY 9: Life expectancy and morbidity",
         "load": "Standard",
         "tasks": [
           {
@@ -21322,7 +21376,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: Health policy and global health — Part I consolidation",
+        "title": "DAY 10: Morbidity indicators and Part I consolidation",
         "load": "Standard",
         "tasks": [
           {
@@ -21667,7 +21721,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 11: Primary health care, hospitals and maternal health",
+        "title": "DAY 11: Communicable and non-communicable disease burden",
         "load": "Standard",
         "tasks": [
           {
@@ -22634,7 +22688,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 14: Population groups and public health needs",
+        "title": "DAY 14: Maternal, child and disability health",
         "load": "Standard",
         "tasks": [
           {
@@ -23505,25 +23559,6 @@
             ],
             "sourceRefs": [
               "social-d16-ref008"
-            ]
-          },
-          {
-            "title": "Cumulative multiple-choice set — 40 questions from Part II",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "social-d16-t009-detail-01",
-                "title": "- Do 5 MCQs from Topics 1-4 (Social medicine through Interview and observation) and Topics 9-12 (Cohort studies through Causation)."
-              }
-            ],
-            "id": "social-d16-015",
-            "ref": "social-d16-ref009",
-            "sourceIds": [
-              "social-d16-ref009"
-            ],
-            "sourceRefs": [
-              "social-d16-ref009"
             ]
           },
           {

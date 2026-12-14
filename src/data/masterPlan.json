@@ -2921,6 +2921,14 @@
               {
                 "ref": "bg-d01-t001-detail-01",
                 "title": "(What's your name? / I'm a student). Alphabet, pronouns, СЪМ."
+              },
+              {
+                "ref": "bg-d01-ref006-linked",
+                "title": "Alphabet, basic grammar tables and vocabulary pages 1–2"
+              },
+              {
+                "ref": "bg-d01-t006-detail-01",
+                "title": "A§9, A§10 (present), A§16 (part). Vocab pages 1–2. Y1-1, 2, 7, 11, 12, 15."
               }
             ],
             "id": "bg-d1-001",
@@ -2987,25 +2995,6 @@
             ],
             "sourceRefs": [
               "bg-d01-ref004"
-            ]
-          },
-          {
-            "title": "Alphabet, basic grammar tables and vocabulary pages 1–2",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d01-t006-detail-01",
-                "title": "A§9, A§10 (present), A§16 (part). Vocab pages 1–2. Y1-1, 2, 7, 11, 12, 15."
-              }
-            ],
-            "id": "bg-d1-005",
-            "ref": "bg-d01-ref006",
-            "sourceIds": [
-              "bg-d01-ref006"
-            ],
-            "sourceRefs": [
-              "bg-d01-ref006"
             ]
           },
           {
@@ -3098,6 +3087,18 @@
               {
                 "ref": "bg-d01-t005-detail-01",
                 "title": "(What time is it? / What's the weather?). Numbers to 100."
+              },
+              {
+                "ref": "bg-d02-ref008-linked",
+                "title": "Present tense, noun forms and vocabulary pages 3–4"
+              },
+              {
+                "ref": "bg-d02-t008-detail-01",
+                "title": "A§1, A§2, A§16. Vocab page 3. Y1-3, 4, 5, 13, 14."
+              },
+              {
+                "ref": "bg-d03-t007-detail-01",
+                "title": "A§11, A§12, A§13, A§14. Vocab pages 4–5. Y1-16, 18, 19, 20, 21."
               }
             ],
             "id": "bg-d2-001",
@@ -3129,13 +3130,17 @@
             ]
           },
           {
-            "title": "S1W8 (p: plural of masculine nouns) — «Стаята на Калина / Какво правиш?»",
+            "title": "S1W8 — «Стаята на Калина / Какво правиш?»",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "bg-d02-t002-detail-01",
                 "title": "(Kalina's room / What are you doing?)."
+              },
+              {
+                "ref": "bg-d02-ref002-grammar-focus",
+                "title": "Grammar focus: plural of masculine nouns."
               }
             ],
             "id": "bg-d2-003",
@@ -3164,29 +3169,6 @@
             ],
             "sourceRefs": [
               "bg-d02-ref003"
-            ]
-          },
-          {
-            "title": "Present tense, noun forms and vocabulary pages 3–4",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d02-t008-detail-01",
-                "title": "A§1, A§2, A§16. Vocab page 3. Y1-3, 4, 5, 13, 14."
-              },
-              {
-                "ref": "bg-d03-t007-detail-01",
-                "title": "A§11, A§12, A§13, A§14. Vocab pages 4–5. Y1-16, 18, 19, 20, 21."
-              }
-            ],
-            "id": "bg-d2-005",
-            "ref": "bg-d02-ref008",
-            "sourceIds": [
-              "bg-d02-ref008"
-            ],
-            "sourceRefs": [
-              "bg-d02-ref008"
             ]
           },
           {
@@ -3462,13 +3444,25 @@
             ]
           },
           {
-            "title": "S1W11 (p: relative pronouns) — «На прозореца / Студентът, който минава, е Асен»",
+            "title": "S1W11 — «На прозореца / Студентът, който минава, е Асен»",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "bg-d04-t003-detail-01",
                 "title": "(At the window / The student passing by is Asen)."
+              },
+              {
+                "ref": "bg-d04-ref006-linked",
+                "title": "Pronouns, articles, requests and vocabulary pages 5–6"
+              },
+              {
+                "ref": "bg-d04-t006-detail-01",
+                "title": "A§3, A§4, A§5, A§6, A§7, A§8, D§8, D§9. Vocab pages 6–7. Y1-6, 8, 9, 10."
+              },
+              {
+                "ref": "bg-d04-ref003-grammar-focus",
+                "title": "Grammar focus: relative pronouns."
               }
             ],
             "id": "bg-d3-008",
@@ -3497,25 +3491,6 @@
             ],
             "sourceRefs": [
               "bg-d04-ref004"
-            ]
-          },
-          {
-            "title": "Pronouns, articles, requests and vocabulary pages 5–6",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d04-t006-detail-01",
-                "title": "A§3, A§4, A§5, A§6, A§7, A§8, D§8, D§9. Vocab pages 6–7. Y1-6, 8, 9, 10."
-              }
-            ],
-            "id": "bg-d3-010",
-            "ref": "bg-d04-ref006",
-            "sourceIds": [
-              "bg-d04-ref006"
-            ],
-            "sourceRefs": [
-              "bg-d04-ref006"
             ]
           },
           {
@@ -3570,6 +3545,14 @@
               {
                 "ref": "bg-d02-t005-detail-01",
                 "title": "(In the supermarket / How many kilos?). Numbers to 1,000,000."
+              },
+              {
+                "ref": "bg-d05-ref007-linked",
+                "title": "Past СЪМ, body parts and vocabulary pages 7–8"
+              },
+              {
+                "ref": "bg-d05-t007-detail-01",
+                "title": "D§7, D§2 (intro). Vocab pages 8–10. Y1-15, Y2-17, Y2-18."
               }
             ],
             "id": "bg-d4-001",
@@ -3582,13 +3565,17 @@
             ]
           },
           {
-            "title": "S2W6 (p: reflexives) — «Явор и Румяна / Мия си ръцете»",
+            "title": "S2W6 — «Явор и Румяна / Мия си ръцете»",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "bg-d03-t003-detail-01",
                 "title": "(Yavor and Rumyana / I wash my hands)."
+              },
+              {
+                "ref": "bg-d03-ref003-grammar-focus",
+                "title": "Grammar focus: reflexives."
               }
             ],
             "id": "bg-d4-002",
@@ -3734,32 +3721,17 @@
             ]
           },
           {
-            "title": "Past СЪМ, body parts and vocabulary pages 7–8",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d05-t007-detail-01",
-                "title": "D§7, D§2 (intro). Vocab pages 8–10. Y1-15, Y2-17, Y2-18."
-              }
-            ],
-            "id": "bg-d4-010",
-            "ref": "bg-d05-ref007",
-            "sourceIds": [
-              "bg-d05-ref007"
-            ],
-            "sourceRefs": [
-              "bg-d05-ref007"
-            ]
-          },
-          {
-            "title": "S2W8 (p: countable form) — «В куриерския офис / Колко листа искаш?»",
+            "title": "S2W8 — «В куриерския офис / Колко листа искаш?»",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "bg-d02-t006-detail-01",
                 "title": "(At the courier office / How many sheets?)."
+              },
+              {
+                "ref": "bg-d02-ref006-grammar-focus",
+                "title": "Grammar focus: countable form."
               }
             ],
             "id": "bg-d4-011",
@@ -3797,13 +3769,17 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "S2W9 (p: masculine-personal numerals) — «В книжарницата / В стаята има двама студенти»",
+            "title": "S2W9 — «В книжарницата / В стаята има двама студенти»",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "bg-d02-t007-detail-01",
                 "title": "(At the bookshop / There are two students in the room)."
+              },
+              {
+                "ref": "bg-d02-ref007-grammar-focus",
+                "title": "Grammar focus: masculine-personal numerals."
               }
             ],
             "id": "bg-d5-001",
@@ -4051,6 +4027,22 @@
               {
                 "ref": "bg-d06-t001-detail-01",
                 "title": "(Grammar revision / Go to the shop). 1st conjugation, modals, future."
+              },
+              {
+                "ref": "bg-d06-ref004-linked",
+                "title": "Semester 3 grammar references and exam conspectus"
+              },
+              {
+                "ref": "bg-d06-t004-detail-01",
+                "title": "D§1, D§2. Y2-4, 5, 12."
+              },
+              {
+                "ref": "bg-d07-t004-detail-01",
+                "title": "D§5. Y2-10, Y2-16."
+              },
+              {
+                "ref": "bg-d08-t005-detail-01",
+                "title": "D§3. Y2-6."
               }
             ],
             "id": "bg-d6-001",
@@ -4098,33 +4090,6 @@
             ],
             "sourceRefs": [
               "bg-d06-ref003"
-            ]
-          },
-          {
-            "title": "Semester 3 grammar references and exam conspectus",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d06-t004-detail-01",
-                "title": "D§1, D§2. Y2-4, 5, 12."
-              },
-              {
-                "ref": "bg-d07-t004-detail-01",
-                "title": "D§5. Y2-10, Y2-16."
-              },
-              {
-                "ref": "bg-d08-t005-detail-01",
-                "title": "D§3. Y2-6."
-              }
-            ],
-            "id": "bg-d6-004",
-            "ref": "bg-d06-ref004",
-            "sourceIds": [
-              "bg-d06-ref004"
-            ],
-            "sourceRefs": [
-              "bg-d06-ref004"
             ]
           },
           {
@@ -4344,6 +4309,14 @@
               {
                 "ref": "bg-d08-t001-detail-01",
                 "title": "(In front of the cinema / I didn't tell you why I didn't want to). Groups -ах, -их, -ях, -ех, -ох, -ух."
+              },
+              {
+                "ref": "bg-d09-ref005-linked",
+                "title": "Past simple grammar references and exam conspectus"
+              },
+              {
+                "ref": "bg-d09-t005-detail-01",
+                "title": "Y2-12, 17, 18, 20, 1."
               }
             ],
             "id": "bg-d7-001",
@@ -4429,25 +4402,6 @@
             ],
             "sourceIds": [
               "bg-D7-MEDICAL-VOCAB"
-            ]
-          },
-          {
-            "title": "Past simple grammar references and exam conspectus",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "bg-d09-t005-detail-01",
-                "title": "Y2-12, 17, 18, 20, 1."
-              }
-            ],
-            "id": "bg-d7-006",
-            "ref": "bg-d09-ref005",
-            "sourceIds": [
-              "bg-d09-ref005"
-            ],
-            "sourceRefs": [
-              "bg-d09-ref005"
             ]
           },
           {
@@ -4609,13 +4563,17 @@
             ]
           },
           {
-            "title": "S3W11 (p: telling a story) — «Всички дойдоха, само тя не дойде / Нека да влезе!»",
+            "title": "S3W11 — «Всички дойдоха, само тя не дойде / Нека да влезе!»",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "bg-d09-t002-detail-01",
                 "title": "(Everyone came, only she didn't / Let her come in!)."
+              },
+              {
+                "ref": "bg-d09-ref002-grammar-focus",
+                "title": "Grammar focus: telling a story."
               }
             ],
             "id": "bg-d8-002",
@@ -4938,7 +4896,7 @@
             ]
           },
           {
-            "title": "W1 — «Минало свършено време – преговор / Органи и системи на човешкото тяло»",
+            "title": "S4W1 — «Минало свършено време – преговор / Органи и системи на човешкото тяло»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -4957,7 +4915,7 @@
             ]
           },
           {
-            "title": "W2 — «В кабинета на лекаря по вътрешни болести / Въпроси за снемане на анамнеза»",
+            "title": "S4W2 — «В кабинета на лекаря по вътрешни болести / Въпроси за снемане на анамнеза»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5134,7 +5092,7 @@
             ]
           },
           {
-            "title": "W3 — «Боян отива на изпит / Боян беше на изпит»",
+            "title": "S4W3 — «Боян отива на изпит / Боян беше на изпит»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5153,7 +5111,7 @@
             ]
           },
           {
-            "title": "W4 — «Всичко е направено / Пациентът ще бъде приет»",
+            "title": "S4W4 — «Всичко е направено / Пациентът ще бъде приет»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5330,7 +5288,7 @@
             ]
           },
           {
-            "title": "W5 — «Кой знае повече? / Страдателен залог с възвратни форми»",
+            "title": "S4W5 — «Кой знае повече? / Страдателен залог с възвратни форми»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5349,7 +5307,7 @@
             ]
           },
           {
-            "title": "W6 — «Покана за конференция / Защо няма да можеш да дойдеш?»",
+            "title": "S4W6 — «Покана за конференция / Защо няма да можеш да дойдеш?»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5526,7 +5484,7 @@
             ]
           },
           {
-            "title": "W7 — «Бронхит / Апендицит»",
+            "title": "S4W7 — «Бронхит / Апендицит»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5545,7 +5503,7 @@
             ]
           },
           {
-            "title": "W8 — «Граматичен преговор / Тест»",
+            "title": "S4W8 — «Граматичен преговор / Тест»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5722,7 +5680,7 @@
             ]
           },
           {
-            "title": "W9 — «Отиваме на екскурзия / Минало неопределено време»",
+            "title": "S4W9 — «Отиваме на екскурзия / Минало неопределено време»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5741,7 +5699,7 @@
             ]
           },
           {
-            "title": "W10 — «На Рила / Моята студентска група»",
+            "title": "S4W10 — «На Рила / Моята студентска група»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5918,7 +5876,7 @@
             ]
           },
           {
-            "title": "W11 — «Днес Боян има рожден ден / Минало неопределено време за заключение и догадка»",
+            "title": "S4W11 — «Днес Боян има рожден ден / Минало неопределено време за заключение и догадка»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -5937,7 +5895,7 @@
             ]
           },
           {
-            "title": "W12 — «Честит рожден ден, Бояне! / Непряка реч с минало неопределено време»",
+            "title": "S4W12 — «Честит рожден ден, Бояне! / Непряка реч с минало неопределено време»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -6114,7 +6072,7 @@
             ]
           },
           {
-            "title": "W13 — «Трудно е да си лекар / Гостоприемна България»",
+            "title": "S4W13 — «Трудно е да си лекар / Гостоприемна България»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -6272,13 +6230,21 @@
             ]
           },
           {
-            "title": "W14 — «Разходка из България / Словообразуване»",
+            "title": "S4W14 — «Разходка из България / Словообразуване»",
             "guide": "",
             "kind": "theory",
             "members": [
               {
                 "ref": "bg-d17-t002-detail-01",
                 "title": "(A walk around Bulgaria / Word formation). Present active participle, word formation, attributive clauses."
+              },
+              {
+                "ref": "bg-D17-GRAMMAR-linked",
+                "title": "Grammar tables, vocabulary pages and exam-conspectus items — Semester 4 Week 14"
+              },
+              {
+                "ref": "bg-d17-grammar",
+                "title": "Y2-13, Y2-2 and Y2-19; word formation and word-family patterns."
               }
             ],
             "id": "bg-d16-007",
@@ -6291,7 +6257,7 @@
             ]
           },
           {
-            "title": "W15 — «Подготовка за изпит»",
+            "title": "S4W15 — «Подготовка за изпит»",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -6358,19 +6324,6 @@
             "sourceIds": [
               "bg-D17-MEDICAL-VOCAB"
             ]
-          },
-          {
-            "title": "Grammar tables, vocabulary pages and exam-conspectus items — Semester 4 Week 14",
-            "kind": "drill",
-            "ref": "bg-D17-GRAMMAR",
-            "guide": "Complete the Week 14 grammar references and exam-conspectus items alongside W14 and the W15 examination unit.",
-            "members": [
-              {
-                "ref": "bg-d17-grammar",
-                "title": "Y2-13, Y2-2 and Y2-19; word formation and word-family patterns."
-              }
-            ],
-            "id": "bg-d16-012"
           }
         ],
         "brief": [
@@ -10697,44 +10650,6 @@
             ]
           },
           {
-            "title": "T3A — Cell wall and peptidoglycan",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d1-004",
-            "ref": "micro-d01-ref004",
-            "sourceIds": [
-              "micro-d01-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-3A-guide",
-                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
-              }
-            ]
-          },
-          {
-            "title": "T3B — Cell wall, extended (Gram stain mechanism, mycobacterial wall, protoplasts and L-forms)",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d1-005",
-            "ref": "micro-d01-ref005",
-            "sourceIds": [
-              "micro-d01-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-3B-guide",
-                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
-              }
-            ]
-          },
-          {
             "title": "P2 — Loeffler's methylene blue and Gram stain",
             "guide": "",
             "kind": "lab",
@@ -10921,6 +10836,39 @@
               {
                 "ref": "micro-7-guide",
                 "title": "Explain the phases on a supplied bacterial growth curve. Compare nutritional roles, respiration and fermentation conceptually."
+              }
+            ]
+          },
+          {
+            "title": "T3 — Cell wall and peptidoglycan",
+            "guide": "",
+            "kind": "theory",
+            "id": "micro-d1-004",
+            "ref": "micro-d01-ref004",
+            "sourceIds": [
+              "micro-d01-ref004",
+              "micro-d01-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d01-ref004",
+              "micro-d01-ref005"
+            ],
+            "members": [
+              {
+                "ref": "Part A — Cell wall and peptidoglycan.-0",
+                "title": "Part A — Cell wall and peptidoglycan."
+              },
+              {
+                "ref": "Part B — Gram-stain mechanism, mycobacterial wall, protoplasts and L-forms.-1",
+                "title": "Part B — Gram-stain mechanism, mycobacterial wall, protoplasts and L-forms."
+              },
+              {
+                "ref": "micro-3A-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              },
+              {
+                "ref": "micro-3B-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
               }
             ]
           }
@@ -13498,52 +13446,6 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "title": "T57A — M. tuberculosis: microbiology and pathogenesis",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d11-001",
-            "ref": "micro-d10-ref005",
-            "sourceIds": [
-              "micro-d10-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d10-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t3-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T57B — M. tuberculosis: tests, drugs, prevention",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d11-002",
-            "ref": "micro-d10-ref006",
-            "sourceIds": [
-              "micro-d10-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d10-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t4-detail1",
-                "title": "M. tuberculosis: tests"
-              },
-              {
-                "ref": "micro-d10-t4-detail2",
-                "title": "drugs"
-              },
-              {
-                "ref": "micro-d10-t4-detail3",
-                "title": "prevention"
-              }
-            ]
-          },
-          {
             "title": "P29 — Diagnosis of tuberculosis",
             "guide": "",
             "kind": "lab",
@@ -13772,6 +13674,47 @@
               {
                 "ref": "micro-d12-t10-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T57 — Mycobacterium tuberculosis",
+            "guide": "",
+            "kind": "theory",
+            "id": "micro-d11-001",
+            "ref": "micro-d10-ref005",
+            "sourceIds": [
+              "micro-d10-ref005",
+              "micro-d10-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d10-ref005",
+              "micro-d10-ref006"
+            ],
+            "members": [
+              {
+                "ref": "Part A — Microbiology and pathogenesis.-0",
+                "title": "Part A — Microbiology and pathogenesis."
+              },
+              {
+                "ref": "Part B — Tests, drugs and prevention.-1",
+                "title": "Part B — Tests, drugs and prevention."
+              },
+              {
+                "ref": "micro-d10-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              },
+              {
+                "ref": "micro-d10-t4-detail1",
+                "title": "M. tuberculosis: tests"
+              },
+              {
+                "ref": "micro-d10-t4-detail2",
+                "title": "drugs"
+              },
+              {
+                "ref": "micro-d10-t4-detail3",
+                "title": "prevention"
               }
             ]
           }
@@ -14187,44 +14130,6 @@
             ]
           },
           {
-            "title": "T74A — HBV",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d13-008",
-            "ref": "micro-d14-ref009",
-            "sourceIds": [
-              "micro-d14-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t2-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T74B — HCV and HDV",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d13-009",
-            "ref": "micro-d14-ref010",
-            "sourceIds": [
-              "micro-d14-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref010"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t3-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
             "title": "T77 — Varicella-zoster virus",
             "guide": "",
             "kind": "theory",
@@ -14277,6 +14182,39 @@
             "members": [
               {
                 "ref": "micro-d14-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T74 — Hepatitis B, C and D viruses",
+            "guide": "",
+            "kind": "theory",
+            "id": "micro-d13-008",
+            "ref": "micro-d14-ref009",
+            "sourceIds": [
+              "micro-d14-ref009",
+              "micro-d14-ref010"
+            ],
+            "sourceRefs": [
+              "micro-d14-ref009",
+              "micro-d14-ref010"
+            ],
+            "members": [
+              {
+                "ref": "Part A — Hepatitis B virus.-0",
+                "title": "Part A — Hepatitis B virus."
+              },
+              {
+                "ref": "Part B — Hepatitis C virus and hepatitis D virus.-1",
+                "title": "Part B — Hepatitis C virus and hepatitis D virus."
+              },
+              {
+                "ref": "micro-d14-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              },
+              {
+                "ref": "micro-d14-t3-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
@@ -14636,52 +14574,6 @@
             ]
           },
           {
-            "title": "T90A — HIV virology and pathogenesis",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d15-005",
-            "ref": "micro-d16-ref008",
-            "sourceIds": [
-              "micro-d16-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t5-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T90B — HIV diagnosis, treatment, prevention",
-            "guide": "",
-            "kind": "theory",
-            "id": "micro-d15-006",
-            "ref": "micro-d16-ref009",
-            "sourceIds": [
-              "micro-d16-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t6-detail1",
-                "title": "HIV diagnosis"
-              },
-              {
-                "ref": "micro-d16-t6-detail2",
-                "title": "treatment"
-              },
-              {
-                "ref": "micro-d16-t6-detail3",
-                "title": "prevention"
-              }
-            ]
-          },
-          {
             "title": "T92 — CNS infections",
             "guide": "",
             "kind": "theory",
@@ -14792,6 +14684,47 @@
               {
                 "ref": "micro-d17-t3-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T90 — Human immunodeficiency virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "micro-d15-005",
+            "ref": "micro-d16-ref008",
+            "sourceIds": [
+              "micro-d16-ref008",
+              "micro-d16-ref009"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref008",
+              "micro-d16-ref009"
+            ],
+            "members": [
+              {
+                "ref": "Part A — Virology and pathogenesis.-0",
+                "title": "Part A — Virology and pathogenesis."
+              },
+              {
+                "ref": "Part B — Diagnosis, treatment and prevention.-1",
+                "title": "Part B — Diagnosis, treatment and prevention."
+              },
+              {
+                "ref": "micro-d16-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              },
+              {
+                "ref": "micro-d16-t6-detail1",
+                "title": "HIV diagnosis"
+              },
+              {
+                "ref": "micro-d16-t6-detail2",
+                "title": "treatment"
+              },
+              {
+                "ref": "micro-d16-t6-detail3",
+                "title": "prevention"
               }
             ]
           }
@@ -17060,19 +16993,30 @@
             ]
           },
           {
-            "title": "TOPIC 132 — Thalamus (first pass).",
+            "title": "TOPIC 132 — Thalamus (relay nuclei and connections).",
+            "guide": "",
             "kind": "theory",
-            "guide": "Identify the thalamus as the first diencephalic component for this day's cerebellum and fourth-ventricle block.",
-            "ref": "neuro-d07-ref901",
-            "sourceRefs": [
-              "neuro-d07-ref901"
-            ],
-            "id": "neuro-d7-extra-ref901",
             "members": [
               {
-                "ref": "neuro-d07-ref901-m1",
-                "title": "Thalamus part — first pass."
+                "ref": "neuro-d08-t003-detail-01",
+                "title": "Nuclear groups (anterior, medial, lateral, intralaminar, reticular)."
+              },
+              {
+                "ref": "neuro-d08-t003-detail-02",
+                "title": "Relay nuclei: VPL (body), VPM (face), VL and VA (motor), pulvinar."
+              },
+              {
+                "ref": "neuro-d08-t003-detail-03",
+                "title": "Links: anterior to limbic, mediodorsal to prefrontal."
               }
+            ],
+            "id": "neuro-d8-001",
+            "ref": "neuro-d08-ref003",
+            "sourceIds": [
+              "neuro-d08-ref003"
+            ],
+            "sourceRefs": [
+              "neuro-d08-ref003"
             ]
           }
         ],
@@ -17100,33 +17044,6 @@
         "title": "DAY 8: Diencephalon and third ventricle",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "TOPIC 132 — Thalamus (relay nuclei and connections).",
-            "guide": "",
-            "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d08-t003-detail-01",
-                "title": "Nuclear groups (anterior, medial, lateral, intralaminar, reticular)."
-              },
-              {
-                "ref": "neuro-d08-t003-detail-02",
-                "title": "Relay nuclei: VPL (body), VPM (face), VL and VA (motor), pulvinar."
-              },
-              {
-                "ref": "neuro-d08-t003-detail-03",
-                "title": "Links: anterior to limbic, mediodorsal to prefrontal."
-              }
-            ],
-            "id": "neuro-d8-001",
-            "ref": "neuro-d08-ref003",
-            "sourceIds": [
-              "neuro-d08-ref003"
-            ],
-            "sourceRefs": [
-              "neuro-d08-ref003"
-            ]
-          },
           {
             "title": "Dissection orientation — DIENCEPHALON: THALAMUS, EPITHALAMUS, METATHALAMUS, SUBTHALAMUS, HYPOTHALAMUS",
             "guide": "",

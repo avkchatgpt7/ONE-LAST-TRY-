@@ -10618,25 +10618,6 @@
             ]
           },
           {
-            "title": "Essay — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d01-t011-detail-01",
-                "title": "Essay: S cell wall structure and Gram-positive vs Gram-negative differences."
-              }
-            ],
-            "id": "micro-d1-011",
-            "ref": "micro-d01-ref011",
-            "sourceIds": [
-              "micro-d01-ref011"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref011"
-            ]
-          },
-          {
             "title": "Night — assigned practice",
             "guide": "",
             "kind": "drill",
@@ -10744,6 +10725,36 @@
                 "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d1-14",
+            "title": "Setup — create the Error Log, ORGANISM MAP and flashcard stack",
+            "guide": "Create the three working systems before starting new content. The ORGANISM MAP row for each organism should include Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-setup-d01",
+            "sourceRefs": [
+              "micro-setup-d01"
+            ]
+          },
+          {
+            "id": "micro-extra-d1-15",
+            "title": "Evening MCQs — 25 questions from today's topics",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d01",
+            "sourceRefs": [
+              "micro-evening-mcq-d01"
+            ]
+          },
+          {
+            "id": "micro-extra-d1-16",
+            "title": "SKELETON ESSAY — Structure of the bacterial cell wall; differences between Gram-positive and Gram-negative bacteria.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d01-01",
+            "sourceRefs": [
+              "micro-essay-d01-01"
+            ]
           }
         ],
         "brief": [
@@ -10770,25 +10781,6 @@
         "title": "DAY 2: Metabolism, culture, biochemistry and genetics",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Wake recall / previous-day retrieval, Red and Amber items",
-            "guide": "Retrieve the previous day's content before new learning. Revisit Red and Amber items; keep the +3 flashcard and +7 MCQ lanes on schedule.",
-            "kind": "drill",
-            "ref": "micro-D2-RECALL",
-            "members": [
-              {
-                "ref": "micro-D2-RECALL-DETAIL",
-                "title": "Retrieve the previous day's content before new learning. Revisit Red and Amber items; keep the +3 flashcard and +7 MCQ lanes on schedule."
-              }
-            ],
-            "id": "micro-d2-001",
-            "sourceRefs": [
-              "micro-D2-RECALL"
-            ],
-            "sourceIds": [
-              "micro-D2-RECALL"
-            ]
-          },
           {
             "title": "T9 — Aerobes and anaerobes; biosynthesis; peptidoglycan synthesis",
             "guide": "",
@@ -11028,6 +11020,46 @@
                 "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d2-13",
+            "title": "Wake recall — Day 1",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d02-wake",
+            "sourceRefs": [
+              "micro-recall-d02-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d2-14",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d02",
+            "sourceRefs": [
+              "micro-evening-mcq-d02"
+            ]
+          },
+          {
+            "id": "micro-extra-d2-15",
+            "title": "SKELETON ESSAY — Bacterial toxins: exotoxins versus endotoxin.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d02-01",
+            "sourceRefs": [
+              "micro-essay-d02-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d2-16",
+            "title": "SKELETON ESSAY — Bacterial mutations and their medical significance.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d02-02",
+            "sourceRefs": [
+              "micro-essay-d02-02"
+            ]
           }
         ],
         "brief": [
@@ -11054,25 +11086,6 @@
         "title": "DAY 3: Infection, innate defenses and antibodies",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Wake recall / previous-day retrieval, Red and Amber items",
-            "guide": "Retrieve the previous day's content before new learning. Revisit Red and Amber items; keep the +3 flashcard and +7 MCQ lanes on schedule.",
-            "kind": "drill",
-            "ref": "micro-D3-RECALL",
-            "members": [
-              {
-                "ref": "micro-D3-RECALL-DETAIL",
-                "title": "Retrieve the previous day's content before new learning. Revisit Red and Amber items; keep the +3 flashcard and +7 MCQ lanes on schedule."
-              }
-            ],
-            "id": "micro-d3-001",
-            "sourceRefs": [
-              "micro-D3-RECALL"
-            ],
-            "sourceIds": [
-              "micro-D3-RECALL"
-            ]
-          },
           {
             "title": "Review — assigned practice",
             "guide": "",
@@ -11128,25 +11141,6 @@
             ],
             "sourceRefs": [
               "micro-d03-ref011"
-            ]
-          },
-          {
-            "title": "Essay — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d03-t012-detail-01",
-                "title": "Essay: S bacterial mutations and their medical significance."
-              }
-            ],
-            "id": "micro-d3-005",
-            "ref": "micro-d03-ref012",
-            "sourceIds": [
-              "micro-d03-ref012"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref012"
             ]
           },
           {
@@ -11281,6 +11275,56 @@
                 "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d3-11",
+            "title": "Wake recall — Day 2",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d03-wake",
+            "sourceRefs": [
+              "micro-recall-d03-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d3-12",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d03",
+            "sourceRefs": [
+              "micro-evening-mcq-d03"
+            ]
+          },
+          {
+            "id": "micro-extra-d3-13",
+            "title": "FULL ESSAY — Nonspecific host defenses: complement system, phagocytosis and inflammation.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d03-01",
+            "sourceRefs": [
+              "micro-essay-d03-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d3-14",
+            "title": "SKELETON ESSAY — Infection: stages of an acute infectious disease and Koch's postulates.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d03-02",
+            "sourceRefs": [
+              "micro-essay-d03-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d3-15",
+            "title": "SKELETON ESSAY — Immunoglobulins: structure, classes and biological functions.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d03-03",
+            "sourceRefs": [
+              "micro-essay-d03-03"
+            ]
           }
         ],
         "brief": [
@@ -11323,25 +11367,6 @@
               {
                 "ref": "micro-24-guide",
                 "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
-              }
-            ]
-          },
-          {
-            "title": "Scheduled microbiology recall — Day 1",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d4-004",
-            "ref": "micro-d04-ref001",
-            "sourceIds": [
-              "micro-d04-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d04-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d4-t3-moreinfo",
-                "title": "Scheduled microbiology recall — Day 1"
               }
             ]
           },
@@ -11508,6 +11533,66 @@
                 "ref": "micro-25B-guide",
                 "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
               }
+            ]
+          },
+          {
+            "id": "micro-extra-d4-10",
+            "title": "Wake recall — Day 3",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d04-wake",
+            "sourceRefs": [
+              "micro-recall-d04-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d4-11",
+            "title": "Flashcard recall — Day 1",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d04-flash",
+            "sourceRefs": [
+              "micro-recall-d04-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d4-12",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d04",
+            "sourceRefs": [
+              "micro-evening-mcq-d04"
+            ]
+          },
+          {
+            "id": "micro-extra-d4-13",
+            "title": "FULL ESSAY — Hypersensitivity reactions: types, mechanisms and examples.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d04-01",
+            "sourceRefs": [
+              "micro-essay-d04-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d4-14",
+            "title": "FULL ESSAY — Immunoprophylaxis and immunotherapy of infectious diseases.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d04-02",
+            "sourceRefs": [
+              "micro-essay-d04-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d4-15",
+            "title": "SKELETON ESSAY — Vaccines: types, advantages and disadvantages.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d04-03",
+            "sourceRefs": [
+              "micro-essay-d04-03"
             ]
           }
         ],
@@ -11696,25 +11781,6 @@
             ]
           },
           {
-            "title": "Scheduled microbiology recall — Day 2",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d5-011",
-            "ref": "micro-d05-ref001",
-            "sourceIds": [
-              "micro-d05-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d5-t8-moreinfo",
-                "title": "Scheduled microbiology recall — Day 2"
-              }
-            ]
-          },
-          {
             "title": "Review — assigned practice",
             "guide": "",
             "kind": "drill",
@@ -11802,6 +11868,66 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d5-13",
+            "title": "Wake recall — Day 4",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d05-wake",
+            "sourceRefs": [
+              "micro-recall-d05-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d5-14",
+            "title": "Flashcard recall — Day 2",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d05-flash",
+            "sourceRefs": [
+              "micro-recall-d05-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d5-15",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d05",
+            "sourceRefs": [
+              "micro-evening-mcq-d05"
+            ]
+          },
+          {
+            "id": "micro-extra-d5-16",
+            "title": "FULL ESSAY — Mechanisms of gene transfer in bacteria and the spread of antibiotic resistance.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d05-01",
+            "sourceRefs": [
+              "micro-essay-d05-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d5-17",
+            "title": "SKELETON ESSAY — Classification of antibiotics by mechanism of action.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d05-02",
+            "sourceRefs": [
+              "micro-essay-d05-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d5-18",
+            "title": "SKELETON ESSAY — Bacterial resistance to antibiotics: mechanisms and genetic basis.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d05-03",
+            "sourceRefs": [
+              "micro-essay-d05-03"
+            ]
           }
         ],
         "brief": [
@@ -11828,25 +11954,6 @@
         "title": "DAY 6: Staphylococci, streptococci, enterococci and diphtheria",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Scheduled microbiology recall — Day 3",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d6-001",
-            "ref": "micro-d06-ref001",
-            "sourceIds": [
-              "micro-d06-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d6-t2-moreinfo",
-                "title": "Scheduled microbiology recall — Day 3"
-              }
-            ]
-          },
           {
             "title": "T32 — Staphylococcus: S. aureus and CoNS",
             "guide": "",
@@ -12112,6 +12219,66 @@
                 "title": "Interpret a provided report and explain the distinction between organism identification and confirmation of toxigenic disease. Review referral and public health follow-up."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d6-15",
+            "title": "Wake recall — Day 5",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d06-wake",
+            "sourceRefs": [
+              "micro-recall-d06-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d6-16",
+            "title": "Flashcard recall — Day 3",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d06-flash",
+            "sourceRefs": [
+              "micro-recall-d06-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d6-17",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d06",
+            "sourceRefs": [
+              "micro-evening-mcq-d06"
+            ]
+          },
+          {
+            "id": "micro-extra-d6-18",
+            "title": "FULL ESSAY — Staphylococcus aureus: virulence factors, diseases, diagnosis, treatment.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d06-01",
+            "sourceRefs": [
+              "micro-essay-d06-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d6-19",
+            "title": "SKELETON ESSAY — Streptococci: classification (hemolysis and Lancefield) and key human pathogens.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d06-02",
+            "sourceRefs": [
+              "micro-essay-d06-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d6-20",
+            "title": "SKELETON ESSAY — Corynebacterium diphtheriae: toxin, pathogenesis, diagnosis, prevention.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d06-03",
+            "sourceRefs": [
+              "micro-essay-d06-03"
+            ]
           }
         ],
         "brief": [
@@ -12138,25 +12305,6 @@
         "title": "DAY 7: Gram-positive rods, Listeria and clostridia",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Scheduled microbiology recall — Day 4",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d7-001",
-            "ref": "micro-d07-ref001",
-            "sourceIds": [
-              "micro-d07-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d7-t1-moreinfo",
-                "title": "Scheduled microbiology recall — Day 4"
-              }
-            ]
-          },
           {
             "title": "Review — assigned practice",
             "guide": "",
@@ -12215,7 +12363,7 @@
             ]
           },
           {
-            "title": "Evening MCQ set — Day 7 content",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
             "guide": "Complete the prescribed 20-question evening MCQ set from today's content; correct every error in the error log.",
             "kind": "drill",
             "members": [
@@ -12403,6 +12551,56 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d7-14",
+            "title": "Wake recall — Day 6",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d07-wake",
+            "sourceRefs": [
+              "micro-recall-d07-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d7-15",
+            "title": "Flashcard recall — Day 4",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d07-flash",
+            "sourceRefs": [
+              "micro-recall-d07-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d7-16",
+            "title": "FULL ESSAY — Clostridia: Clostridium tetani, Clostridium botulinum, Clostridium perfringens, Clostridioides difficile.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d07-01",
+            "sourceRefs": [
+              "micro-essay-d07-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d7-17",
+            "title": "SKELETON ESSAY — Tetanus: the toxin, pathogenesis, clinical picture, prevention and treatment.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d07-02",
+            "sourceRefs": [
+              "micro-essay-d07-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d7-18",
+            "title": "SKELETON ESSAY — Streptococcus pyogenes and its post-streptococcal sequelae.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d07-03",
+            "sourceRefs": [
+              "micro-essay-d07-03"
+            ]
           }
         ],
         "brief": [
@@ -12429,6 +12627,25 @@
         "title": "DAY 8: MOCK 1 — Neisseria, Haemophilus and Bordetella",
         "load": "Checkpoint",
         "tasks": [
+          {
+            "title": "Mock 1 — 67 MCQs on Days 1–7",
+            "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
+            "kind": "exam",
+            "ref": "micro-D8-ASSESSMENT",
+            "members": [
+              {
+                "ref": "micro-d8-mock-detail",
+                "title": "Mock 1 — 67 MCQs on Days 1–7"
+              }
+            ],
+            "id": "micro-d8-013",
+            "sourceRefs": [
+              "micro-D8-ASSESSMENT"
+            ],
+            "sourceIds": [
+              "micro-D8-ASSESSMENT"
+            ]
+          },
           {
             "title": "T37 — N. gonorrhoeae",
             "guide": "",
@@ -12464,25 +12681,6 @@
               {
                 "ref": "micro-P20-guide",
                 "title": "Interpret a supplied enteric diagnostic report, noting relevant look-alikes, uncertainty and appropriate clinical follow-up."
-              }
-            ]
-          },
-          {
-            "title": "Scheduled microbiology recall — Day 5 and Day 1",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d8-003",
-            "ref": "micro-d08-ref001",
-            "sourceIds": [
-              "micro-d08-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d8-t3-moreinfo",
-                "title": "Scheduled microbiology recall — Day 5 and Day 1"
               }
             ]
           },
@@ -12658,22 +12856,53 @@
             ]
           },
           {
-            "title": "Mock 1 — 67 MCQs on Days 1–7",
-            "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
-            "kind": "exam",
-            "ref": "micro-D8-ASSESSMENT",
-            "members": [
-              {
-                "ref": "micro-d8-mock-detail",
-                "title": "Mock 1 — 67 MCQs on Days 1–7"
-              }
-            ],
-            "id": "micro-d8-013",
+            "id": "micro-extra-d8-13",
+            "title": "Wake recall — Day 7",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d08-wake",
             "sourceRefs": [
-              "micro-D8-ASSESSMENT"
-            ],
-            "sourceIds": [
-              "micro-D8-ASSESSMENT"
+              "micro-recall-d08-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d8-14",
+            "title": "Flashcard recall — Day 5",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d08-flash",
+            "sourceRefs": [
+              "micro-recall-d08-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d8-15",
+            "title": "Seven-day MCQ retrieval — Day 1",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d08-mcq",
+            "sourceRefs": [
+              "micro-recall-d08-mcq"
+            ]
+          },
+          {
+            "id": "micro-extra-d8-16",
+            "title": "SKELETON ESSAY — Neisseria meningitidis and Neisseria gonorrhoeae.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d08-01",
+            "sourceRefs": [
+              "micro-essay-d08-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d8-17",
+            "title": "SKELETON ESSAY — Streptococcus pneumoniae.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d08-02",
+            "sourceRefs": [
+              "micro-essay-d08-02"
             ]
           }
         ],
@@ -12701,25 +12930,6 @@
         "title": "DAY 9: Enterobacterales",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Scheduled microbiology recall — Day 6 and Day 2",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d9-001",
-            "ref": "micro-d09-ref001",
-            "sourceIds": [
-              "micro-d09-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d9-t1-moreinfo",
-                "title": "Scheduled microbiology recall — Day 6 and Day 2"
-              }
-            ]
-          },
           {
             "title": "Review — assigned practice",
             "guide": "",
@@ -13004,6 +13214,66 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d9-16",
+            "title": "Wake recall — Day 8",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d09-wake",
+            "sourceRefs": [
+              "micro-recall-d09-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d9-17",
+            "title": "Flashcard recall — Day 6",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d09-flash",
+            "sourceRefs": [
+              "micro-recall-d09-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d9-18",
+            "title": "Seven-day MCQ retrieval — Day 2",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d09-mcq",
+            "sourceRefs": [
+              "micro-recall-d09-mcq"
+            ]
+          },
+          {
+            "id": "micro-extra-d9-19",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d09",
+            "sourceRefs": [
+              "micro-evening-mcq-d09"
+            ]
+          },
+          {
+            "id": "micro-extra-d9-20",
+            "title": "FULL ESSAY — Escherichia coli: pathotypes, diseases, diagnosis.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d09-01",
+            "sourceRefs": [
+              "micro-essay-d09-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d9-21",
+            "title": "SKELETON ESSAY — Shigella: dysentery, pathogenesis, laboratory diagnosis.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d09-02",
+            "sourceRefs": [
+              "micro-essay-d09-02"
+            ]
           }
         ],
         "brief": [
@@ -13065,25 +13335,6 @@
               {
                 "ref": "micro-d10-t1-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "Scheduled microbiology recall — Day 7 and Day 3",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d10-003",
-            "ref": "micro-d10-ref001",
-            "sourceIds": [
-              "micro-d10-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d10-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t2-moreinfo",
-                "title": "Scheduled microbiology recall — Day 7 and Day 3"
               }
             ]
           },
@@ -13280,6 +13531,76 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d10-13",
+            "title": "Wake recall — Day 9",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d10-wake",
+            "sourceRefs": [
+              "micro-recall-d10-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-14",
+            "title": "Flashcard recall — Day 7",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d10-flash",
+            "sourceRefs": [
+              "micro-recall-d10-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-15",
+            "title": "Seven-day MCQ retrieval — Day 3",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d10-mcq",
+            "sourceRefs": [
+              "micro-recall-d10-mcq"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-16",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d10",
+            "sourceRefs": [
+              "micro-evening-mcq-d10"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-17",
+            "title": "FULL ESSAY — Salmonella: typhoid fever and non-typhoidal salmonellosis.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d10-01",
+            "sourceRefs": [
+              "micro-essay-d10-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-18",
+            "title": "SKELETON ESSAY — Vibrio cholerae: cholera toxin, pathogenesis, laboratory diagnosis, prevention.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d10-02",
+            "sourceRefs": [
+              "micro-essay-d10-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-19",
+            "title": "SKELETON ESSAY — Pseudomonas aeruginosa: virulence, infections, diagnosis, treatment.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d10-03",
+            "sourceRefs": [
+              "micro-essay-d10-03"
+            ]
           }
         ],
         "brief": [
@@ -13364,25 +13685,6 @@
             ]
           },
           {
-            "title": "Scheduled microbiology recall — Day 8 and Day 4",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d11-006",
-            "ref": "micro-d11-ref001",
-            "sourceIds": [
-              "micro-d11-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d11-t4-moreinfo",
-                "title": "Scheduled microbiology recall — Day 8 and Day 4"
-              }
-            ]
-          },
-          {
             "title": "Review — assigned practice",
             "guide": "",
             "kind": "drill",
@@ -13437,25 +13739,6 @@
             ],
             "sourceRefs": [
               "micro-d11-ref013"
-            ]
-          },
-          {
-            "title": "Part 1 checkpoint — 40 timed MCQs, practicals and images",
-            "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
-            "kind": "exam",
-            "ref": "micro-D11-ASSESSMENT",
-            "members": [
-              {
-                "ref": "micro-d11-mock-detail",
-                "title": "Part 1 checkpoint — 40 timed MCQs, practicals and images"
-              }
-            ],
-            "id": "micro-d11-010",
-            "sourceRefs": [
-              "micro-D11-ASSESSMENT"
-            ],
-            "sourceIds": [
-              "micro-D11-ASSESSMENT"
             ]
           },
           {
@@ -13578,6 +13861,76 @@
                 "title": "prevention"
               }
             ]
+          },
+          {
+            "id": "micro-extra-d11-12",
+            "title": "Wake recall — Day 10",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d11-wake",
+            "sourceRefs": [
+              "micro-recall-d11-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d11-13",
+            "title": "Flashcard recall — Day 8",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d11-flash",
+            "sourceRefs": [
+              "micro-recall-d11-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d11-14",
+            "title": "Seven-day MCQ retrieval — Day 4",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d11-mcq",
+            "sourceRefs": [
+              "micro-recall-d11-mcq"
+            ]
+          },
+          {
+            "id": "micro-extra-d11-15",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d11",
+            "sourceRefs": [
+              "micro-evening-mcq-d11"
+            ]
+          },
+          {
+            "id": "micro-extra-d11-16",
+            "title": "FULL ESSAY — Mycobacterium tuberculosis: pathogenesis, laboratory diagnosis, treatment.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d11-01",
+            "sourceRefs": [
+              "micro-essay-d11-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d11-17",
+            "title": "SKELETON ESSAY — Syphilis.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d11-02",
+            "sourceRefs": [
+              "micro-essay-d11-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d11-18",
+            "title": "SKELETON ESSAY — Spirochetal infections: Borrelia and Leptospira.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d11-03",
+            "sourceRefs": [
+              "micro-essay-d11-03"
+            ]
           }
         ],
         "brief": [
@@ -13604,6 +13957,52 @@
         "title": "DAY 12: MOCK 2 — Chlamydia, fungi and virology foundations",
         "load": "Standard",
         "tasks": [
+          {
+            "title": "Mock 2 — 67 MCQs on Days 1–12",
+            "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
+            "kind": "exam",
+            "ref": "micro-D13-ASSESSMENT",
+            "members": [
+              {
+                "ref": "micro-d13-mock-detail",
+                "title": "Mock 2 — 67 MCQs on Days 1–12"
+              }
+            ],
+            "id": "micro-d12-012",
+            "sourceRefs": [
+              "micro-D13-ASSESSMENT"
+            ],
+            "sourceIds": [
+              "micro-D13-ASSESSMENT"
+            ]
+          },
+          {
+            "title": "Checkpoint — two random practicals aloud, five image identifications and three unknown-organism vignettes",
+            "guide": "This is the non-multiple-choice checkpoint component after Mock Exam 2. Answer two random practicals aloud, identify five images and solve three unknown-organism vignettes. Log errors and traffic-light every bacteriology topic.",
+            "kind": "exam",
+            "ref": "micro-D11-ASSESSMENT",
+            "members": [
+              {
+                "ref": "micro-d12-checkpoint-m1",
+                "title": "Two random practicals answered aloud (Practicals 1–30)."
+              },
+              {
+                "ref": "micro-d12-checkpoint-m2",
+                "title": "Five image identifications."
+              },
+              {
+                "ref": "micro-d12-checkpoint-m3",
+                "title": "Three unknown-organism vignettes."
+              }
+            ],
+            "id": "micro-d11-010",
+            "sourceRefs": [
+              "micro-D11-ASSESSMENT"
+            ],
+            "sourceIds": [
+              "micro-D11-ASSESSMENT"
+            ]
+          },
           {
             "title": "T70 — Fungi: general characteristics",
             "guide": "",
@@ -13658,25 +14057,6 @@
               {
                 "ref": "micro-d11-p10-detail1",
                 "title": "Practical workflow: state the principle, identify the supplied material, describe the method at course level, interpret the expected result and name key limitations or pitfalls."
-              }
-            ]
-          },
-          {
-            "title": "Scheduled microbiology recall — Day 9 and Day 5",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d12-004",
-            "ref": "micro-d12-ref001",
-            "sourceIds": [
-              "micro-d12-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d12-t1-moreinfo",
-                "title": "Scheduled microbiology recall — Day 9 and Day 5"
               }
             ]
           },
@@ -13757,25 +14137,6 @@
             ]
           },
           {
-            "title": "Evening MCQ set — Day 12 content",
-            "guide": "Complete the prescribed 20-question evening MCQ set from today's content; correct every error in the error log.",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d12-t012-detail-01",
-                "title": "DAY 12: MOCK #2 + PART 1 CHECKPOINT, THEN ENTEROBACTERALES II"
-              }
-            ],
-            "id": "micro-d12-009",
-            "ref": "micro-d12-ref012",
-            "sourceIds": [
-              "micro-d12-ref012"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref012"
-            ]
-          },
-          {
             "title": "T69 — Chlamydia",
             "guide": "",
             "kind": "theory",
@@ -13814,22 +14175,23 @@
             ]
           },
           {
-            "title": "Mock 2 — 67 MCQs on Days 1–12",
-            "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
-            "kind": "exam",
-            "ref": "micro-D13-ASSESSMENT",
-            "members": [
-              {
-                "ref": "micro-d13-mock-detail",
-                "title": "Mock 2 — 67 MCQs on Days 1–12"
-              }
-            ],
-            "id": "micro-d12-012",
+            "id": "micro-extra-d12-12",
+            "title": "SKELETON ESSAY — Hepatitis A and E viruses.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d12-01",
             "sourceRefs": [
-              "micro-D13-ASSESSMENT"
-            ],
-            "sourceIds": [
-              "micro-D13-ASSESSMENT"
+              "micro-essay-d12-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d12-13",
+            "title": "SKELETON ESSAY — Brucellosis or Helicobacter pylori infection.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d12-02",
+            "sourceRefs": [
+              "micro-essay-d12-02"
             ]
           }
         ],
@@ -13857,25 +14219,6 @@
         "title": "DAY 13: Hepatitis B, C, D and DNA viruses",
         "load": "Checkpoint",
         "tasks": [
-          {
-            "title": "Scheduled microbiology recall — Day 10 and Day 6",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d13-001",
-            "ref": "micro-d13-ref001",
-            "sourceIds": [
-              "micro-d13-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d13-t1-moreinfo",
-                "title": "Scheduled microbiology recall — Day 10 and Day 6"
-              }
-            ]
-          },
           {
             "title": "Review — assigned practice",
             "guide": "",
@@ -14079,6 +14422,66 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d13-11",
+            "title": "Wake recall — Day 12",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d13-wake",
+            "sourceRefs": [
+              "micro-recall-d13-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d13-12",
+            "title": "Flashcard recall — Day 10",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d13-flash",
+            "sourceRefs": [
+              "micro-recall-d13-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d13-13",
+            "title": "Seven-day MCQ retrieval — Day 6",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d13-mcq",
+            "sourceRefs": [
+              "micro-recall-d13-mcq"
+            ]
+          },
+          {
+            "id": "micro-extra-d13-14",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d13",
+            "sourceRefs": [
+              "micro-evening-mcq-d13"
+            ]
+          },
+          {
+            "id": "micro-extra-d13-15",
+            "title": "FULL ESSAY — Hepatitis B, C and D viruses.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d13-01",
+            "sourceRefs": [
+              "micro-essay-d13-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d13-16",
+            "title": "FULL ESSAY — Herpes simplex virus and the herpesvirus family.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d13-02",
+            "sourceRefs": [
+              "micro-essay-d13-02"
+            ]
           }
         ],
         "brief": [
@@ -14105,25 +14508,6 @@
         "title": "DAY 14: Enteroviruses and RNA viruses",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Scheduled microbiology recall — Day 11 and Day 7",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d14-001",
-            "ref": "micro-d14-ref001",
-            "sourceIds": [
-              "micro-d14-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t1-moreinfo",
-                "title": "Scheduled microbiology recall — Day 11 and Day 7"
-              }
-            ]
-          },
           {
             "title": "Review — assigned practice",
             "guide": "",
@@ -14332,6 +14716,76 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "id": "micro-extra-d14-12",
+            "title": "Wake recall — Day 13",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d14-wake",
+            "sourceRefs": [
+              "micro-recall-d14-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d14-13",
+            "title": "Flashcard recall — Day 11",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d14-flash",
+            "sourceRefs": [
+              "micro-recall-d14-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d14-14",
+            "title": "Seven-day MCQ retrieval — Day 7",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d14-mcq",
+            "sourceRefs": [
+              "micro-recall-d14-mcq"
+            ]
+          },
+          {
+            "id": "micro-extra-d14-15",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d14",
+            "sourceRefs": [
+              "micro-evening-mcq-d14"
+            ]
+          },
+          {
+            "id": "micro-extra-d14-16",
+            "title": "FULL ESSAY — Oncogenic viruses: Epstein-Barr virus, human papillomavirus, hepatitis B virus and the mechanisms of transformation.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d14-01",
+            "sourceRefs": [
+              "micro-essay-d14-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d14-17",
+            "title": "FULL ESSAY — Influenza virus: antigenic variation, epidemiology, diagnosis, prevention.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d14-02",
+            "sourceRefs": [
+              "micro-essay-d14-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d14-18",
+            "title": "SKELETON ESSAY — Enteroviruses: poliovirus, coxsackieviruses and echoviruses compared.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d14-03",
+            "sourceRefs": [
+              "micro-essay-d14-03"
+            ]
           }
         ],
         "brief": [
@@ -14358,25 +14812,6 @@
         "title": "DAY 15: Rabies, HIV, viral diagnosis and infections by body system I",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "Scheduled microbiology recall — Day 12 and Day 8, plus Days 1–2",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d15-001",
-            "ref": "micro-d15-ref001",
-            "sourceIds": [
-              "micro-d15-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d15-t1-moreinfo",
-                "title": "Scheduled microbiology recall — Day 12 and Day 8, plus Days 1–2"
-              }
-            ]
-          },
           {
             "title": "Review — assigned practice",
             "guide": "",
@@ -14511,25 +14946,6 @@
             ]
           },
           {
-            "title": "Consolidation — 4. 30-question mini-mock on T93, T94, T96 and T98 plus mixed old Red items.",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d15-011",
-            "ref": "micro-d18-ref005",
-            "sourceIds": [
-              "micro-d18-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d18-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t12-moreinfo",
-                "title": "Consolidation — 4. 30-question mini-mock on T93, T94, T96 and T98 plus mixed old Red items."
-              }
-            ]
-          },
-          {
             "title": "T94 — Respiratory tract infections",
             "guide": "",
             "kind": "theory",
@@ -14588,6 +15004,86 @@
                 "title": "prevention"
               }
             ]
+          },
+          {
+            "id": "micro-extra-d15-10",
+            "title": "Wake recall — Day 14",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d15-wake",
+            "sourceRefs": [
+              "micro-recall-d15-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d15-11",
+            "title": "Flashcard recall — Day 12",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d15-flash",
+            "sourceRefs": [
+              "micro-recall-d15-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d15-12",
+            "title": "Seven-day MCQ retrieval — Day 8",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d15-mcq",
+            "sourceRefs": [
+              "micro-recall-d15-mcq"
+            ]
+          },
+          {
+            "id": "micro-extra-d15-13",
+            "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
+            "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
+            "kind": "drill",
+            "ref": "micro-evening-mcq-d15",
+            "sourceRefs": [
+              "micro-evening-mcq-d15"
+            ]
+          },
+          {
+            "id": "micro-extra-d15-14",
+            "title": "FULL ESSAY — Human immunodeficiency virus: virology, pathogenesis, diagnosis, treatment.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d15-01",
+            "sourceRefs": [
+              "micro-essay-d15-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d15-15",
+            "title": "FULL ESSAY — Microbiological diagnosis of central nervous system infections.",
+            "guide": "Write a complete 20-minute closed-book essay. Self-grade against the essay template: definition and classification; structure and antigens; pathogenesis and virulence; clinical picture; laboratory diagnosis; treatment and prevention.",
+            "kind": "drill",
+            "ref": "micro-essay-d15-02",
+            "sourceRefs": [
+              "micro-essay-d15-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d15-16",
+            "title": "SKELETON ESSAY — Rabies: pathogenesis, diagnosis, post-exposure prophylaxis.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d15-03",
+            "sourceRefs": [
+              "micro-essay-d15-03"
+            ]
+          },
+          {
+            "id": "micro-extra-d15-17",
+            "title": "SKELETON ESSAY — Laboratory diagnosis of viral infections.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d15-04",
+            "sourceRefs": [
+              "micro-essay-d15-04"
+            ]
           }
         ],
         "brief": [
@@ -14615,23 +15111,17 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "title": "Scheduled microbiology recall — Day 13 and Day 9, plus Days 3–4",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d16-001",
-            "ref": "micro-d16-ref001",
-            "sourceIds": [
-              "micro-d16-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref001"
-            ],
+            "title": "Mock 3 — all topics through Day 15",
+            "kind": "exam",
+            "ref": "micro-D16-MOCK3",
+            "guide": "Complete the third cumulative mock covering all topics through Day 15. Mark immediately, repair every error and update the Red/Amber list.",
             "members": [
               {
-                "ref": "micro-d16-t2-moreinfo",
-                "title": "Scheduled microbiology recall — Day 13 and Day 9, plus Days 3–4"
+                "ref": "micro-d16-mock3",
+                "title": "Full cumulative theory and practical mock; no notes during the timed attempt."
               }
-            ]
+            ],
+            "id": "micro-d16-005"
           },
           {
             "title": "Review — assigned practice",
@@ -14691,19 +15181,6 @@
             ]
           },
           {
-            "title": "Mock 3 — all topics through Day 15",
-            "kind": "exam",
-            "ref": "micro-D16-MOCK3",
-            "guide": "Complete the third cumulative mock covering all topics through Day 15. Mark immediately, repair every error and update the Red/Amber list.",
-            "members": [
-              {
-                "ref": "micro-d16-mock3",
-                "title": "Full cumulative theory and practical mock; no notes during the timed attempt."
-              }
-            ],
-            "id": "micro-d16-005"
-          },
-          {
             "title": "T97 — Gastrointestinal tract infections (the diarrhea capstone)",
             "guide": "",
             "kind": "theory",
@@ -14719,25 +15196,6 @@
               {
                 "ref": "micro-d17-t1-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "Scheduled microbiology recall — Day 14, Days 10 and 11, plus Days 5–6",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d16-007",
-            "ref": "micro-d17-ref001",
-            "sourceIds": [
-              "micro-d17-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d17-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t2-moreinfo",
-                "title": "Scheduled microbiology recall — Day 14, Days 10 and 11, plus Days 5–6"
               }
             ]
           },
@@ -14818,7 +15276,7 @@
             ]
           },
           {
-            "title": "Evening MCQ set — final-day content",
+            "title": "10 MCQs — Theory Topics 96–98",
             "guide": "Complete the final 30 mixed MCQs on syndromic diagnosis and the organism map.",
             "kind": "drill",
             "members": [
@@ -14837,64 +15295,7 @@
             ]
           },
           {
-            "title": "Consolidation — 2. Flashcards for Days 15 and 16, each with a flowchart redraw.",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d16-013",
-            "ref": "micro-d18-ref003",
-            "sourceIds": [
-              "micro-d18-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d18-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t9-moreinfo",
-                "title": "Consolidation — 2. Flashcards for Days 15 and 16, each with a flowchart redraw."
-              }
-            ]
-          },
-          {
-            "title": "Consolidation — 3. Tail MCQs: 6 each from Days 12, 13, 14, 15 and 16.",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d16-014",
-            "ref": "micro-d18-ref004",
-            "sourceIds": [
-              "micro-d18-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d18-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t10-moreinfo",
-                "title": "Consolidation — 3. Tail MCQs: 6 each from Days 12, 13, 14, 15 and 16."
-              }
-            ]
-          },
-          {
-            "title": "Consolidation — 5. Matrix sweep (+14) for Days 7-10, redrawn from memory.",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d16-015",
-            "ref": "micro-d18-ref006",
-            "sourceIds": [
-              "micro-d18-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d18-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t11-moreinfo",
-                "title": "Consolidation — 5. Matrix sweep (+14) for Days 7-10, redrawn from memory."
-              }
-            ]
-          },
-          {
-            "title": "Consolidation — 6. Thread matrices: sexually transmitted infections; congenital infections; vaccines (organism, type, schedule); drug of choice by organism; biosafety levels.",
+            "title": "Complete ORGANISM MAP — all organisms from memory",
             "guide": "",
             "kind": "drill",
             "id": "micro-d16-016",
@@ -14913,7 +15314,7 @@
             ]
           },
           {
-            "title": "Consolidation — 7. Final practical viva: 10 practicals chosen from your Red and Amber list, plus 3 random ones, each answered aloud with its flowchart and a 30-second summary.",
+            "title": "Final practical viva — Red and Amber Practicals 21–30, plus eight weakest practicals",
             "guide": "",
             "kind": "drill",
             "id": "micro-d16-017",
@@ -14932,45 +15333,7 @@
             ]
           },
           {
-            "title": "Consolidation — 8. Full image-set review (one image per organism group) and a 5-vignette drill.",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d16-018",
-            "ref": "micro-d18-ref009",
-            "sourceIds": [
-              "micro-d18-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d18-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t14-moreinfo",
-                "title": "Consolidation — 8. Full image-set review (one image per organism group) and a 5-vignette drill."
-              }
-            ]
-          },
-          {
-            "title": "Consolidation — 9. Two timed essays, 15 minutes each: F influenza virus: antigenic variation, epidemiology, diagnosis, prevention; F oncogenic viruses: EBV, HPV, HBV and mechanisms of transformation. Skip them or write skeletons if you are tired.",
-            "guide": "",
-            "kind": "drill",
-            "id": "micro-d16-019",
-            "ref": "micro-d18-ref010",
-            "sourceIds": [
-              "micro-d18-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d18-ref010"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t15-moreinfo",
-                "title": "Consolidation — 9. Two timed essays, 15 minutes each: F influenza virus: antigenic variation, epidemiology, diagnosis, prevention; F oncogenic viruses: EBV, HPV, HBV and mechanisms of transformation. Skip them or write skeletons if you are tired."
-              }
-            ]
-          },
-          {
-            "title": "Consolidation — 10. Redo only Red and Amber topics. Keep the evening light and sleep early.",
+            "title": "Final Red/Amber repair — redo only unresolved topics",
             "guide": "",
             "kind": "drill",
             "id": "micro-d16-020",
@@ -14986,6 +15349,106 @@
                 "ref": "micro-d17-t16-moreinfo",
                 "title": "Consolidation — 10. Redo only Red and Amber topics. Keep the evening light and sleep early."
               }
+            ]
+          },
+          {
+            "id": "micro-extra-d16-19",
+            "title": "Wake recall — Day 15",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d16-wake",
+            "sourceRefs": [
+              "micro-recall-d16-wake"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-20",
+            "title": "Flashcard recall — Day 13",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d16-flash",
+            "sourceRefs": [
+              "micro-recall-d16-flash"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-21",
+            "title": "Seven-day MCQ retrieval — Day 9",
+            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
+            "kind": "drill",
+            "ref": "micro-recall-d16-mcq",
+            "sourceRefs": [
+              "micro-recall-d16-mcq"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-22",
+            "title": "SKELETON ESSAY — Bloodstream infections or urinary tract infections.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d16-01",
+            "sourceRefs": [
+              "micro-essay-d16-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-23",
+            "title": "SKELETON ESSAY — Wound infections: diagnosis and causative agents.",
+            "guide": "Write a five-minute closed-book skeleton with headings and key words. Check the essay template and log missing headings.",
+            "kind": "drill",
+            "ref": "micro-essay-d16-02",
+            "sourceRefs": [
+              "micro-essay-d16-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-19",
+            "title": "Final error-log sweep — review every recorded error and repair the Reds",
+            "guide": "Read the whole Error Log. Sort each error as a knowledge gap, misread or guess, then fix the Red items.",
+            "kind": "drill",
+            "ref": "micro-extra-ref-d16-19",
+            "sourceRefs": [
+              "micro-extra-ref-d16-19"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-20",
+            "title": "Blank-page sweep — write all Red and Amber topics from memory",
+            "guide": "Write the Red and Amber topics from all days on blank pages, then check and repair.",
+            "kind": "drill",
+            "ref": "micro-extra-ref-d16-20",
+            "sourceRefs": [
+              "micro-extra-ref-d16-20"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-21",
+            "title": "Full image-set review — one image per organism group",
+            "guide": "Review the full microbiology image set and identify one representative image from each organism group.",
+            "kind": "lab",
+            "ref": "micro-extra-ref-d16-21",
+            "sourceRefs": [
+              "micro-extra-ref-d16-21"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-22",
+            "title": "Unknown-organism drill — five vignettes",
+            "guide": "Solve five unknown-organism vignettes and explain the diagnostic path.",
+            "kind": "drill",
+            "ref": "micro-extra-ref-d16-22",
+            "sourceRefs": [
+              "micro-extra-ref-d16-22"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-23",
+            "title": "Final 15-minute essay sweep — headings of all 41 essay skeletons",
+            "guide": "Skim the headings of all 41 essay skeletons, then stop and protect sleep.",
+            "kind": "drill",
+            "ref": "micro-extra-ref-d16-23",
+            "sourceRefs": [
+              "micro-extra-ref-d16-23"
             ]
           }
         ],

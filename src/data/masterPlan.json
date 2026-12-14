@@ -199,6 +199,25 @@
             "sourceRefs": [
               "anat-d02-ref003"
             ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d01-t009-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d1-009",
+            "ref": "anat-d01-ref009",
+            "sourceIds": [
+              "anat-d01-ref009"
+            ],
+            "sourceRefs": [
+              "anat-d01-ref009"
+            ]
           }
         ],
         "brief": [
@@ -341,6 +360,25 @@
             ],
             "sourceRefs": [
               "anat-d03-ref007"
+            ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d02-t008-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d2-006",
+            "ref": "anat-d02-ref008",
+            "sourceIds": [
+              "anat-d02-ref008"
+            ],
+            "sourceRefs": [
+              "anat-d02-ref008"
             ]
           }
         ],
@@ -507,6 +545,25 @@
             ],
             "sourceRefs": [
               "anat-d04-ref003"
+            ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d03-t009-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d3-007",
+            "ref": "anat-d03-ref009",
+            "sourceIds": [
+              "anat-d03-ref009"
+            ],
+            "sourceRefs": [
+              "anat-d03-ref009"
             ]
           }
         ],
@@ -678,6 +735,25 @@
             "sourceRefs": [
               "anat-d05-ref002"
             ]
+          },
+          {
+            "title": "Practical pin-lab / Checkpoint pin sweep",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d04-t010-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d4-007",
+            "ref": "anat-d04-ref010",
+            "sourceIds": [
+              "anat-d04-ref010"
+            ],
+            "sourceRefs": [
+              "anat-d04-ref010"
+            ]
           }
         ],
         "brief": [
@@ -825,6 +901,25 @@
             "sourceRefs": [
               "anat-d06-ref005"
             ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d05-t006-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d5-005",
+            "ref": "anat-d05-ref006",
+            "sourceIds": [
+              "anat-d05-ref006"
+            ],
+            "sourceRefs": [
+              "anat-d05-ref006"
+            ]
           }
         ],
         "brief": [
@@ -967,6 +1062,25 @@
             ],
             "sourceRefs": [
               "anat-d07-ref003"
+            ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d06-t008-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d6-005",
+            "ref": "anat-d06-ref008",
+            "sourceIds": [
+              "anat-d06-ref008"
+            ],
+            "sourceRefs": [
+              "anat-d06-ref008"
             ]
           }
         ],
@@ -1115,6 +1229,25 @@
             "sourceRefs": [
               "anat-d08-ref005"
             ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d07-t006-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d7-004",
+            "ref": "anat-d07-ref006",
+            "sourceIds": [
+              "anat-d07-ref006"
+            ],
+            "sourceRefs": [
+              "anat-d07-ref006"
+            ]
           }
         ],
         "brief": [
@@ -1242,6 +1375,25 @@
                 "ref": "anat-d08-t007-detail-01",
                 "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
               }
+            ]
+          },
+          {
+            "title": "Practical pin-lab / Checkpoint pin sweep",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d08-t008-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d8-002",
+            "ref": "anat-d08-ref008",
+            "sourceIds": [
+              "anat-d08-ref008"
+            ],
+            "sourceRefs": [
+              "anat-d08-ref008"
             ]
           }
         ],
@@ -1385,6 +1537,25 @@
             ],
             "sourceRefs": [
               "anat-d10-ref004"
+            ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d09-t008-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d9-004",
+            "ref": "anat-d09-ref008",
+            "sourceIds": [
+              "anat-d09-ref008"
+            ],
+            "sourceRefs": [
+              "anat-d09-ref008"
             ]
           }
         ],
@@ -1532,6 +1703,25 @@
             ],
             "sourceRefs": [
               "anat-d12-ref003"
+            ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d10-t006-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d10-003",
+            "ref": "anat-d10-ref006",
+            "sourceIds": [
+              "anat-d10-ref006"
+            ],
+            "sourceRefs": [
+              "anat-d10-ref006"
             ]
           }
         ],
@@ -1695,6 +1885,25 @@
             "sourceRefs": [
               "anat-d13-ref003"
             ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d11-t006-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d11-003",
+            "ref": "anat-d11-ref006",
+            "sourceIds": [
+              "anat-d11-ref006"
+            ],
+            "sourceRefs": [
+              "anat-d11-ref006"
+            ]
           }
         ],
         "brief": [
@@ -1842,6 +2051,25 @@
                 "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
               }
             ]
+          },
+          {
+            "title": "Practical pin-lab / Checkpoint pin sweep",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d12-t009-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d12-002",
+            "ref": "anat-d12-ref009",
+            "sourceIds": [
+              "anat-d12-ref009"
+            ],
+            "sourceRefs": [
+              "anat-d12-ref009"
+            ]
           }
         ],
         "brief": [
@@ -1984,6 +2212,25 @@
             ],
             "sourceRefs": [
               "anat-d15-ref004"
+            ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d13-t007-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d13-003",
+            "ref": "anat-d13-ref007",
+            "sourceIds": [
+              "anat-d13-ref007"
+            ],
+            "sourceRefs": [
+              "anat-d13-ref007"
             ]
           }
         ],
@@ -2162,6 +2409,25 @@
                 "title": "essay on the conduction system."
               }
             ]
+          },
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d14-t010-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d13-005",
+            "ref": "anat-d14-ref010",
+            "sourceIds": [
+              "anat-d14-ref010"
+            ],
+            "sourceRefs": [
+              "anat-d14-ref010"
+            ]
           }
         ],
         "brief": [
@@ -2335,215 +2601,6 @@
             "kind": "practical",
             "members": [
               {
-                "ref": "anat-d01-t009-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d1-009",
-            "ref": "anat-d01-ref009",
-            "sourceIds": [
-              "anat-d01-ref009"
-            ],
-            "sourceRefs": [
-              "anat-d01-ref009"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d02-t008-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d2-006",
-            "ref": "anat-d02-ref008",
-            "sourceIds": [
-              "anat-d02-ref008"
-            ],
-            "sourceRefs": [
-              "anat-d02-ref008"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d03-t009-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d3-007",
-            "ref": "anat-d03-ref009",
-            "sourceIds": [
-              "anat-d03-ref009"
-            ],
-            "sourceRefs": [
-              "anat-d03-ref009"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d05-t006-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d5-005",
-            "ref": "anat-d05-ref006",
-            "sourceIds": [
-              "anat-d05-ref006"
-            ],
-            "sourceRefs": [
-              "anat-d05-ref006"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d06-t008-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d6-005",
-            "ref": "anat-d06-ref008",
-            "sourceIds": [
-              "anat-d06-ref008"
-            ],
-            "sourceRefs": [
-              "anat-d06-ref008"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d07-t006-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d7-004",
-            "ref": "anat-d07-ref006",
-            "sourceIds": [
-              "anat-d07-ref006"
-            ],
-            "sourceRefs": [
-              "anat-d07-ref006"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d09-t008-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d9-004",
-            "ref": "anat-d09-ref008",
-            "sourceIds": [
-              "anat-d09-ref008"
-            ],
-            "sourceRefs": [
-              "anat-d09-ref008"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d10-t006-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d10-003",
-            "ref": "anat-d10-ref006",
-            "sourceIds": [
-              "anat-d10-ref006"
-            ],
-            "sourceRefs": [
-              "anat-d10-ref006"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d11-t006-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d11-003",
-            "ref": "anat-d11-ref006",
-            "sourceIds": [
-              "anat-d11-ref006"
-            ],
-            "sourceRefs": [
-              "anat-d11-ref006"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d13-t007-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d13-003",
-            "ref": "anat-d13-ref007",
-            "sourceIds": [
-              "anat-d13-ref007"
-            ],
-            "sourceRefs": [
-              "anat-d13-ref007"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d14-t010-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d13-005",
-            "ref": "anat-d14-ref010",
-            "sourceIds": [
-              "anat-d14-ref010"
-            ],
-            "sourceRefs": [
-              "anat-d14-ref010"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
                 "ref": "anat-d15-t007-detail-01",
                 "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
               }
@@ -2555,25 +2612,6 @@
             ],
             "sourceRefs": [
               "anat-d15-ref007"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d17-t008-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d16-004",
-            "ref": "anat-d17-ref008",
-            "sourceIds": [
-              "anat-d17-ref008"
-            ],
-            "sourceRefs": [
-              "anat-d17-ref008"
             ]
           }
         ],
@@ -2601,6 +2639,25 @@
         "title": "DAY 16: FULL 45-PIN MOCK AND FINAL REPAIR",
         "load": "Standard",
         "tasks": [
+          {
+            "title": "Practical pin-lab / Today's structures and interleaved earlier pins",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "anat-d17-t008-detail-01",
+                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
+              }
+            ],
+            "id": "anat-d16-004",
+            "ref": "anat-d17-ref008",
+            "sourceIds": [
+              "anat-d17-ref008"
+            ],
+            "sourceRefs": [
+              "anat-d17-ref008"
+            ]
+          },
           {
             "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
@@ -2781,63 +2838,6 @@
                 "ref": "anat-d14-t009-detail-01",
                 "title": "20 pins in 20 min, no notes; log errors and rewrite each correct Latin name three times."
               }
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Checkpoint pin sweep",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d04-t010-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d4-007",
-            "ref": "anat-d04-ref010",
-            "sourceIds": [
-              "anat-d04-ref010"
-            ],
-            "sourceRefs": [
-              "anat-d04-ref010"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Checkpoint pin sweep",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d08-t008-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d8-002",
-            "ref": "anat-d08-ref008",
-            "sourceIds": [
-              "anat-d08-ref008"
-            ],
-            "sourceRefs": [
-              "anat-d08-ref008"
-            ]
-          },
-          {
-            "title": "Practical pin-lab / Checkpoint pin sweep",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "anat-d12-t009-detail-01",
-                "title": "Use atlas pictures or specimens. For each pin: identify region and class, say and spell the exact Latin name, practise left versus right and naming structures by relations."
-              }
-            ],
-            "id": "anat-d12-002",
-            "ref": "anat-d12-ref009",
-            "sourceIds": [
-              "anat-d12-ref009"
-            ],
-            "sourceRefs": [
-              "anat-d12-ref009"
             ]
           },
           {
@@ -6371,19 +6371,6 @@
               }
             ],
             "id": "bg-d16-012"
-          },
-          {
-            "title": "Medical Bulgarian viva / random-order role-play Q1–30",
-            "kind": "drill",
-            "ref": "bg-D17-VIVA",
-            "guide": "Run all 30 anamnesis questions in random order, plus the bronchitis and appendicitis dialogues.",
-            "members": [
-              {
-                "ref": "bg-d17-viva",
-                "title": "Days 14–17 use random-order role-play, not a new numbered six-question chunk."
-              }
-            ],
-            "id": "bg-d16-014"
           }
         ],
         "brief": [
@@ -15404,37 +15391,6 @@
             ]
           },
           {
-            "title": "Practical / dissection — 149 Dura mater and skull fossae (20 + 18)",
-            "guide": "",
-            "kind": "practical",
-            "members": [
-              {
-                "ref": "neuro-d01-t007-detail-01",
-                "title": "Find the anterior, middle and posterior cranial fossae on the internal base."
-              },
-              {
-                "ref": "neuro-d01-t007-detail-02",
-                "title": "Landmarks: crista galli, cribriform plate, lesser wing of sphenoid, sella turcica, clivus, petrous ridge, foramen magnum."
-              },
-              {
-                "ref": "neuro-d01-t007-detail-03",
-                "title": "Mark where falx, tentorium and falx cerebelli attach."
-              },
-              {
-                "ref": "neuro-d01-t007-detail-04",
-                "title": "On the dura specimen, show falx, tentorium with its incisure, falx cerebelli, diaphragma sellae and cavum trigeminale."
-              }
-            ],
-            "id": "neuro-d1-007",
-            "ref": "neuro-d01-ref007",
-            "sourceIds": [
-              "neuro-d01-ref007"
-            ],
-            "sourceRefs": [
-              "neuro-d01-ref007"
-            ]
-          },
-          {
             "title": "Practical / dissection — 152 Level 1, dural sinuses (12 + 23)",
             "guide": "",
             "kind": "practical",
@@ -17622,6 +17578,37 @@
         "title": "DAY 10: White matter, commissures and cerebrospinal fluid",
         "load": "Standard",
         "tasks": [
+          {
+            "title": "Practical / dissection — 149 Dura mater and skull fossae (20 + 18)",
+            "guide": "",
+            "kind": "practical",
+            "members": [
+              {
+                "ref": "neuro-d01-t007-detail-01",
+                "title": "Find the anterior, middle and posterior cranial fossae on the internal base."
+              },
+              {
+                "ref": "neuro-d01-t007-detail-02",
+                "title": "Landmarks: crista galli, cribriform plate, lesser wing of sphenoid, sella turcica, clivus, petrous ridge, foramen magnum."
+              },
+              {
+                "ref": "neuro-d01-t007-detail-03",
+                "title": "Mark where falx, tentorium and falx cerebelli attach."
+              },
+              {
+                "ref": "neuro-d01-t007-detail-04",
+                "title": "On the dura specimen, show falx, tentorium with its incisure, falx cerebelli, diaphragma sellae and cavum trigeminale."
+              }
+            ],
+            "id": "neuro-d1-007",
+            "ref": "neuro-d01-ref007",
+            "sourceIds": [
+              "neuro-d01-ref007"
+            ],
+            "sourceRefs": [
+              "neuro-d01-ref007"
+            ]
+          },
           {
             "title": "Dissection orientation — ALL VENTRICLES, CORPUS CALLOSUM, CSF CIRCULATION (CHECKPOINT DAY)",
             "guide": "",

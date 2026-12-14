@@ -20105,25 +20105,6 @@
             ]
           },
           {
-            "title": "Theory outline (5 min): \"Cohort studies\" or \"Case-control studies\".",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "social-d03-t010-detail-01",
-                "title": "Theory outline (5 min): \"Cohort studies\" or \"Case-control studies\"."
-              }
-            ],
-            "id": "social-d4-007",
-            "ref": "social-d03-ref010",
-            "sourceIds": [
-              "social-d03-ref010"
-            ],
-            "sourceRefs": [
-              "social-d03-ref010"
-            ]
-          },
-          {
             "title": "Recall / R1 yesterday + R3 headings from three days ago",
             "guide": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
             "kind": "drill",
@@ -20167,6 +20148,25 @@
         "title": "DAY 5: Cohort and case-control studies",
         "load": "Standard",
         "tasks": [
+          {
+            "title": "Theory outline (5 min): \"Cohort studies\" or \"Case-control studies\".",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "social-d03-t010-detail-01",
+                "title": "Theory outline (5 min): \"Cohort studies\" or \"Case-control studies\"."
+              }
+            ],
+            "id": "social-d4-007",
+            "ref": "social-d03-ref010",
+            "sourceIds": [
+              "social-d03-ref010"
+            ],
+            "sourceRefs": [
+              "social-d03-ref010"
+            ]
+          },
           {
             "title": "TOPIC 9 — Cohort studies - types, design, conducting, advantages and disadvantages of cohort studies. Potential errors in cohort studies. (Full)",
             "guide": "",
@@ -20722,6 +20722,25 @@
             "sourceIds": [
               "social-D7-RECALL"
             ]
+          },
+          {
+            "title": "RETENTION DRILL (demography focus)",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "social-d12-t010-detail-01",
+                "title": "RETENTION DRILL (demography focus)"
+              }
+            ],
+            "id": "social-d12-014",
+            "ref": "social-d12-ref010",
+            "sourceIds": [
+              "social-d12-ref010"
+            ],
+            "sourceRefs": [
+              "social-d12-ref010"
+            ]
           }
         ],
         "brief": [
@@ -21130,6 +21149,25 @@
             ],
             "sourceIds": [
               "social-D9-RECALL"
+            ]
+          },
+          {
+            "title": "RETENTION DRILL (mortality and morbidity focus)",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "social-d14-t010-detail-01",
+                "title": "RETENTION DRILL (mortality and morbidity focus)"
+              }
+            ],
+            "id": "social-d14-012",
+            "ref": "social-d14-ref010",
+            "sourceIds": [
+              "social-d14-ref010"
+            ],
+            "sourceRefs": [
+              "social-d14-ref010"
             ]
           }
         ],
@@ -21735,25 +21773,6 @@
             "sourceIds": [
               "social-D11-RECALL"
             ]
-          },
-          {
-            "title": "Theory outline (5 min): \"Primary health care\" or \"Health system models\".",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "social-d15-t007-detail-01",
-                "title": "Theory outline (5 min): \"Primary health care\" or \"Health system models\"."
-              }
-            ],
-            "id": "social-d11-011",
-            "ref": "social-d15-ref007",
-            "sourceIds": [
-              "social-d15-ref007"
-            ],
-            "sourceRefs": [
-              "social-d15-ref007"
-            ]
           }
         ],
         "brief": [
@@ -22076,25 +22095,6 @@
             ]
           },
           {
-            "title": "RETENTION DRILL (demography focus)",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "social-d12-t010-detail-01",
-                "title": "RETENTION DRILL (demography focus)"
-              }
-            ],
-            "id": "social-d12-014",
-            "ref": "social-d12-ref010",
-            "sourceIds": [
-              "social-d12-ref010"
-            ],
-            "sourceRefs": [
-              "social-d12-ref010"
-            ]
-          },
-          {
             "title": "Social Medicine cumulative practice",
             "guide": "",
             "kind": "drill",
@@ -22157,6 +22157,25 @@
         "title": "DAY 13: Health policy, primary health care and public health",
         "load": "Standard",
         "tasks": [
+          {
+            "title": "Theory outline (5 min): \"Primary health care\" or \"Health system models\".",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "social-d15-t007-detail-01",
+                "title": "Theory outline (5 min): \"Primary health care\" or \"Health system models\"."
+              }
+            ],
+            "id": "social-d11-011",
+            "ref": "social-d15-ref007",
+            "sourceIds": [
+              "social-d15-ref007"
+            ],
+            "sourceRefs": [
+              "social-d15-ref007"
+            ]
+          },
           {
             "title": "TOPIC 27 — Health policy. Priorities of health policy in developed countries. (Half)",
             "guide": "",
@@ -22681,25 +22700,6 @@
             ]
           },
           {
-            "title": "Theory outline (5 min): \"Screening\" or \"Levels of prevention\".",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "social-d11-t007-detail-01",
-                "title": "Theory outline (5 min): \"Screening\" or \"Levels of prevention\"."
-              }
-            ],
-            "id": "social-d14-010",
-            "ref": "social-d11-ref007",
-            "sourceIds": [
-              "social-d11-ref007"
-            ],
-            "sourceRefs": [
-              "social-d11-ref007"
-            ]
-          },
-          {
             "title": "Recall / R1 yesterday + R3 headings from three days ago",
             "guide": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
             "kind": "drill",
@@ -22716,25 +22716,6 @@
             ],
             "sourceIds": [
               "social-D14-RECALL"
-            ]
-          },
-          {
-            "title": "RETENTION DRILL (mortality and morbidity focus)",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "social-d14-t010-detail-01",
-                "title": "RETENTION DRILL (mortality and morbidity focus)"
-              }
-            ],
-            "id": "social-d14-012",
-            "ref": "social-d14-ref010",
-            "sourceIds": [
-              "social-d14-ref010"
-            ],
-            "sourceRefs": [
-              "social-d14-ref010"
             ]
           },
           {
@@ -23013,6 +22994,25 @@
         "title": "DAY 16: Prevention, screening, health promotion and health education",
         "load": "Standard",
         "tasks": [
+          {
+            "title": "Theory outline (5 min): \"Screening\" or \"Levels of prevention\".",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "social-d11-t007-detail-01",
+                "title": "Theory outline (5 min): \"Screening\" or \"Levels of prevention\"."
+              }
+            ],
+            "id": "social-d14-010",
+            "ref": "social-d11-ref007",
+            "sourceIds": [
+              "social-d11-ref007"
+            ],
+            "sourceRefs": [
+              "social-d11-ref007"
+            ]
+          },
           {
             "title": "TOPIC 38 — Prevention - scope and levels of prevention. Primordial prevention. Primary prevention - population and high risk strategy. (Full)",
             "guide": "",
@@ -23381,18 +23381,15 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "Prevention, screening, health promotion and health education"
+            "Prevention, screening, health promotion and health education."
           ],
           [
             "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
+            "Learn Topics 38–41, complete 40 cumulative Part II multiple-choice questions and write one practice-of-public-health theory answer."
+          ],
+          [
+            "POST-PLAN HANDOFF",
+            "After Day 16, continue with mixed multiple-choice questions, theory drills, a weak-area pass and final mocks. This is a handoff, not a seventeenth day."
           ]
         ],
         "recall": "Complete the scheduled closed-book recall before ending the day.",

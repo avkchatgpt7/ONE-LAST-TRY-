@@ -10466,6 +10466,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "micro-extra-d1-14",
+            "title": "Setup — create the Error Log, ORGANISM MAP and flashcard stack",
+            "guide": "Create the three working systems before starting new content. The ORGANISM MAP row for each organism should include Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-setup-d01",
+            "sourceRefs": [
+              "micro-setup-d01"
+            ]
+          },
+          {
             "title": "T1 — Science of microbiology; cellular vs noncellular; prokaryotes vs eukaryotes",
             "guide": "",
             "kind": "theory",
@@ -10580,7 +10590,7 @@
             ]
           },
           {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -10599,13 +10609,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d01-t010-detail-01",
-                "title": "Images: Gram+ cocci in clusters, chains and pairs; Gram- rods; ZN-positive bacilli; spore stain (terminal, central, subterminal); capsule (negative stain); hanging-drop motility; cell-wall diagram labelled from memory."
+                "ref": "micro-image-lane-d1",
+                "title": "Gram-positive cocci in clusters, chains and pairs; Gram-negative rods; Ziehl-Neelsen-positive bacilli; spore stain (terminal, central, subterminal); capsule (negative stain); hanging-drop motility; cell-wall diagram labelled from memory."
               }
             ],
             "id": "micro-d1-010",
@@ -10618,7 +10628,7 @@
             ]
           },
           {
-            "title": "Night — assigned practice",
+            "title": "Night question capture — write ten questions you cannot yet answer",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -10727,16 +10737,6 @@
             ]
           },
           {
-            "id": "micro-extra-d1-14",
-            "title": "Setup — create the Error Log, ORGANISM MAP and flashcard stack",
-            "guide": "Create the three working systems before starting new content. The ORGANISM MAP row for each organism should include Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
-            "kind": "drill",
-            "ref": "micro-setup-d01",
-            "sourceRefs": [
-              "micro-setup-d01"
-            ]
-          },
-          {
             "id": "micro-extra-d1-15",
             "title": "Evening MCQs — 25 questions from today's topics",
             "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
@@ -10754,6 +10754,16 @@
             "ref": "micro-essay-d01-01",
             "sourceRefs": [
               "micro-essay-d01-01"
+            ]
+          },
+          {
+            "id": "micro-extra-d1-17",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d01",
+            "sourceRefs": [
+              "micro-organism-map-d01"
             ]
           }
         ],
@@ -10877,26 +10887,7 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d02-t009-detail-01",
-                "title": "Review: wake recall of Day 1."
-              }
-            ],
-            "id": "micro-d2-007",
-            "ref": "micro-d02-ref009",
-            "sourceIds": [
-              "micro-d02-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref009"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -10915,13 +10906,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d02-t011-detail-01",
-                "title": "Images: streak plate with isolated colonies; colony types (S, R, mucoid); hemolysis (alpha, beta, gamma); TSI reactions; IMViC set; API strip."
+                "ref": "micro-image-lane-d2",
+                "title": "Streak plate with isolated colonies; colony types (smooth, rough, mucoid); blood-agar hemolysis (alpha, beta, gamma); triple sugar iron agar tube reactions; indole, methyl red, Voges-Proskauer and citrate tube set; an Analytical Profile Index strip; conjugation diagram (F-positive, Hfr); lytic versus lysogenic cycle; transduction types; Griffith experiment."
               }
             ],
             "id": "micro-d2-009",
@@ -11029,6 +11020,12 @@
             "ref": "micro-recall-d02-wake",
             "sourceRefs": [
               "micro-recall-d02-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d02-t009-detail-01",
+                "title": "Review: wake recall of Day 1."
+              }
             ]
           },
           {
@@ -11060,6 +11057,16 @@
             "sourceRefs": [
               "micro-essay-d02-02"
             ]
+          },
+          {
+            "id": "micro-extra-d2-16",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d02",
+            "sourceRefs": [
+              "micro-organism-map-d02"
+            ]
           }
         ],
         "brief": [
@@ -11087,26 +11094,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d03-t009-detail-01",
-                "title": "Review: wake recall of Day 2."
-              }
-            ],
-            "id": "micro-d3-002",
-            "ref": "micro-d03-ref009",
-            "sourceIds": [
-              "micro-d03-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref009"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -11125,13 +11113,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d03-t011-detail-01",
-                "title": "Images: conjugation diagram (F+, Hfr); lytic vs lysogenic cycle; transduction types; Griffith experiment; autoclave and hot-air oven labelled from memory; spore indicator strips; membrane filter."
+                "ref": "micro-image-lane-d3",
+                "title": "Complement cascade (draw all three pathways); phagocytosis stages; infection-course graph; slide agglutination (positive versus negative); Widal tube series; enzyme-linked immunosorbent assay plate."
               }
             ],
             "id": "micro-d3-004",
@@ -11284,6 +11272,12 @@
             "ref": "micro-recall-d03-wake",
             "sourceRefs": [
               "micro-recall-d03-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d03-t009-detail-01",
+                "title": "Review: wake recall of Day 2."
+              }
             ]
           },
           {
@@ -11324,6 +11318,16 @@
             "ref": "micro-essay-d03-03",
             "sourceRefs": [
               "micro-essay-d03-03"
+            ]
+          },
+          {
+            "id": "micro-extra-d3-15",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d03",
+            "sourceRefs": [
+              "micro-organism-map-d03"
             ]
           }
         ],
@@ -11371,26 +11375,7 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d04-t010-detail-01",
-                "title": "Review: wake recall of Day 3. Flashcards: Day 1."
-              }
-            ],
-            "id": "micro-d4-005",
-            "ref": "micro-d04-ref010",
-            "sourceIds": [
-              "micro-d04-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d04-ref010"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -11409,13 +11394,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d04-t012-detail-01",
-                "title": "Images: MIC tube series and microplate (read the MIC); Mueller-Hinton plate with zones; D-test; ESBL double-disk; cefoxitin zone for MRSA."
+                "ref": "micro-image-lane-d4",
+                "title": "Gell and Coombs table redrawn; T helper type 1 versus type 2 differentiation; vaccine-type chart."
               }
             ],
             "id": "micro-d4-007",
@@ -11543,6 +11528,12 @@
             "ref": "micro-recall-d04-wake",
             "sourceRefs": [
               "micro-recall-d04-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d04-t010-detail-01",
+                "title": "Review: wake recall of Day 3. Flashcards: Day 1."
+              }
             ]
           },
           {
@@ -11593,6 +11584,26 @@
             "ref": "micro-essay-d04-03",
             "sourceRefs": [
               "micro-essay-d04-03"
+            ]
+          },
+          {
+            "id": "micro-extra-d4-15",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d04",
+            "sourceRefs": [
+              "micro-organism-map-d04"
+            ]
+          },
+          {
+            "id": "micro-extra-d4-16",
+            "title": "Oral practical lane — Practicals 1, 2 and 3.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d04",
+            "sourceRefs": [
+              "micro-oral-lane-d04"
             ]
           }
         ],
@@ -11781,26 +11792,7 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d05-t010-detail-01",
-                "title": "Review: wake recall of Day 4. Flashcards: Day 2."
-              }
-            ],
-            "id": "micro-d5-012",
-            "ref": "micro-d05-ref010",
-            "sourceIds": [
-              "micro-d05-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref010"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -11819,13 +11811,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d05-t012-detail-01",
-                "title": "Images: complement cascade (draw all 3 pathways); phagocytosis stages; infection-course graph; slide agglutination (positive vs negative); Widal tube series; ELISA plate."
+                "ref": "micro-image-lane-d5",
+                "title": "Autoclave and hot-air-oven diagrams (label from memory); spore indicator strips; membrane filter; classification chart of antibiotics by target; minimum inhibitory concentration tube series and microplate; Mueller-Hinton plate with zones; D-test; extended-spectrum beta-lactamase double-disk test; cefoxitin zone for methicillin-resistant Staphylococcus aureus."
               }
             ],
             "id": "micro-d5-014",
@@ -11877,6 +11869,12 @@
             "ref": "micro-recall-d05-wake",
             "sourceRefs": [
               "micro-recall-d05-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d05-t010-detail-01",
+                "title": "Review: wake recall of Day 4. Flashcards: Day 2."
+              }
             ]
           },
           {
@@ -11927,6 +11925,26 @@
             "ref": "micro-essay-d05-03",
             "sourceRefs": [
               "micro-essay-d05-03"
+            ]
+          },
+          {
+            "id": "micro-extra-d5-18",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d05",
+            "sourceRefs": [
+              "micro-organism-map-d05"
+            ]
+          },
+          {
+            "id": "micro-extra-d5-19",
+            "title": "Oral practical lane — Practicals 4, 5 and 6.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d05",
+            "sourceRefs": [
+              "micro-oral-lane-d05"
             ]
           }
         ],
@@ -12031,26 +12049,7 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d06-t010-detail-01",
-                "title": "Review: wake recall of Day 5. Flashcards: Day 3."
-              }
-            ],
-            "id": "micro-d6-006",
-            "ref": "micro-d06-ref010",
-            "sourceIds": [
-              "micro-d06-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref010"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -12069,13 +12068,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d06-t012-detail-01",
-                "title": "Images: Th1/Th2 differentiation; S. aureus on blood agar and mannitol salt agar; coagulase tubes (positive vs negative); beta-hemolysis; bacitracin disk."
+                "ref": "micro-image-lane-d6",
+                "title": "Staphylococcus aureus on blood agar and mannitol salt agar; coagulase tubes; alpha, beta and gamma hemolysis plates; bacitracin and optochin disks; Christie-Atkins-Munch-Petersen arrowhead; bile-esculin black tube; Lancefield latex agglutination; pneumococcus Gram stain; Quellung swelling; Neisser stain; Chinese letters; Loeffler and tellurite colonies; Elek plate."
               }
             ],
             "id": "micro-d6-008",
@@ -12228,6 +12227,12 @@
             "ref": "micro-recall-d06-wake",
             "sourceRefs": [
               "micro-recall-d06-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d06-t010-detail-01",
+                "title": "Review: wake recall of Day 5. Flashcards: Day 3."
+              }
             ]
           },
           {
@@ -12279,6 +12284,26 @@
             "sourceRefs": [
               "micro-essay-d06-03"
             ]
+          },
+          {
+            "id": "micro-extra-d6-20",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d06",
+            "sourceRefs": [
+              "micro-organism-map-d06"
+            ]
+          },
+          {
+            "id": "micro-extra-d6-21",
+            "title": "Oral practical lane — Practicals 7, 8 and 9.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d06",
+            "sourceRefs": [
+              "micro-oral-lane-d06"
+            ]
           }
         ],
         "brief": [
@@ -12306,26 +12331,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d07-t009-detail-01",
-                "title": "Review: wake recall of Day 6. Flashcards: Day 4."
-              }
-            ],
-            "id": "micro-d7-002",
-            "ref": "micro-d07-ref009",
-            "sourceIds": [
-              "micro-d07-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref009"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -12344,13 +12350,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d07-t011-detail-01",
-                "title": "Images: alpha, beta and gamma hemolysis; optochin disk; CAMP arrowhead; bile-esculin black tube; Lancefield latex agglutination; pneumococcus lancet diplococci; Quellung reaction; gonococci inside PMNs."
+                "ref": "micro-image-lane-d7",
+                "title": "Bacillus anthracis Gram and M'Fadyean smears; Medusa-head colony; fir-tree gelatin; Listeria tumbling and umbrella growth; Nagler plate; box-car rods; tetanus drumstick spores; botulinum subterminal spores; pseudomembranes at colonoscopy."
               }
             ],
             "id": "micro-d7-004",
@@ -12560,6 +12566,12 @@
             "ref": "micro-recall-d07-wake",
             "sourceRefs": [
               "micro-recall-d07-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d07-t009-detail-01",
+                "title": "Review: wake recall of Day 6. Flashcards: Day 4."
+              }
             ]
           },
           {
@@ -12600,6 +12612,26 @@
             "ref": "micro-essay-d07-03",
             "sourceRefs": [
               "micro-essay-d07-03"
+            ]
+          },
+          {
+            "id": "micro-extra-d7-18",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d07",
+            "sourceRefs": [
+              "micro-organism-map-d07"
+            ]
+          },
+          {
+            "id": "micro-extra-d7-19",
+            "title": "Oral practical lane — Practicals 10, 11 and 12.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d07",
+            "sourceRefs": [
+              "micro-oral-lane-d07"
             ]
           }
         ],
@@ -12799,26 +12831,7 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d08-t010-detail-01",
-                "title": "Review: wake recall of Day 7. Flashcards: Day 5. MCQs: Day 1."
-              }
-            ],
-            "id": "micro-d8-010",
-            "ref": "micro-d08-ref010",
-            "sourceIds": [
-              "micro-d08-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref010"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -12837,13 +12850,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d08-t012-detail-01",
-                "title": "Images: meningococci in a CSF Gram; Thayer-Martin growth; oxidase test; CTA sugar tubes (glucose vs maltose); satellitism around S. aureus; Bordet-Gengou colonies; BCYE colonies; Rose Bengal test."
+                "ref": "micro-image-lane-d8",
+                "title": "Gonococci in polymorphonuclear neutrophils; meningococci in a cerebrospinal fluid Gram stain; Thayer-Martin growth; oxidase test; cystine tryptic agar sugar tubes; satellitism around Staphylococcus aureus; Bordet-Gengou colonies."
               }
             ],
             "id": "micro-d8-012",
@@ -12863,6 +12876,12 @@
             "ref": "micro-recall-d08-wake",
             "sourceRefs": [
               "micro-recall-d08-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d08-t010-detail-01",
+                "title": "Review: wake recall of Day 7. Flashcards: Day 5. MCQs: Day 1."
+              }
             ]
           },
           {
@@ -12904,6 +12923,36 @@
             "sourceRefs": [
               "micro-essay-d08-02"
             ]
+          },
+          {
+            "id": "micro-extra-d8-17",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d08",
+            "sourceRefs": [
+              "micro-organism-map-d08"
+            ]
+          },
+          {
+            "id": "micro-extra-d8-18",
+            "title": "Oral practical lane — Practicals 13, 14 and 16.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d08",
+            "sourceRefs": [
+              "micro-oral-lane-d08"
+            ]
+          },
+          {
+            "id": "micro-extra-d8-19",
+            "title": "Unknown-organism drill — Three vignettes, including a diplococcus and a fastidious organism.",
+            "guide": "Use the diagnostic algorithm, explain each test choice and log the missed differentiating feature.",
+            "kind": "drill",
+            "ref": "micro-unknown-d08",
+            "sourceRefs": [
+              "micro-unknown-d08"
+            ]
           }
         ],
         "brief": [
@@ -12931,26 +12980,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d09-t010-detail-01",
-                "title": "Review: wake recall of Day 8. Flashcards: Day 6. MCQs: Day 2."
-              }
-            ],
-            "id": "micro-d9-002",
-            "ref": "micro-d09-ref010",
-            "sourceIds": [
-              "micro-d09-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref010"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -12969,13 +12999,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d09-t012-detail-01",
-                "title": "Images: M'Fadyean smear; Medusa-head colony; fir-tree gelatin; Neisser stain; Chinese letters; Loeffler and tellurite colonies; Elek plate; Listeria tumbling and umbrella growth; Nagler plate; box-car rods."
+                "ref": "micro-image-lane-d9",
+                "title": "MacConkey agar lactose fermenters versus non-fermenters; eosin methylene blue agar green sheen; sorbitol-MacConkey agar; xylose lysine deoxycholate agar and Salmonella-Shigella agar; black-centred colonies; bismuth sulfite agar; triple sugar iron agar patterns; Widal test; Proteus swarming; Klebsiella mucoid colonies."
               }
             ],
             "id": "micro-d9-004",
@@ -13223,6 +13253,12 @@
             "ref": "micro-recall-d09-wake",
             "sourceRefs": [
               "micro-recall-d09-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d09-t010-detail-01",
+                "title": "Review: wake recall of Day 8. Flashcards: Day 6. MCQs: Day 2."
+              }
             ]
           },
           {
@@ -13273,6 +13309,36 @@
             "ref": "micro-essay-d09-02",
             "sourceRefs": [
               "micro-essay-d09-02"
+            ]
+          },
+          {
+            "id": "micro-extra-d9-21",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d09",
+            "sourceRefs": [
+              "micro-organism-map-d09"
+            ]
+          },
+          {
+            "id": "micro-extra-d9-22",
+            "title": "Oral practical lane — Practicals 15, 18 and 28.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d09",
+            "sourceRefs": [
+              "micro-oral-lane-d09"
+            ]
+          },
+          {
+            "id": "micro-extra-d9-23",
+            "title": "Unknown-organism drill — Three vignettes, including a fastidious organism and a lactose fermenter.",
+            "guide": "Use the diagnostic algorithm, explain each test choice and log the missed differentiating feature.",
+            "kind": "drill",
+            "ref": "micro-unknown-d09",
+            "sourceRefs": [
+              "micro-unknown-d09"
             ]
           }
         ],
@@ -13339,26 +13405,7 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d10-t010-detail-01",
-                "title": "Review: wake recall of Day 9. Flashcards: Day 7. MCQs: Day 3."
-              }
-            ],
-            "id": "micro-d10-004",
-            "ref": "micro-d10-ref010",
-            "sourceIds": [
-              "micro-d10-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d10-ref010"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -13377,13 +13424,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d10-t012-detail-01",
-                "title": "Images: tetanus drumstick spores; botulinum subterminal spores; pseudomembranes at colonoscopy; ZN smear grading (scanty to 3+); LJ colonies; auramine fluorescence; slit-skin smear; lepromatous vs tuberculoid histology."
+                "ref": "micro-image-lane-d10",
+                "title": "Yersinia pestis safety-pin staining; yellow colonies on thiosulfate-citrate-bile salts-sucrose agar; dark-field Vibrio; string test; Campylobacter seagull shape; Helicobacter pylori on histology; Pseudomonas pigment plate and cetrimide agar; buffered charcoal yeast extract colonies; Brucella serology (Rose Bengal)."
               }
             ],
             "id": "micro-d10-006",
@@ -13540,6 +13587,12 @@
             "ref": "micro-recall-d10-wake",
             "sourceRefs": [
               "micro-recall-d10-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t010-detail-01",
+                "title": "Review: wake recall of Day 9. Flashcards: Day 7. MCQs: Day 3."
+              }
             ]
           },
           {
@@ -13600,6 +13653,36 @@
             "ref": "micro-essay-d10-03",
             "sourceRefs": [
               "micro-essay-d10-03"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-19",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d10",
+            "sourceRefs": [
+              "micro-organism-map-d10"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-20",
+            "title": "Oral practical lane — Practicals 17, 19 and 20.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d10",
+            "sourceRefs": [
+              "micro-oral-lane-d10"
+            ]
+          },
+          {
+            "id": "micro-extra-d10-21",
+            "title": "Unknown-organism drill — Four Enterobacterales vignettes using triple sugar iron agar and the indole, methyl red, Voges-Proskauer and citrate tests.",
+            "guide": "Use the diagnostic algorithm, explain each test choice and log the missed differentiating feature.",
+            "kind": "drill",
+            "ref": "micro-unknown-d10",
+            "sourceRefs": [
+              "micro-unknown-d10"
             ]
           }
         ],
@@ -13685,26 +13768,7 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d11-t011-detail-01",
-                "title": "Review: wake recall of Day 10. Flashcards: Day 8. MCQs: Day 4."
-              }
-            ],
-            "id": "micro-d11-007",
-            "ref": "micro-d11-ref011",
-            "sourceIds": [
-              "micro-d11-ref011"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref011"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -13723,13 +13787,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d11-t013-detail-01",
-                "title": "Images: MacConkey lactose fermenter vs non-fermenter; EMB green sheen; SMAC; XLD and SS; TSI patterns (E. coli A/A with gas, Shigella K/A no gas, Salmonella K/A with H2S); bismuth sulfite; Widal; CLED urine culture."
+                "ref": "micro-image-lane-d11",
+                "title": "Ziehl-Neelsen smear grading; Lowenstein-Jensen colonies; auramine fluorescence; lepromatous versus tuberculoid histology; slit-skin smear; dark-field Treponema pallidum; chancre; Venereal Disease Research Laboratory slide test; Borrelia in blood smear; erythema migrans; Leptospira dark-field; fried-egg colony."
               }
             ],
             "id": "micro-d11-009",
@@ -13870,6 +13934,12 @@
             "ref": "micro-recall-d11-wake",
             "sourceRefs": [
               "micro-recall-d11-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t011-detail-01",
+                "title": "Review: wake recall of Day 10. Flashcards: Day 8. MCQs: Day 4."
+              }
             ]
           },
           {
@@ -13930,6 +14000,26 @@
             "ref": "micro-essay-d11-03",
             "sourceRefs": [
               "micro-essay-d11-03"
+            ]
+          },
+          {
+            "id": "micro-extra-d11-18",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d11",
+            "sourceRefs": [
+              "micro-organism-map-d11"
+            ]
+          },
+          {
+            "id": "micro-extra-d11-19",
+            "title": "Oral practical lane — Practicals 21, 22 and 23.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d11",
+            "sourceRefs": [
+              "micro-oral-lane-d11"
             ]
           }
         ],
@@ -14080,7 +14170,7 @@
             ]
           },
           {
-            "title": "Review — assigned practice",
+            "title": "Wake recall — previous-day retrieval",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -14099,7 +14189,7 @@
             ]
           },
           {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -14118,13 +14208,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d12-t011-detail-01",
-                "title": "Images: Proteus swarming; Klebsiella mucoid colonies; Y. pestis safety-pin staining; Pseudomonas pigment plate and cetrimide."
+                "ref": "micro-image-lane-d12",
+                "title": "Chlamydial inclusion; Candida germ tube; chromogenic agar colours; chlamydospores on cornmeal agar; yeast Gram stain; virus morphology panel."
               }
             ],
             "id": "micro-d12-008",
@@ -14193,6 +14283,26 @@
             "sourceRefs": [
               "micro-essay-d12-02"
             ]
+          },
+          {
+            "id": "micro-extra-d12-14",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d12",
+            "sourceRefs": [
+              "micro-organism-map-d12"
+            ]
+          },
+          {
+            "id": "micro-extra-d12-15",
+            "title": "Oral practical lane — Practicals 24, 25 and 26.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d12",
+            "sourceRefs": [
+              "micro-oral-lane-d12"
+            ]
           }
         ],
         "brief": [
@@ -14220,26 +14330,7 @@
         "load": "Checkpoint",
         "tasks": [
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d13-t010-detail-01",
-                "title": "Review: wake recall of Day 12. Flashcards: Day 10. MCQs: Day 6."
-              }
-            ],
-            "id": "micro-d13-002",
-            "ref": "micro-d13-ref010",
-            "sourceIds": [
-              "micro-d13-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref010"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -14258,13 +14349,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d13-t012-detail-01",
-                "title": "Images: TCBS yellow colonies; dark-field Vibrio; string test; Campylobacter seagull shape; H. pylori on histology; dark-field T. pallidum; chancre; VDRL slide; Borrelia in blood smear; erythema migrans; Leptospira dark-field."
+                "ref": "micro-image-lane-d13",
+                "title": "Hepatitis B serology time-course graph; liver histology with ground-glass hepatocytes; Tzanck multinucleated giant cells; herpes labialis; zoster dermatome; adenovirus conjunctivitis; owl-eye cell; atypical lymphocytes; koilocytes; wart morphology."
               }
             ],
             "id": "micro-d13-004",
@@ -14431,6 +14522,12 @@
             "ref": "micro-recall-d13-wake",
             "sourceRefs": [
               "micro-recall-d13-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t010-detail-01",
+                "title": "Review: wake recall of Day 12. Flashcards: Day 10. MCQs: Day 6."
+              }
             ]
           },
           {
@@ -14482,6 +14579,26 @@
             "sourceRefs": [
               "micro-essay-d13-02"
             ]
+          },
+          {
+            "id": "micro-extra-d13-16",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d13",
+            "sourceRefs": [
+              "micro-organism-map-d13"
+            ]
+          },
+          {
+            "id": "micro-extra-d13-17",
+            "title": "Oral practical lane — Practicals 27, 29 and 30.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d13",
+            "sourceRefs": [
+              "micro-oral-lane-d13"
+            ]
           }
         ],
         "brief": [
@@ -14509,26 +14626,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d14-t011-detail-01",
-                "title": "Review: wake recall of Day 13. Flashcards: Day 11. MCQs: Day 7."
-              }
-            ],
-            "id": "micro-d14-002",
-            "ref": "micro-d14-ref011",
-            "sourceIds": [
-              "micro-d14-ref011"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref011"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -14547,13 +14645,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d14-t013-detail-01",
-                "title": "Images: fried-egg colony; chlamydial inclusion (Giemsa or IF); Candida germ tube; CHROMagar colours; chlamydospores on cornmeal agar; India-ink cryptococcus; HBV serology time-course (acute and chronic); ground-glass hepatocytes."
+                "ref": "micro-image-lane-d14",
+                "title": "Poliomyelitis flaccid paralysis; hand-foot-and-mouth disease lesions; herpangina; cytopathic effect in cell culture; influenza virion with hemagglutinin and neuraminidase; Koplik spots; measles rash; mumps parotitis; congenital rubella signs; rotavirus wheel on electron microscopy."
               }
             ],
             "id": "micro-d14-004",
@@ -14725,6 +14823,12 @@
             "ref": "micro-recall-d14-wake",
             "sourceRefs": [
               "micro-recall-d14-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t011-detail-01",
+                "title": "Review: wake recall of Day 13. Flashcards: Day 11. MCQs: Day 7."
+              }
             ]
           },
           {
@@ -14786,6 +14890,26 @@
             "sourceRefs": [
               "micro-essay-d14-03"
             ]
+          },
+          {
+            "id": "micro-extra-d14-18",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d14",
+            "sourceRefs": [
+              "micro-organism-map-d14"
+            ]
+          },
+          {
+            "id": "micro-extra-d14-19",
+            "title": "Oral practical lane — Second pass: Red and Amber practicals among Practicals 1–10.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d14",
+            "sourceRefs": [
+              "micro-oral-lane-d14"
+            ]
           }
         ],
         "brief": [
@@ -14813,26 +14937,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d15-t011-detail-01",
-                "title": "Review: wake recall of Day 14. Flashcards: Day 12. MCQs: Day 8. Matrix sweep (+14): Days 1-2."
-              }
-            ],
-            "id": "micro-d15-002",
-            "ref": "micro-d15-ref011",
-            "sourceIds": [
-              "micro-d15-ref011"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref011"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -14851,13 +14956,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d15-t013-detail-01",
-                "title": "Images: Tzanck multinucleated giant cells; herpes labialis; zoster dermatome; adenovirus conjunctivitis; owl-eye cell; atypical lymphocytes; koilocytes; wart; poliomyelitis (flaccid paralysis); hand-foot-and-mouth lesions; herpangina; CPE in cell culture."
+                "ref": "micro-image-lane-d15",
+                "title": "Negri bodies; bullet-shaped virion; human immunodeficiency virus virion diagram; human immunodeficiency virus diagnostic algorithm; CD4 count and viral load curve; cytopathic effect versus normal monolayer; plaque assay; cerebrospinal fluid findings chart; India-ink Cryptococcus; blood-culture bottle; urine culture on cystine-lactose-electrolyte-deficient agar; Gram stain of sputum."
               }
             ],
             "id": "micro-d15-004",
@@ -15013,6 +15118,12 @@
             "ref": "micro-recall-d15-wake",
             "sourceRefs": [
               "micro-recall-d15-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t011-detail-01",
+                "title": "Review: wake recall of Day 14. Flashcards: Day 12. MCQs: Day 8. Matrix sweep (+14): Days 1-2."
+              }
             ]
           },
           {
@@ -15084,6 +15195,26 @@
             "sourceRefs": [
               "micro-essay-d15-04"
             ]
+          },
+          {
+            "id": "micro-extra-d15-17",
+            "title": "ORGANISM MAP — add today's organism rows",
+            "guide": "For every organism learned today, add Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine.",
+            "kind": "drill",
+            "ref": "micro-organism-map-d15",
+            "sourceRefs": [
+              "micro-organism-map-d15"
+            ]
+          },
+          {
+            "id": "micro-extra-d15-18",
+            "title": "Oral practical lane — Second pass: Red and Amber practicals among Practicals 11–20.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d15",
+            "sourceRefs": [
+              "micro-oral-lane-d15"
+            ]
           }
         ],
         "brief": [
@@ -15124,26 +15255,7 @@
             "id": "micro-d16-005"
           },
           {
-            "title": "Review — assigned practice",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d16-t011-detail-01",
-                "title": "Review: wake recall of Day 15. Flashcards: Day 13. MCQs: Day 9. Matrix sweep (+14): Days 3-4."
-              }
-            ],
-            "id": "micro-d16-002",
-            "ref": "micro-d16-ref011",
-            "sourceIds": [
-              "micro-d16-ref011"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref011"
-            ]
-          },
-          {
-            "title": "Matrix — assigned practice",
+            "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
             "members": [
@@ -15162,13 +15274,13 @@
             ]
           },
           {
-            "title": "Images — assigned practice",
+            "title": "Image identification — today's listed images",
             "guide": "",
             "kind": "drill",
             "members": [
               {
-                "ref": "micro-d16-t013-detail-01",
-                "title": "Images: influenza virion (HA and NA); Koplik spots; measles rash; mumps parotitis; Negri bodies; bullet-shaped rabies virion; rotavirus wheel on EM; congenital rubella signs; HIV virion labelled from memory; HIV diagnostic algorithm; CD4 and viral-load curve; CPE vs normal monolayer; plaque assay."
+                "ref": "micro-image-lane-d16",
+                "title": "Full image-set review: one image per organism group."
               }
             ],
             "id": "micro-d16-004",
@@ -15296,7 +15408,7 @@
           },
           {
             "title": "Complete ORGANISM MAP — all organisms from memory",
-            "guide": "",
+            "guide": "Write the complete ORGANISM MAP from memory, then fill gaps: Gram reaction, reservoir, key virulence factor, disease, diagnostic test, treatment and vaccine for every organism.",
             "kind": "drill",
             "id": "micro-d16-016",
             "ref": "micro-d18-ref007",
@@ -15308,8 +15420,12 @@
             ],
             "members": [
               {
-                "ref": "micro-d17-t12-moreinfo",
-                "title": "Consolidation — 6. Thread matrices: sexually transmitted infections; congenital infections; vaccines (organism, type, schedule); drug of choice by organism; biosafety levels."
+                "ref": "micro-organism-map-final-1",
+                "title": "Complete map from memory before checking notes."
+              },
+              {
+                "ref": "micro-organism-map-final-2",
+                "title": "Repair missing organisms and missing fields."
               }
             ]
           },
@@ -15359,6 +15475,12 @@
             "ref": "micro-recall-d16-wake",
             "sourceRefs": [
               "micro-recall-d16-wake"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t011-detail-01",
+                "title": "Review: wake recall of Day 15. Flashcards: Day 13. MCQs: Day 9. Matrix sweep (+14): Days 3-4."
+              }
             ]
           },
           {
@@ -15429,6 +15551,12 @@
             "ref": "micro-extra-ref-d16-21",
             "sourceRefs": [
               "micro-extra-ref-d16-21"
+            ],
+            "members": [
+              {
+                "ref": "micro-image-lane-d16",
+                "title": "Full image-set review: one image per organism group."
+              }
             ]
           },
           {
@@ -15449,6 +15577,16 @@
             "ref": "micro-extra-ref-d16-23",
             "sourceRefs": [
               "micro-extra-ref-d16-23"
+            ]
+          },
+          {
+            "id": "micro-extra-d16-23",
+            "title": "Oral practical lane — Second pass: Red and Amber practicals among Practicals 21–30, then the eight weakest practicals overall.",
+            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "kind": "lab",
+            "ref": "micro-oral-lane-d16",
+            "sourceRefs": [
+              "micro-oral-lane-d16"
             ]
           }
         ],

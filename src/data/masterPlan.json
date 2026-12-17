@@ -7,7 +7,7 @@
     "hue": "#64b5ff",
     "days": [
       {
-        "title": "DAY 1: Foundations — bone, joints and muscle structure",
+        "title": "DAY 1: FOUNDATIONS AND SHOULDER GIRDLE",
         "load": "Standard",
         "tasks": [
           {
@@ -241,7 +241,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: Shoulder joint and shoulder-girdle muscles",
+        "title": "DAY 2: SHOULDER JOINT AND ARTERIES OF THE SHOULDER",
         "load": "Standard",
         "tasks": [
           {
@@ -403,7 +403,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 3: Axilla, brachial plexus and upper-limb arteries",
+        "title": "DAY 3: ELBOW, ARM AND AXILLA",
         "load": "Standard",
         "tasks": [
           {
@@ -565,32 +565,7 @@
             "sourceRefs": [
               "anat-d03-ref009"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Axilla, brachial plexus and upper-limb arteries"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 4: CHECKPOINT 1 — Arm and elbow",
-        "load": "Checkpoint",
-        "tasks": [
+          },
           {
             "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
@@ -759,6 +734,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Axilla, brachial plexus and upper-limb arteries"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "CHECKPOINT 1 — Arm and elbow"
           ],
           [
@@ -773,11 +763,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": true
       },
       {
-        "title": "DAY 5: Forearm muscles and cubital region",
+        "title": "DAY 4: FOREARM AND WRIST",
         "load": "Standard",
         "tasks": [
           {
@@ -943,7 +933,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: Wrist, carpus and fingers",
+        "title": "DAY 5: HAND AND RADIAL NERVE CHAIN — CHECKPOINT",
         "load": "Standard",
         "tasks": [
           {
@@ -1105,7 +1095,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 7: Hand, palmar arches and os coxae",
+        "title": "DAY 6: HAND REGIONS, PELVIS AND HIP",
         "load": "Standard",
         "tasks": [
           {
@@ -1248,32 +1238,7 @@
             "sourceRefs": [
               "anat-d07-ref006"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Hand, palmar arches and os coxae"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 8: CHECKPOINT 2 — Pelvis and hip",
-        "load": "Checkpoint",
-        "tasks": [
+          },
           {
             "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
@@ -1400,6 +1365,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Hand, palmar arches and os coxae"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "CHECKPOINT 2 — Pelvis and hip"
           ],
           [
@@ -1414,11 +1394,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": true
       },
       {
-        "title": "DAY 9: Hip, thigh and iliac/femoral vessels",
+        "title": "DAY 7: HIP MUSCLES, THIGH AND GLUTEAL REGION",
         "load": "Standard",
         "tasks": [
           {
@@ -1580,7 +1560,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: Knee joint and thigh regions",
+        "title": "DAY 8: POSTERIOR THIGH, KNEE AND LEG",
         "load": "Standard",
         "tasks": [
           {
@@ -1746,7 +1726,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 11: Leg compartments and popliteal vessels",
+        "title": "DAY 9: FOOT JOINTS, POSTERIOR LEG AND LEG ARTERIES — CHECKPOINT",
         "load": "Standard",
         "tasks": [
           {
@@ -1904,32 +1884,7 @@
             "sourceRefs": [
               "anat-d11-ref006"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Leg compartments and popliteal vessels"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 12: CHECKPOINT 3 — Leg and foot joints",
-        "load": "Checkpoint",
-        "tasks": [
+          },
           {
             "title": "Recall / Anatomy spaced-recall ladder",
             "guide": "",
@@ -2075,6 +2030,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Leg compartments and popliteal vessels"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "CHECKPOINT 3 — Leg and foot joints"
           ],
           [
@@ -2089,11 +2059,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": true
       },
       {
-        "title": "DAY 13: Foot, plantar region and heart",
+        "title": "DAY 10: FOOT MUSCLES AND REGIONS, HEART INTRODUCTION",
         "load": "Standard",
         "tasks": [
           {
@@ -2255,7 +2225,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 14: Heart, pericardium and pulmonary circulation",
+        "title": "DAY 11: HEART, PERICARDIUM AND PULMONARY CIRCULATION — CHECKPOINT",
         "load": "Standard",
         "tasks": [
           {
@@ -2451,8 +2421,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 15: Aorta and venous systems",
-        "load": "Checkpoint",
+        "title": "DAY 12: AORTA, VEINS AND PRE-MOCK SELF-TEST",
+        "load": "Standard",
         "tasks": [
           {
             "title": "TOPIC 111 — Superficial and deep veins of the extremities.",
@@ -2636,7 +2606,7 @@
         "replacesRecall": true
       },
       {
-        "title": "DAY 16: FULL 45-PIN MOCK AND FINAL REPAIR",
+        "title": "DAY 13: FINAL TOPICS AND FULL 45-PIN MOCK",
         "load": "Standard",
         "tasks": [
           {
@@ -2849,7 +2819,7 @@
     "hue": "#8faeff",
     "days": [
       {
-        "title": "DAY 1: S1W1–W4 — Introductions and classroom",
+        "title": "Day 1 — Sounds, СЪМ, first sentences",
         "load": "Standard",
         "tasks": [
           {
@@ -3015,7 +2985,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: S1W5–W10 — Time, calendar, residence and rooms",
+        "title": "Day 2 — Nouns, numbers, possessives, pronouns",
         "load": "Standard",
         "tasks": [
           {
@@ -3246,7 +3216,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 3: S1W11–W14 + S2W1–W2 — Daily life and present tense",
+        "title": "Day 3 — Present tense",
         "load": "Standard",
         "tasks": [
           {
@@ -3450,32 +3420,7 @@
             "sourceRefs": [
               "bg-d05-ref001"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "S1W11–W14 + S2W1–W2 — Daily life and present tense"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 4: S2W3–W8 — Shopping, body, pain and reflexives",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "S2W3 — «В супермаркета / Колко килограма искате?»",
             "guide": "",
@@ -3686,6 +3631,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "S1W11–W14 + S2W1–W2 — Daily life and present tense"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "S2W3–W8 — Shopping, body, pain and reflexives"
           ],
           [
@@ -3700,11 +3660,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 5: S2W9–W14 — Quantities, future, dative and motion",
+        "title": "Day 4 — Body, pain, reflexives, aspect",
         "load": "Standard",
         "tasks": [
           {
@@ -3955,7 +3915,7 @@
         "replacesRecall": true
       },
       {
-        "title": "DAY 6: S3W1–W5 — Future, aspect and imperative",
+        "title": "Day 5 — Datives, future СЪМ, clauses, motion (Sem 1–2 checkpoint)",
         "load": "Standard",
         "tasks": [
           {
@@ -4237,7 +4197,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 7: S3W6–W10 — Past simple",
+        "title": "Day 6 — Future tense and aspect (D§1, D§2)",
         "load": "Standard",
         "tasks": [
           {
@@ -4456,32 +4416,7 @@
             "sourceRefs": [
               "bg-d09-ref001"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "S3W6–W10 — Past simple"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 8: S3W11–W14 — Compound imperatives and medical Bulgarian",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "S3W13 — «На легло / Вземайте лекарствата редовно!»",
             "guide": "",
@@ -4718,6 +4653,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "S3W6–W10 — Past simple"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "S3W11–W14 — Compound imperatives and medical Bulgarian"
           ],
           [
@@ -4732,12 +4682,12 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": true
       },
       {
-        "title": "DAY 9: Semester 4 W1–W2 — Medical history and past tense",
-        "load": "Checkpoint",
+        "title": "Day 7 — Past simple and imperative (D§3, D§5)",
+        "load": "Standard",
         "tasks": [
           {
             "title": "Recall / Bulgarian units — 1-, 3- and 7-day retrieval",
@@ -4921,7 +4871,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: Semester 4 W3–W4 — Reflexives and passive forms",
+        "title": "Day 8 — Past usage, compound imperative, Sem 4 Week 1",
         "load": "Standard",
         "tasks": [
           {
@@ -5106,7 +5056,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 11: Semester 4 W5–W6 — Passive voice and adverb clauses",
+        "title": "Day 9 — Medical Sem 3 and Sem 4 Week 2",
         "load": "Standard",
         "tasks": [
           {
@@ -5268,32 +5218,7 @@
             "sourceIds": [
               "bg-D12-MEDICAL-VOCAB"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Semester 4 W5–W6 — Passive voice and adverb clauses"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 12: Semester 4 W7–W8 — Bronchitis, appendicitis and grammar test",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "Recall / Bulgarian units — 1-, 3- and 7-day retrieval",
             "guide": "",
@@ -5458,6 +5383,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Semester 4 W5–W6 — Passive voice and adverb clauses"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Semester 4 W7–W8 — Bronchitis, appendicitis and grammar test"
           ],
           [
@@ -5472,11 +5412,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 13: Semester 4 W9–W10 — Perfect tenses and possessives",
+        "title": "Day 10 — Sem 4 Weeks 3–5",
         "load": "Standard",
         "tasks": [
           {
@@ -5661,7 +5601,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 14: Semester 4 W11–W12 — Reported speech and wishes",
+        "title": "Day 11 — Sem 4 Weeks 6–8",
         "load": "Standard",
         "tasks": [
           {
@@ -5846,7 +5786,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 15: Semester 4 W13 — Past perfect",
+        "title": "Day 12 — Sem 4 Weeks 9–12, present perfect cluster (D§4, D§9)",
         "load": "Standard",
         "tasks": [
           {
@@ -6004,7 +5944,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 16: Semester 4 W14–W15 — Participles, word formation and full mock viva",
+        "title": "Day 13 — Sem 4 Weeks 13–14 and final mock",
         "load": "Standard",
         "tasks": [
           {
@@ -6245,7 +6185,7 @@
     "hue": "#8ed8c8",
     "days": [
       {
-        "title": "DAY 1: Oral cavity, tongue and lymphoid tissue",
+        "title": "DAY 1: MOUTH AND SALIVARY GLANDS",
         "load": "Standard",
         "tasks": [
           {
@@ -6549,7 +6489,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: Salivary glands, pharynx and oesophagus",
+        "title": "DAY 2: SWALLOWING PATHWAY",
         "load": "Standard",
         "tasks": [
           {
@@ -6834,7 +6774,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 3: Stomach and duodenum",
+        "title": "DAY 3: INTESTINES",
         "load": "Standard",
         "tasks": [
           {
@@ -7031,32 +6971,7 @@
             "sourceRefs": [
               "organs-d04-ref008"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Stomach and duodenum"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 4: Intestine and digestive accessory organs",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "TOPIC 54 — Small intestine.",
             "guide": "",
@@ -7302,6 +7217,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Stomach and duodenum"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Intestine and digestive accessory organs"
           ],
           [
@@ -7316,11 +7246,11 @@
             }
           ]
         ],
-        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
+        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item. | Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 5: Liver, biliary tree and pancreas",
+        "title": "DAY 4: LIVER, BILE, PANCREAS, PERITONEUM",
         "load": "Standard",
         "tasks": [
           {
@@ -7594,8 +7524,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: Peritoneum and lymphoid organs — CHECKPOINT 1",
-        "load": "Checkpoint",
+        "title": "DAY 5: ENDOCRINE PANCREAS, UPPER AIRWAY, HEART SLIDES — CHECKPOINT 1",
+        "load": "Standard",
         "tasks": [
           {
             "title": "TOPIC 87 — Endocrine pancreas. Gastro-entero-pancreatic system.",
@@ -7845,7 +7775,7 @@
         "replacesRecall": true
       },
       {
-        "title": "DAY 7: Nose, nasal cavity and larynx",
+        "title": "DAY 6: LOWER AIRWAY AND PLEURA",
         "load": "Standard",
         "tasks": [
           {
@@ -8080,32 +8010,7 @@
             "sourceRefs": [
               "organs-d08-ref007"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Nose, nasal cavity and larynx"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
-        "replacesRecall": true
-      },
-      {
-        "title": "DAY 8: Trachea, bronchi, lungs and pleura",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "TOPIC 64 — Larynx - skeletal and proper muscles. Laryngeal cavity.",
             "guide": "",
@@ -8324,6 +8229,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Nose, nasal cavity and larynx"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Trachea, bronchi, lungs and pleura"
           ],
           [
@@ -8338,11 +8258,11 @@
             }
           ]
         ],
-        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
-        "replacesRecall": false
+        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item. | Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
+        "replacesRecall": true
       },
       {
-        "title": "DAY 9: Urinary system",
+        "title": "DAY 7: URINARY SYSTEM AND VESSELS",
         "load": "Standard",
         "tasks": [
           {
@@ -8627,8 +8547,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: Cardiovascular and urinary integration",
-        "load": "Checkpoint",
+        "title": "DAY 8: MALE GENITAL SYSTEM, SPERM PATHWAY — CHECKPOINT 2",
+        "load": "Standard",
         "tasks": [
           {
             "title": "TOPIC 69 — Kidney.",
@@ -8847,7 +8767,7 @@
         "replacesRecall": true
       },
       {
-        "title": "DAY 11: Male reproductive organs — CHECKPOINT 2",
+        "title": "DAY 9: FEMALE GENITAL SYSTEM",
         "load": "Standard",
         "tasks": [
           {
@@ -9075,32 +8995,7 @@
             "sourceRefs": [
               "organs-d13-ref008"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Male reproductive organs — CHECKPOINT 2"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 12: Female reproductive organs",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "TOPIC 74 — Epididymis. Seminal duct. Spermatic cord.",
             "guide": "",
@@ -9300,6 +9195,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Male reproductive organs — CHECKPOINT 2"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Female reproductive organs"
           ],
           [
@@ -9314,11 +9224,11 @@
             }
           ]
         ],
-        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
+        "recall": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item. | Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 13: Ovary and uterine tube — CHECKPOINT 3",
+        "title": "DAY 10: PERINEUM, BREAST, LYMPHOID FAMILY",
         "load": "Standard",
         "tasks": [
           {
@@ -9580,7 +9490,7 @@
         "replacesRecall": true
       },
       {
-        "title": "DAY 14: Uterus, vagina and perineum",
+        "title": "DAY 11: ENDOCRINE DAY, HORMONE AXIS",
         "load": "Standard",
         "tasks": [
           {
@@ -9792,8 +9702,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 15: Mammary gland, pituitary and pineal",
-        "load": "Checkpoint",
+        "title": "DAY 12: MASTERY AND MOCK 1",
+        "load": "Standard",
         "tasks": [
           {
             "title": "TOPIC 82 — Mammary gland.",
@@ -10058,8 +9968,8 @@
         "replacesRecall": true
       },
       {
-        "title": "DAY 16: Thyroid and suprarenal glands — FINAL MOCK",
-        "load": "Final",
+        "title": "DAY 13: FINAL CONSOLIDATION",
+        "load": "Standard",
         "tasks": [
           {
             "title": "TOPIC 85 — Thyroid gland, parathyroid glands.",
@@ -10462,7 +10372,7 @@
     "hue": "#6dc8ff",
     "days": [
       {
-        "title": "DAY 1: Structure, staining, microscopy and growth",
+        "title": "DAY 1: STRUCTURE, STAINING, STERILIZATION",
         "load": "Standard",
         "tasks": [
           {
@@ -10788,7 +10698,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: Metabolism, culture, biochemistry and genetics",
+        "title": "DAY 2: GROWTH, METABOLISM, GENETICS, CULTURE, GENERAL VIROLOGY",
         "load": "Standard",
         "tasks": [
           {
@@ -11090,7 +11000,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 3: Infection, innate defenses and antibodies",
+        "title": "DAY 3: ANTIBIOTICS AND RESISTANCE",
         "load": "Standard",
         "tasks": [
           {
@@ -11329,32 +11239,7 @@
             "sourceRefs": [
               "micro-organism-map-d03"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Infection, innate defenses and antibodies"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Retrieve the previous day's content before new learning. Revisit Red and Amber items; keep the +3 flashcard and +7 MCQ lanes on schedule.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 4: Cellular immunity, hypersensitivity, vaccines and beta-lactams",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "T24 — Antimicrobial principles; peptidoglycan-synthesis inhibitors",
             "guide": "",
@@ -11610,6 +11495,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Infection, innate defenses and antibodies"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Cellular immunity, hypersensitivity, vaccines and beta-lactams"
           ],
           [
@@ -11624,11 +11524,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Retrieve the previous day's content before new learning. Revisit Red and Amber items; keep the +3 flashcard and +7 MCQ lanes on schedule. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 5: Antimicrobials, resistance, susceptibility and sterilisation",
+        "title": "DAY 4: PATHOGENESIS AND IMMUNITY",
         "load": "Standard",
         "tasks": [
           {
@@ -11969,7 +11869,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: Staphylococci, streptococci, enterococci and diphtheria",
+        "title": "DAY 5: GRAM-POSITIVE COCCI",
         "load": "Standard",
         "tasks": [
           {
@@ -12327,7 +12227,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 7: Gram-positive rods, Listeria and clostridia",
+        "title": "DAY 6: CNS PATHOGENS",
         "load": "Standard",
         "tasks": [
           {
@@ -12633,32 +12533,7 @@
             "sourceRefs": [
               "micro-oral-lane-d07"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Gram-positive rods, Listeria and clostridia"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": true
-      },
-      {
-        "title": "DAY 8: MOCK 1 — Neisseria, Haemophilus and Bordetella",
-        "load": "Checkpoint",
-        "tasks": [
+          },
           {
             "title": "Mock 1 — 67 MCQs on Days 1–7",
             "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
@@ -12958,6 +12833,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Gram-positive rods, Listeria and clostridia"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "MOCK 1 — Neisseria, Haemophilus and Bordetella"
           ],
           [
@@ -12972,11 +12862,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": true
       },
       {
-        "title": "DAY 9: Enterobacterales",
+        "title": "DAY 7: RESPIRATORY PATHOGENS AND VACCINES",
         "load": "Standard",
         "tasks": [
           {
@@ -13363,7 +13253,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: Yersinia, Vibrio, curved rods and non-fermenters",
+        "title": "DAY 8: GRANULOMATOUS AND ZOONOTIC PATHOGENS, HYPERSENSITIVITY",
         "load": "Standard",
         "tasks": [
           {
@@ -13707,8 +13597,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 11: Mycobacteria, spirochetes and Mycoplasma",
-        "load": "Checkpoint",
+        "title": "DAY 9: ENTEROBACTERALES",
+        "load": "Standard",
         "tasks": [
           {
             "title": "P29 — Diagnosis of tuberculosis",
@@ -14021,32 +13911,7 @@
             "sourceRefs": [
               "micro-oral-lane-d11"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Mycobacteria, spirochetes and Mycoplasma"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": true
-      },
-      {
-        "title": "DAY 12: MOCK 2 — Chlamydia, fungi and virology foundations",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "Mock 2 — 67 MCQs on Theory Topics 1–68",
             "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
@@ -14289,6 +14154,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Mycobacteria, spirochetes and Mycoplasma"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "MOCK 2 — Chlamydia, fungi and virology foundations"
           ],
           [
@@ -14303,12 +14183,12 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": true
       },
       {
-        "title": "DAY 13: Hepatitis B, C, D and DNA viruses",
-        "load": "Checkpoint",
+        "title": "DAY 10: GI AND URINARY PATHOGENS, PSEUDOMONAS",
+        "load": "Standard",
         "tasks": [
           {
             "title": "Comparison matrix — today's assigned contrasts",
@@ -14603,7 +14483,7 @@
         "replacesRecall": true
       },
       {
-        "title": "DAY 14: Enteroviruses and RNA viruses",
+        "title": "DAY 11: ANAEROBES, SPIROCHETES, STI AND WOUNDS",
         "load": "Standard",
         "tasks": [
           {
@@ -14914,7 +14794,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 15: Rabies, HIV, viral diagnosis and infections by body system I",
+        "title": "DAY 12: FUNGI, HEPATITIS, HERPES, HPV",
         "load": "Standard",
         "tasks": [
           {
@@ -15219,8 +15099,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 16: MOCK 3 — Infections by body system II and final integration",
-        "load": "Checkpoint",
+        "title": "DAY 13: ENTERIC, EXANTHEM AND CNS VIRUSES, HIV, VIRAL DIAGNOSIS, BLOODSTREAM INFECTION",
+        "load": "Standard",
         "tasks": [
           {
             "title": "Mock 3 — 67 MCQs on Theory Topics 1–95",
@@ -15550,7 +15430,7 @@
     "hue": "#78baff",
     "days": [
       {
-        "title": "DAY 1: Meninges, skull fossae and venous drainage",
+        "title": "DAY 1: MENINGES, SKULL FOSSAE AND VENOUS DRAINAGE",
         "load": "Standard",
         "tasks": [
           {
@@ -15875,7 +15755,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: Cerebral arteries and spinal cord",
+        "title": "DAY 2: SPINAL CORD AND SPINAL NERVES",
         "load": "Standard",
         "tasks": [
           {
@@ -16135,8 +16015,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 3: Spinal nerves, ganglion and peripheral link",
-        "load": "Standard",
+        "title": "DAY 3: ASCENDING AND DESCENDING TRACTS",
+        "load": "Heavy",
         "tasks": [
           {
             "title": "Dissection orientation — SPINAL CORD II: GREY MATTER, WHITE MATTER, SPINAL NERVE, GANGLION (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
@@ -16371,32 +16251,7 @@
             "sourceRefs": [
               "neuro-d04-ref008"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Spinal nerves, ganglion and peripheral link"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 4: Medulla oblongata, pons and lower cranial nerves",
-        "load": "Heavy",
-        "tasks": [
+          },
           {
             "title": "Dissection orientation — MEDULLA OBLONGATA AND CRANIAL NERVES IX, X, XI, XII (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
             "guide": "",
@@ -16654,6 +16509,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Spinal nerves, ganglion and peripheral link"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Medulla oblongata, pons and lower cranial nerves"
           ],
           [
@@ -16668,11 +16538,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 5: Midbrain, eye movements and cranial nerves V/VII",
+        "title": "DAY 4: BRAINSTEM ORGANIZATION",
         "load": "Heavy",
         "tasks": [
           {
@@ -16983,7 +16853,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: Brainstem consolidation and cerebellar cortex",
+        "title": "DAY 5: MEDULLA AND PONS — CHECKPOINT",
         "load": "Standard",
         "tasks": [
           {
@@ -17200,7 +17070,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 7: Cerebellum, peduncles and fourth ventricle",
+        "title": "DAY 6: MIDBRAIN AND RETICULAR FORMATION",
         "load": "Standard",
         "tasks": [
           {
@@ -17394,32 +17264,7 @@
             "sourceRefs": [
               "neuro-d08-ref003"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Cerebellum, peduncles and fourth ventricle"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 8: Diencephalon and third ventricle",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "Dissection orientation — DIENCEPHALON: THALAMUS, EPITHALAMUS, METATHALAMUS, SUBTHALAMUS, HYPOTHALAMUS",
             "guide": "",
@@ -17638,6 +17483,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Cerebellum, peduncles and fourth ventricle"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Diencephalon and third ventricle"
           ],
           [
@@ -17652,11 +17512,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 9: Cerebral cortex, sulci and gyri",
+        "title": "DAY 7: CEREBELLUM",
         "load": "Standard",
         "tasks": [
           {
@@ -17900,7 +17760,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: White matter, commissures and cerebrospinal fluid",
+        "title": "DAY 8: CRANIAL NERVES",
         "load": "Standard",
         "tasks": [
           {
@@ -18151,8 +18011,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 11: Limbic system, fornix and association fibres",
-        "load": "Standard",
+        "title": "DAY 9: INTERNAL CAPSULE AND BASAL NUCLEI",
+        "load": "Heavy",
         "tasks": [
           {
             "title": "Dissection orientation — CORTEX MICROSCOPY, LIMBIC SYSTEM, FORNIX",
@@ -18357,32 +18217,7 @@
                 "title": "Association fibres."
               }
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Limbic system, fornix and association fibres"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 12: Internal capsule, basal nuclei and cerebral arteries",
-        "load": "Heavy",
-        "tasks": [
+          },
           {
             "title": "Dissection orientation — WHITE MATTER, INTERNAL CAPSULE, BASAL NUCLEI (HEAVY DAY, SPLIT SESSION BY DEFAULT)",
             "guide": "",
@@ -18644,6 +18479,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Limbic system, fornix and association fibres"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Internal capsule, basal nuclei and cerebral arteries"
           ],
           [
@@ -18658,11 +18508,11 @@
             }
           ]
         ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "recall": "Complete the scheduled closed-book recall before ending the day. | Complete the scheduled closed-book recall before ending the day.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 13: Ascending pathways and sensory integration",
+        "title": "DAY 10: MAJOR MOTOR AND SENSORY PATHWAYS",
         "load": "Standard",
         "tasks": [
           {
@@ -18929,7 +18779,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 14: Motor pathways — pyramidal and oculomotor",
+        "title": "DAY 11: PYRAMIDAL AND EXTRAPYRAMIDAL SYSTEMS — CHECKPOINT",
         "load": "Standard",
         "tasks": [
           {
@@ -19119,7 +18969,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 15: Auditory, vestibular and special senses",
+        "title": "DAY 12: AUDITORY, VESTIBULAR AND GAZE PATHWAYS",
         "load": "Standard",
         "tasks": [
           {
@@ -19399,7 +19249,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 16: Cranial nerve consolidation, slides and mini-mock",
+        "title": "DAY 13: FINAL PRACTICAL PASS AND MOCK",
         "load": "Standard",
         "tasks": [
           {
@@ -19931,7 +19781,7 @@
     "hue": "#a9b5c8",
     "days": [
       {
-        "title": "DAY 1: Foundations of social medicine and health",
+        "title": "Day 1: Foundations and sociological methods (Topics 1, 2, 3, 4)",
         "load": "Standard",
         "tasks": [
           {
@@ -20098,7 +19948,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: Sociological methods and data collection",
+        "title": "Day 2: Epidemiology basics and measures (Topics 5, 6, 7)",
         "load": "Standard",
         "tasks": [
           {
@@ -20292,7 +20142,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 3: Epidemiology, risk and basic measures",
+        "title": "Day 3: Study designs, part 1 (Topics 8, 9, 10)",
         "load": "Heavy",
         "tasks": [
           {
@@ -20455,32 +20305,7 @@
             "sourceIds": [
               "social-D3-RECALL"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Disease occurrence and epidemiological studies"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 4: Comparing disease occurrence and study designs",
-        "load": "Heavy",
-        "tasks": [
+          },
           {
             "title": "TOPIC 7 — Comparing disease occurrence. Absolute comparison - risk difference, attributable fraction, population attributable risk. Relative comparison - relative risk, odds ratio. (Full)",
             "guide": "",
@@ -20642,6 +20467,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Disease occurrence and epidemiological studies"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Cohort and case-control studies"
           ],
           [
@@ -20656,11 +20496,11 @@
             }
           ]
         ],
-        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
+        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule. | R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 5: Cohort and case-control studies",
+        "title": "Day 4: Experimental studies, causation, morbidity (Topics 11, 12, 19, 20)",
         "load": "Standard",
         "tasks": [
           {
@@ -20877,7 +20717,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: Experimental epidemiology and demographic approach",
+        "title": "Day 5: Demography, part 1 (Topics 13, 14, 15)",
         "load": "Standard",
         "tasks": [
           {
@@ -21078,8 +20918,8 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 7: Population structure and demographic indicators",
-        "load": "Standard",
+        "title": "Day 6: Demography, part 2: mortality and life expectancy (Topics 16, 17, 18)",
+        "load": "Heavy",
         "tasks": [
           {
             "title": "TOPIC 13 — Demographic approach to health assessment. Population size and population composition by sex and residence. Population age structure - types, dependency ratios, medical and social consequences of population aging. (Full)",
@@ -21256,32 +21096,7 @@
             "sourceRefs": [
               "social-d12-ref010"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Life expectancy and morbidity"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 8: Reproduction rates, mortality and infant mortality",
-        "load": "Heavy",
-        "tasks": [
+          },
           {
             "title": "TOPIC 15 — Population reproduction rates - Total fertility rate, Gross reproduction rate, Net reproduction rate - definitions, worldwide trends, problems. (Half)",
             "guide": "",
@@ -21492,6 +21307,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Life expectancy and morbidity"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Communicable and non-communicable disease burden"
           ],
           [
@@ -21506,11 +21336,11 @@
             }
           ]
         ],
-        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
+        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule. | R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 9: Life expectancy and morbidity",
+        "title": "Day 7: Disease burden and determinants (Topics 21, 22, 23)",
         "load": "Standard",
         "tasks": [
           {
@@ -21707,7 +21537,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: Morbidity indicators and Part I consolidation",
+        "title": "Day 8: Health systems and policy (Topics 24, 25, 26, 27)",
         "load": "Standard",
         "tasks": [
           {
@@ -22052,7 +21882,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 11: Communicable and non-communicable disease burden",
+        "title": "Day 9: Global health and primary health care (Topics 28, 29, 30)",
         "load": "Standard",
         "tasks": [
           {
@@ -22288,32 +22118,7 @@
             "sourceIds": [
               "social-D11-RECALL"
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Primary health care, hospitals and maternal health"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 12: Health systems, health care and hospital services",
-        "load": "Standard",
-        "tasks": [
+          },
           {
             "title": "TOPIC 24 — Health care system as a social system - definitions of main terms (health system, health care, medical care), objectives, evolution, reforms. WHO approach to health systems assessment. (Full)",
             "guide": "",
@@ -22651,6 +22456,21 @@
         "brief": [
           [
             "TODAY'S FOCUS",
+            "Primary health care, hospitals and maternal health"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
             "Health systems, health care and hospital services"
           ],
           [
@@ -22665,11 +22485,11 @@
             }
           ]
         ],
-        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
+        "recall": "R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule. | R1: closed-book recall of yesterday's topics. R3: headings-only flash of topics from three days ago. Log errors by topic and correct rule.",
         "replacesRecall": false
       },
       {
-        "title": "DAY 13: Health policy, primary health care and public health",
+        "title": "Day 10: Hospitals, mothers and children (Topics 31, 32, 33)",
         "load": "Standard",
         "tasks": [
           {
@@ -23000,7 +22820,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 14: Maternal, child and disability health",
+        "title": "Day 11: Special population groups (Topics 34, 35, 36)",
         "load": "Standard",
         "tasks": [
           {
@@ -23274,7 +23094,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 15: Older people, family health and inequalities",
+        "title": "Day 12: Inequalities, prevention, screening (Topics 37, 38, 39)",
         "load": "Standard",
         "tasks": [
           {
@@ -23506,7 +23326,7 @@
         "replacesRecall": true
       },
       {
-        "title": "DAY 16: Prevention, screening, health promotion and health education",
+        "title": "Day 13: Health promotion, education and closure (Topics 40, 41)",
         "load": "Standard",
         "tasks": [
           {

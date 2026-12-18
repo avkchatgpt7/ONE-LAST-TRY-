@@ -6024,7 +6024,7 @@
             ]
           },
           {
-            "title": "S4W15 — «Подготовка за изпит»",
+            "title": "S4W15 — Exam preparation is integrated into daily recall and the Day 13 mock; no separate new lesson.",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -15650,7 +15650,7 @@
             ]
           },
           {
-            "title": "TOPIC 149 — Meninges (dura mater part).",
+            "title": "TOPIC 149 — Meninges: dura mater, arachnoid and pia.",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -15665,6 +15665,18 @@
               {
                 "ref": "neuro-d01-t004-detail-03",
                 "title": "Cavum trigeminale (a dura pocket holding the trigeminal ganglion)."
+              },
+              {
+                "ref": "neuro-d02-t003-detail-01",
+                "title": "Epidural, subdural and subarachnoid spaces and what lies in each."
+              },
+              {
+                "ref": "neuro-d02-t003-detail-02",
+                "title": "Arachnoid, pia, arachnoid granulations."
+              },
+              {
+                "ref": "neuro-d02-t003-detail-03",
+                "title": "Cisterns: cerebellomedullary (cisterna magna), pontine, interpeduncular, chiasmatic, ambient, quadrigeminal, lumbar."
               }
             ],
             "id": "gotham-neuro-d01-t004",
@@ -15782,33 +15794,6 @@
             ],
             "sourceRefs": [
               "neuro-d02-ref004"
-            ]
-          },
-          {
-            "title": "TOPIC 149 — Meninges (arachnoid, pia).",
-            "guide": "",
-            "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d02-t003-detail-01",
-                "title": "Epidural, subdural and subarachnoid spaces and what lies in each."
-              },
-              {
-                "ref": "neuro-d02-t003-detail-02",
-                "title": "Arachnoid, pia, arachnoid granulations."
-              },
-              {
-                "ref": "neuro-d02-t003-detail-03",
-                "title": "Cisterns: cerebellomedullary (cisterna magna), pontine, interpeduncular, chiasmatic, ambient, quadrigeminal, lumbar."
-              }
-            ],
-            "id": "gotham-neuro-d01-t010",
-            "ref": "neuro-d02-ref003",
-            "sourceIds": [
-              "neuro-d02-ref003"
-            ],
-            "sourceRefs": [
-              "neuro-d02-ref003"
             ]
           },
           {
@@ -19246,7 +19231,7 @@
             ]
           },
           {
-            "title": "TOPIC 168 — Trigeminal nerve (V), central pathway and lesion cases.",
+            "title": "TOPIC 168 — Trigeminal nerve (V), Level 2: central pathways and lesion cases.",
             "kind": "theory",
             "guide": "Trace the central trigeminal pathway and work through lesion cases.",
             "ref": "neuro-d13-ref901",
@@ -19262,22 +19247,7 @@
               {
                 "ref": "neuro-d13-ref901-m2",
                 "title": "Lesion cases."
-              }
-            ]
-          },
-          {
-            "title": "TOPIC 168 — Trigeminal nerve (V), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d16-t006",
-            "ref": "neuro-d16-ref007",
-            "sourceIds": [
-              "neuro-d16-ref007"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref007"
-            ],
-            "members": [
+              },
               {
                 "ref": "neuro-d16-topic5-guide",
                 "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."

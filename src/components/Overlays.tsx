@@ -119,7 +119,7 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
           ))}
         </div>
 
-        <p className="mt-5 font-tech text-[10px] tracking-[0.26em] text-dim">TOP SECURED NIGHTS — HIGH SCORES</p>
+        <p className="mt-5 font-tech text-[10px] tracking-[0.26em] text-dim">TOP SECURED DAYS — HIGH SCORES</p>
         <div className="mt-2 border border-line">
           {save.records.nights.length === 0 ? (
             <p className="p-4 text-sm text-dim italic">No secured days yet. Clear all six subjects to post a score.</p>
@@ -158,7 +158,7 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
             className={`btn-press clip-notch-sm font-display font-semibold tracking-[0.16em] text-xs px-4 py-2.5 border ${armed ? "border-alarm bg-alarm/20 text-alarm" : "border-alarm/40 text-alarm/80 hover:bg-alarm/10"}`}>
             {armed ? "CONFIRM — WIPE PROGRESS, KEEP RECORDS" : "RESTART CAMPAIGN"}
           </button>
-          <p className="font-tech text-[9px] text-dim tracking-wider">SAVED LOCALLY ON THIS DEVICE · SURVIVES RELOADS & OFFLINE NIGHTS</p>
+          <p className="font-tech text-[9px] text-dim tracking-wider">SAVED LOCALLY ON THIS DEVICE · SURVIVES RELOADS & OFFLINE SESSIONS</p>
         </div>
       </div>
     </Modal>
@@ -183,7 +183,7 @@ export function VictoryOverlay({ day, d, campaign, onNext, onClose, onRecords, o
         </h2>
         <div className="mt-5 grid grid-cols-3 gap-2 max-w-md mx-auto">
           <div className="border border-line bg-panel/70 clip-notch-sm py-2.5">
-            <p className="font-tech text-[9px] text-dim tracking-widest">NIGHT XP</p>
+            <p className="font-tech text-[9px] text-dim tracking-widest">DAY XP</p>
             <p className="font-display font-bold text-xl text-ice">{d.nightXp[day - 1].toLocaleString()}</p>
           </div>
           <div className="border border-amberx/40 bg-amberx/10 clip-notch-sm py-2.5">
@@ -212,7 +212,7 @@ export function VictoryOverlay({ day, d, campaign, onNext, onClose, onRecords, o
             <>
               {day < NIGHTS && (
                 <button onClick={onNext} className="btn-press clip-notch bg-volt text-abyss font-display font-bold tracking-[0.2em] px-8 py-3.5 hover:bg-ice shadow-[0_0_30px_rgba(47,157,255,0.4)]">
-                  NEXT NIGHT ▸
+                  NEXT DAY ▸
                 </button>
               )}
               <button onClick={onClose} className="btn-press clip-notch-sm border border-line text-steel font-display font-semibold tracking-[0.18em] px-6 py-3.5 hover:border-volt/50">STAY & REVIEW</button>

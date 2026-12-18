@@ -16716,44 +16716,6 @@
             "sourceRefs": [
               "neuro-d04-ref009"
             ]
-          },
-          {
-            "title": "TOPIC 175 — Glossopharyngeal nerve (IX), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d16-t004",
-            "ref": "neuro-d16-ref005",
-            "sourceIds": [
-              "neuro-d16-ref005"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref005"
-            ],
-            "members": [
-              {
-                "ref": "neuro-d16-topic3-guide",
-                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
-              }
-            ]
-          },
-          {
-            "title": "TOPIC 176 — Vagus nerve (X), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d16-t005",
-            "ref": "neuro-d16-ref006",
-            "sourceIds": [
-              "neuro-d16-ref006"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref006"
-            ],
-            "members": [
-              {
-                "ref": "neuro-d16-topic4-guide",
-                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
-              }
-            ]
           }
         ],
         "brief": [
@@ -17082,26 +17044,6 @@
             ]
           },
           {
-            "title": "TOPIC 168 — Trigeminal nerve (V), central pathway and lesion cases.",
-            "kind": "theory",
-            "guide": "Trace the central trigeminal pathway and work through lesion cases.",
-            "ref": "neuro-d13-ref901",
-            "sourceRefs": [
-              "neuro-d13-ref901"
-            ],
-            "id": "gotham-neuro-d13-t011",
-            "members": [
-              {
-                "ref": "neuro-d13-ref901-m1",
-                "title": "Central pathway."
-              },
-              {
-                "ref": "neuro-d13-ref901-m2",
-                "title": "Lesion cases."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 172 — Facial nerve (VII), Level 2.",
             "guide": "",
             "kind": "theory",
@@ -17116,25 +17058,6 @@
             "members": [
               {
                 "ref": "neuro-d12-topic12-guide",
-                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
-              }
-            ]
-          },
-          {
-            "title": "TOPIC 168 — Trigeminal nerve (V), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d16-t006",
-            "ref": "neuro-d16-ref007",
-            "sourceIds": [
-              "neuro-d16-ref007"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref007"
-            ],
-            "members": [
-              {
-                "ref": "neuro-d16-topic5-guide",
                 "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
               }
             ]
@@ -19282,6 +19205,83 @@
             ],
             "sourceRefs": [
               "neuro-d15-ref003"
+            ]
+          },
+          {
+            "title": "TOPIC 175 — Glossopharyngeal nerve (IX), Level 2.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-neuro-d16-t004",
+            "ref": "neuro-d16-ref005",
+            "sourceIds": [
+              "neuro-d16-ref005"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref005"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic3-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
+            ]
+          },
+          {
+            "title": "TOPIC 176 — Vagus nerve (X), Level 2.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-neuro-d16-t005",
+            "ref": "neuro-d16-ref006",
+            "sourceIds": [
+              "neuro-d16-ref006"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref006"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic4-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
+            ]
+          },
+          {
+            "title": "TOPIC 168 — Trigeminal nerve (V), central pathway and lesion cases.",
+            "kind": "theory",
+            "guide": "Trace the central trigeminal pathway and work through lesion cases.",
+            "ref": "neuro-d13-ref901",
+            "sourceRefs": [
+              "neuro-d13-ref901"
+            ],
+            "id": "gotham-neuro-d13-t011",
+            "members": [
+              {
+                "ref": "neuro-d13-ref901-m1",
+                "title": "Central pathway."
+              },
+              {
+                "ref": "neuro-d13-ref901-m2",
+                "title": "Lesion cases."
+              }
+            ]
+          },
+          {
+            "title": "TOPIC 168 — Trigeminal nerve (V), Level 2.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-neuro-d16-t006",
+            "ref": "neuro-d16-ref007",
+            "sourceIds": [
+              "neuro-d16-ref007"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref007"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic5-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
             ]
           }
         ],

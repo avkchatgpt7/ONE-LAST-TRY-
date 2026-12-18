@@ -74,7 +74,7 @@ export default function App() {
     const t = Date.now();
     if (grade !== undefined && grade !== 7) {
       dispatch({ type: "assess", id, mask: grade, at: t, xp: 0 });
-      sfx("tap"); pushToast({ kind: "info", name: "RECALL QUEUED", desc: meta.day === NIGHTS ? "Saved to your final revision queue." : `This topic returns in Night ${meta.day + 1}'s recall. No extra quest added.` });
+      sfx("tap"); pushToast({ kind: "info", name: "RECALL QUEUED", desc: meta.day === NIGHTS ? "Saved to your final revision queue." : `This topic returns in Day ${meta.day + 1}'s recall. No extra quest added.` });
       return;
     }
     const chain = t < combo.until ? combo.chain + 1 : 1;
@@ -278,7 +278,7 @@ export default function App() {
       {overlay?.type === "gates" && <GateReview key={overlay.id} id={overlay.id} save={save} onClose={close} onSave={mask => { award(overlay.id, overlay.x, overlay.y, mask); setOverlay(null); }} />}
       {overlay?.type === "briefing" && <MissionBriefing save={save} onClose={close} onStart={() => start()} />}
       {overlay?.type === "install" && <InstallGuide onClose={close} />}
-      {overlay?.type === "pause" && <Modal label="Session paused" onClose={close}><div className="modal-pad pause-content"><Bat className="w-16 text-volt mb-4"/><p className="eyebrow">NIGHT {String(save.day).padStart(2, "0")} / STANDBY</p><h2>Session paused</h2><p className="sheet-intro">Your focus timer and momentum are paused. Your completed objectives stay saved.</p><div className="modal-actions"><button className="primary-control" onClick={close}><Icon name="play" size={14}/>Resume session</button><button className="secondary-control" onClick={goHome}>Command center</button></div></div></Modal>}
+      {overlay?.type === "pause" && <Modal label="Session paused" onClose={close}><div className="modal-pad pause-content"><Bat className="w-16 text-volt mb-4"/><p className="eyebrow">DAY {String(save.day).padStart(2, "0")} / STANDBY</p><h2>Session paused</h2><p className="sheet-intro">Your focus timer and momentum are paused. Your completed objectives stay saved.</p><div className="modal-actions"><button className="primary-control" onClick={close}><Icon name="play" size={14}/>Resume session</button><button className="secondary-control" onClick={goHome}>Command center</button></div></div></Modal>}
       {(overlay?.type === "night" || overlay?.type === "campaign") && (
         <VictoryOverlay
           day={overlay.day} d={d} campaign={overlay.type === "campaign"}

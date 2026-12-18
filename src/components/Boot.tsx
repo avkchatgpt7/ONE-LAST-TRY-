@@ -41,7 +41,7 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
           <img className="hero-art" src={watch} alt="The Dark Knight on a rooftop overlooking the moonlit Gotham skyline." fetchPriority="high" />
           <div className="hero-shade" />
           <div className="hero-content home-width">
-            <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> APPLIED SCIENCES DIVISION <span className="kicker-slash">/</span> PART 01</div>
+            <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> APPLIED SCIENCES DIVISION <span className="kicker-slash">/</span> DECEMBER 2026</div>
             <h1 className="entrance enter-2"><span>GOTHAM</span><strong>PROTOCOL</strong></h1>
             <p className="hero-copy entrance enter-3">Thirteen days. Six subjects. One mission.</p>
             <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-18">18 DEC</time><span className="date-rule" /><time dateTime="2026-12-30">30 DEC 2026</time></div>

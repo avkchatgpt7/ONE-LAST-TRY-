@@ -16,7 +16,7 @@ function NightCard({ save, d }: { save: Save; d: Derived }) {
         </Ring>
         <div className="flex-1 font-tech text-[11px] space-y-1.5">
           <p className="flex justify-between text-dim"><span>OBJECTIVES</span><span className="text-steel">{d.nightTasksDone[day - 1]}/{d.nightTasksTotal[day - 1]}</span></p>
-          <p className="flex justify-between text-dim"><span>TRIAGE</span><span className="text-steel">{d.triageCount[day - 1]}/5</span></p>
+          <p className="flex justify-between text-dim"><span>TRIAGE</span><span className="text-steel">{d.triageCount[day - 1]}/6</span></p>
           <p className="flex justify-between text-dim"><span>NIGHT XP</span><span className="text-ice">{d.nightXp[day - 1].toLocaleString()}</span></p>
           <p className={`font-display font-bold tracking-[0.18em] text-sm ${secured ? "text-toxin" : "text-volt"}`}>
             {secured ? "■ SECURED" : pct > 0 ? "■ IN PROGRESS" : "■ AWAITING ORDERS"}

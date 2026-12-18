@@ -43,8 +43,8 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
           <div className="hero-content home-width">
             <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> APPLIED SCIENCES DIVISION <span className="kicker-slash">/</span> PART 01</div>
             <h1 className="entrance enter-2"><span>GOTHAM</span><strong>PROTOCOL</strong></h1>
-            <p className="hero-copy entrance enter-3">Eighteen levels. Six subjects. One mission.</p>
-            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-15">15 DEC</time><span className="date-rule" /><time dateTime="2026-12-30">30 DEC 2026</time></div>
+            <p className="hero-copy entrance enter-3">Thirteen days. Six subjects. One mission.</p>
+            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-18">18 DEC</time><span className="date-rule" /><time dateTime="2026-12-30">30 DEC 2026</time></div>
             <div className="hero-actions entrance enter-4">
               <button className="deploy-button" onClick={() => onStart()}><Icon name="play" size={14} /><span>{resume ? "Resume" : "Initiate"} level {number(save.day)}</span><Icon className="deploy-arrow" name="arrow" size={17} /></button>
               <button className="brief-button" onClick={() => onPanel("briefing")}><Icon name="file" size={16} />Mission briefing</button>
@@ -55,7 +55,7 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
 
         <section className="dossier-area home-width" id="dossiers" aria-labelledby="dossiers-title">
           <div className="section-heading">
-            <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />18 levels. Six subjects. Every assigned task has its own quest.</p></div>
+            <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />13 days. Six subjects. Every assigned task has its own quest.</p></div>
             <span className="section-meta"><Icon name="layers" size={15} />06 SECTORS</span>
           </div>
           <div className="dossier-grid">
@@ -73,8 +73,8 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
         </section>
 
         <section className="operation-timeline home-width" aria-label="Campaign timeline">
-          <div className="timeline-heading"><div><Icon name="calendar" size={18} /><h2>Operation timeline</h2></div><span>{number(d.secured.filter(Boolean).length)} / {NIGHTS} LEVELS SECURED</span></div>
-          <div className="timeline-dates">{Array.from({ length: NIGHTS }, (_, i) => <button key={i} className={`${save.day === i + 1 ? "timeline-active" : ""} ${d.secured[i] ? "timeline-cleared" : ""}`} onClick={() => onStart(i + 1)} aria-label={`Open level ${i + 1}, ${dateOf(i + 1).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}`}>
+          <div className="timeline-heading"><div><Icon name="calendar" size={18} /><h2>Operation timeline</h2></div><span>{number(d.secured.filter(Boolean).length)} / {NIGHTS} DAYS SECURED</span></div>
+          <div className="timeline-dates">{Array.from({ length: NIGHTS }, (_, i) => <button key={i} className={`${save.day === i + 1 ? "timeline-active" : ""} ${d.secured[i] ? "timeline-cleared" : ""}`} onClick={() => onStart(i + 1)} aria-label={`Open day ${i + 1}, ${dateOf(i + 1).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}`}>
             <span>N{number(i + 1)}</span><strong>{dateOf(i + 1).getDate()}</strong><small>{dateOf(i + 1).toLocaleDateString("en-GB", { month: "short" }).toUpperCase()}</small>
           </button>)}</div>
         </section>

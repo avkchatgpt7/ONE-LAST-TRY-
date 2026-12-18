@@ -1,6 +1,9 @@
 .command-home{--iceblue:#57b5ff;--hairline:#26313e;background:#080c12;color:#ecf1f8;min-height:100svh;position:relative;z-index:3}
 .home-width{width:calc(100% - clamp(40px,9.5vw,168px));max-width:1510px;margin-inline:auto}
 .home-header{height:76px;background:#080b10;border-bottom:1px solid #26303a;position:relative;z-index:4}
+/* Respect the iPhone status-bar / Dynamic Island safe area in browser and installed-PWA modes. */
+.home-header{height:calc(76px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);box-sizing:border-box}
+
 .header-row{height:100%;display:flex;align-items:center}
 .wayne-lockup{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:#e5ebf4;flex-shrink:0}
 .wayne-bat{width:66px;height:44px}

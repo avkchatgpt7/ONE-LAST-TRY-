@@ -7501,6 +7501,25 @@
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
+          },
+          {
+            "title": "TOPIC 60 — Peritoneum.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-organs-d06-t004",
+            "ref": "organs-d06-ref003",
+            "sourceIds": [
+              "organs-d06-ref003"
+            ],
+            "sourceRefs": [
+              "organs-d06-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-topic60-guide",
+                "title": "Distinguish parietal and visceral layers, greater and lesser sacs, epiploic foramen, omenta, mesenteries and dependent pouches. Compare intra- and retroperitoneal organs, secondary fixation and parietal/visceral pain."
+              }
+            ]
           }
         ],
         "brief": [
@@ -7544,25 +7563,6 @@
             ],
             "sourceIds": [
               "organs-D6-RECALL"
-            ]
-          },
-          {
-            "title": "TOPIC 60 — Peritoneum.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-organs-d06-t004",
-            "ref": "organs-d06-ref003",
-            "sourceIds": [
-              "organs-d06-ref003"
-            ],
-            "sourceRefs": [
-              "organs-d06-ref003"
-            ],
-            "members": [
-              {
-                "ref": "organs-d6-topic60-guide",
-                "title": "Distinguish parietal and visceral layers, greater and lesser sacs, epiploic foramen, omenta, mesenteries and dependent pouches. Compare intra- and retroperitoneal organs, secondary fixation and parietal/visceral pain."
-              }
             ]
           },
           {
@@ -9774,6 +9774,33 @@
                 "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
               }
             ]
+          },
+          {
+            "title": "Slide 56. Pineal gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d15-t007",
+            "ref": "organs-d16-ref005",
+            "sourceIds": [
+              "organs-d16-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d16-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide9-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide9-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide9-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
           }
         ],
         "brief": [
@@ -9953,33 +9980,6 @@
               },
               {
                 "ref": "organs-d14-slide8-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 56. Pineal gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d15-t007",
-            "ref": "organs-d16-ref005",
-            "sourceIds": [
-              "organs-d16-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d16-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d14-slide9-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d14-slide9-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d14-slide9-lookalike",
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]

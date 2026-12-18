@@ -111,6 +111,23 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
           <CloseBtn onClose={onClose} />
         </div>
 
+        <div className="mt-4 border border-alarm/35 bg-alarm/5 rounded-sm p-3">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:justify-between">
+            <div className="min-w-0">
+              <p className="font-display font-semibold text-sm text-steel tracking-wide">RESET STUDY PROGRESS</p>
+              <p className="font-tech text-[10px] text-dim leading-relaxed">Clear every completed task and start again. Your saved records are kept.</p>
+            </div>
+            <button
+              type="button"
+              onClick={() => { if (armed) onReset(); else setArmed(true); }}
+              className={`btn-press clip-notch-sm min-h-11 w-full sm:w-auto shrink-0 font-display font-semibold tracking-[0.12em] text-xs px-4 py-3 border touch-manipulation ${armed ? "border-alarm bg-alarm/20 text-alarm" : "border-alarm/50 text-alarm hover:bg-alarm/10"}`}
+              aria-label={armed ? "Confirm reset and clear all task progress" : "Reset all task progress"}
+            >
+              {armed ? "TAP AGAIN TO CONFIRM RESET" : "RESET ALL TASKS"}
+            </button>
+          </div>
+        </div>
+
         <div className="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-2">
           {stats.map(s => (
             <div key={s.k} className="border border-line bg-abyss/40 clip-notch-sm px-3 py-2">
@@ -152,13 +169,7 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
           })}
         </div>
 
-        <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-line pt-4">
-          <button
-            onClick={() => { if (armed) onReset(); else setArmed(true); }}
-            onBlur={() => setArmed(false)}
-            className={`btn-press clip-notch-sm font-display font-semibold tracking-[0.16em] text-xs px-4 py-2.5 border ${armed ? "border-alarm bg-alarm/20 text-alarm" : "border-alarm/40 text-alarm/80 hover:bg-alarm/10"}`}>
-            {armed ? "CONFIRM — WIPE PROGRESS, KEEP RECORDS" : "RESTART CAMPAIGN"}
-          </button>
+        <div className="mt-5 border-t border-line pt-4">
           <p className="font-tech text-[9px] text-dim tracking-wider">SAVED LOCALLY ON THIS DEVICE · SURVIVES RELOADS & OFFLINE NIGHTS</p>
         </div>
       </div>

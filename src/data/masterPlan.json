@@ -6395,6 +6395,131 @@
             ]
           },
           {
+            "title": "TOPIC 49 — Principal salivary glands.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-organs-d02-t002",
+            "ref": "organs-d02-ref001",
+            "sourceIds": [
+              "organs-d02-ref001"
+            ],
+            "sourceRefs": [
+              "organs-d02-ref001"
+            ],
+            "members": [
+              {
+                "ref": "organs-d2-topic49-guide",
+                "title": "Trace Stensen duct to the upper second molar, Wharton duct to the sublingual caruncle and the many small sublingual ducts. Trace IX, lesser petrosal, otic and auriculotemporal to parotid; chorda tympani, lingual and submandibular ganglion to the other glands. Review epithelial buds, aplasia and arterial supply."
+              }
+            ]
+          },
+          {
+            "title": "Slide 3. Parotid gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d02-t004",
+            "ref": "organs-d02-ref003",
+            "sourceIds": [
+              "organs-d02-ref003"
+            ],
+            "sourceRefs": [
+              "organs-d02-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d2-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d2-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d2-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 4. Submandibular gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d02-t005",
+            "ref": "organs-d02-ref004",
+            "sourceIds": [
+              "organs-d02-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d02-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d2-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d2-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d2-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 5. Sublingual gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d02-t006",
+            "ref": "organs-d02-ref005",
+            "sourceIds": [
+              "organs-d02-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d02-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d2-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d2-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d2-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          }
+        ],
+        "brief": [
+          [
+            "TODAY'S FOCUS",
+            "Oral cavity, tongue and lymphoid tissue"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ]
+        ],
+        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "replacesRecall": false
+      },
+      {
+        "title": "DAY 2: SWALLOWING PATHWAY",
+        "load": "Standard",
+        "tasks": [
+          {
             "title": "TOPIC 48 — Isthmus faucium. Tonsils.",
             "guide": "",
             "kind": "theory",
@@ -6440,58 +6565,6 @@
               }
             ]
           },
-          {
-            "title": "Slide 34. Lymph node - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d01-t013",
-            "ref": "organs-d10-ref005",
-            "sourceIds": [
-              "organs-d10-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d10-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d6-slide8-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d6-slide8-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d6-slide8-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Oral cavity, tongue and lymphoid tissue"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 2: SWALLOWING PATHWAY",
-        "load": "Standard",
-        "tasks": [
           {
             "title": "Recall / 1-, 3- and 7-day topic and slide retrieval",
             "guide": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
@@ -6588,25 +6661,6 @@
             ]
           },
           {
-            "title": "TOPIC 49 — Principal salivary glands.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-organs-d02-t002",
-            "ref": "organs-d02-ref001",
-            "sourceIds": [
-              "organs-d02-ref001"
-            ],
-            "sourceRefs": [
-              "organs-d02-ref001"
-            ],
-            "members": [
-              {
-                "ref": "organs-d2-topic49-guide",
-                "title": "Trace Stensen duct to the upper second molar, Wharton duct to the sublingual caruncle and the many small sublingual ducts. Trace IX, lesser petrosal, otic and auriculotemporal to parotid; chorda tympani, lingual and submandibular ganglion to the other glands. Review epithelial buds, aplasia and arterial supply."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 50 — Pharynx.",
             "guide": "",
             "kind": "theory",
@@ -6622,87 +6676,6 @@
               {
                 "ref": "organs-d2-topic50-guide",
                 "title": "Compare naso-, oro- and laryngopharynx. Identify constrictors, longitudinal muscles, Killian triangle and piriform recesses; explain swallowing. Stylopharyngeus is IX, other pharyngeal muscles mainly X. Contrast respiratory and stratified squamous linings."
-              }
-            ]
-          },
-          {
-            "title": "Slide 3. Parotid gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d02-t004",
-            "ref": "organs-d02-ref003",
-            "sourceIds": [
-              "organs-d02-ref003"
-            ],
-            "sourceRefs": [
-              "organs-d02-ref003"
-            ],
-            "members": [
-              {
-                "ref": "organs-d2-slide4-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d2-slide4-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d2-slide4-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 4. Submandibular gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d02-t005",
-            "ref": "organs-d02-ref004",
-            "sourceIds": [
-              "organs-d02-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d02-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d2-slide5-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d2-slide5-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d2-slide5-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 5. Sublingual gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d02-t006",
-            "ref": "organs-d02-ref005",
-            "sourceIds": [
-              "organs-d02-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d02-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d2-slide6-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d2-slide6-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d2-slide6-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
           },
@@ -6748,6 +6721,52 @@
               },
               {
                 "ref": "organs-d2-slide11-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "TOPIC 52 — Stomach.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-organs-d03-t002",
+            "ref": "organs-d03-ref002",
+            "sourceIds": [
+              "organs-d03-ref002"
+            ],
+            "sourceRefs": [
+              "organs-d03-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d3-topic52-guide",
+                "title": "Identify cardia, fundus, body, antrum and pylorus. Explain rotation, anterior left vagus and formation of the greater omentum/lesser sac. Trace both gastric, gastro-omental and short gastric vessels, vagal trunks, celiac plexus and lymph. Relate pyloric stenosis and posterior ulcer to anatomy."
+              }
+            ]
+          },
+          {
+            "title": "Slide 8. Stomach - pylor - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d03-t005",
+            "ref": "organs-d03-ref006",
+            "sourceIds": [
+              "organs-d03-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d03-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d3-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d3-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d3-slide5-lookalike",
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
@@ -6930,25 +6949,6 @@
             ]
           },
           {
-            "title": "TOPIC 52 — Stomach.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-organs-d03-t002",
-            "ref": "organs-d03-ref002",
-            "sourceIds": [
-              "organs-d03-ref002"
-            ],
-            "sourceRefs": [
-              "organs-d03-ref002"
-            ],
-            "members": [
-              {
-                "ref": "organs-d3-topic52-guide",
-                "title": "Identify cardia, fundus, body, antrum and pylorus. Explain rotation, anterior left vagus and formation of the greater omentum/lesser sac. Trace both gastric, gastro-omental and short gastric vessels, vagal trunks, celiac plexus and lymph. Relate pyloric stenosis and posterior ulcer to anatomy."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 53 — Duodenum.",
             "guide": "",
             "kind": "theory",
@@ -6990,33 +6990,6 @@
               },
               {
                 "ref": "organs-d3-slide4-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 8. Stomach - pylor - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d03-t005",
-            "ref": "organs-d03-ref006",
-            "sourceIds": [
-              "organs-d03-ref006"
-            ],
-            "sourceRefs": [
-              "organs-d03-ref006"
-            ],
-            "members": [
-              {
-                "ref": "organs-d3-slide5-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d3-slide5-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d3-slide5-lookalike",
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
@@ -7673,87 +7646,6 @@
             ]
           },
           {
-            "title": "Slide 31. Spleen - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d06-t006",
-            "ref": "organs-d10-ref002",
-            "sourceIds": [
-              "organs-d10-ref002"
-            ],
-            "sourceRefs": [
-              "organs-d10-ref002"
-            ],
-            "members": [
-              {
-                "ref": "organs-d6-slide5-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d6-slide5-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d6-slide5-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 32. Spleen - Azan.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d06-t007",
-            "ref": "organs-d10-ref003",
-            "sourceIds": [
-              "organs-d10-ref003"
-            ],
-            "sourceRefs": [
-              "organs-d10-ref003"
-            ],
-            "members": [
-              {
-                "ref": "organs-d6-slide6-stain",
-                "title": "Stain: Azan."
-              },
-              {
-                "ref": "organs-d6-slide6-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d6-slide6-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 33. Thymus - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d06-t008",
-            "ref": "organs-d10-ref004",
-            "sourceIds": [
-              "organs-d10-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d10-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d6-slide7-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d6-slide7-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d6-slide7-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 61 — Respiratory system - general review and growth. (8 min)",
             "guide": "",
             "kind": "theory",
@@ -7887,6 +7779,60 @@
               },
               {
                 "ref": "organs-d7-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 27. Heart - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d09-t011",
+            "ref": "organs-d09-ref004",
+            "sourceIds": [
+              "organs-d09-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d09-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-slide2-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d10-slide2-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d10-slide2-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 28. Heart - impulse conducting tissue - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d09-t012",
+            "ref": "organs-d09-ref005",
+            "sourceIds": [
+              "organs-d09-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d09-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d10-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d10-slide3-lookalike",
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
@@ -8472,60 +8418,6 @@
             ]
           },
           {
-            "title": "Slide 27. Heart - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d09-t011",
-            "ref": "organs-d09-ref004",
-            "sourceIds": [
-              "organs-d09-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d09-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d10-slide2-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d10-slide2-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d10-slide2-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 28. Heart - impulse conducting tissue - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d09-t012",
-            "ref": "organs-d09-ref005",
-            "sourceIds": [
-              "organs-d09-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d09-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d10-slide3-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d10-slide3-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d10-slide3-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 69 — Kidney.",
             "guide": "",
             "kind": "theory",
@@ -8579,6 +8471,141 @@
               {
                 "ref": "organs-d10-topic8-guide",
                 "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
+            ]
+          },
+          {
+            "title": "Slide 36. Kidney - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d10-t003",
+            "ref": "organs-d11-ref004",
+            "sourceIds": [
+              "organs-d11-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d11-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d9-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d9-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 37. Ureter - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d10-t004",
+            "ref": "organs-d11-ref005",
+            "sourceIds": [
+              "organs-d11-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d11-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d9-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d9-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 38. Urinary bladder - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d10-t005",
+            "ref": "organs-d11-ref006",
+            "sourceIds": [
+              "organs-d11-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d11-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d9-slide8-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d9-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d9-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 29. Aorta - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d11-t001",
+            "ref": "organs-d09-ref006",
+            "sourceIds": [
+              "organs-d09-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d09-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d10-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d10-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 30. Artery and vein - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d11-t002",
+            "ref": "organs-d09-ref007",
+            "sourceIds": [
+              "organs-d09-ref007"
+            ],
+            "sourceRefs": [
+              "organs-d09-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d10-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d10-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d10-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
           }
@@ -8665,87 +8692,6 @@
             ]
           },
           {
-            "title": "Slide 36. Kidney - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d10-t003",
-            "ref": "organs-d11-ref004",
-            "sourceIds": [
-              "organs-d11-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d11-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d9-slide6-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d9-slide6-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d9-slide6-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 37. Ureter - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d10-t004",
-            "ref": "organs-d11-ref005",
-            "sourceIds": [
-              "organs-d11-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d11-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d9-slide7-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d9-slide7-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d9-slide7-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 38. Urinary bladder - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d10-t005",
-            "ref": "organs-d11-ref006",
-            "sourceIds": [
-              "organs-d11-ref006"
-            ],
-            "sourceRefs": [
-              "organs-d11-ref006"
-            ],
-            "members": [
-              {
-                "ref": "organs-d9-slide8-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d9-slide8-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d9-slide8-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 72 — Genitals - general review and growth. (8 min)",
             "guide": "",
             "kind": "theory",
@@ -8818,6 +8764,114 @@
               {
                 "ref": "organs-d11-topic8-guide",
                 "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
+              }
+            ]
+          },
+          {
+            "title": "Slide 39. Testis - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d11-t007",
+            "ref": "organs-d12-ref005",
+            "sourceIds": [
+              "organs-d12-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d12-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d11-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d11-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 40. Testis - Azan.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d11-t008",
+            "ref": "organs-d12-ref006",
+            "sourceIds": [
+              "organs-d12-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d12-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-slide5-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d11-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d11-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 41. Ductus deferens - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d12-t002",
+            "ref": "organs-d12-ref007",
+            "sourceIds": [
+              "organs-d12-ref007"
+            ],
+            "sourceRefs": [
+              "organs-d12-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d11-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d11-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 42. Prostate gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d12-t004",
+            "ref": "organs-d13-ref004",
+            "sourceIds": [
+              "organs-d13-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d13-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d11-slide9-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d11-slide9-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d11-slide9-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
           }
@@ -8984,168 +9038,6 @@
             ]
           },
           {
-            "title": "Slide 29. Aorta - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d11-t001",
-            "ref": "organs-d09-ref006",
-            "sourceIds": [
-              "organs-d09-ref006"
-            ],
-            "sourceRefs": [
-              "organs-d09-ref006"
-            ],
-            "members": [
-              {
-                "ref": "organs-d10-slide4-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d10-slide4-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d10-slide4-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 30. Artery and vein - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d11-t002",
-            "ref": "organs-d09-ref007",
-            "sourceIds": [
-              "organs-d09-ref007"
-            ],
-            "sourceRefs": [
-              "organs-d09-ref007"
-            ],
-            "members": [
-              {
-                "ref": "organs-d10-slide5-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d10-slide5-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d10-slide5-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 39. Testis - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d11-t007",
-            "ref": "organs-d12-ref005",
-            "sourceIds": [
-              "organs-d12-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d12-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d11-slide4-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d11-slide4-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d11-slide4-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 40. Testis - Azan.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d11-t008",
-            "ref": "organs-d12-ref006",
-            "sourceIds": [
-              "organs-d12-ref006"
-            ],
-            "sourceRefs": [
-              "organs-d12-ref006"
-            ],
-            "members": [
-              {
-                "ref": "organs-d11-slide5-stain",
-                "title": "Stain: Azan."
-              },
-              {
-                "ref": "organs-d11-slide5-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d11-slide5-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 41. Ductus deferens - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d12-t002",
-            "ref": "organs-d12-ref007",
-            "sourceIds": [
-              "organs-d12-ref007"
-            ],
-            "sourceRefs": [
-              "organs-d12-ref007"
-            ],
-            "members": [
-              {
-                "ref": "organs-d11-slide6-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d11-slide6-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d11-slide6-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 42. Prostate gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d12-t004",
-            "ref": "organs-d13-ref004",
-            "sourceIds": [
-              "organs-d13-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d13-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d11-slide9-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d11-slide9-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d11-slide9-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 77 — Ovary.",
             "guide": "",
             "kind": "theory",
@@ -9220,6 +9112,141 @@
                 "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
               }
             ]
+          },
+          {
+            "title": "Slide 44. Ovary - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d13-t003",
+            "ref": "organs-d14-ref004",
+            "sourceIds": [
+              "organs-d14-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d14-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d12-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d12-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 45. Ovary - Azan.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d13-t004",
+            "ref": "organs-d14-ref005",
+            "sourceIds": [
+              "organs-d14-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d14-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-slide8-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d12-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d12-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 46. Uterine tube - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d13-t005",
+            "ref": "organs-d14-ref006",
+            "sourceIds": [
+              "organs-d14-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d14-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d12-slide9-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d12-slide9-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d12-slide9-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 47. Uterus - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d14-t002",
+            "ref": "organs-d14-ref007",
+            "sourceIds": [
+              "organs-d14-ref007"
+            ],
+            "sourceRefs": [
+              "organs-d14-ref007"
+            ],
+            "members": [
+              {
+                "ref": "organs-d13-slide6-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d13-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d13-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 48. Vagina - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d14-t005",
+            "ref": "organs-d15-ref004",
+            "sourceIds": [
+              "organs-d15-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d15-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d13-slide10-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d13-slide10-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d13-slide10-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
           }
         ],
         "brief": [
@@ -9261,6 +9288,114 @@
         "title": "DAY 10: PERINEUM, BREAST, LYMPHOID FAMILY",
         "load": "Standard",
         "tasks": [
+          {
+            "title": "Slide 34. Lymph node - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d01-t013",
+            "ref": "organs-d10-ref005",
+            "sourceIds": [
+              "organs-d10-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d10-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-slide8-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d6-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d6-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 31. Spleen - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d06-t006",
+            "ref": "organs-d10-ref002",
+            "sourceIds": [
+              "organs-d10-ref002"
+            ],
+            "sourceRefs": [
+              "organs-d10-ref002"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d6-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d6-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 32. Spleen - Azan.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d06-t007",
+            "ref": "organs-d10-ref003",
+            "sourceIds": [
+              "organs-d10-ref003"
+            ],
+            "sourceRefs": [
+              "organs-d10-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-slide6-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d6-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d6-slide6-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 33. Thymus - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d06-t008",
+            "ref": "organs-d10-ref004",
+            "sourceIds": [
+              "organs-d10-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d10-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d6-slide7-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d6-slide7-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d6-slide7-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
           {
             "title": "Recall / 1-, 3- and 7-day topic and slide retrieval",
             "guide": "Closed-book recall of the previous day, three days ago and seven days ago. Clear at least one Return-list item.",
@@ -9426,87 +9561,6 @@
             ]
           },
           {
-            "title": "Slide 44. Ovary - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d13-t003",
-            "ref": "organs-d14-ref004",
-            "sourceIds": [
-              "organs-d14-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d14-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d12-slide7-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d12-slide7-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d12-slide7-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 45. Ovary - Azan.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d13-t004",
-            "ref": "organs-d14-ref005",
-            "sourceIds": [
-              "organs-d14-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d14-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d12-slide8-stain",
-                "title": "Stain: Azan."
-              },
-              {
-                "ref": "organs-d12-slide8-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d12-slide8-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 46. Uterine tube - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d13-t005",
-            "ref": "organs-d14-ref006",
-            "sourceIds": [
-              "organs-d14-ref006"
-            ],
-            "sourceRefs": [
-              "organs-d14-ref006"
-            ],
-            "members": [
-              {
-                "ref": "organs-d12-slide9-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d12-slide9-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d12-slide9-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 81 — Perineum. Muscles and fascias.",
             "guide": "",
             "kind": "theory",
@@ -9646,60 +9700,6 @@
             ]
           },
           {
-            "title": "Slide 47. Uterus - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d14-t002",
-            "ref": "organs-d14-ref007",
-            "sourceIds": [
-              "organs-d14-ref007"
-            ],
-            "sourceRefs": [
-              "organs-d14-ref007"
-            ],
-            "members": [
-              {
-                "ref": "organs-d13-slide6-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d13-slide6-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d13-slide6-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 48. Vagina - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d14-t005",
-            "ref": "organs-d15-ref004",
-            "sourceIds": [
-              "organs-d15-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d15-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d13-slide10-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d13-slide10-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d13-slide10-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
             "title": "TOPIC 83 — Pituitary gland.",
             "guide": "",
             "kind": "theory",
@@ -9798,6 +9798,168 @@
               },
               {
                 "ref": "organs-d14-slide9-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 49. Mammary gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d15-t002",
+            "ref": "organs-d15-ref005",
+            "sourceIds": [
+              "organs-d15-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d15-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide3-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 50. Mammary gland, lactating and non-lactating - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d15-t003",
+            "ref": "organs-d15-ref006",
+            "sourceIds": [
+              "organs-d15-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d15-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 51. Hypophysis - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d15-t006",
+            "ref": "organs-d16-ref004",
+            "sourceIds": [
+              "organs-d16-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d16-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide8-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide8-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide8-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 52. Thyroid gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d16-t002",
+            "ref": "organs-d16-ref006",
+            "sourceIds": [
+              "organs-d16-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d16-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d15-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d15-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d15-slide3-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 53. Suprarenal gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d16-t004",
+            "ref": "organs-d17-ref003",
+            "sourceIds": [
+              "organs-d17-ref003"
+            ],
+            "sourceRefs": [
+              "organs-d17-ref003"
+            ],
+            "members": [
+              {
+                "ref": "organs-d15-slide5-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d15-slide5-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d15-slide5-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 54. Suprarenal gland - Azan.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d16-t005",
+            "ref": "organs-d17-ref004",
+            "sourceIds": [
+              "organs-d17-ref004"
+            ],
+            "sourceRefs": [
+              "organs-d17-ref004"
+            ],
+            "members": [
+              {
+                "ref": "organs-d15-slide6-stain",
+                "title": "Stain: Azan."
+              },
+              {
+                "ref": "organs-d15-slide6-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d15-slide6-lookalike",
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
@@ -9901,87 +10063,6 @@
             ],
             "sourceRefs": [
               "organs-d16-ref008"
-            ]
-          },
-          {
-            "title": "Slide 49. Mammary gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d15-t002",
-            "ref": "organs-d15-ref005",
-            "sourceIds": [
-              "organs-d15-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d15-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d14-slide3-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d14-slide3-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d14-slide3-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 50. Mammary gland, lactating and non-lactating - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d15-t003",
-            "ref": "organs-d15-ref006",
-            "sourceIds": [
-              "organs-d15-ref006"
-            ],
-            "sourceRefs": [
-              "organs-d15-ref006"
-            ],
-            "members": [
-              {
-                "ref": "organs-d14-slide4-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d14-slide4-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d14-slide4-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 51. Hypophysis - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d15-t006",
-            "ref": "organs-d16-ref004",
-            "sourceIds": [
-              "organs-d16-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d16-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d14-slide8-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d14-slide8-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d14-slide8-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
             ]
           }
         ],
@@ -10238,87 +10319,6 @@
             ],
             "sourceRefs": [
               "organs-d17-ref006"
-            ]
-          },
-          {
-            "title": "Slide 52. Thyroid gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d16-t002",
-            "ref": "organs-d16-ref006",
-            "sourceIds": [
-              "organs-d16-ref006"
-            ],
-            "sourceRefs": [
-              "organs-d16-ref006"
-            ],
-            "members": [
-              {
-                "ref": "organs-d15-slide3-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d15-slide3-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d15-slide3-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 53. Suprarenal gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d16-t004",
-            "ref": "organs-d17-ref003",
-            "sourceIds": [
-              "organs-d17-ref003"
-            ],
-            "sourceRefs": [
-              "organs-d17-ref003"
-            ],
-            "members": [
-              {
-                "ref": "organs-d15-slide5-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d15-slide5-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d15-slide5-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 54. Suprarenal gland - Azan.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d16-t005",
-            "ref": "organs-d17-ref004",
-            "sourceIds": [
-              "organs-d17-ref004"
-            ],
-            "sourceRefs": [
-              "organs-d17-ref004"
-            ],
-            "members": [
-              {
-                "ref": "organs-d15-slide6-stain",
-                "title": "Stain: Azan."
-              },
-              {
-                "ref": "organs-d15-slide6-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d15-slide6-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
             ]
           }
         ],
@@ -19252,6 +19252,45 @@
                 "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
               }
             ]
+          },
+          {
+            "title": "TOPIC 147 — Pyramidal system and oculomotor part.",
+            "guide": "",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d15-t003-detail-01",
+                "title": "Area 4, corona radiata, capsule, cerebral peduncle, pons, medullary pyramid, decussation, lateral corticospinal tract."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-02",
+                "title": "Anterior corticospinal tract."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-03",
+                "title": "Corticonuclear fibres and bilateral innervation."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-04",
+                "title": "Upper vs lower motor neuron signs."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-05",
+                "title": "Frontal eye field (area 8), superior colliculus, PPRF, MLF, nuclei of III, IV, VI."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-06",
+                "title": "Pupillary light reflex, accommodation, vestibulo-ocular reflex."
+              }
+            ],
+            "id": "gotham-neuro-d14-t007",
+            "ref": "neuro-d15-ref003",
+            "sourceIds": [
+              "neuro-d15-ref003"
+            ],
+            "sourceRefs": [
+              "neuro-d15-ref003"
+            ]
           }
         ],
         "brief": [
@@ -19333,45 +19372,6 @@
             ],
             "sourceRefs": [
               "neuro-d15-ref008"
-            ]
-          },
-          {
-            "title": "TOPIC 147 — Pyramidal system and oculomotor part.",
-            "guide": "",
-            "kind": "theory",
-            "members": [
-              {
-                "ref": "neuro-d15-t003-detail-01",
-                "title": "Area 4, corona radiata, capsule, cerebral peduncle, pons, medullary pyramid, decussation, lateral corticospinal tract."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-02",
-                "title": "Anterior corticospinal tract."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-03",
-                "title": "Corticonuclear fibres and bilateral innervation."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-04",
-                "title": "Upper vs lower motor neuron signs."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-05",
-                "title": "Frontal eye field (area 8), superior colliculus, PPRF, MLF, nuclei of III, IV, VI."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-06",
-                "title": "Pupillary light reflex, accommodation, vestibulo-ocular reflex."
-              }
-            ],
-            "id": "gotham-neuro-d14-t007",
-            "ref": "neuro-d15-ref003",
-            "sourceIds": [
-              "neuro-d15-ref003"
-            ],
-            "sourceRefs": [
-              "neuro-d15-ref003"
             ]
           },
           {

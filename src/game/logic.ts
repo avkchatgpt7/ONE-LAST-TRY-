@@ -262,17 +262,17 @@ export function derive(s: Save): Derived {
 export interface Badge { id: string; name: string; desc: string; test: (d: Derived, s: Save) => boolean }
 export const BADGES: Badge[] = [
   { id: "first", name: "FIRST STRIKE", desc: "Secure your first objective.", test: d => d.doneCount >= 1 },
-  { id: "sector", name: "SECTOR SECURED", desc: "Clear every quest of one subject in a night.", test: d => SUBJECTS.some(su => d.sector[su.id].some(x => x.secured)) },
-  { id: "night1", name: "CLEAN SWEEP", desc: "Fully secure a night — all five sectors plus triage.", test: d => d.secured.some(Boolean) },
+  { id: "sector", name: "SECTOR SECURED", desc: "Clear every quest of one subject in a mission day.", test: d => SUBJECTS.some(su => d.sector[su.id].some(x => x.secured)) },
+  { id: "night1", name: "CLEAN SWEEP", desc: "Fully secure a mission day — all six subjects.", test: d => d.secured.some(Boolean) },
   { id: "prac10", name: "HANDS OF STEEL", desc: "Complete 10 practicals or labs.", test: d => ((d.kindCount.practical || 0) + (d.kindCount.lab || 0)) >= 10 },
   { id: "slide15", name: "EVIDENCE LOCKER", desc: "Identify 15 slides.", test: d => (d.kindCount.slide || 0) >= 15 },
   { id: "exam5", name: "TRIAL BY FIRE", desc: "Pass 5 checkpoints or mocks.", test: d => (d.kindCount.exam || 0) >= 5 },
-  { id: "streak3", name: "THREE NIGHT PATROL", desc: "Secure 3 consecutive nights.", test: d => Math.max(d.bestRun, 0) >= 3 },
-  { id: "streak7", name: "WEEK OF SHADOWS", desc: "Secure 7 consecutive nights.", test: d => d.bestRun >= 7 },
+  { id: "streak2", name: "TWO-DAY SWEEP", desc: "Secure both mission days consecutively.", test: d => Math.max(d.bestRun, 0) >= 2 },
+  
   { id: "tasks100", name: "CENTURION", desc: "Secure 100 objectives.", test: d => d.doneCount >= 100 },
   { id: "half", name: "THE LONG HALLOWEEN", desc: `Secure half the campaign (${Math.floor(TOTAL_TASKS / 2)} objectives).`, test: d => d.doneCount >= Math.floor(TOTAL_TASKS / 2) },
   { id: "vigil", name: "NIGHT WATCH", desc: "Log 2 hours of focused vigil.", test: (_d, s) => s.vigil >= 7200 },
-  { id: "legend", name: "LEGEND OF GOTHAM", desc: `Secure all ${NIGHTS} nights. The city is safe.`, test: d => d.campaignDone },
+  { id: "legend", name: "LEGEND OF GOTHAM", desc: `Secure all ${NIGHTS} mission days. Mission complete.`, test: d => d.campaignDone },
 ];
 
 export function unlockedBadges(d: Derived, s: Save): string[] {

@@ -14,7 +14,6 @@ import "./home.css";
 import "./study.css";
 import { audioInit, setMuted, sfx } from "./game/audio";
 import { bigBurst, burst, prefersReducedMotion } from "./game/fx";
-import CloudSync from "./components/CloudSync";
 
 type Overlay = { type: HomePanel | "pause" } | { type: "night" | "campaign"; day: number } | { type: "gates"; id: string; x: number; y: number } | null;
 
@@ -67,7 +66,6 @@ export default function App() {
   }, [toast]);
 
   const subject = SUBJECTS.find(s => s.id === sid) ?? SUBJECTS[0];
-  const applyCloudSave = useCallback((remote: typeof save) => dispatch({ type: "hydrate", save: remote }), []);
 
   const award = useCallback((id: string, x: number, y: number, grade?: number) => {
     const meta = TASK_INDEX.get(id);
@@ -290,7 +288,6 @@ export default function App() {
           onReset={resetCampaign}
         />
       )}
-      <CloudSync save={save} onRemote={applyCloudSave} />
       <ToastView toast={toast} />
     </div>
   );

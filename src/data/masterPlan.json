@@ -10386,63 +10386,6 @@
             ]
           },
           {
-            "title": "T1 — Science of microbiology; cellular vs noncellular; prokaryotes vs eukaryotes",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d01-t002",
-            "ref": "micro-d01-ref001",
-            "sourceIds": [
-              "micro-d01-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-1-guide",
-                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
-              }
-            ]
-          },
-          {
-            "title": "T2 — Ribosomes, nucleoid, cytoplasmic membrane",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d01-t004",
-            "ref": "micro-d01-ref003",
-            "sourceIds": [
-              "micro-d01-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-2-guide",
-                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
-              }
-            ]
-          },
-          {
-            "title": "T4 — Capsule, glycocalyx, slime, flagella, pili, endospores",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d01-t006",
-            "ref": "micro-d01-ref007",
-            "sourceIds": [
-              "micro-d01-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-4-guide",
-                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
-              }
-            ]
-          },
-          {
             "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
@@ -10497,96 +10440,6 @@
             ],
             "sourceRefs": [
               "micro-d01-ref012"
-            ]
-          },
-          {
-            "title": "T5 — Taxonomy",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d01-t011",
-            "ref": "micro-d02-ref001",
-            "sourceIds": [
-              "micro-d02-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d1-t13-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T6 — Classification of medically important bacteria (start the ORGANISM MAP: Gram, shape, oxygen need, special groups)",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d01-t012",
-            "ref": "micro-d02-ref002",
-            "sourceIds": [
-              "micro-d02-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-6-guide",
-                "title": "Explain the phases on a supplied bacterial growth curve. Compare nutritional roles, respiration and fermentation conceptually."
-              }
-            ]
-          },
-          {
-            "title": "T7 — Growth and reproduction",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d01-t013",
-            "ref": "micro-d02-ref003",
-            "sourceIds": [
-              "micro-d02-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-7-guide",
-                "title": "Explain the phases on a supplied bacterial growth curve. Compare nutritional roles, respiration and fermentation conceptually."
-              }
-            ]
-          },
-          {
-            "title": "T3 — Cell wall and peptidoglycan",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d01-t014",
-            "ref": "micro-d01-ref004",
-            "sourceIds": [
-              "micro-d01-ref004",
-              "micro-d01-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref004",
-              "micro-d01-ref005"
-            ],
-            "members": [
-              {
-                "ref": "Part A — Cell wall and peptidoglycan.-0",
-                "title": "Part A — Cell wall and peptidoglycan."
-              },
-              {
-                "ref": "Part B — Gram-stain mechanism, mycobacterial wall, protoplasts and L-forms.-1",
-                "title": "Part B — Gram-stain mechanism, mycobacterial wall, protoplasts and L-forms."
-              },
-              {
-                "ref": "micro-3A-guide",
-                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
-              },
-              {
-                "ref": "micro-3B-guide",
-                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
-              }
             ]
           },
           {
@@ -10694,6 +10547,134 @@
                 "title": "Distinguish cleaning, disinfection and sterilization. Compare physical and chemical controls, and explain what process indicators can and cannot demonstrate."
               }
             ]
+          },
+          {
+            "title": "T1 — Science of microbiology; cellular vs noncellular; prokaryotes vs eukaryotes",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d01-t002",
+            "ref": "micro-d01-ref001",
+            "sourceIds": [
+              "micro-d01-ref001"
+            ],
+            "sourceRefs": [
+              "micro-d01-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-1-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
+            ]
+          },
+          {
+            "title": "T2 — Ribosomes, nucleoid, cytoplasmic membrane",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d01-t004",
+            "ref": "micro-d01-ref003",
+            "sourceIds": [
+              "micro-d01-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d01-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-2-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
+            ]
+          },
+          {
+            "title": "T3 — Cell wall and peptidoglycan",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d01-t014",
+            "ref": "micro-d01-ref004",
+            "sourceIds": [
+              "micro-d01-ref004",
+              "micro-d01-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d01-ref004",
+              "micro-d01-ref005"
+            ],
+            "members": [
+              {
+                "ref": "Part A — Cell wall and peptidoglycan.-0",
+                "title": "Part A — Cell wall and peptidoglycan."
+              },
+              {
+                "ref": "Part B — Gram-stain mechanism, mycobacterial wall, protoplasts and L-forms.-1",
+                "title": "Part B — Gram-stain mechanism, mycobacterial wall, protoplasts and L-forms."
+              },
+              {
+                "ref": "micro-3A-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              },
+              {
+                "ref": "micro-3B-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
+            ]
+          },
+          {
+            "title": "T4 — Capsule, glycocalyx, slime, flagella, pili, endospores",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d01-t006",
+            "ref": "micro-d01-ref007",
+            "sourceIds": [
+              "micro-d01-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d01-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-4-guide",
+                "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
+              }
+            ]
+          },
+          {
+            "title": "T5 — Taxonomy",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d01-t011",
+            "ref": "micro-d02-ref001",
+            "sourceIds": [
+              "micro-d02-ref001"
+            ],
+            "sourceRefs": [
+              "micro-d02-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d1-t13-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T6 — Classification of medically important bacteria (start the ORGANISM MAP: Gram, shape, oxygen need, special groups)",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d01-t012",
+            "ref": "micro-d02-ref002",
+            "sourceIds": [
+              "micro-d02-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d02-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-6-guide",
+                "title": "Explain the phases on a supplied bacterial growth curve. Compare nutritional roles, respiration and fermentation conceptually."
+              }
+            ]
           }
         ],
         "brief": [
@@ -10720,44 +10701,6 @@
         "title": "DAY 2: GROWTH, METABOLISM, GENETICS, CULTURE, GENERAL VIROLOGY",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "T9 — Aerobes and anaerobes; biosynthesis; peptidoglycan synthesis",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d02-t001",
-            "ref": "micro-d02-ref004",
-            "sourceIds": [
-              "micro-d02-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-9-guide",
-                "title": "Contrast chromosome and plasmid, mutation and inheritance. Summarise the conceptual differences between transformation, transduction and conjugation."
-              }
-            ]
-          },
-          {
-            "title": "T8 — Metabolism; glucose dissimilation",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d02-t003",
-            "ref": "micro-d02-ref006",
-            "sourceIds": [
-              "micro-d02-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-8-guide",
-                "title": "Contrast chromosome and plasmid, mutation and inheritance. Summarise the conceptual differences between transformation, transduction and conjugation."
-              }
-            ]
-          },
           {
             "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
@@ -10794,94 +10737,6 @@
             ],
             "sourceRefs": [
               "micro-d02-ref011"
-            ]
-          },
-          {
-            "title": "T10 — Chromosome, plasmids, phages, transposons",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d02-t008",
-            "ref": "micro-d03-ref001",
-            "sourceIds": [
-              "micro-d03-ref001"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref001"
-            ],
-            "members": [
-              {
-                "ref": "micro-d2-t11-detail1",
-                "title": "Chromosome"
-              },
-              {
-                "ref": "micro-d2-t11-detail2",
-                "title": "plasmids"
-              },
-              {
-                "ref": "micro-d2-t11-detail3",
-                "title": "phages"
-              },
-              {
-                "ref": "micro-d2-t11-detail4",
-                "title": "transposons"
-              }
-            ]
-          },
-          {
-            "title": "T11 — Mutations and conjugation",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d02-t009",
-            "ref": "micro-d03-ref002",
-            "sourceIds": [
-              "micro-d03-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-11-guide",
-                "title": "Map each drug class to cell-wall, protein, nucleic-acid, metabolic or membrane targets. Link selective toxicity to the structure studied on Day 1."
-              }
-            ]
-          },
-          {
-            "title": "T12 — Transduction and transformation",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d02-t010",
-            "ref": "micro-d03-ref003",
-            "sourceIds": [
-              "micro-d03-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-12-guide",
-                "title": "Map each drug class to cell-wall, protein, nucleic-acid, metabolic or membrane targets. Link selective toxicity to the structure studied on Day 1."
-              }
-            ]
-          },
-          {
-            "title": "T13 — Pathogenesis and virulence factors",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d02-t011",
-            "ref": "micro-d05-ref002",
-            "sourceIds": [
-              "micro-d05-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-13-guide",
-                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
-              }
             ]
           },
           {
@@ -11008,6 +10863,151 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T7 — Growth and reproduction",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d01-t013",
+            "ref": "micro-d02-ref003",
+            "sourceIds": [
+              "micro-d02-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d02-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-7-guide",
+                "title": "Explain the phases on a supplied bacterial growth curve. Compare nutritional roles, respiration and fermentation conceptually."
+              }
+            ]
+          },
+          {
+            "title": "T8 — Metabolism; glucose dissimilation",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d02-t003",
+            "ref": "micro-d02-ref006",
+            "sourceIds": [
+              "micro-d02-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d02-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-8-guide",
+                "title": "Contrast chromosome and plasmid, mutation and inheritance. Summarise the conceptual differences between transformation, transduction and conjugation."
+              }
+            ]
+          },
+          {
+            "title": "T9 — Aerobes and anaerobes; biosynthesis; peptidoglycan synthesis",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d02-t001",
+            "ref": "micro-d02-ref004",
+            "sourceIds": [
+              "micro-d02-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d02-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-9-guide",
+                "title": "Contrast chromosome and plasmid, mutation and inheritance. Summarise the conceptual differences between transformation, transduction and conjugation."
+              }
+            ]
+          },
+          {
+            "title": "T10 — Chromosome, plasmids, phages, transposons",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d02-t008",
+            "ref": "micro-d03-ref001",
+            "sourceIds": [
+              "micro-d03-ref001"
+            ],
+            "sourceRefs": [
+              "micro-d03-ref001"
+            ],
+            "members": [
+              {
+                "ref": "micro-d2-t11-detail1",
+                "title": "Chromosome"
+              },
+              {
+                "ref": "micro-d2-t11-detail2",
+                "title": "plasmids"
+              },
+              {
+                "ref": "micro-d2-t11-detail3",
+                "title": "phages"
+              },
+              {
+                "ref": "micro-d2-t11-detail4",
+                "title": "transposons"
+              }
+            ]
+          },
+          {
+            "title": "T11 — Mutations and conjugation",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d02-t009",
+            "ref": "micro-d03-ref002",
+            "sourceIds": [
+              "micro-d03-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d03-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-11-guide",
+                "title": "Map each drug class to cell-wall, protein, nucleic-acid, metabolic or membrane targets. Link selective toxicity to the structure studied on Day 1."
+              }
+            ]
+          },
+          {
+            "title": "T12 — Transduction and transformation",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d02-t010",
+            "ref": "micro-d03-ref003",
+            "sourceIds": [
+              "micro-d03-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d03-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-12-guide",
+                "title": "Map each drug class to cell-wall, protein, nucleic-acid, metabolic or membrane targets. Link selective toxicity to the structure studied on Day 1."
+              }
+            ]
+          },
+          {
+            "title": "T72 — General properties of viruses (light virology introduction)",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d12-t006",
+            "ref": "micro-d12-ref008",
+            "sourceIds": [
+              "micro-d12-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d12-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
           }
         ],
         "brief": [
@@ -11070,120 +11070,6 @@
             ],
             "sourceRefs": [
               "micro-d03-ref011"
-            ]
-          },
-          {
-            "title": "T14 — Infection, stages, Koch's postulates",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d03-t003",
-            "ref": "micro-d05-ref003",
-            "sourceIds": [
-              "micro-d05-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-14-guide",
-                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
-              }
-            ]
-          },
-          {
-            "title": "T15 — Nonspecific defenses: barriers and humoral factors",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d03-t004",
-            "ref": "micro-d05-ref004",
-            "sourceIds": [
-              "micro-d05-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-15-guide",
-                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
-              }
-            ]
-          },
-          {
-            "title": "T16 — Phagocytes, inflammation, phagocytosis",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d03-t005",
-            "ref": "micro-d05-ref005",
-            "sourceIds": [
-              "micro-d05-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-16-guide",
-                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
-              }
-            ]
-          },
-          {
-            "title": "T18 — Specific immunity: primer",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d03-t006",
-            "ref": "micro-d05-ref007",
-            "sourceIds": [
-              "micro-d05-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-18-guide",
-                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
-              }
-            ]
-          },
-          {
-            "title": "T19 — Humoral immunity and antibodies",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d03-t007",
-            "ref": "micro-d05-ref008",
-            "sourceIds": [
-              "micro-d05-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-19-guide",
-                "title": "Map physical barriers, phagocytes and complement. Distinguish antigen, epitope, immunogen and hapten with a clinical example."
-              }
-            ]
-          },
-          {
-            "title": "T17 — Normal flora",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d03-t009",
-            "ref": "micro-d05-ref006",
-            "sourceIds": [
-              "micro-d05-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-17-guide",
-                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
-              }
             ]
           },
           {
@@ -11253,25 +11139,6 @@
             ]
           },
           {
-            "title": "T24 — Antimicrobial principles; peptidoglycan-synthesis inhibitors",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d04-t001",
-            "ref": "micro-d03-ref004",
-            "sourceIds": [
-              "micro-d03-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-24-guide",
-                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
-              }
-            ]
-          },
-          {
             "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
@@ -11307,114 +11174,6 @@
             ],
             "sourceRefs": [
               "micro-d04-ref012"
-            ]
-          },
-          {
-            "title": "T20 — Cell-mediated immunity; innate vs antigen-specific responses",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d04-t004",
-            "ref": "micro-d06-ref002",
-            "sourceIds": [
-              "micro-d06-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-20-guide",
-                "title": "Map physical barriers, phagocytes and complement. Distinguish antigen, epitope, immunogen and hapten with a clinical example."
-              }
-            ]
-          },
-          {
-            "title": "T21 — Type I and type II hypersensitivity",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d04-t005",
-            "ref": "micro-d06-ref003",
-            "sourceIds": [
-              "micro-d06-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-21-guide",
-                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
-              }
-            ]
-          },
-          {
-            "title": "T22 — Type III and type IV hypersensitivity",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d04-t006",
-            "ref": "micro-d06-ref004",
-            "sourceIds": [
-              "micro-d06-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-22-guide",
-                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
-              }
-            ]
-          },
-          {
-            "title": "T23 — Immunoprophylaxis and immunotherapy",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d04-t007",
-            "ref": "micro-d06-ref005",
-            "sourceIds": [
-              "micro-d06-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-23-guide",
-                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
-              }
-            ]
-          },
-          {
-            "title": "T25 — Beta-lactam antibiotics",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d04-t008",
-            "ref": "micro-d03-ref006",
-            "sourceIds": [
-              "micro-d03-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref006",
-              "micro-d03-ref007"
-            ],
-            "members": [
-              {
-                "ref": "T25A-1",
-                "title": "Part A — Beta-lactam classes."
-              },
-              {
-                "ref": "T25A-2",
-                "title": "Part B — Coverage and toxicity."
-              },
-              {
-                "ref": "micro-25A-guide",
-                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
-              },
-              {
-                "ref": "micro-25B-guide",
-                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
-              }
             ]
           },
           {
@@ -11542,47 +11301,58 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Infection, innate defenses and antibodies"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ],
-          [
-            "TODAY'S FOCUS",
-            "Cellular immunity, hypersensitivity, vaccines and beta-lactams"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Retrieve the previous day's content before new learning. Revisit Red and Amber items; keep the +3 flashcard and +7 MCQ lanes on schedule. | Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 4: PATHOGENESIS AND IMMUNITY",
-        "load": "Standard",
-        "tasks": [
+          },
+          {
+            "title": "T24 — Antimicrobial principles; peptidoglycan-synthesis inhibitors",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d04-t001",
+            "ref": "micro-d03-ref004",
+            "sourceIds": [
+              "micro-d03-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d03-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-24-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
+            ]
+          },
+          {
+            "title": "T25 — Beta-lactam antibiotics",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d04-t008",
+            "ref": "micro-d03-ref006",
+            "sourceIds": [
+              "micro-d03-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d03-ref006",
+              "micro-d03-ref007"
+            ],
+            "members": [
+              {
+                "ref": "T25A-1",
+                "title": "Part A — Beta-lactam classes."
+              },
+              {
+                "ref": "T25A-2",
+                "title": "Part B — Coverage and toxicity."
+              },
+              {
+                "ref": "micro-25A-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              },
+              {
+                "ref": "micro-25B-guide",
+                "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
+              }
+            ]
+          },
           {
             "title": "T26 — 30S inhibitors",
             "guide": "",
@@ -11660,6 +11430,38 @@
             ]
           },
           {
+            "title": "T30 — Antimicrobial resistance",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d05-t011",
+            "ref": "micro-d04-ref005",
+            "sourceIds": [
+              "micro-d04-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d04-ref005",
+              "micro-d04-ref006"
+            ],
+            "members": [
+              {
+                "ref": "T30A-1",
+                "title": "Part A — Resistance mechanisms."
+              },
+              {
+                "ref": "T30A-2",
+                "title": "Part B — Genetic basis of resistance."
+              },
+              {
+                "ref": "micro-d4-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              },
+              {
+                "ref": "micro-d4-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
             "title": "T31 — Antibiotic use; combinations; prophylaxis",
             "guide": "",
             "kind": "theory",
@@ -11685,7 +11487,47 @@
                 "title": "prophylaxis"
               }
             ]
-          },
+          }
+        ],
+        "brief": [
+          [
+            "TODAY'S FOCUS",
+            "Infection, innate defenses and antibodies"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ],
+          [
+            "TODAY'S FOCUS",
+            "Cellular immunity, hypersensitivity, vaccines and beta-lactams"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ]
+        ],
+        "recall": "Retrieve the previous day's content before new learning. Revisit Red and Amber items; keep the +3 flashcard and +7 MCQ lanes on schedule. | Complete the scheduled closed-book recall before ending the day.",
+        "replacesRecall": false
+      },
+      {
+        "title": "DAY 4: PATHOGENESIS AND IMMUNITY",
+        "load": "Standard",
+        "tasks": [
           {
             "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
@@ -11722,38 +11564,6 @@
             ],
             "sourceRefs": [
               "micro-d05-ref012"
-            ]
-          },
-          {
-            "title": "T30 — Antimicrobial resistance",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d05-t011",
-            "ref": "micro-d04-ref005",
-            "sourceIds": [
-              "micro-d04-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d04-ref005",
-              "micro-d04-ref006"
-            ],
-            "members": [
-              {
-                "ref": "T30A-1",
-                "title": "Part A — Resistance mechanisms."
-              },
-              {
-                "ref": "T30A-2",
-                "title": "Part B — Genetic basis of resistance."
-              },
-              {
-                "ref": "micro-d4-t4-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              },
-              {
-                "ref": "micro-d4-t5-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -11874,6 +11684,158 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T13 — Pathogenesis and virulence factors",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d02-t011",
+            "ref": "micro-d05-ref002",
+            "sourceIds": [
+              "micro-d05-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d05-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-13-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
+            ]
+          },
+          {
+            "title": "T14 — Infection, stages, Koch's postulates",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d03-t003",
+            "ref": "micro-d05-ref003",
+            "sourceIds": [
+              "micro-d05-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d05-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-14-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
+            ]
+          },
+          {
+            "title": "T15 — Nonspecific defenses: barriers and humoral factors",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d03-t004",
+            "ref": "micro-d05-ref004",
+            "sourceIds": [
+              "micro-d05-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d05-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-15-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
+            ]
+          },
+          {
+            "title": "T16 — Phagocytes, inflammation, phagocytosis",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d03-t005",
+            "ref": "micro-d05-ref005",
+            "sourceIds": [
+              "micro-d05-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d05-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-16-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
+            ]
+          },
+          {
+            "title": "T17 — Normal flora",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d03-t009",
+            "ref": "micro-d05-ref006",
+            "sourceIds": [
+              "micro-d05-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d05-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-17-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
+            ]
+          },
+          {
+            "title": "T18 — Specific immunity: primer",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d03-t006",
+            "ref": "micro-d05-ref007",
+            "sourceIds": [
+              "micro-d05-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d05-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-18-guide",
+                "title": "Distinguish colonisation, infection and disease. Explain the roles of host response, virulence factors, toxins and normal microbiota in clinical presentations. Compare exotoxin and endotoxin at a conceptual level."
+              }
+            ]
+          },
+          {
+            "title": "T19 — Humoral immunity and antibodies",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d03-t007",
+            "ref": "micro-d05-ref008",
+            "sourceIds": [
+              "micro-d05-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d05-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-19-guide",
+                "title": "Map physical barriers, phagocytes and complement. Distinguish antigen, epitope, immunogen and hapten with a clinical example."
+              }
+            ]
+          },
+          {
+            "title": "T20 — Cell-mediated immunity; innate vs antigen-specific responses",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d04-t004",
+            "ref": "micro-d06-ref002",
+            "sourceIds": [
+              "micro-d06-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d06-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-20-guide",
+                "title": "Map physical barriers, phagocytes and complement. Distinguish antigen, epitope, immunogen and hapten with a clinical example."
+              }
+            ]
           }
         ],
         "brief": [
@@ -11900,44 +11862,6 @@
         "title": "DAY 5: GRAM-POSITIVE COCCI",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "T32 — Staphylococcus: S. aureus and CoNS",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d06-t001",
-            "ref": "micro-d06-ref006",
-            "sourceIds": [
-              "micro-d06-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d6-t3-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T33 — S. pyogenes",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d06-t003",
-            "ref": "micro-d06-ref008",
-            "sourceIds": [
-              "micro-d06-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d6-t5-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
           {
             "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
@@ -11974,82 +11898,6 @@
             ],
             "sourceRefs": [
               "micro-d06-ref012"
-            ]
-          },
-          {
-            "title": "T35 — S. pneumoniae",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d06-t007",
-            "ref": "micro-d07-ref002",
-            "sourceIds": [
-              "micro-d07-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d6-t10-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T34 — S. agalactiae and viridans streptococci",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d06-t009",
-            "ref": "micro-d07-ref004",
-            "sourceIds": [
-              "micro-d07-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d6-t12-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T36 — Enterococcus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d06-t010",
-            "ref": "micro-d07-ref005",
-            "sourceIds": [
-              "micro-d07-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d6-t13-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T55 — C. diphtheriae",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d06-t012",
-            "ref": "micro-d09-ref004",
-            "sourceIds": [
-              "micro-d09-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d7-t8-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -12227,6 +12075,101 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T32 — Staphylococcus: S. aureus and CoNS",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d06-t001",
+            "ref": "micro-d06-ref006",
+            "sourceIds": [
+              "micro-d06-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d06-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T33 — S. pyogenes",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d06-t003",
+            "ref": "micro-d06-ref008",
+            "sourceIds": [
+              "micro-d06-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d06-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T34 — S. agalactiae and viridans streptococci",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d06-t009",
+            "ref": "micro-d07-ref004",
+            "sourceIds": [
+              "micro-d07-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d07-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t12-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T35 — S. pneumoniae",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d06-t007",
+            "ref": "micro-d07-ref002",
+            "sourceIds": [
+              "micro-d07-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d07-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T36 — Enterococcus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d06-t010",
+            "ref": "micro-d07-ref005",
+            "sourceIds": [
+              "micro-d07-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d07-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d6-t13-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
           }
         ],
         "brief": [
@@ -12308,120 +12251,6 @@
             ],
             "sourceRefs": [
               "micro-d07-ref012"
-            ]
-          },
-          {
-            "title": "T60 — B. anthracis and B. cereus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d07-t004",
-            "ref": "micro-d09-ref002",
-            "sourceIds": [
-              "micro-d09-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d7-t6-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T56 — Listeria monocytogenes",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d07-t006",
-            "ref": "micro-d09-ref006",
-            "sourceIds": [
-              "micro-d09-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d7-t10-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T61 — C. perfringens and histotoxic clostridia",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d07-t008",
-            "ref": "micro-d09-ref008",
-            "sourceIds": [
-              "micro-d09-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d7-t12-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T62 — C. tetani",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d07-t010",
-            "ref": "micro-d10-ref002",
-            "sourceIds": [
-              "micro-d10-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d10-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d7-t14-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T63 — C. botulinum",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d07-t011",
-            "ref": "micro-d10-ref003",
-            "sourceIds": [
-              "micro-d10-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d10-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-d7-t15-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T64 — C. difficile",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d07-t012",
-            "ref": "micro-d10-ref004",
-            "sourceIds": [
-              "micro-d10-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d10-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d7-t16-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -12507,82 +12336,6 @@
             ],
             "sourceIds": [
               "micro-D8-ASSESSMENT"
-            ]
-          },
-          {
-            "title": "T37 — N. gonorrhoeae",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d08-t002",
-            "ref": "micro-d07-ref007",
-            "sourceIds": [
-              "micro-d07-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-d8-t1-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T38 — N. meningitidis",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d08-t004",
-            "ref": "micro-d08-ref002",
-            "sourceIds": [
-              "micro-d08-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d8-t4-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T51 — H. influenzae",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d08-t006",
-            "ref": "micro-d08-ref004",
-            "sourceIds": [
-              "micro-d08-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d8-t6-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T53 — B. pertussis",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d08-t008",
-            "ref": "micro-d08-ref006",
-            "sourceIds": [
-              "micro-d08-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d8-t8-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -12798,6 +12551,101 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T37 — N. gonorrhoeae",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d08-t002",
+            "ref": "micro-d07-ref007",
+            "sourceIds": [
+              "micro-d07-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d07-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t1-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T38 — N. meningitidis",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d08-t004",
+            "ref": "micro-d08-ref002",
+            "sourceIds": [
+              "micro-d08-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d08-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T51 — H. influenzae",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d08-t006",
+            "ref": "micro-d08-ref004",
+            "sourceIds": [
+              "micro-d08-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d08-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t6-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T56 — Listeria monocytogenes",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d07-t006",
+            "ref": "micro-d09-ref006",
+            "sourceIds": [
+              "micro-d09-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d09-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T92 — CNS infections",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d15-t003",
+            "ref": "micro-d14-ref007",
+            "sourceIds": [
+              "micro-d14-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d14-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t1-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
           }
         ],
         "brief": [
@@ -12875,158 +12723,6 @@
             ],
             "sourceRefs": [
               "micro-d09-ref012"
-            ]
-          },
-          {
-            "title": "T39 — Enterobacterales: general characteristics",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d09-t003",
-            "ref": "micro-d11-ref002",
-            "sourceIds": [
-              "micro-d11-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d9-t5-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T40 — Escherichia",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d09-t004",
-            "ref": "micro-d11-ref003",
-            "sourceIds": [
-              "micro-d11-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-d9-t6-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T41 — Shigella",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d09-t006",
-            "ref": "micro-d11-ref006",
-            "sourceIds": [
-              "micro-d11-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d9-t9-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T42 — Salmonella",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d09-t008",
-            "ref": "micro-d11-ref008",
-            "sourceIds": [
-              "micro-d11-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d9-t11-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T43 — Klebsiella-Enterobacter-Serratia",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d09-t011",
-            "ref": "micro-d12-ref002",
-            "sourceIds": [
-              "micro-d12-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d9-t14-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T44 — Proteus-Providencia-Morganella",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d09-t012",
-            "ref": "micro-d12-ref003",
-            "sourceIds": [
-              "micro-d12-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-d9-t15-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T45 — Y. enterocolitica",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d09-t013",
-            "ref": "micro-d12-ref004",
-            "sourceIds": [
-              "micro-d12-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t8-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T95 — Urinary tract infections (taught right after P25 because midstream urine culture is the shared protocol)",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d09-t014",
-            "ref": "micro-d11-ref005",
-            "sourceIds": [
-              "micro-d11-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d9-t8-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -13176,6 +12872,177 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T23 — Immunoprophylaxis and immunotherapy",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d04-t007",
+            "ref": "micro-d06-ref005",
+            "sourceIds": [
+              "micro-d06-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d06-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-23-guide",
+                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
+              }
+            ]
+          },
+          {
+            "title": "T52 — Legionella",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d10-t001",
+            "ref": "micro-d08-ref008",
+            "sourceIds": [
+              "micro-d08-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d08-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T53 — B. pertussis",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d08-t008",
+            "ref": "micro-d08-ref006",
+            "sourceIds": [
+              "micro-d08-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d08-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d8-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T55 — C. diphtheriae",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d06-t012",
+            "ref": "micro-d09-ref004",
+            "sourceIds": [
+              "micro-d09-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d09-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T68 — Mycoplasma and Ureaplasma",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d11-t009",
+            "ref": "micro-d14-ref002",
+            "sourceIds": [
+              "micro-d14-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d14-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T69 — Chlamydia",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d12-t009",
+            "ref": "micro-d14-ref003",
+            "sourceIds": [
+              "micro-d14-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d14-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t11-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T75 — Adenovirus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d13-t003",
+            "ref": "micro-d15-ref002",
+            "sourceIds": [
+              "micro-d15-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t6-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T84 — Influenza virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d14-t009",
+            "ref": "micro-d16-ref002",
+            "sourceIds": [
+              "micro-d16-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T94 — Respiratory tract infections",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d15-t007",
+            "ref": "micro-d17-ref003",
+            "sourceIds": [
+              "micro-d17-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d17-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
           }
         ],
         "brief": [
@@ -13202,44 +13069,6 @@
         "title": "DAY 8: GRANULOMATOUS AND ZOONOTIC PATHOGENS, HYPERSENSITIVITY",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "T52 — Legionella",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d10-t001",
-            "ref": "micro-d08-ref008",
-            "sourceIds": [
-              "micro-d08-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d8-t10-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T54 — Brucella",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d10-t002",
-            "ref": "micro-d08-ref009",
-            "sourceIds": [
-              "micro-d08-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t1-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
           {
             "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
@@ -13276,105 +13105,6 @@
             ],
             "sourceRefs": [
               "micro-d10-ref012"
-            ]
-          },
-          {
-            "title": "T46 — Y. pestis",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d10-t005",
-            "ref": "micro-d12-ref005",
-            "sourceIds": [
-              "micro-d12-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t9-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T50 — Pseudomonas and other non-fermenters",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d10-t006",
-            "ref": "micro-d12-ref006",
-            "sourceIds": [
-              "micro-d12-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t10-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T47 — Vibrio: V. cholerae, V. parahaemolyticus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d10-t008",
-            "ref": "micro-d13-ref002",
-            "sourceIds": [
-              "micro-d13-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t12-detail1",
-                "title": "Vibrio: V. cholerae"
-              },
-              {
-                "ref": "micro-d10-t12-detail2",
-                "title": "V. parahaemolyticus"
-              }
-            ]
-          },
-          {
-            "title": "T48 — Campylobacter",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d10-t010",
-            "ref": "micro-d13-ref004",
-            "sourceIds": [
-              "micro-d13-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t14-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T49 — Helicobacter pylori",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d10-t011",
-            "ref": "micro-d13-ref005",
-            "sourceIds": [
-              "micro-d13-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t15-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -13546,184 +13276,60 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
-          }
-        ],
-        "brief": [
-          [
-            "TODAY'S FOCUS",
-            "Yersinia, Vibrio, curved rods and non-fermenters"
-          ],
-          [
-            "STUDY GUIDANCE",
-            {
-              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
-              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
-              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
-              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
-              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
-              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
-            }
-          ]
-        ],
-        "recall": "Complete the scheduled closed-book recall before ending the day.",
-        "replacesRecall": false
-      },
-      {
-        "title": "DAY 9: ENTEROBACTERALES",
-        "load": "Standard",
-        "tasks": [
+          },
           {
-            "title": "T58 — Atypical mycobacteria",
+            "title": "T21 — Type I and type II hypersensitivity",
             "guide": "",
             "kind": "theory",
-            "id": "gotham-micro-d11-t002",
-            "ref": "micro-d10-ref008",
+            "id": "gotham-micro-d04-t005",
+            "ref": "micro-d06-ref003",
             "sourceIds": [
-              "micro-d10-ref008"
+              "micro-d06-ref003"
             ],
             "sourceRefs": [
-              "micro-d10-ref008"
+              "micro-d06-ref003"
             ],
             "members": [
               {
-                "ref": "micro-d11-t2-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+                "ref": "micro-21-guide",
+                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
               }
             ]
           },
           {
-            "title": "T59 — M. leprae",
+            "title": "T22 — Type III and type IV hypersensitivity",
             "guide": "",
             "kind": "theory",
-            "id": "gotham-micro-d11-t003",
-            "ref": "micro-d10-ref009",
+            "id": "gotham-micro-d04-t006",
+            "ref": "micro-d06-ref004",
             "sourceIds": [
-              "micro-d10-ref009"
+              "micro-d06-ref004"
             ],
             "sourceRefs": [
-              "micro-d10-ref009"
+              "micro-d06-ref004"
             ],
             "members": [
               {
-                "ref": "micro-d11-t3-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+                "ref": "micro-22-guide",
+                "title": "Diagram antibody structure and compare the five immunoglobulin classes. Explain primary and secondary responses and the limitations of a single antibody result."
               }
             ]
           },
           {
-            "title": "Comparison matrix — today's assigned contrasts",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-d11-t012-detail-01",
-                "title": "Matrix: E. coli pathotypes; Shigella vs Salmonella (TSI, motility, serology, specimen)."
-              }
-            ],
-            "id": "gotham-micro-d11-t004",
-            "ref": "micro-d11-ref012",
-            "sourceIds": [
-              "micro-d11-ref012"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref012"
-            ]
-          },
-          {
-            "title": "Image identification — today's listed images",
-            "guide": "",
-            "kind": "drill",
-            "members": [
-              {
-                "ref": "micro-image-lane-d11",
-                "title": "Ziehl-Neelsen smear grading; Lowenstein-Jensen colonies; auramine fluorescence; lepromatous versus tuberculoid histology; slit-skin smear; dark-field Treponema pallidum; chancre; Venereal Disease Research Laboratory slide test; Borrelia in blood smear; erythema migrans; Leptospira dark-field; fried-egg colony."
-              }
-            ],
-            "id": "gotham-micro-d11-t005",
-            "ref": "micro-d11-ref013",
-            "sourceIds": [
-              "micro-d11-ref013"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref013"
-            ]
-          },
-          {
-            "title": "T65 — T. pallidum",
+            "title": "T54 — Brucella",
             "guide": "",
             "kind": "theory",
-            "id": "gotham-micro-d11-t006",
-            "ref": "micro-d13-ref007",
+            "id": "gotham-micro-d10-t002",
+            "ref": "micro-d08-ref009",
             "sourceIds": [
-              "micro-d13-ref007"
+              "micro-d08-ref009"
             ],
             "sourceRefs": [
-              "micro-d13-ref007"
+              "micro-d08-ref009"
             ],
             "members": [
               {
-                "ref": "micro-d12-t7-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T66 — Borrelia: B. recurrentis, B. burgdorferi",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d11-t007",
-            "ref": "micro-d13-ref008",
-            "sourceIds": [
-              "micro-d13-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d12-t8-detail1",
-                "title": "Borrelia: B. recurrentis"
-              },
-              {
-                "ref": "micro-d12-t8-detail2",
-                "title": "B. burgdorferi"
-              }
-            ]
-          },
-          {
-            "title": "T67 — Leptospira",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d11-t008",
-            "ref": "micro-d13-ref009",
-            "sourceIds": [
-              "micro-d13-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-d12-t9-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T68 — Mycoplasma and Ureaplasma",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d11-t009",
-            "ref": "micro-d14-ref002",
-            "sourceIds": [
-              "micro-d14-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d12-t10-detail1",
+                "ref": "micro-d10-t1-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
@@ -13767,6 +13373,126 @@
                 "ref": "micro-d10-t4-detail3",
                 "title": "prevention"
               }
+            ]
+          },
+          {
+            "title": "T58 — Atypical mycobacteria",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d11-t002",
+            "ref": "micro-d10-ref008",
+            "sourceIds": [
+              "micro-d10-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d10-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T59 — M. leprae",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d11-t003",
+            "ref": "micro-d10-ref009",
+            "sourceIds": [
+              "micro-d10-ref009"
+            ],
+            "sourceRefs": [
+              "micro-d10-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T60 — B. anthracis and B. cereus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d07-t004",
+            "ref": "micro-d09-ref002",
+            "sourceIds": [
+              "micro-d09-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d09-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t6-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          }
+        ],
+        "brief": [
+          [
+            "TODAY'S FOCUS",
+            "Yersinia, Vibrio, curved rods and non-fermenters"
+          ],
+          [
+            "STUDY GUIDANCE",
+            {
+              "anat": "Study each assigned theory topic, then identify its named structures on the specimen or atlas. Draw the requested vessel, nerve or joint maps from memory. Record pin errors by identification, orientation, Latin name and relations.",
+              "bg": "Learn the marked grammar rules and tables with examples, then practise the unit dialogue aloud. Write five original sentences, complete the assigned viva questions and finish with the five-question night test. Retrieve earlier units without rereading first.",
+              "organs": "For every assigned topic, connect the theory to the actual prosection. Complete each dissection identification separately from each slide identification. Use the look-alike focus to distinguish similar tissues and log missed structures.",
+              "micro": "Study each theory topic and complete its linked practical immediately afterwards. Update the organism map, practise the listed images and oral practicals, complete the essay lane and finish with the assigned mixed multiple-choice questions and closed-book teach-back.",
+              "neuro": "Learn the assigned pathways and structures, then locate them on the specimen or model. Draw the relevant cross-sections and pathways from memory, rehearse lesion localisation and identify the assigned histology slides.",
+              "social": "Learn every numbered topic and produce its one-page summary. Retrieve yesterday's material and the three-day-old headings, write the prescribed five-line theory skeleton and complete the question-bank multiple-choice questions, reviewing every error."
+            }
+          ]
+        ],
+        "recall": "Complete the scheduled closed-book recall before ending the day.",
+        "replacesRecall": false
+      },
+      {
+        "title": "DAY 9: ENTEROBACTERALES",
+        "load": "Standard",
+        "tasks": [
+          {
+            "title": "Comparison matrix — today's assigned contrasts",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "micro-d11-t012-detail-01",
+                "title": "Matrix: E. coli pathotypes; Shigella vs Salmonella (TSI, motility, serology, specimen)."
+              }
+            ],
+            "id": "gotham-micro-d11-t004",
+            "ref": "micro-d11-ref012",
+            "sourceIds": [
+              "micro-d11-ref012"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref012"
+            ]
+          },
+          {
+            "title": "Image identification — today's listed images",
+            "guide": "",
+            "kind": "drill",
+            "members": [
+              {
+                "ref": "micro-image-lane-d11",
+                "title": "Ziehl-Neelsen smear grading; Lowenstein-Jensen colonies; auramine fluorescence; lepromatous versus tuberculoid histology; slit-skin smear; dark-field Treponema pallidum; chancre; Venereal Disease Research Laboratory slide test; Borrelia in blood smear; erythema migrans; Leptospira dark-field; fried-egg colony."
+              }
+            ],
+            "id": "gotham-micro-d11-t005",
+            "ref": "micro-d11-ref013",
+            "sourceIds": [
+              "micro-d11-ref013"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref013"
             ]
           },
           {
@@ -13902,63 +13628,6 @@
             ]
           },
           {
-            "title": "T70 — Fungi: general characteristics",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d12-t003",
-            "ref": "micro-d14-ref004",
-            "sourceIds": [
-              "micro-d14-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d11-t8-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T71 — Candida",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d12-t004",
-            "ref": "micro-d14-ref005",
-            "sourceIds": [
-              "micro-d14-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d11-t9-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T72 — General properties of viruses (light virology introduction)",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d12-t006",
-            "ref": "micro-d12-ref008",
-            "sourceIds": [
-              "micro-d12-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d12-t2-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
             "title": "Comparison matrix — today's assigned contrasts",
             "guide": "",
             "kind": "drill",
@@ -13994,44 +13663,6 @@
             ],
             "sourceRefs": [
               "micro-d12-ref011"
-            ]
-          },
-          {
-            "title": "T69 — Chlamydia",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d12-t009",
-            "ref": "micro-d14-ref003",
-            "sourceIds": [
-              "micro-d14-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-d12-t11-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T73 — Hepatitis A and E",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d12-t010",
-            "ref": "micro-d14-ref008",
-            "sourceIds": [
-              "micro-d14-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d13-t5-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -14175,6 +13806,120 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T39 — Enterobacterales: general characteristics",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d09-t003",
+            "ref": "micro-d11-ref002",
+            "sourceIds": [
+              "micro-d11-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T40 — Escherichia",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d09-t004",
+            "ref": "micro-d11-ref003",
+            "sourceIds": [
+              "micro-d11-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t6-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T41 — Shigella",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d09-t006",
+            "ref": "micro-d11-ref006",
+            "sourceIds": [
+              "micro-d11-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T42 — Salmonella",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d09-t008",
+            "ref": "micro-d11-ref008",
+            "sourceIds": [
+              "micro-d11-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t11-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T43 — Klebsiella-Enterobacter-Serratia",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d09-t011",
+            "ref": "micro-d12-ref002",
+            "sourceIds": [
+              "micro-d12-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d12-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t14-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T44 — Proteus-Providencia-Morganella",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d09-t012",
+            "ref": "micro-d12-ref003",
+            "sourceIds": [
+              "micro-d12-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d12-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t15-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
           }
         ],
         "brief": [
@@ -14252,153 +13997,6 @@
             ],
             "sourceRefs": [
               "micro-d13-ref012"
-            ]
-          },
-          {
-            "title": "T75 — Adenovirus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d13-t003",
-            "ref": "micro-d15-ref002",
-            "sourceIds": [
-              "micro-d15-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d13-t6-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T76 — HSV-1 and HSV-2",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d13-t004",
-            "ref": "micro-d15-ref003",
-            "sourceIds": [
-              "micro-d15-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-d13-t7-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T80 — Human papillomavirus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d13-t005",
-            "ref": "micro-d15-ref007",
-            "sourceIds": [
-              "micro-d15-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-d13-t8-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T77 — Varicella-zoster virus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d13-t006",
-            "ref": "micro-d15-ref004",
-            "sourceIds": [
-              "micro-d15-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t7-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T78 — Cytomegalovirus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d13-t007",
-            "ref": "micro-d15-ref005",
-            "sourceIds": [
-              "micro-d15-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t8-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T79 — Epstein-Barr virus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d13-t008",
-            "ref": "micro-d15-ref006",
-            "sourceIds": [
-              "micro-d15-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t9-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T74 — Hepatitis B, C and D viruses",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d13-t009",
-            "ref": "micro-d14-ref009",
-            "sourceIds": [
-              "micro-d14-ref009",
-              "micro-d14-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref009",
-              "micro-d14-ref010"
-            ],
-            "members": [
-              {
-                "ref": "Part A — Hepatitis B virus.-0",
-                "title": "Part A — Hepatitis B virus."
-              },
-              {
-                "ref": "Part B — Hepatitis C virus and hepatitis D virus.-1",
-                "title": "Part B — Hepatitis C virus and hepatitis D virus."
-              },
-              {
-                "ref": "micro-d14-t2-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              },
-              {
-                "ref": "micro-d14-t3-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -14550,6 +14148,162 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T45 — Y. enterocolitica",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d09-t013",
+            "ref": "micro-d12-ref004",
+            "sourceIds": [
+              "micro-d12-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d12-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T46 — Y. pestis",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d10-t005",
+            "ref": "micro-d12-ref005",
+            "sourceIds": [
+              "micro-d12-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d12-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T47 — Vibrio: V. cholerae, V. parahaemolyticus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d10-t008",
+            "ref": "micro-d13-ref002",
+            "sourceIds": [
+              "micro-d13-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d13-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t12-detail1",
+                "title": "Vibrio: V. cholerae"
+              },
+              {
+                "ref": "micro-d10-t12-detail2",
+                "title": "V. parahaemolyticus"
+              }
+            ]
+          },
+          {
+            "title": "T48 — Campylobacter",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d10-t010",
+            "ref": "micro-d13-ref004",
+            "sourceIds": [
+              "micro-d13-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d13-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t14-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T49 — Helicobacter pylori",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d10-t011",
+            "ref": "micro-d13-ref005",
+            "sourceIds": [
+              "micro-d13-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d13-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t15-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T50 — Pseudomonas and other non-fermenters",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d10-t006",
+            "ref": "micro-d12-ref006",
+            "sourceIds": [
+              "micro-d12-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d12-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d10-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T95 — Urinary tract infections (taught right after P25 because midstream urine culture is the shared protocol)",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d09-t014",
+            "ref": "micro-d11-ref005",
+            "sourceIds": [
+              "micro-d11-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d9-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T97 — Gastrointestinal tract infections (the diarrhea capstone)",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d16-t003",
+            "ref": "micro-d13-ref006",
+            "sourceIds": [
+              "micro-d13-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d13-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t1-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
           }
         ],
         "brief": [
@@ -14612,158 +14366,6 @@
             ],
             "sourceRefs": [
               "micro-d14-ref013"
-            ]
-          },
-          {
-            "title": "T85 — Mumps virus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d14-t003",
-            "ref": "micro-d16-ref003",
-            "sourceIds": [
-              "micro-d16-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t10-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T86 — Measles virus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d14-t004",
-            "ref": "micro-d16-ref004",
-            "sourceIds": [
-              "micro-d16-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t11-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T87 — Rubella virus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d14-t005",
-            "ref": "micro-d16-ref005",
-            "sourceIds": [
-              "micro-d16-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t12-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T81 — Poliovirus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d14-t006",
-            "ref": "micro-d15-ref008",
-            "sourceIds": [
-              "micro-d15-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-d15-t2-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T82 — Coxsackieviruses",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d14-t007",
-            "ref": "micro-d15-ref009",
-            "sourceIds": [
-              "micro-d15-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-d15-t3-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T83 — Echoviruses",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d14-t008",
-            "ref": "micro-d15-ref010",
-            "sourceIds": [
-              "micro-d15-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d15-ref010"
-            ],
-            "members": [
-              {
-                "ref": "micro-d15-t4-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T84 — Influenza virus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d14-t009",
-            "ref": "micro-d16-ref002",
-            "sourceIds": [
-              "micro-d16-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d15-t8-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T88 — Rotaviruses",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d14-t010",
-            "ref": "micro-d16-ref006",
-            "sourceIds": [
-              "micro-d16-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t3-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -14906,6 +14508,181 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T61 — C. perfringens and histotoxic clostridia",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d07-t008",
+            "ref": "micro-d09-ref008",
+            "sourceIds": [
+              "micro-d09-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d09-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t12-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T62 — C. tetani",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d07-t010",
+            "ref": "micro-d10-ref002",
+            "sourceIds": [
+              "micro-d10-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d10-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t14-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T63 — C. botulinum",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d07-t011",
+            "ref": "micro-d10-ref003",
+            "sourceIds": [
+              "micro-d10-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d10-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t15-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T64 — C. difficile",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d07-t012",
+            "ref": "micro-d10-ref004",
+            "sourceIds": [
+              "micro-d10-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d10-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d7-t16-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T65 — T. pallidum",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d11-t006",
+            "ref": "micro-d13-ref007",
+            "sourceIds": [
+              "micro-d13-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d13-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t7-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T66 — Borrelia: B. recurrentis, B. burgdorferi",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d11-t007",
+            "ref": "micro-d13-ref008",
+            "sourceIds": [
+              "micro-d13-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d13-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t8-detail1",
+                "title": "Borrelia: B. recurrentis"
+              },
+              {
+                "ref": "micro-d12-t8-detail2",
+                "title": "B. burgdorferi"
+              }
+            ]
+          },
+          {
+            "title": "T67 — Leptospira",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d11-t008",
+            "ref": "micro-d13-ref009",
+            "sourceIds": [
+              "micro-d13-ref009"
+            ],
+            "sourceRefs": [
+              "micro-d13-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d12-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T96 — Sexually transmitted infections",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d16-t004",
+            "ref": "micro-d17-ref004",
+            "sourceIds": [
+              "micro-d17-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d17-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T98 — Wound infections",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d16-t005",
+            "ref": "micro-d17-ref005",
+            "sourceIds": [
+              "micro-d17-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d17-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d17-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
           }
         ],
         "brief": [
@@ -14968,142 +14745,6 @@
             ],
             "sourceRefs": [
               "micro-d15-ref013"
-            ]
-          },
-          {
-            "title": "T92 — CNS infections",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d15-t003",
-            "ref": "micro-d14-ref007",
-            "sourceIds": [
-              "micro-d14-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t1-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T89 — Rabies virus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d15-t004",
-            "ref": "micro-d16-ref007",
-            "sourceIds": [
-              "micro-d16-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t4-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T91 — Laboratory diagnosis of viral diseases",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d15-t005",
-            "ref": "micro-d16-ref010",
-            "sourceIds": [
-              "micro-d16-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref010"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t7-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T93 — Bloodstream infections",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d15-t006",
-            "ref": "micro-d17-ref002",
-            "sourceIds": [
-              "micro-d17-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d17-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t11-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T94 — Respiratory tract infections",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d15-t007",
-            "ref": "micro-d17-ref003",
-            "sourceIds": [
-              "micro-d17-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d17-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t3-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T90 — Human immunodeficiency virus",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d15-t008",
-            "ref": "micro-d16-ref008",
-            "sourceIds": [
-              "micro-d16-ref008",
-              "micro-d16-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d16-ref008",
-              "micro-d16-ref009"
-            ],
-            "members": [
-              {
-                "ref": "Part A — Virology and pathogenesis.-0",
-                "title": "Part A — Virology and pathogenesis."
-              },
-              {
-                "ref": "Part B — Diagnosis, treatment and prevention.-1",
-                "title": "Part B — Diagnosis, treatment and prevention."
-              },
-              {
-                "ref": "micro-d16-t5-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              },
-              {
-                "ref": "micro-d16-t6-detail1",
-                "title": "HIV diagnosis"
-              },
-              {
-                "ref": "micro-d16-t6-detail2",
-                "title": "treatment"
-              },
-              {
-                "ref": "micro-d16-t6-detail3",
-                "title": "prevention"
-              }
             ]
           },
           {
@@ -15256,6 +14897,191 @@
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
               }
             ]
+          },
+          {
+            "title": "T70 — Fungi: general characteristics",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d12-t003",
+            "ref": "micro-d14-ref004",
+            "sourceIds": [
+              "micro-d14-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d14-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T71 — Candida",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d12-t004",
+            "ref": "micro-d14-ref005",
+            "sourceIds": [
+              "micro-d14-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d14-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T73 — Hepatitis A and E",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d12-t010",
+            "ref": "micro-d14-ref008",
+            "sourceIds": [
+              "micro-d14-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d14-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T74 — Hepatitis B, C and D viruses",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d13-t009",
+            "ref": "micro-d14-ref009",
+            "sourceIds": [
+              "micro-d14-ref009",
+              "micro-d14-ref010"
+            ],
+            "sourceRefs": [
+              "micro-d14-ref009",
+              "micro-d14-ref010"
+            ],
+            "members": [
+              {
+                "ref": "Part A — Hepatitis B virus.-0",
+                "title": "Part A — Hepatitis B virus."
+              },
+              {
+                "ref": "Part B — Hepatitis C virus and hepatitis D virus.-1",
+                "title": "Part B — Hepatitis C virus and hepatitis D virus."
+              },
+              {
+                "ref": "micro-d14-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              },
+              {
+                "ref": "micro-d14-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T76 — HSV-1 and HSV-2",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d13-t004",
+            "ref": "micro-d15-ref003",
+            "sourceIds": [
+              "micro-d15-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t7-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T77 — Varicella-zoster virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d13-t006",
+            "ref": "micro-d15-ref004",
+            "sourceIds": [
+              "micro-d15-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t7-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T78 — Cytomegalovirus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d13-t007",
+            "ref": "micro-d15-ref005",
+            "sourceIds": [
+              "micro-d15-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T79 — Epstein-Barr virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d13-t008",
+            "ref": "micro-d15-ref006",
+            "sourceIds": [
+              "micro-d15-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t9-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T80 — Human papillomavirus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d13-t005",
+            "ref": "micro-d15-ref007",
+            "sourceIds": [
+              "micro-d15-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d13-t8-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
           }
         ],
         "brief": [
@@ -15312,63 +15138,6 @@
             ],
             "sourceRefs": [
               "micro-d16-ref012"
-            ]
-          },
-          {
-            "title": "T97 — Gastrointestinal tract infections (the diarrhea capstone)",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d16-t003",
-            "ref": "micro-d13-ref006",
-            "sourceIds": [
-              "micro-d13-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t1-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T96 — Sexually transmitted infections",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d16-t004",
-            "ref": "micro-d17-ref004",
-            "sourceIds": [
-              "micro-d17-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d17-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t4-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "T98 — Wound infections",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-micro-d16-t005",
-            "ref": "micro-d17-ref005",
-            "sourceIds": [
-              "micro-d17-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d17-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-d17-t5-detail1",
-                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
             ]
           },
           {
@@ -15596,6 +15365,237 @@
               {
                 "title": "Practical 6 retrieval",
                 "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "T81 — Poliovirus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d14-t006",
+            "ref": "micro-d15-ref008",
+            "sourceIds": [
+              "micro-d15-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t2-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T82 — Coxsackieviruses",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d14-t007",
+            "ref": "micro-d15-ref009",
+            "sourceIds": [
+              "micro-d15-ref009"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T83 — Echoviruses",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d14-t008",
+            "ref": "micro-d15-ref010",
+            "sourceIds": [
+              "micro-d15-ref010"
+            ],
+            "sourceRefs": [
+              "micro-d15-ref010"
+            ],
+            "members": [
+              {
+                "ref": "micro-d15-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T85 — Mumps virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d14-t003",
+            "ref": "micro-d16-ref003",
+            "sourceIds": [
+              "micro-d16-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t10-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T86 — Measles virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d14-t004",
+            "ref": "micro-d16-ref004",
+            "sourceIds": [
+              "micro-d16-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t11-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T87 — Rubella virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d14-t005",
+            "ref": "micro-d16-ref005",
+            "sourceIds": [
+              "micro-d16-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-d14-t12-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T88 — Rotaviruses",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d14-t010",
+            "ref": "micro-d16-ref006",
+            "sourceIds": [
+              "micro-d16-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t3-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T89 — Rabies virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d15-t004",
+            "ref": "micro-d16-ref007",
+            "sourceIds": [
+              "micro-d16-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t4-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T90 — Human immunodeficiency virus",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d15-t008",
+            "ref": "micro-d16-ref008",
+            "sourceIds": [
+              "micro-d16-ref008",
+              "micro-d16-ref009"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref008",
+              "micro-d16-ref009"
+            ],
+            "members": [
+              {
+                "ref": "Part A — Virology and pathogenesis.-0",
+                "title": "Part A — Virology and pathogenesis."
+              },
+              {
+                "ref": "Part B — Diagnosis, treatment and prevention.-1",
+                "title": "Part B — Diagnosis, treatment and prevention."
+              },
+              {
+                "ref": "micro-d16-t5-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              },
+              {
+                "ref": "micro-d16-t6-detail1",
+                "title": "HIV diagnosis"
+              },
+              {
+                "ref": "micro-d16-t6-detail2",
+                "title": "treatment"
+              },
+              {
+                "ref": "micro-d16-t6-detail3",
+                "title": "prevention"
+              }
+            ]
+          },
+          {
+            "title": "T91 — Laboratory diagnosis of viral diseases",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d15-t005",
+            "ref": "micro-d16-ref010",
+            "sourceIds": [
+              "micro-d16-ref010"
+            ],
+            "sourceRefs": [
+              "micro-d16-ref010"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t7-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "T93 — Bloodstream infections",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-micro-d15-t006",
+            "ref": "micro-d17-ref002",
+            "sourceIds": [
+              "micro-d17-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d17-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-d16-t11-detail1",
+                "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
           }

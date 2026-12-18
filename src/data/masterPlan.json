@@ -2797,17 +2797,17 @@
       ],
       [
         "Recall ladder",
-        "Recall at 1, 3, 7 and 14 days. Checkpoints are cold and cover earlier days only. Use Return slots for missed topics before adding extra pins."
+        "Use spaced recall and the return list for missed topics. Checkpoints are cold and cover the material assigned before that checkpoint."
       ],
       [
         "Daily structure",
-        "Normal days: 190 minutes. Checkpoint days: 180 minutes. Day 17 mock: 190 minutes. Keep the 45-pin mock cold and repair all misses."
+        "Follow the 13-day schedule from 18–30 December. Keep the 45-pin mock cold and repair every missed identification, Latin spelling, orientation and relationship."
       ]
     ],
     "handoff": [
       [
         "Revision handoff",
-        "Carry forward the complete 62-topic tracker, Return list, every missed pin and all unresolved Latin spelling or orientation errors."
+        "Carry forward every missed pin, weak Latin spelling, orientation or relationship error from the 13-day campaign."
       ]
     ]
   },
@@ -6163,17 +6163,17 @@
     "protocol": [
       [
         "Daily sequence",
-        "Learn the named units, complete 1/3/7-day recall, read one short text aloud in three passes and do the assigned viva chunk. From Day 6, learn ten medical words in sentences (five on Day 9) and complete one mini written task."
+        "Learn the named units, complete scheduled recall, read the assigned text aloud and practise the listed viva/dialogue work. Learn medical vocabulary in context and complete the assigned written tasks."
       ],
       [
         "Examination practice",
-        "Complete five self-test questions nightly. Days 14–17 use random-order role-play; Day 17 includes the W15 written and oral mock and a recap of all 130 medical words."
+        "Complete the self-test questions and written/oral practice assigned for each day. Use the final mock and the error list to identify grammar, pronunciation and communication gaps."
       ]
     ],
     "handoff": [
       [
         "Revision handoff",
-        "Carry forward the W15 written/oral mock errors, all red grammar and pronunciation items, the random-order anamnesis dialogue and the 130-word medical vocabulary recap."
+        "Carry forward the final mock errors, red grammar and pronunciation items, dialogue weaknesses and medical vocabulary that still needs active recall."
       ]
     ]
   },
@@ -10346,21 +10346,21 @@
     "protocol": [
       [
         "Daily sequence",
-        "Keep theory, practical dissection and slide identification as separate tasks. Use the prescribed Core/Extension order and complete the look-alike comparison for each slide."
+        "Keep theory, practical dissection and slide identification as separate tasks. Follow the day's assigned order and complete the look-alike comparison for each slide."
       ],
       [
         "Slide method",
-        "Scan low to high power, name the stain, identify three diagnostic features, explain function and distinguish one look-alike. Uncertain slides return to the error log."
+        "Scan low to high power, name the stain, identify diagnostic features, explain function and distinguish the relevant look-alike. Uncertain slides return to the error log."
       ],
       [
         "Recall and gates",
-        "Use the 1/3/7/14-day recall and the three cumulative checkpoints. Day 16 is consolidation; Day 17 is the final mock."
+        "Follow the 13-day sequence, including the two stated cumulative checkpoints, mastery/mock work and final consolidation. Do not add new material to the final consolidation day."
       ]
     ],
     "handoff": [
       [
         "Revision handoff",
-        "Carry forward weak theory topics, dissection structures, all missed slides, stain errors, look-alike pairs and the final mock error log."
+        "Carry forward weak theory topics, dissection structures, missed slides, stain errors, look-alike pairs and the final mock error log."
       ]
     ]
   },
@@ -15408,17 +15408,17 @@
     "protocol": [
       [
         "Daily sequence",
-        "Wake recall first, then theory and practical laboratory tasks separately. Complete the assigned organism map, matrix, images, essay and viva work as listed."
+        "Complete theory and practical laboratory tasks separately. Follow the assigned organism map, matrices, images, essay and viva work listed for each day."
       ],
       [
         "Retrieval and assessment",
-        "Use the +3 flashcard and +7 MCQ lanes, daily evening MCQs, mock-error repair and the Red/Amber list. Day 17 ends with syndromic diagnosis, organism map and final repair."
+        "Use the assigned cumulative practical schedule, daily retrieval, MCQs, mock-error repair and Red/Amber list. Finish with the final viral diagnosis and bloodstream infection material and the planned final assessment."
       ]
     ],
     "handoff": [
       [
         "Revision handoff",
-        "Carry forward the completed organism map, Red/Amber list, mock errors, missed practicals, image-identification errors and unresolved syndromic diagnoses."
+        "Carry forward the organism map, Red/Amber list, mock errors, missed practicals, image-identification errors and unresolved syndromic diagnoses."
       ]
     ]
   },
@@ -19758,18 +19758,18 @@
         "Keep every theory topic, specimen/dissection practical, slide and recall task independent. Reproduce diagrams and explain pathways aloud; practical work uses specimen, atlas and slide identification."
       ],
       [
-        "Buffer sessions",
-        "Buffer A is integrated into Day 5; Buffer B is integrated into Day 12. They remain separately described in the daily overview and their individual tasks."
+        "Practical sequence",
+        "Follow the 13-day practical sequence in the daily plan. Complete the listed specimen identifications, drawings, pathway tracing, slide work and viva tasks on their assigned days."
       ],
       [
         "Final gate",
-        "Day 17 includes the pin-test mock, nine neurohistology slides, timed CNS essay, dissection tour, viva, spillover and 9.6 gate scoring."
+        "Complete the final practical pass, specimen/pin circuit, slides, drawings and viva listed for Day 13. Record every missed identification and weak explanation for repair."
       ]
     ],
     "handoff": [
       [
         "Revision handoff",
-        "Carry forward every missed pin, weak tract or nucleus, neurohistology slide error, timed essay gap, viva weakness and 9.6 gate result."
+        "Carry forward every missed pin, weak tract or nucleus, neurohistology slide error, timed essay gap and viva weakness."
       ]
     ]
   },
@@ -23734,17 +23734,17 @@
     "protocol": [
       [
         "Daily sequence",
-        "On learning Days 2–14, R1 is closed-book recall of yesterday's topics and R3 is a headings-only flash of topics from three days ago. Complete topic tasks and the day's MCQs."
+        "Follow the 13-day sequence across Fundamentals and Practice of Public Health. Complete the assigned topics, MCQs, calculations and closed-book recall."
       ],
       [
         "Written work and error log",
-        "Complete the marked mini theory write using definition, classification, content/steps, significance and numbers/example. Log each error as topic, incorrect response and correct rule. Days 15–17 follow the fixed consolidation and mock structure."
+        "Complete the assigned mini theory answers using definition, classification, content/steps, significance and numbers/example where relevant. Log each error as topic, incorrect response and correct rule; complete the planned final mock and consolidation."
       ]
     ],
     "handoff": [
       [
         "Revision handoff",
-        "Carry forward weak topics, formula sheet, comparison tables, MCQ errors and the marked theory-answer checklist from the full mock."
+        "Carry forward weak topics, formula sheet, comparison tables, MCQ errors and the marked theory-answer checklist from the final mock."
       ]
     ]
   }

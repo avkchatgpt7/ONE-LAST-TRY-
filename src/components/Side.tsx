@@ -53,7 +53,7 @@ function TriageCard({ save, d, onToggle }: {
     <div className="hud-card clip-notch p-4">
       <div className="flex items-center justify-between">
         <p className="font-tech text-[10px] tracking-[0.26em] text-dim">NIGHT TRIAGE · ALL SECTORS</p>
-        <span className={`font-tech text-[10px] ${all ? "text-toxin" : "text-dim"}`}>{d.triageCount[day - 1]}/5</span>
+        <span className={`font-tech text-[10px] ${all ? "text-toxin" : "text-dim"}`}>{d.triageCount[day - 1]}/6</span>
       </div>
       <p className="mt-1 text-[11px] text-dim italic">The debrief is mandatory. It counts toward securing the night.</p>
       <div className="mt-2.5 space-y-1.5">

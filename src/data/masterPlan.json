@@ -6395,25 +6395,6 @@
             ]
           },
           {
-            "title": "TOPIC 49 — Principal salivary glands.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-organs-d02-t002",
-            "ref": "organs-d02-ref001",
-            "sourceIds": [
-              "organs-d02-ref001"
-            ],
-            "sourceRefs": [
-              "organs-d02-ref001"
-            ],
-            "members": [
-              {
-                "ref": "organs-d2-topic49-guide",
-                "title": "Trace Stensen duct to the upper second molar, Wharton duct to the sublingual caruncle and the many small sublingual ducts. Trace IX, lesser petrosal, otic and auriculotemporal to parotid; chorda tympani, lingual and submandibular ganglion to the other glands. Review epithelial buds, aplasia and arterial supply."
-              }
-            ]
-          },
-          {
             "title": "Slide 3. Parotid gland - HE.",
             "guide": "",
             "kind": "slide",
@@ -6493,6 +6474,25 @@
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
+          },
+          {
+            "title": "TOPIC 48 — Isthmus faucium. Tonsils.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-organs-d01-t010",
+            "ref": "organs-d10-ref001",
+            "sourceIds": [
+              "organs-d10-ref001"
+            ],
+            "sourceRefs": [
+              "organs-d10-ref001"
+            ],
+            "members": [
+              {
+                "ref": "organs-d1-topic48-guide",
+                "title": "Identify palatoglossal/palatopharyngeal arches and Waldeyer ring. Trace facial tonsillar, ascending palatine and ascending pharyngeal supply, paratonsillar vein and jugulodigastric node. State IX and lesser palatine innervation."
+              }
+            ]
           }
         ],
         "brief": [
@@ -6520,21 +6520,21 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 48 — Isthmus faucium. Tonsils.",
+            "title": "TOPIC 49 — Principal salivary glands.",
             "guide": "",
             "kind": "theory",
-            "id": "gotham-organs-d01-t010",
-            "ref": "organs-d10-ref001",
+            "id": "gotham-organs-d02-t002",
+            "ref": "organs-d02-ref001",
             "sourceIds": [
-              "organs-d10-ref001"
+              "organs-d02-ref001"
             ],
             "sourceRefs": [
-              "organs-d10-ref001"
+              "organs-d02-ref001"
             ],
             "members": [
               {
-                "ref": "organs-d1-topic48-guide",
-                "title": "Identify palatoglossal/palatopharyngeal arches and Waldeyer ring. Trace facial tonsillar, ascending palatine and ascending pharyngeal supply, paratonsillar vein and jugulodigastric node. State IX and lesser palatine innervation."
+                "ref": "organs-d2-topic49-guide",
+                "title": "Trace Stensen duct to the upper second molar, Wharton duct to the sublingual caruncle and the many small sublingual ducts. Trace IX, lesser petrosal, otic and auriculotemporal to parotid; chorda tympani, lingual and submandibular ganglion to the other glands. Review epithelial buds, aplasia and arterial supply."
               }
             ]
           },

@@ -46,7 +46,7 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
         <div className="flex items-center justify-between">
           <div>
             <p className="font-tech text-[10px] tracking-[0.26em] text-dim">OPERATION CALENDAR</p>
-            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">TEN DAYS OF GOTHAM</h2>
+            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">THIRTEEN DAYS OF GOTHAM</h2>
           </div>
           <CloseBtn onClose={onClose} />
         </div>
@@ -178,7 +178,7 @@ export function VictoryOverlay({ day, d, campaign, onNext, onClose, onRecords, o
           <div className="absolute inset-0 -m-12 rounded-full" style={{ background: `radial-gradient(circle, ${campaign ? "rgba(70,224,165,0.25)" : "rgba(47,157,255,0.25)"}, transparent 65%)` }} />
           <Bat className={`relative w-40 signal-pulse ${campaign ? "text-toxin" : "text-volt"}`} />
         </div>
-        <p className="mt-4 font-tech text-[11px] tracking-[0.3em] text-dim">{campaign ? "ALL TEN DAYS · ALL FIVE SECTORS" : `OPERATION NIGHT ${String(day).padStart(2, "0")}`}</p>
+        <p className="mt-4 font-tech text-[11px] tracking-[0.3em] text-dim">{campaign ? "ALL THIRTEEN DAYS · ALL SIX SECTORS" : `OPERATION NIGHT ${String(day).padStart(2, "0")}`}</p>
         <h2 className={`font-display font-bold text-4xl sm:text-6xl tracking-[0.1em] glow-text ${campaign ? "text-toxin" : "text-steel"}`}>
           {campaign ? "GOTHAM IS SAFE" : "NIGHT SECURED"}
         </h2>
@@ -200,7 +200,7 @@ export function VictoryOverlay({ day, d, campaign, onNext, onClose, onRecords, o
         <p className="mt-1 font-tech text-[10px] tracking-[0.24em] text-volt">— {q.by}</p>
         {campaign && (
           <p className="mt-3 text-sm text-dim max-w-md mx-auto">
-            {d.doneCount} objectives secured · best streak {d.bestRun}× · rank {d.rankName}. Part 2 starts from exactly these endpoints — carry the weak list forward.
+            {d.doneCount} objectives secured · best streak {d.bestRun}× · rank {d.rankName}. Campaign complete. Carry your weak list into the next study cycle.
           </p>
         )}
         <div className="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">

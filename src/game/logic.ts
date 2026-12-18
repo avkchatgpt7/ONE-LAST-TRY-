@@ -217,7 +217,7 @@ export function derive(s: Save): Derived {
       sec.secured = sec.total > 0 && sec.done >= sec.total;
       if (sec.secured) nightXp[d] += SECTOR_BONUS;
     }
-    if (triageCount[d] === TRIAGE.length) nightXp[d] += TRIAGE_BONUS;
+    if (TRIAGE.length > 0 && triageCount[d] === TRIAGE.length) nightXp[d] += TRIAGE_BONUS;
   }
 
   const secured = Array.from({ length: NIGHTS }, (_, d) =>

@@ -55,7 +55,6 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
             const day = i + 1;
             const secured = d.secured[i];
             const current = save.day === day;
-            const tonight = false;
             const load = Math.max(...SUBJECTS.map(s => LOAD_RANK[s.days[i].load.toLowerCase()] ?? 1));
             return (
               <button key={day} onClick={() => onPick(day)} aria-label={`Open Mission Mistake day ${day}`}
@@ -70,7 +69,7 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
                   </Ring>
                   <div className="text-right">
                     <p className="font-display font-semibold text-[11px] text-steel leading-tight">MISSION DAY {String(day).padStart(2, "0")}</p>
-                    {tonight && <p className="font-tech text-[8px] text-toxin tracking-widest">ACTIVE</p>}
+                    
                   </div>
                 </div>
               </button>
@@ -123,11 +122,11 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
         <p className="mt-5 font-tech text-[10px] tracking-[0.26em] text-dim">TOP SECURED NIGHTS — HIGH SCORES</p>
         <div className="mt-2 border border-line">
           {save.records.nights.length === 0 ? (
-            <p className="p-4 text-sm text-dim italic">No secured nights yet. Clear all five sectors plus triage to post a score.</p>
+            <p className="p-4 text-sm text-dim italic">No secured days yet. Clear all six subjects to post a score.</p>
           ) : save.records.nights.map((n, i) => (
             <div key={n.at} className={`flex items-center gap-3 px-3 py-2 ${i > 0 ? "border-t border-line/60" : ""} ${i === 0 ? "bg-amberx/5" : ""}`}>
               <span className={`font-display font-bold w-6 ${i === 0 ? "text-amberx" : "text-dim"}`}>{i + 1}</span>
-              <span className="font-display font-semibold text-steel flex-1">{n.legacy ? "ARCHIVE · " : ""}NIGHT {String(n.day).padStart(2, "0")} <span className="font-tech text-[10px] text-dim ml-2">{fmtDate(n.legacy ? new Date(2026, 10, 25 + n.day) : dateOf(Math.min(n.day, NIGHTS)))}</span></span>
+              <span className="font-display font-semibold text-steel flex-1">{n.legacy ? "ARCHIVE · " : ""}DAY {String(Math.min(n.day, NIGHTS)).padStart(2, "0")}</span>
               {i === 0 && <Bat className="w-5 text-amberx" />}
               <span className="font-tech text-ice">{n.xp.toLocaleString()} XP</span>
             </div>
@@ -172,15 +171,15 @@ export function VictoryOverlay({ day, d, campaign, onNext, onClose, onRecords, o
 }) {
   const q = QUOTES[day % QUOTES.length];
   return (
-    <div className="fixed inset-0 z-50 bg-abyss/90 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label={campaign ? "Campaign complete" : "Night secured"}>
+    <div className="fixed inset-0 z-50 bg-abyss/90 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label={campaign ? "Mission complete" : "Day secured"}>
       <div className="w-full max-w-lg text-center rise-in">
         <div className="relative inline-block">
           <div className="absolute inset-0 -m-12 rounded-full" style={{ background: `radial-gradient(circle, ${campaign ? "rgba(70,224,165,0.25)" : "rgba(47,157,255,0.25)"}, transparent 65%)` }} />
           <Bat className={`relative w-40 signal-pulse ${campaign ? "text-toxin" : "text-volt"}`} />
         </div>
-        <p className="mt-4 font-tech text-[11px] tracking-[0.3em] text-dim">{campaign ? "ALL TEN DAYS · ALL FIVE SECTORS" : `OPERATION NIGHT ${String(day).padStart(2, "0")}`}</p>
+        <p className="mt-4 font-tech text-[11px] tracking-[0.3em] text-dim">{campaign ? "ALL TWO DAYS · ALL SIX SUBJECTS" : `MISSION DAY ${String(day).padStart(2, "0")}`}</p>
         <h2 className={`font-display font-bold text-4xl sm:text-6xl tracking-[0.1em] glow-text ${campaign ? "text-toxin" : "text-steel"}`}>
-          {campaign ? "GOTHAM IS SAFE" : "NIGHT SECURED"}
+          {campaign ? "MISSION COMPLETE" : "DAY SECURED"}
         </h2>
         <div className="mt-5 grid grid-cols-3 gap-2 max-w-md mx-auto">
           <div className="border border-line bg-panel/70 clip-notch-sm py-2.5">

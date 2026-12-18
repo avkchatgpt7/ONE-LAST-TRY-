@@ -43,9 +43,9 @@ function NightCard({ save, d }: { save: Save; d: Derived }) {
 function TriageCard({ save, d, onToggle }: {
   save: Save; d: Derived; onToggle: (sid: string, x: number, y: number) => void;
 }) {
-  if (!TRIAGE.length) return null;
   const [open, setOpen] = useState<number | null>(null);
   const day = save.day;
+  if (!TRIAGE.length) return null;
   const all = d.triageCount[day - 1] === TRIAGE.length;
   return (
     <div className="hud-card clip-notch p-4">

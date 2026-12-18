@@ -6770,6 +6770,33 @@
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
+          },
+          {
+            "title": "Slide 7. Stomach - fundus - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d03-t004",
+            "ref": "organs-d03-ref005",
+            "sourceIds": [
+              "organs-d03-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d03-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d3-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d3-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d3-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
           }
         ],
         "brief": [
@@ -6964,33 +6991,6 @@
               {
                 "ref": "organs-d3-topic53-guide",
                 "title": "Place four parts, ligament of Treitz, papillae, ampulla and sphincter of Oddi. Relate foregut-midgut boundary to the major papilla and the pancreaticoduodenal arcades to celiac/SMA supply. Explain retroperitoneal fixation, double-bubble atresia, annular pancreas and the posterior ulcer relationship."
-              }
-            ]
-          },
-          {
-            "title": "Slide 7. Stomach - fundus - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d03-t004",
-            "ref": "organs-d03-ref005",
-            "sourceIds": [
-              "organs-d03-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d03-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d3-slide4-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d3-slide4-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d3-slide4-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]
           },
@@ -9597,6 +9597,60 @@
                 "title": "Use the linked practical dissection and slide-identification tasks to anchor the gross anatomy, histology, development and topographical relations of this topic."
               }
             ]
+          },
+          {
+            "title": "Slide 49. Mammary gland - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d15-t002",
+            "ref": "organs-d15-ref005",
+            "sourceIds": [
+              "organs-d15-ref005"
+            ],
+            "sourceRefs": [
+              "organs-d15-ref005"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide3-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide3-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide3-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
+          },
+          {
+            "title": "Slide 50. Mammary gland, lactating and non-lactating - HE.",
+            "guide": "",
+            "kind": "slide",
+            "id": "gotham-organs-d15-t003",
+            "ref": "organs-d15-ref006",
+            "sourceIds": [
+              "organs-d15-ref006"
+            ],
+            "sourceRefs": [
+              "organs-d15-ref006"
+            ],
+            "members": [
+              {
+                "ref": "organs-d14-slide4-stain",
+                "title": "Stain: HE."
+              },
+              {
+                "ref": "organs-d14-slide4-features",
+                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
+              },
+              {
+                "ref": "organs-d14-slide4-lookalike",
+                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
+              }
+            ]
           }
         ],
         "brief": [
@@ -9798,60 +9852,6 @@
               },
               {
                 "ref": "organs-d14-slide9-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 49. Mammary gland - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d15-t002",
-            "ref": "organs-d15-ref005",
-            "sourceIds": [
-              "organs-d15-ref005"
-            ],
-            "sourceRefs": [
-              "organs-d15-ref005"
-            ],
-            "members": [
-              {
-                "ref": "organs-d14-slide3-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d14-slide3-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d14-slide3-lookalike",
-                "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
-              }
-            ]
-          },
-          {
-            "title": "Slide 50. Mammary gland, lactating and non-lactating - HE.",
-            "guide": "",
-            "kind": "slide",
-            "id": "gotham-organs-d15-t003",
-            "ref": "organs-d15-ref006",
-            "sourceIds": [
-              "organs-d15-ref006"
-            ],
-            "sourceRefs": [
-              "organs-d15-ref006"
-            ],
-            "members": [
-              {
-                "ref": "organs-d14-slide4-stain",
-                "title": "Stain: HE."
-              },
-              {
-                "ref": "organs-d14-slide4-features",
-                "title": "Identify tissue architecture at low and high power; name three diagnostic features; connect structure to function."
-              },
-              {
-                "ref": "organs-d14-slide4-lookalike",
                 "title": "Compare the slide with the day's prescribed look-alike and state the single most reliable distinguishing feature."
               }
             ]

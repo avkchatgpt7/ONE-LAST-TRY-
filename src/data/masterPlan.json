@@ -6476,21 +6476,21 @@
             ]
           },
           {
-            "title": "TOPIC 48 — Isthmus faucium. Tonsils.",
+            "title": "TOPIC 49 — Principal salivary glands.",
             "guide": "",
             "kind": "theory",
-            "id": "gotham-organs-d01-t010",
-            "ref": "organs-d10-ref001",
+            "id": "gotham-organs-d02-t002",
+            "ref": "organs-d02-ref001",
             "sourceIds": [
-              "organs-d10-ref001"
+              "organs-d02-ref001"
             ],
             "sourceRefs": [
-              "organs-d10-ref001"
+              "organs-d02-ref001"
             ],
             "members": [
               {
-                "ref": "organs-d1-topic48-guide",
-                "title": "Identify palatoglossal/palatopharyngeal arches and Waldeyer ring. Trace facial tonsillar, ascending palatine and ascending pharyngeal supply, paratonsillar vein and jugulodigastric node. State IX and lesser palatine innervation."
+                "ref": "organs-d2-topic49-guide",
+                "title": "Trace Stensen duct to the upper second molar, Wharton duct to the sublingual caruncle and the many small sublingual ducts. Trace IX, lesser petrosal, otic and auriculotemporal to parotid; chorda tympani, lingual and submandibular ganglion to the other glands. Review epithelial buds, aplasia and arterial supply."
               }
             ]
           }
@@ -6520,21 +6520,21 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 49 — Principal salivary glands.",
+            "title": "TOPIC 48 — Isthmus faucium. Tonsils.",
             "guide": "",
             "kind": "theory",
-            "id": "gotham-organs-d02-t002",
-            "ref": "organs-d02-ref001",
+            "id": "gotham-organs-d01-t010",
+            "ref": "organs-d10-ref001",
             "sourceIds": [
-              "organs-d02-ref001"
+              "organs-d10-ref001"
             ],
             "sourceRefs": [
-              "organs-d02-ref001"
+              "organs-d10-ref001"
             ],
             "members": [
               {
-                "ref": "organs-d2-topic49-guide",
-                "title": "Trace Stensen duct to the upper second molar, Wharton duct to the sublingual caruncle and the many small sublingual ducts. Trace IX, lesser petrosal, otic and auriculotemporal to parotid; chorda tympani, lingual and submandibular ganglion to the other glands. Review epithelial buds, aplasia and arterial supply."
+                "ref": "organs-d1-topic48-guide",
+                "title": "Identify palatoglossal/palatopharyngeal arches and Waldeyer ring. Trace facial tonsillar, ascending palatine and ascending pharyngeal supply, paratonsillar vein and jugulodigastric node. State IX and lesser palatine innervation."
               }
             ]
           },
@@ -16716,6 +16716,44 @@
             "sourceRefs": [
               "neuro-d04-ref009"
             ]
+          },
+          {
+            "title": "TOPIC 175 — Glossopharyngeal nerve (IX), Level 2.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-neuro-d16-t004",
+            "ref": "neuro-d16-ref005",
+            "sourceIds": [
+              "neuro-d16-ref005"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref005"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic3-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
+            ]
+          },
+          {
+            "title": "TOPIC 176 — Vagus nerve (X), Level 2.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-neuro-d16-t005",
+            "ref": "neuro-d16-ref006",
+            "sourceIds": [
+              "neuro-d16-ref006"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref006"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic4-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
+            ]
           }
         ],
         "brief": [
@@ -17041,6 +17079,64 @@
             ],
             "sourceRefs": [
               "neuro-d05-ref006"
+            ]
+          },
+          {
+            "title": "TOPIC 168 — Trigeminal nerve (V), central pathway and lesion cases.",
+            "kind": "theory",
+            "guide": "Trace the central trigeminal pathway and work through lesion cases.",
+            "ref": "neuro-d13-ref901",
+            "sourceRefs": [
+              "neuro-d13-ref901"
+            ],
+            "id": "gotham-neuro-d13-t011",
+            "members": [
+              {
+                "ref": "neuro-d13-ref901-m1",
+                "title": "Central pathway."
+              },
+              {
+                "ref": "neuro-d13-ref901-m2",
+                "title": "Lesion cases."
+              }
+            ]
+          },
+          {
+            "title": "TOPIC 172 — Facial nerve (VII), Level 2.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-neuro-d15-t001",
+            "ref": "neuro-d16-ref004",
+            "sourceIds": [
+              "neuro-d16-ref004"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref004"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d12-topic12-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
+            ]
+          },
+          {
+            "title": "TOPIC 168 — Trigeminal nerve (V), Level 2.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-neuro-d16-t006",
+            "ref": "neuro-d16-ref007",
+            "sourceIds": [
+              "neuro-d16-ref007"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref007"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d16-topic5-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
             ]
           }
         ],
@@ -19029,26 +19125,6 @@
             ]
           },
           {
-            "title": "TOPIC 168 — Trigeminal nerve (V), central pathway and lesion cases.",
-            "kind": "theory",
-            "guide": "Trace the central trigeminal pathway and work through lesion cases.",
-            "ref": "neuro-d13-ref901",
-            "sourceRefs": [
-              "neuro-d13-ref901"
-            ],
-            "id": "gotham-neuro-d13-t011",
-            "members": [
-              {
-                "ref": "neuro-d13-ref901-m1",
-                "title": "Central pathway."
-              },
-              {
-                "ref": "neuro-d13-ref901-m2",
-                "title": "Lesion cases."
-              }
-            ]
-          },
-          {
             "title": "Practical / dissection — 147 Pyramidal system (20 + 15)",
             "guide": "",
             "kind": "practical",
@@ -19092,25 +19168,6 @@
             ],
             "sourceRefs": [
               "neuro-d15-ref006"
-            ]
-          },
-          {
-            "title": "TOPIC 172 — Facial nerve (VII), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d15-t001",
-            "ref": "neuro-d16-ref004",
-            "sourceIds": [
-              "neuro-d16-ref004"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref004"
-            ],
-            "members": [
-              {
-                "ref": "neuro-d12-topic12-guide",
-                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
-              }
             ]
           },
           {
@@ -19197,64 +19254,7 @@
             ]
           },
           {
-            "title": "TOPIC 175 — Glossopharyngeal nerve (IX), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d16-t004",
-            "ref": "neuro-d16-ref005",
-            "sourceIds": [
-              "neuro-d16-ref005"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref005"
-            ],
-            "members": [
-              {
-                "ref": "neuro-d16-topic3-guide",
-                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
-              }
-            ]
-          },
-          {
-            "title": "TOPIC 176 — Vagus nerve (X), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d16-t005",
-            "ref": "neuro-d16-ref006",
-            "sourceIds": [
-              "neuro-d16-ref006"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref006"
-            ],
-            "members": [
-              {
-                "ref": "neuro-d16-topic4-guide",
-                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
-              }
-            ]
-          },
-          {
-            "title": "TOPIC 168 — Trigeminal nerve (V), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d16-t006",
-            "ref": "neuro-d16-ref007",
-            "sourceIds": [
-              "neuro-d16-ref007"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref007"
-            ],
-            "members": [
-              {
-                "ref": "neuro-d16-topic5-guide",
-                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
-              }
-            ]
-          },
-          {
-            "title": "TOPIC 147 — Pyramidal system and oculomotor part.",
+            "title": "TOPIC 147 — Pyramidal system.",
             "guide": "",
             "kind": "theory",
             "members": [
@@ -19273,14 +19273,6 @@
               {
                 "ref": "neuro-d15-t003-detail-04",
                 "title": "Upper vs lower motor neuron signs."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-05",
-                "title": "Frontal eye field (area 8), superior colliculus, PPRF, MLF, nuclei of III, IV, VI."
-              },
-              {
-                "ref": "neuro-d15-t003-detail-06",
-                "title": "Pupillary light reflex, accommodation, vestibulo-ocular reflex."
               }
             ],
             "id": "gotham-neuro-d14-t007",
@@ -19317,6 +19309,29 @@
         "title": "DAY 12: AUDITORY, VESTIBULAR AND GAZE PATHWAYS",
         "load": "Standard",
         "tasks": [
+          {
+            "title": "TOPIC 147 — Oculomotor system.",
+            "guide": "",
+            "kind": "theory",
+            "members": [
+              {
+                "ref": "neuro-d15-t003-detail-05",
+                "title": "Frontal eye field (area 8), superior colliculus, PPRF, MLF, nuclei of III, IV, VI."
+              },
+              {
+                "ref": "neuro-d15-t003-detail-06",
+                "title": "Pupillary light reflex, accommodation, vestibulo-ocular reflex."
+              }
+            ],
+            "id": "gotham-neuro-oculomotor-day12",
+            "ref": "neuro-d15-ref003",
+            "sourceIds": [
+              "neuro-d15-ref003"
+            ],
+            "sourceRefs": [
+              "neuro-d15-ref003"
+            ]
+          },
           {
             "title": "Dissection orientation — SENSORY PATHWAYS OF THE HEAD: TRIGEMINAL, AUDITORY, VESTIBULAR (CHECKPOINT DAY)",
             "guide": "",

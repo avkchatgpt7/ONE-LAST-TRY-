@@ -21,9 +21,9 @@ export interface Save {
   records: { best: number; nights: NightRecord[]; campaigns: number };
 }
 
-export const SAVE_KEY = "gotham-protocol-one-last-try-20261218-13d-v1";
+export const SAVE_KEY = "mission-mistake-two-day-v1";
 export function freshSave(campaigns = 1): Save {
-  return { v: 6, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
+  return { v: 7, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
 }
 const validCompletion = (c: Completion) => c && Number.isFinite(c.at) && Number.isFinite(c.xp) && c.xp >= 0;
 export function migrateLegacy(old: Save): Save {
@@ -58,7 +58,7 @@ export function loadSave(): Save {
     const raw = localStorage.getItem(SAVE_KEY);
     if (!raw) return freshSave();
     const s = JSON.parse(raw) as Save;
-    if (!s || s.v !== 6 || !s.done) return freshSave();
+    if (!s || s.v !== 7 || !s.done) return freshSave();
     const done = Object.fromEntries(Object.entries(s.done).filter(([id, c]) => validCompletion(c) && (TASK_INDEX.has(id) || /^tri:(neuro|anat|micro|bg|organs|social):([1-9]|1\\d|2[0-5])$/.test(id))));
     return { ...freshSave(), ...s, done, notes: Array.isArray(s.notes) ? s.notes : [], gates: s.gates || {}, day: Math.min(NIGHTS, Math.max(1, Math.floor(s.day) || 1)), records: { ...freshSave().records, ...s.records } };
   } catch { return freshSave(); }

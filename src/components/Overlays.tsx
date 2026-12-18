@@ -123,7 +123,7 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
         <p className="mt-5 font-tech text-[10px] tracking-[0.26em] text-dim">TOP SECURED NIGHTS — HIGH SCORES</p>
         <div className="mt-2 border border-line">
           {save.records.nights.length === 0 ? (
-            <p className="p-4 text-sm text-dim italic">No secured nights yet. Clear all five sectors plus triage to post a score.</p>
+            <p className="p-4 text-sm text-dim italic">No secured nights yet. Clear all six sectors plus triage to post a score.</p>
           ) : save.records.nights.map((n, i) => (
             <div key={n.at} className={`flex items-center gap-3 px-3 py-2 ${i > 0 ? "border-t border-line/60" : ""} ${i === 0 ? "bg-amberx/5" : ""}`}>
               <span className={`font-display font-bold w-6 ${i === 0 ? "text-amberx" : "text-dim"}`}>{i + 1}</span>

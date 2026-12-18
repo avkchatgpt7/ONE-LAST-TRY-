@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Bat, Ring } from "./Art";
-import { NIGHTS, QUOTES, SUBJECTS, TOTAL_TASKS, campaignClock, dateOf, fmtDate } from "../data";
+import { NIGHTS, QUOTES, SUBJECTS, TOTAL_TASKS } from "../data";
 import { BADGES, unlockedBadges, type Derived, type Save } from "../game/logic";
 
 export interface Toast { name: string; desc: string; kind: "badge" | "rank" | "info" }
@@ -39,14 +39,14 @@ const LOAD_RANK: Record<string, number> = { light: 0, medium: 1, standard: 1, "m
 const LOAD_DOT = ["#7E90AB", "#2F9DFF", "#FFB648", "#FF5D6C", "#6FD8FF"];
 
 export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derived; onPick: (day: number) => void; onClose: () => void }) {
-  const clock = campaignClock();
+
   return (
-    <Modal onClose={onClose} label="Campaign map">
+    <Modal onClose={onClose} label="Mission map">
       <div className="p-4 sm:p-6">
         <div className="flex items-center justify-between">
           <div>
-            <p className="font-tech text-[10px] tracking-[0.26em] text-dim">OPERATION CALENDAR</p>
-            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">TEN DAYS OF GOTHAM</h2>
+            <p className="font-tech text-[10px] tracking-[0.26em] text-dim">MISSION OVERVIEW</p>
+            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">TWO DAYS. SIX SUBJECTS.</h2>
           </div>
           <CloseBtn onClose={onClose} />
         </div>
@@ -55,13 +55,13 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
             const day = i + 1;
             const secured = d.secured[i];
             const current = save.day === day;
-            const tonight = clock.phase === "live" && clock.night === day;
+            const tonight = false;
             const load = Math.max(...SUBJECTS.map(s => LOAD_RANK[s.days[i].load.toLowerCase()] ?? 1));
             return (
-              <button key={day} onClick={() => onPick(day)} aria-label={`Deploy to night ${day}, ${fmtDate(dateOf(day))}`}
+              <button key={day} onClick={() => onPick(day)} aria-label={`Open Mission Mistake day ${day}`}
                 className={`btn-press clip-notch-sm border p-2.5 text-left transition-colors ${current ? "border-volt bg-volt/15" : secured ? "border-toxin/40 bg-toxin/5 hover:border-toxin" : "border-line bg-panel/60 hover:border-volt/50"}`}>
                 <div className="flex items-center justify-between">
-                  <span className="font-tech text-[9px] text-dim tracking-widest">N{String(day).padStart(2, "0")}</span>
+                  <span className="font-tech text-[9px] text-dim tracking-widest">D{String(day).padStart(2, "0")}</span>
                   <span className="w-2 h-2 rounded-full" style={{ background: LOAD_DOT[load] }} title="Peak load" />
                 </div>
                 <div className="mt-1.5 flex flex-col items-start justify-between gap-2">
@@ -69,8 +69,8 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
                     {secured ? <Bat className="w-4 text-toxin" /> : <span className="font-tech text-[8px] text-dim">{Math.round(d.nightPct[i] * 100)}</span>}
                   </Ring>
                   <div className="text-right">
-                    <p className="font-display font-semibold text-[11px] text-steel leading-tight">{fmtDate(dateOf(day)).replace(/^\w+\s/, "")}</p>
-                    {tonight && <p className="font-tech text-[8px] text-toxin tracking-widest">TONIGHT</p>}
+                    <p className="font-display font-semibold text-[11px] text-steel leading-tight">MISSION DAY {String(day).padStart(2, "0")}</p>
+                    {tonight && <p className="font-tech text-[8px] text-toxin tracking-widest">ACTIVE</p>}
                   </div>
                 </div>
               </button>
@@ -81,7 +81,7 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
           {["LIGHT", "STEADY", "SURGE", "HEAVY", "FINAL"].map((l, i) => (
             <span key={l} className="flex items-center gap-1.5"><span className="w-2 h-2 rounded-full" style={{ background: LOAD_DOT[i] }} />{l}</span>
           ))}
-          <span className="ml-auto">ANY NIGHT CAN BE SCOUTED OR CLEARED</span>
+          <span className="ml-auto">EACH DAY CAN BE SCOUTED OR CLEARED</span>
         </div>
       </div>
     </Modal>
@@ -106,7 +106,7 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
         <div className="flex items-center justify-between">
           <div>
             <p className="font-tech text-[10px] tracking-[0.26em] text-dim">GCPD ARCHIVE · LOCAL RECORDS</p>
-            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">HALL OF THE DARK KNIGHT</h2>
+            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">MISSION RECORDS</h2>
           </div>
           <CloseBtn onClose={onClose} />
         </div>

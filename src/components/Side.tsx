@@ -9,15 +9,15 @@ function NightCard({ save, d }: { save: Save; d: Derived }) {
   const secured = d.secured[day - 1];
   return (
     <div className="hud-card clip-notch p-4">
-      <p className="font-tech text-[10px] tracking-[0.26em] text-dim">NIGHT STATUS</p>
+      <p className="font-tech text-[10px] tracking-[0.26em] text-dim">MISSION DAY STATUS</p>
       <div className="mt-3 flex items-center gap-4">
         <Ring pct={pct} size={84} stroke={6} color={secured ? "#46E0A5" : "#2F9DFF"}>
           <span className="font-display font-bold text-xl text-steel">{Math.round(pct * 100)}<span className="text-xs text-dim">%</span></span>
         </Ring>
         <div className="flex-1 font-tech text-[11px] space-y-1.5">
           <p className="flex justify-between text-dim"><span>OBJECTIVES</span><span className="text-steel">{d.nightTasksDone[day - 1]}/{d.nightTasksTotal[day - 1]}</span></p>
-          <p className="flex justify-between text-dim"><span>TRIAGE</span><span className="text-steel">{d.triageCount[day - 1]}/5</span></p>
-          <p className="flex justify-between text-dim"><span>NIGHT XP</span><span className="text-ice">{d.nightXp[day - 1].toLocaleString()}</span></p>
+          
+          <p className="flex justify-between text-dim"><span>DAY XP</span><span className="text-ice">{d.nightXp[day - 1].toLocaleString()}</span></p>
           <p className={`font-display font-bold tracking-[0.18em] text-sm ${secured ? "text-toxin" : "text-volt"}`}>
             {secured ? "■ SECURED" : pct > 0 ? "■ IN PROGRESS" : "■ AWAITING ORDERS"}
           </p>
@@ -32,12 +32,9 @@ function NightCard({ save, d }: { save: Save; d: Derived }) {
             </div>
           );
         })}
-        <div className="h-1.5 flex-1 bg-abyss/80" title="Triage">
-          <div className="h-full bg-steel" style={{ width: `${(d.triageCount[day - 1] / 5) * 100}%`, transition: "width 0.4s" }} />
-        </div>
       </div>
       <p className="mt-2 font-tech text-[9px] tracking-[0.14em] text-dim/80">
-        FULL SWEEP PAYS +{NIGHT_BONUS} XP + {STREAK_STEP}×STREAK · SECTORS +250 EACH
+        FULL MISSION SWEEP +{NIGHT_BONUS} XP + {STREAK_STEP}×STREAK · SUBJECTS +250 EACH
       </p>
     </div>
   );
@@ -46,6 +43,7 @@ function NightCard({ save, d }: { save: Save; d: Derived }) {
 function TriageCard({ save, d, onToggle }: {
   save: Save; d: Derived; onToggle: (sid: string, x: number, y: number) => void;
 }) {
+  if (!TRIAGE.length) return null;
   const [open, setOpen] = useState<number | null>(null);
   const day = save.day;
   const all = d.triageCount[day - 1] === TRIAGE.length;
@@ -89,7 +87,7 @@ function TriageCard({ save, d, onToggle }: {
 }
 
 export interface VigilApi { toggle: () => void; pause: () => boolean; reset: () => void }
-export const TIMER_KEY = "gotham-vigil-14";
+export const TIMER_KEY = "mission-mistake-vigil-v1";
 function initialClock() {
   const fallback = { preset: 25, left: 1500, running: false, end: 0 };
   try {

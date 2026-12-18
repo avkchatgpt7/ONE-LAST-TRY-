@@ -17027,25 +17027,6 @@
             "sourceRefs": [
               "neuro-d05-ref006"
             ]
-          },
-          {
-            "title": "TOPIC 172 — Facial nerve (VII), Level 2.",
-            "guide": "",
-            "kind": "theory",
-            "id": "gotham-neuro-d15-t001",
-            "ref": "neuro-d16-ref004",
-            "sourceIds": [
-              "neuro-d16-ref004"
-            ],
-            "sourceRefs": [
-              "neuro-d16-ref004"
-            ],
-            "members": [
-              {
-                "ref": "neuro-d12-topic12-guide",
-                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
-              }
-            ]
           }
         ],
         "brief": [
@@ -19250,6 +19231,25 @@
               },
               {
                 "ref": "neuro-d16-topic5-guide",
+                "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
+              }
+            ]
+          },
+          {
+            "title": "TOPIC 172 — Facial nerve (VII), Level 2.",
+            "guide": "",
+            "kind": "theory",
+            "id": "gotham-neuro-d15-t001",
+            "ref": "neuro-d16-ref004",
+            "sourceIds": [
+              "neuro-d16-ref004"
+            ],
+            "sourceRefs": [
+              "neuro-d16-ref004"
+            ],
+            "members": [
+              {
+                "ref": "neuro-d12-topic12-guide",
                 "title": "Define the structure or pathway, locate it in the brainstem/hemisphere, trace its connections or course, state its function and relate a lesion to the expected deficit."
               }
             ]

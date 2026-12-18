@@ -263,7 +263,7 @@ export interface Badge { id: string; name: string; desc: string; test: (d: Deriv
 export const BADGES: Badge[] = [
   { id: "first", name: "FIRST STRIKE", desc: "Secure your first objective.", test: d => d.doneCount >= 1 },
   { id: "sector", name: "SECTOR SECURED", desc: "Clear every quest of one subject in a night.", test: d => SUBJECTS.some(su => d.sector[su.id].some(x => x.secured)) },
-  { id: "night1", name: "CLEAN SWEEP", desc: "Fully secure a night — all five sectors plus triage.", test: d => d.secured.some(Boolean) },
+  { id: "night1", name: "CLEAN SWEEP", desc: "Fully secure a night — all six sectors plus triage.", test: d => d.secured.some(Boolean) },
   { id: "prac10", name: "HANDS OF STEEL", desc: "Complete 10 practicals or labs.", test: d => ((d.kindCount.practical || 0) + (d.kindCount.lab || 0)) >= 10 },
   { id: "slide15", name: "EVIDENCE LOCKER", desc: "Identify 15 slides.", test: d => (d.kindCount.slide || 0) >= 15 },
   { id: "exam5", name: "TRIAL BY FIRE", desc: "Pass 5 checkpoints or mocks.", test: d => (d.kindCount.exam || 0) >= 5 },

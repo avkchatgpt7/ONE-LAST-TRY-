@@ -10405,25 +10405,6 @@
             ]
           },
           {
-            "title": "P1 — Unstained observation (hanging-drop and crushed-drop methods, phase-contrast and dark-field, oil immersion)",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d01-t003",
-            "ref": "micro-d01-ref002",
-            "sourceIds": [
-              "micro-d01-ref002"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref002"
-            ],
-            "members": [
-              {
-                "ref": "micro-P1-guide",
-                "title": "Use supplied microscopy recordings to distinguish true movement from Brownian motion. Compare what bright-field, phase contrast and dark-field images reveal. State one limitation of an unstained image."
-              }
-            ]
-          },
-          {
             "title": "T2 — Ribosomes, nucleoid, cytoplasmic membrane",
             "guide": "",
             "kind": "theory",
@@ -10443,25 +10424,6 @@
             ]
           },
           {
-            "title": "P2 — Loeffler's methylene blue and Gram stain",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d01-t005",
-            "ref": "micro-d01-ref006",
-            "sourceIds": [
-              "micro-d01-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-P2-guide",
-                "title": "On prepared teaching images, identify the stain and describe the appearance of cells. Explain how staining artefacts can mislead interpretation."
-              }
-            ]
-          },
-          {
             "title": "T4 — Capsule, glycocalyx, slime, flagella, pili, endospores",
             "guide": "",
             "kind": "theory",
@@ -10477,25 +10439,6 @@
               {
                 "ref": "micro-4-guide",
                 "title": "Compare cellular and non-cellular organisms, principles of taxonomy, bacterial shapes and arrangements, and the main parts of a bacterial cell. Build one labelled overview."
-              }
-            ]
-          },
-          {
-            "title": "P3 — Ziehl-Neelsen, spore and capsule stains",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d01-t007",
-            "ref": "micro-d01-ref008",
-            "sourceIds": [
-              "micro-d01-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d01-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-P3-guide",
-                "title": "Compare prepared acid-fast and spore-stained images. Describe the contrast, identify the visible structures and note a lookalike or artefact."
               }
             ]
           },
@@ -10675,6 +10618,82 @@
             "sourceRefs": [
               "micro-organism-map-d01"
             ]
+          },
+          {
+            "title": "P1 — Unstained observation (hanging-drop and crushed-drop methods, phase-contrast and dark-field, oil immersion)",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d01-t003",
+            "ref": "micro-d01-ref002",
+            "sourceIds": [
+              "micro-d01-ref002"
+            ],
+            "sourceRefs": [
+              "micro-d01-ref002"
+            ],
+            "members": [
+              {
+                "ref": "micro-P1-guide",
+                "title": "Use supplied microscopy recordings to distinguish true movement from Brownian motion. Compare what bright-field, phase contrast and dark-field images reveal. State one limitation of an unstained image."
+              }
+            ]
+          },
+          {
+            "title": "P2 — Loeffler's methylene blue and Gram stain",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d01-t005",
+            "ref": "micro-d01-ref006",
+            "sourceIds": [
+              "micro-d01-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d01-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-P2-guide",
+                "title": "On prepared teaching images, identify the stain and describe the appearance of cells. Explain how staining artefacts can mislead interpretation."
+              }
+            ]
+          },
+          {
+            "title": "P3 — Ziehl-Neelsen, spore and capsule stains",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d01-t007",
+            "ref": "micro-d01-ref008",
+            "sourceIds": [
+              "micro-d01-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d01-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-P3-guide",
+                "title": "Compare prepared acid-fast and spore-stained images. Describe the contrast, identify the visible structures and note a lookalike or artefact."
+              }
+            ]
+          },
+          {
+            "title": "P10 — Disinfection and sterilization",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d05-t001",
+            "ref": "micro-d03-ref005",
+            "sourceIds": [
+              "micro-d03-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d03-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-P10-guide",
+                "title": "Distinguish cleaning, disinfection and sterilization. Compare physical and chemical controls, and explain what process indicators can and cannot demonstrate."
+              }
+            ]
           }
         ],
         "brief": [
@@ -10721,25 +10740,6 @@
             ]
           },
           {
-            "title": "P4 — Cultivation and isolation",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d02-t002",
-            "ref": "micro-d02-ref005",
-            "sourceIds": [
-              "micro-d02-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-P4-guide",
-                "title": "Classify the media categories in your lab guide by purpose. Interpret supplied comparison images and explain why a negative report needs clinical context."
-              }
-            ]
-          },
-          {
             "title": "T8 — Metabolism; glucose dissimilation",
             "guide": "",
             "kind": "theory",
@@ -10755,44 +10755,6 @@
               {
                 "ref": "micro-8-guide",
                 "title": "Contrast chromosome and plasmid, mutation and inheritance. Summarise the conceptual differences between transformation, transduction and conjugation."
-              }
-            ]
-          },
-          {
-            "title": "P5 — Conventional biochemical identification",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d02-t004",
-            "ref": "micro-d02-ref007",
-            "sourceIds": [
-              "micro-d02-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-P5-guide",
-                "title": "Read a provided biochemical result table. Explain what a positive, negative or invalid control means, and distinguish observation from conclusion."
-              }
-            ]
-          },
-          {
-            "title": "P6 — Rapid biochemical tests",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d02-t005",
-            "ref": "micro-d02-ref008",
-            "sourceIds": [
-              "micro-d02-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d02-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-P6-guide",
-                "title": "Match each rapid-test principle in your course to its clinical question. Interpret prepared results, including an inconclusive report."
               }
             ]
           },
@@ -10977,6 +10939,75 @@
             "sourceRefs": [
               "micro-organism-map-d02"
             ]
+          },
+          {
+            "title": "P4 — Cultivation and isolation",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d02-t002",
+            "ref": "micro-d02-ref005",
+            "sourceIds": [
+              "micro-d02-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d02-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-P4-guide",
+                "title": "Classify the media categories in your lab guide by purpose. Interpret supplied comparison images and explain why a negative report needs clinical context."
+              }
+            ]
+          },
+          {
+            "title": "P5 — Conventional biochemical identification",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d02-t004",
+            "ref": "micro-d02-ref007",
+            "sourceIds": [
+              "micro-d02-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d02-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P5-guide",
+                "title": "Read a provided biochemical result table. Explain what a positive, negative or invalid control means, and distinguish observation from conclusion."
+              }
+            ]
+          },
+          {
+            "title": "P6 — Rapid biochemical tests",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d02-t005",
+            "ref": "micro-d02-ref008",
+            "sourceIds": [
+              "micro-d02-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d02-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-P6-guide",
+                "title": "Match each rapid-test principle in your course to its clinical question. Interpret prepared results, including an inconclusive report."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P1: Unstained observation (hanging-drop and crushed-drop methods, phase-contrast and dark-field, oil immersion)",
+            "guide": "Closed-book oral retrieval of Practical 1. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d02-p1",
+            "members": [
+              {
+                "title": "Practical 1 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
           }
         ],
         "brief": [
@@ -11133,25 +11164,6 @@
               {
                 "ref": "micro-19-guide",
                 "title": "Map physical barriers, phagocytes and complement. Distinguish antigen, epitope, immunogen and hapten with a clinical example."
-              }
-            ]
-          },
-          {
-            "title": "P7 — Immunological methods; agglutination",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d03-t008",
-            "ref": "micro-d05-ref009",
-            "sourceIds": [
-              "micro-d05-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d05-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-P7-guide",
-                "title": "Compare the principles of agglutination, precipitation, ELISA and immunofluorescence. Interpret supplied paired antibody titres and distinguish a result from its clinical significance."
               }
             ]
           },
@@ -11482,13 +11494,53 @@
             ]
           },
           {
-            "id": "gotham-micro-d04-t016",
-            "title": "Oral practical lane — Practicals 1, 2 and 3.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "title": "P8 — Broth dilution method",
+            "guide": "",
             "kind": "lab",
-            "ref": "micro-oral-lane-d04",
+            "id": "gotham-micro-d05-t006",
+            "ref": "micro-d04-ref007",
+            "sourceIds": [
+              "micro-d04-ref007"
+            ],
             "sourceRefs": [
-              "micro-oral-lane-d04"
+              "micro-d04-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P8-guide",
+                "title": "Read an instructor-provided dilution result and identify the MIC. Explain the role of the reported controls, distinguish MIC from MBC and use the course's interpretation guide."
+              }
+            ]
+          },
+          {
+            "title": "P9 — Disk diffusion",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d05-t007",
+            "ref": "micro-d04-ref008",
+            "sourceIds": [
+              "micro-d04-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d04-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-P9-guide",
+                "title": "Interpret zone measurements from a prepared example against the applicable reporting standard. Explain why zone size alone cannot compare different drugs."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P2: Loeffler's methylene blue and Gram stain",
+            "guide": "Closed-book oral retrieval of Practical 2. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d03-p2",
+            "members": [
+              {
+                "title": "Practical 2 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -11531,25 +11583,6 @@
         "title": "DAY 4: PATHOGENESIS AND IMMUNITY",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "P10 — Disinfection and sterilization",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d05-t001",
-            "ref": "micro-d03-ref005",
-            "sourceIds": [
-              "micro-d03-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d03-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-P10-guide",
-                "title": "Distinguish cleaning, disinfection and sterilization. Compare physical and chemical controls, and explain what process indicators can and cannot demonstrate."
-              }
-            ]
-          },
           {
             "title": "T26 — 30S inhibitors",
             "guide": "",
@@ -11623,44 +11656,6 @@
               {
                 "ref": "micro-29-guide",
                 "title": "Compare humoral and cellular responses. Explain hypersensitivity types I-IV, immunodeficiency and the principles of vaccination and passive immunity. Use a four-column hypersensitivity comparison."
-              }
-            ]
-          },
-          {
-            "title": "P8 — Broth dilution method",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d05-t006",
-            "ref": "micro-d04-ref007",
-            "sourceIds": [
-              "micro-d04-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d04-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-P8-guide",
-                "title": "Read an instructor-provided dilution result and identify the MIC. Explain the role of the reported controls, distinguish MIC from MBC and use the course's interpretation guide."
-              }
-            ]
-          },
-          {
-            "title": "P9 — Disk diffusion",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d05-t007",
-            "ref": "micro-d04-ref008",
-            "sourceIds": [
-              "micro-d04-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d04-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-P9-guide",
-                "title": "Interpret zone measurements from a prepared example against the applicable reporting standard. Explain why zone size alone cannot compare different drugs."
               }
             ]
           },
@@ -11838,13 +11833,46 @@
             ]
           },
           {
-            "id": "gotham-micro-d05-t019",
-            "title": "Oral practical lane — Practicals 4, 5 and 6.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "title": "P7 — Immunological methods; agglutination",
+            "guide": "",
             "kind": "lab",
-            "ref": "micro-oral-lane-d05",
+            "id": "gotham-micro-d03-t008",
+            "ref": "micro-d05-ref009",
+            "sourceIds": [
+              "micro-d05-ref009"
+            ],
             "sourceRefs": [
-              "micro-oral-lane-d05"
+              "micro-d05-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-P7-guide",
+                "title": "Compare the principles of agglutination, precipitation, ELISA and immunofluorescence. Interpret supplied paired antibody titres and distinguish a result from its clinical significance."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P3: Ziehl-Neelsen, spore and capsule stains",
+            "guide": "Closed-book oral retrieval of Practical 3. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d04-p3",
+            "members": [
+              {
+                "title": "Practical 3 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P1: Unstained observation (hanging-drop and crushed-drop methods, phase-contrast and dark-field, oil immersion)",
+            "guide": "Closed-book oral retrieval of Practical 1. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d04-p1",
+            "members": [
+              {
+                "title": "Practical 1 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -11892,25 +11920,6 @@
             ]
           },
           {
-            "title": "P11 — Diagnosis of staphylococcal infections",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d06-t002",
-            "ref": "micro-d06-ref007",
-            "sourceIds": [
-              "micro-d06-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-P11-guide",
-                "title": "Interpret a supplied staphylococcal report, including the clinical significance of a coagulase-negative finding. Note what additional patient context is needed."
-              }
-            ]
-          },
-          {
             "title": "T33 — S. pyogenes",
             "guide": "",
             "kind": "theory",
@@ -11926,25 +11935,6 @@
               {
                 "ref": "micro-d6-t5-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "P12 — Diagnosis of beta-hemolytic streptococci",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d06-t004",
-            "ref": "micro-d06-ref009",
-            "sourceIds": [
-              "micro-d06-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d06-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-P12-guide",
-                "title": "Interpret a course case with an antigen or serology result. Distinguish an acute infection result from evidence of prior exposure."
               }
             ]
           },
@@ -12006,25 +11996,6 @@
             ]
           },
           {
-            "title": "P13 — Diagnosis of S. pneumoniae",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d06-t008",
-            "ref": "micro-d07-ref003",
-            "sourceIds": [
-              "micro-d07-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-P13-guide",
-                "title": "Use a prepared report to distinguish pneumococcus from viridans streptococci. State the diagnostic limitations of the reported finding."
-              }
-            ]
-          },
-          {
             "title": "T34 — S. agalactiae and viridans streptococci",
             "guide": "",
             "kind": "theory",
@@ -12063,25 +12034,6 @@
             ]
           },
           {
-            "title": "P14 — Diagnosis of viridans streptococci and enterococci",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d06-t011",
-            "ref": "micro-d07-ref006",
-            "sourceIds": [
-              "micro-d07-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-P14-guide",
-                "title": "Compare provided diagnostic reports and interpret them in the context of endocarditis. Explain why a single positive result is not the entire diagnosis."
-              }
-            ]
-          },
-          {
             "title": "T55 — C. diphtheriae",
             "guide": "",
             "kind": "theory",
@@ -12097,25 +12049,6 @@
               {
                 "ref": "micro-d7-t8-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "P16 — Diagnosis of diphtheria",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d06-t013",
-            "ref": "micro-d09-ref005",
-            "sourceIds": [
-              "micro-d09-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-P16-guide",
-                "title": "Interpret a provided report and explain the distinction between organism identification and confirmation of toxigenic disease. Review referral and public health follow-up."
               }
             ]
           },
@@ -12196,13 +12129,103 @@
             ]
           },
           {
-            "id": "gotham-micro-d06-t021",
-            "title": "Oral practical lane — Practicals 7, 8 and 9.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "title": "P11 — Diagnosis of staphylococcal infections",
+            "guide": "",
             "kind": "lab",
-            "ref": "micro-oral-lane-d06",
+            "id": "gotham-micro-d06-t002",
+            "ref": "micro-d06-ref007",
+            "sourceIds": [
+              "micro-d06-ref007"
+            ],
             "sourceRefs": [
-              "micro-oral-lane-d06"
+              "micro-d06-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P11-guide",
+                "title": "Interpret a supplied staphylococcal report, including the clinical significance of a coagulase-negative finding. Note what additional patient context is needed."
+              }
+            ]
+          },
+          {
+            "title": "P12 — Diagnosis of beta-hemolytic streptococci",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d06-t004",
+            "ref": "micro-d06-ref009",
+            "sourceIds": [
+              "micro-d06-ref009"
+            ],
+            "sourceRefs": [
+              "micro-d06-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-P12-guide",
+                "title": "Interpret a course case with an antigen or serology result. Distinguish an acute infection result from evidence of prior exposure."
+              }
+            ]
+          },
+          {
+            "title": "P13 — Diagnosis of S. pneumoniae",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d06-t008",
+            "ref": "micro-d07-ref003",
+            "sourceIds": [
+              "micro-d07-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d07-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-P13-guide",
+                "title": "Use a prepared report to distinguish pneumococcus from viridans streptococci. State the diagnostic limitations of the reported finding."
+              }
+            ]
+          },
+          {
+            "title": "P14 — Diagnosis of viridans streptococci and enterococci",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d06-t011",
+            "ref": "micro-d07-ref006",
+            "sourceIds": [
+              "micro-d07-ref006"
+            ],
+            "sourceRefs": [
+              "micro-d07-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-P14-guide",
+                "title": "Compare provided diagnostic reports and interpret them in the context of endocarditis. Explain why a single positive result is not the entire diagnosis."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P4: Cultivation and isolation",
+            "guide": "Closed-book oral retrieval of Practical 4. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d05-p4",
+            "members": [
+              {
+                "title": "Practical 4 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P2: Loeffler's methylene blue and Gram stain",
+            "guide": "Closed-book oral retrieval of Practical 2. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d05-p2",
+            "members": [
+              {
+                "title": "Practical 2 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -12307,25 +12330,6 @@
             ]
           },
           {
-            "title": "P15 — Diagnosis of anthrax",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d07-t005",
-            "ref": "micro-d09-ref003",
-            "sourceIds": [
-              "micro-d09-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-P15-guide",
-                "title": "Use an instructor-provided case and reference-laboratory report. Explain the difference between suspicion and confirmation, biosafety responsibilities and the notification pathway. This objective requires no organism handling."
-              }
-            ]
-          },
-          {
             "title": "T56 — Listeria monocytogenes",
             "guide": "",
             "kind": "theory",
@@ -12345,25 +12349,6 @@
             ]
           },
           {
-            "title": "P18 — Diagnosis of Listeria",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d07-t007",
-            "ref": "micro-d09-ref007",
-            "sourceIds": [
-              "micro-d09-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-P18-guide",
-                "title": "Interpret a provided NAAT or microscopy result in its clinical context. Compare the limits of the available report types."
-              }
-            ]
-          },
-          {
             "title": "T61 — C. perfringens and histotoxic clostridia",
             "guide": "",
             "kind": "theory",
@@ -12379,25 +12364,6 @@
               {
                 "ref": "micro-d7-t12-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "P28 — Diagnosis of C. perfringens",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d07-t009",
-            "ref": "micro-d09-ref009",
-            "sourceIds": [
-              "micro-d09-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d09-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-P28-guide",
-                "title": "Compare prepared teaching images and reports. Explain how the meaning of a Candida finding changes with the specimen site and the patient's clinical context."
               }
             ]
           },
@@ -12525,16 +12491,6 @@
             ]
           },
           {
-            "id": "gotham-micro-d07-t019",
-            "title": "Oral practical lane — Practicals 10, 11 and 12.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
-            "kind": "lab",
-            "ref": "micro-oral-lane-d07",
-            "sourceRefs": [
-              "micro-oral-lane-d07"
-            ]
-          },
-          {
             "title": "Mock 1 — 67 MCQs on Days 1–7",
             "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
             "kind": "exam",
@@ -12573,25 +12529,6 @@
             ]
           },
           {
-            "title": "P20 — Diagnosis of gonorrhea",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d08-t003",
-            "ref": "micro-d07-ref008",
-            "sourceIds": [
-              "micro-d07-ref008"
-            ],
-            "sourceRefs": [
-              "micro-d07-ref008"
-            ],
-            "members": [
-              {
-                "ref": "micro-P20-guide",
-                "title": "Interpret a supplied enteric diagnostic report, noting relevant look-alikes, uncertainty and appropriate clinical follow-up."
-              }
-            ]
-          },
-          {
             "title": "T38 — N. meningitidis",
             "guide": "",
             "kind": "theory",
@@ -12607,25 +12544,6 @@
               {
                 "ref": "micro-d8-t4-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "P19 — Diagnosis of meningococcal infection",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d08-t005",
-            "ref": "micro-d08-ref003",
-            "sourceIds": [
-              "micro-d08-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-P19-guide",
-                "title": "Read a teaching case and its diagnostic report. Explain how serotype and vaccination history affect interpretation."
               }
             ]
           },
@@ -12649,25 +12567,6 @@
             ]
           },
           {
-            "title": "P21 — Diagnosis of H. influenzae",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d08-t007",
-            "ref": "micro-d08-ref005",
-            "sourceIds": [
-              "micro-d08-ref005"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref005"
-            ],
-            "members": [
-              {
-                "ref": "micro-P21-guide",
-                "title": "Compare the evidential weight of provided clinical microbiology and serology reports. Explain the limitations of a single antibody titre."
-              }
-            ]
-          },
-          {
             "title": "T53 — B. pertussis",
             "guide": "",
             "kind": "theory",
@@ -12683,25 +12582,6 @@
               {
                 "ref": "micro-d8-t8-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "P17 — Diagnosis of whooping cough",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d08-t009",
-            "ref": "micro-d08-ref007",
-            "sourceIds": [
-              "micro-d08-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d08-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-P17-guide",
-                "title": "Interpret a supplied CSF and molecular diagnostic report. Discuss urgent clinical notification, uncertainty and the role of the accredited laboratory."
               }
             ]
           },
@@ -12810,16 +12690,6 @@
             ]
           },
           {
-            "id": "gotham-micro-d08-t018",
-            "title": "Oral practical lane — Practicals 13, 14 and 16.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
-            "kind": "lab",
-            "ref": "micro-oral-lane-d08",
-            "sourceRefs": [
-              "micro-oral-lane-d08"
-            ]
-          },
-          {
             "id": "gotham-micro-d08-t019",
             "title": "Unknown-organism drill — Three vignettes, including a diplococcus and a fastidious organism.",
             "guide": "Use the diagnostic algorithm, explain each test choice and log the missed differentiating feature.",
@@ -12827,6 +12697,106 @@
             "ref": "micro-unknown-d08",
             "sourceRefs": [
               "micro-unknown-d08"
+            ]
+          },
+          {
+            "title": "P18 — Diagnosis of Listeria",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d07-t007",
+            "ref": "micro-d09-ref007",
+            "sourceIds": [
+              "micro-d09-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d09-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P18-guide",
+                "title": "Interpret a provided NAAT or microscopy result in its clinical context. Compare the limits of the available report types."
+              }
+            ]
+          },
+          {
+            "title": "P19 — Diagnosis of meningococcal infection",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d08-t005",
+            "ref": "micro-d08-ref003",
+            "sourceIds": [
+              "micro-d08-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d08-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-P19-guide",
+                "title": "Read a teaching case and its diagnostic report. Explain how serotype and vaccination history affect interpretation."
+              }
+            ]
+          },
+          {
+            "title": "P20 — Diagnosis of gonorrhea",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d08-t003",
+            "ref": "micro-d07-ref008",
+            "sourceIds": [
+              "micro-d07-ref008"
+            ],
+            "sourceRefs": [
+              "micro-d07-ref008"
+            ],
+            "members": [
+              {
+                "ref": "micro-P20-guide",
+                "title": "Interpret a supplied enteric diagnostic report, noting relevant look-alikes, uncertainty and appropriate clinical follow-up."
+              }
+            ]
+          },
+          {
+            "title": "P21 — Diagnosis of H. influenzae",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d08-t007",
+            "ref": "micro-d08-ref005",
+            "sourceIds": [
+              "micro-d08-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d08-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-P21-guide",
+                "title": "Compare the evidential weight of provided clinical microbiology and serology reports. Explain the limitations of a single antibody titre."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P5: Conventional biochemical identification",
+            "guide": "Closed-book oral retrieval of Practical 5. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d06-p5",
+            "members": [
+              {
+                "title": "Practical 5 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P3: Ziehl-Neelsen, spore and capsule stains",
+            "guide": "Closed-book oral retrieval of Practical 3. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d06-p3",
+            "members": [
+              {
+                "title": "Practical 3 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -12946,25 +12916,6 @@
             ]
           },
           {
-            "title": "P25 — Diagnosis of E. coli infections",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d09-t005",
-            "ref": "micro-d11-ref004",
-            "sourceIds": [
-              "micro-d11-ref004"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref004"
-            ],
-            "members": [
-              {
-                "ref": "micro-P25-guide",
-                "title": "Interpret a supplied report in two different clinical contexts. Explain why a reported organism does not, by itself, establish disease."
-              }
-            ]
-          },
-          {
             "title": "T41 — Shigella",
             "guide": "",
             "kind": "theory",
@@ -12984,25 +12935,6 @@
             ]
           },
           {
-            "title": "P22 — Diagnosis of shigellosis",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d09-t007",
-            "ref": "micro-d11-ref007",
-            "sourceIds": [
-              "micro-d11-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-P22-guide",
-                "title": "Interpret a published teaching case of enterocolitis. Compare clinical findings and reports across Salmonella, Shigella and E. coli."
-              }
-            ]
-          },
-          {
             "title": "T42 — Salmonella",
             "guide": "",
             "kind": "theory",
@@ -13018,44 +12950,6 @@
               {
                 "ref": "micro-d9-t11-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "P23 — Diagnosis of typhoid fever",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d09-t009",
-            "ref": "micro-d11-ref009",
-            "sourceIds": [
-              "micro-d11-ref009"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref009"
-            ],
-            "members": [
-              {
-                "ref": "micro-P23-guide",
-                "title": "Interpret provided urine and enteric case reports. Discuss clinical context, symptoms and the limitations of a numerical result alone."
-              }
-            ]
-          },
-          {
-            "title": "P24 — Diagnosis of Salmonella enterocolitis",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d09-t010",
-            "ref": "micro-d11-ref010",
-            "sourceIds": [
-              "micro-d11-ref010"
-            ],
-            "sourceRefs": [
-              "micro-d11-ref010"
-            ],
-            "members": [
-              {
-                "ref": "micro-P24-guide",
-                "title": "Interpret a supplied reference-laboratory report alongside a clinical case. Distinguish presumptive from confirmed findings and explain public health notification."
               }
             ]
           },
@@ -13212,16 +13106,6 @@
             ]
           },
           {
-            "id": "gotham-micro-d09-t022",
-            "title": "Oral practical lane — Practicals 15, 18 and 28.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
-            "kind": "lab",
-            "ref": "micro-oral-lane-d09",
-            "sourceRefs": [
-              "micro-oral-lane-d09"
-            ]
-          },
-          {
             "id": "gotham-micro-d09-t023",
             "title": "Unknown-organism drill — Three vignettes, including a fastidious organism and a lactose fermenter.",
             "guide": "Use the diagnostic algorithm, explain each test choice and log the missed differentiating feature.",
@@ -13229,6 +13113,68 @@
             "ref": "micro-unknown-d09",
             "sourceRefs": [
               "micro-unknown-d09"
+            ]
+          },
+          {
+            "title": "P16 — Diagnosis of diphtheria",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d06-t013",
+            "ref": "micro-d09-ref005",
+            "sourceIds": [
+              "micro-d09-ref005"
+            ],
+            "sourceRefs": [
+              "micro-d09-ref005"
+            ],
+            "members": [
+              {
+                "ref": "micro-P16-guide",
+                "title": "Interpret a provided report and explain the distinction between organism identification and confirmation of toxigenic disease. Review referral and public health follow-up."
+              }
+            ]
+          },
+          {
+            "title": "P17 — Diagnosis of whooping cough",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d08-t009",
+            "ref": "micro-d08-ref007",
+            "sourceIds": [
+              "micro-d08-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d08-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P17-guide",
+                "title": "Interpret a supplied CSF and molecular diagnostic report. Discuss urgent clinical notification, uncertainty and the role of the accredited laboratory."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P6: Rapid biochemical tests",
+            "guide": "Closed-book oral retrieval of Practical 6. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d07-p6",
+            "members": [
+              {
+                "title": "Practical 6 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P4: Cultivation and isolation",
+            "guide": "Closed-book oral retrieval of Practical 4. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d07-p4",
+            "members": [
+              {
+                "title": "Practical 4 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -13371,25 +13317,6 @@
             ]
           },
           {
-            "title": "P27 — Diagnosis of P. aeruginosa",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d10-t007",
-            "ref": "micro-d12-ref007",
-            "sourceIds": [
-              "micro-d12-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d12-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-P27-guide",
-                "title": "Interpret supplied smear, molecular and immune-test reports. Explain why a negative smear does not exclude TB and why latent infection tests alone do not diagnose active disease."
-              }
-            ]
-          },
-          {
             "title": "T47 — Vibrio: V. cholerae, V. parahaemolyticus",
             "guide": "",
             "kind": "theory",
@@ -13409,25 +13336,6 @@
               {
                 "ref": "micro-d10-t12-detail2",
                 "title": "V. parahaemolyticus"
-              }
-            ]
-          },
-          {
-            "title": "P26 — Diagnosis of cholera",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d10-t009",
-            "ref": "micro-d13-ref003",
-            "sourceIds": [
-              "micro-d13-ref003"
-            ],
-            "sourceRefs": [
-              "micro-d13-ref003"
-            ],
-            "members": [
-              {
-                "ref": "micro-P26-guide",
-                "title": "Read an instructor-provided case and report. State which findings support the clinical diagnosis and which are insufficient alone."
               }
             ]
           },
@@ -13556,16 +13464,6 @@
             ]
           },
           {
-            "id": "gotham-micro-d10-t020",
-            "title": "Oral practical lane — Practicals 17, 19 and 20.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
-            "kind": "lab",
-            "ref": "micro-oral-lane-d10",
-            "sourceRefs": [
-              "micro-oral-lane-d10"
-            ]
-          },
-          {
             "id": "gotham-micro-d10-t021",
             "title": "Unknown-organism drill — Four Enterobacterales vignettes using triple sugar iron agar and the indole, methyl red, Voges-Proskauer and citrate tests.",
             "guide": "Use the diagnostic algorithm, explain each test choice and log the missed differentiating feature.",
@@ -13573,6 +13471,80 @@
             "ref": "micro-unknown-d10",
             "sourceRefs": [
               "micro-unknown-d10"
+            ]
+          },
+          {
+            "title": "P15 — Diagnosis of anthrax",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d07-t005",
+            "ref": "micro-d09-ref003",
+            "sourceIds": [
+              "micro-d09-ref003"
+            ],
+            "sourceRefs": [
+              "micro-d09-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-P15-guide",
+                "title": "Use an instructor-provided case and reference-laboratory report. Explain the difference between suspicion and confirmation, biosafety responsibilities and the notification pathway. This objective requires no organism handling."
+              }
+            ]
+          },
+          {
+            "title": "P29 — Diagnosis of tuberculosis",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d11-t001",
+            "ref": "micro-d10-ref007",
+            "sourceIds": [
+              "micro-d10-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d10-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-p1-detail1",
+                "title": "Practical workflow: state the principle, identify the supplied material, describe the method at course level, interpret the expected result and name key limitations or pitfalls."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P7: Immunological methods; agglutination",
+            "guide": "Closed-book oral retrieval of Practical 7. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d08-p7",
+            "members": [
+              {
+                "title": "Practical 7 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P5: Conventional biochemical identification",
+            "guide": "Closed-book oral retrieval of Practical 5. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d08-p5",
+            "members": [
+              {
+                "title": "Practical 5 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P1: Unstained observation (hanging-drop and crushed-drop methods, phase-contrast and dark-field, oil immersion)",
+            "guide": "Closed-book oral retrieval of Practical 1. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d08-p1",
+            "members": [
+              {
+                "title": "Practical 1 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -13600,25 +13572,6 @@
         "title": "DAY 9: ENTEROBACTERALES",
         "load": "Standard",
         "tasks": [
-          {
-            "title": "P29 — Diagnosis of tuberculosis",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d11-t001",
-            "ref": "micro-d10-ref007",
-            "sourceIds": [
-              "micro-d10-ref007"
-            ],
-            "sourceRefs": [
-              "micro-d10-ref007"
-            ],
-            "members": [
-              {
-                "ref": "micro-d11-p1-detail1",
-                "title": "Practical workflow: state the principle, identify the supplied material, describe the method at course level, interpret the expected result and name key limitations or pitfalls."
-              }
-            ]
-          },
           {
             "title": "T58 — Atypical mycobacteria",
             "guide": "",
@@ -13903,16 +13856,6 @@
             ]
           },
           {
-            "id": "gotham-micro-d11-t019",
-            "title": "Oral practical lane — Practicals 21, 22 and 23.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
-            "kind": "lab",
-            "ref": "micro-oral-lane-d11",
-            "sourceRefs": [
-              "micro-oral-lane-d11"
-            ]
-          },
-          {
             "title": "Mock 2 — 67 MCQs on Theory Topics 1–68",
             "guide": "Follow the source plan's mock/checkpoint sequence. Repair every error immediately, keep the Red and Amber list, and complete the evening MCQ set as prescribed.",
             "kind": "exam",
@@ -13993,25 +13936,6 @@
               {
                 "ref": "micro-d11-t9-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
-              }
-            ]
-          },
-          {
-            "title": "P30 — Diagnosis of Candida",
-            "guide": "",
-            "kind": "lab",
-            "id": "gotham-micro-d12-t005",
-            "ref": "micro-d14-ref006",
-            "sourceIds": [
-              "micro-d14-ref006"
-            ],
-            "sourceRefs": [
-              "micro-d14-ref006"
-            ],
-            "members": [
-              {
-                "ref": "micro-d11-p10-detail1",
-                "title": "Practical workflow: state the principle, identify the supplied material, describe the method at course level, interpret the expected result and name key limitations or pitfalls."
               }
             ]
           },
@@ -14141,13 +14065,115 @@
             ]
           },
           {
-            "id": "gotham-micro-d12-t014",
-            "title": "Oral practical lane — Practicals 24, 25 and 26.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "title": "P22 — Diagnosis of shigellosis",
+            "guide": "",
             "kind": "lab",
-            "ref": "micro-oral-lane-d12",
+            "id": "gotham-micro-d09-t007",
+            "ref": "micro-d11-ref007",
+            "sourceIds": [
+              "micro-d11-ref007"
+            ],
             "sourceRefs": [
-              "micro-oral-lane-d12"
+              "micro-d11-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P22-guide",
+                "title": "Interpret a published teaching case of enterocolitis. Compare clinical findings and reports across Salmonella, Shigella and E. coli."
+              }
+            ]
+          },
+          {
+            "title": "P23 — Diagnosis of typhoid fever",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d09-t009",
+            "ref": "micro-d11-ref009",
+            "sourceIds": [
+              "micro-d11-ref009"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-P23-guide",
+                "title": "Interpret provided urine and enteric case reports. Discuss clinical context, symptoms and the limitations of a numerical result alone."
+              }
+            ]
+          },
+          {
+            "title": "P24 — Diagnosis of Salmonella enterocolitis",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d09-t010",
+            "ref": "micro-d11-ref010",
+            "sourceIds": [
+              "micro-d11-ref010"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref010"
+            ],
+            "members": [
+              {
+                "ref": "micro-P24-guide",
+                "title": "Interpret a supplied reference-laboratory report alongside a clinical case. Distinguish presumptive from confirmed findings and explain public health notification."
+              }
+            ]
+          },
+          {
+            "title": "P25 — Diagnosis of E. coli infections",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d09-t005",
+            "ref": "micro-d11-ref004",
+            "sourceIds": [
+              "micro-d11-ref004"
+            ],
+            "sourceRefs": [
+              "micro-d11-ref004"
+            ],
+            "members": [
+              {
+                "ref": "micro-P25-guide",
+                "title": "Interpret a supplied report in two different clinical contexts. Explain why a reported organism does not, by itself, establish disease."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P8: Broth dilution method",
+            "guide": "Closed-book oral retrieval of Practical 8. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d09-p8",
+            "members": [
+              {
+                "title": "Practical 8 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P6: Rapid biochemical tests",
+            "guide": "Closed-book oral retrieval of Practical 6. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d09-p6",
+            "members": [
+              {
+                "title": "Practical 6 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P2: Loeffler's methylene blue and Gram stain",
+            "guide": "Closed-book oral retrieval of Practical 2. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d09-p2",
+            "members": [
+              {
+                "title": "Practical 2 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -14452,13 +14478,77 @@
             ]
           },
           {
-            "id": "gotham-micro-d13-t017",
-            "title": "Oral practical lane — Practicals 27, 29 and 30.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "title": "P26 — Diagnosis of cholera",
+            "guide": "",
             "kind": "lab",
-            "ref": "micro-oral-lane-d13",
+            "id": "gotham-micro-d10-t009",
+            "ref": "micro-d13-ref003",
+            "sourceIds": [
+              "micro-d13-ref003"
+            ],
             "sourceRefs": [
-              "micro-oral-lane-d13"
+              "micro-d13-ref003"
+            ],
+            "members": [
+              {
+                "ref": "micro-P26-guide",
+                "title": "Read an instructor-provided case and report. State which findings support the clinical diagnosis and which are insufficient alone."
+              }
+            ]
+          },
+          {
+            "title": "P27 — Diagnosis of P. aeruginosa",
+            "guide": "",
+            "kind": "lab",
+            "id": "gotham-micro-d10-t007",
+            "ref": "micro-d12-ref007",
+            "sourceIds": [
+              "micro-d12-ref007"
+            ],
+            "sourceRefs": [
+              "micro-d12-ref007"
+            ],
+            "members": [
+              {
+                "ref": "micro-P27-guide",
+                "title": "Interpret supplied smear, molecular and immune-test reports. Explain why a negative smear does not exclude TB and why latent infection tests alone do not diagnose active disease."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P9: Disk diffusion",
+            "guide": "Closed-book oral retrieval of Practical 9. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d10-p9",
+            "members": [
+              {
+                "title": "Practical 9 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P7: Immunological methods; agglutination",
+            "guide": "Closed-book oral retrieval of Practical 7. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d10-p7",
+            "members": [
+              {
+                "title": "Practical 7 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P3: Ziehl-Neelsen, spore and capsule stains",
+            "guide": "Closed-book oral retrieval of Practical 3. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d10-p3",
+            "members": [
+              {
+                "title": "Practical 3 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -14763,13 +14853,58 @@
             ]
           },
           {
-            "id": "gotham-micro-d14-t019",
-            "title": "Oral practical lane — Second pass: Red and Amber practicals among Practicals 1–10.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "title": "P28 — Diagnosis of C. perfringens",
+            "guide": "",
             "kind": "lab",
-            "ref": "micro-oral-lane-d14",
+            "id": "gotham-micro-d07-t009",
+            "ref": "micro-d09-ref009",
+            "sourceIds": [
+              "micro-d09-ref009"
+            ],
             "sourceRefs": [
-              "micro-oral-lane-d14"
+              "micro-d09-ref009"
+            ],
+            "members": [
+              {
+                "ref": "micro-P28-guide",
+                "title": "Compare prepared teaching images and reports. Explain how the meaning of a Candida finding changes with the specimen site and the patient's clinical context."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P10: Disinfection and sterilization",
+            "guide": "Closed-book oral retrieval of Practical 10. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d11-p10",
+            "members": [
+              {
+                "title": "Practical 10 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P8: Broth dilution method",
+            "guide": "Closed-book oral retrieval of Practical 8. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d11-p8",
+            "members": [
+              {
+                "title": "Practical 8 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P4: Cultivation and isolation",
+            "guide": "Closed-book oral retrieval of Practical 4. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d11-p4",
+            "members": [
+              {
+                "title": "Practical 4 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -15068,13 +15203,58 @@
             ]
           },
           {
-            "id": "gotham-micro-d15-t018",
-            "title": "Oral practical lane — Second pass: Red and Amber practicals among Practicals 11–20.",
-            "guide": "Answer each listed practical aloud without notes. State specimen, method, expected finding, interpretation and safety where relevant.",
+            "title": "P30 — Diagnosis of Candida",
+            "guide": "",
             "kind": "lab",
-            "ref": "micro-oral-lane-d15",
+            "id": "gotham-micro-d12-t005",
+            "ref": "micro-d14-ref006",
+            "sourceIds": [
+              "micro-d14-ref006"
+            ],
             "sourceRefs": [
-              "micro-oral-lane-d15"
+              "micro-d14-ref006"
+            ],
+            "members": [
+              {
+                "ref": "micro-d11-p10-detail1",
+                "title": "Practical workflow: state the principle, identify the supplied material, describe the method at course level, interpret the expected result and name key limitations or pitfalls."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P11: Diagnosis of staphylococcal infections",
+            "guide": "Closed-book oral retrieval of Practical 11. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d12-p11",
+            "members": [
+              {
+                "title": "Practical 11 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P9: Disk diffusion",
+            "guide": "Closed-book oral retrieval of Practical 9. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d12-p9",
+            "members": [
+              {
+                "title": "Practical 9 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P5: Conventional biochemical identification",
+            "guide": "Closed-book oral retrieval of Practical 5. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d12-p5",
+            "members": [
+              {
+                "title": "Practical 5 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],
@@ -15381,6 +15561,42 @@
             "ref": "micro-extra-ref-d16-23",
             "sourceRefs": [
               "micro-extra-ref-d16-23"
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P12: Diagnosis of beta-hemolytic streptococci",
+            "guide": "Closed-book oral retrieval of Practical 12. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d13-p12",
+            "members": [
+              {
+                "title": "Practical 12 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P10: Disinfection and sterilization",
+            "guide": "Closed-book oral retrieval of Practical 10. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d13-p10",
+            "members": [
+              {
+                "title": "Practical 10 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
+            ]
+          },
+          {
+            "title": "Cumulative practical retrieval — P6: Rapid biochemical tests",
+            "guide": "Closed-book oral retrieval of Practical 6. State specimen/material, method or workflow, expected finding, interpretation and one limitation. Correct errors against the practical notes.",
+            "kind": "lab",
+            "ref": "micro-cumulative-d13-p6",
+            "members": [
+              {
+                "title": "Practical 6 retrieval",
+                "guide": "Answer aloud without notes, then check the source practical and record the exact missed step."
+              }
             ]
           }
         ],

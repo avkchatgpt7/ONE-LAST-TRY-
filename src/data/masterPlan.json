@@ -10740,22 +10740,6 @@
             ]
           },
           {
-            "id": "gotham-micro-d02-t012",
-            "title": "Wake recall — Day 1",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d02-wake",
-            "sourceRefs": [
-              "micro-recall-d02-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d02-t009-detail-01",
-                "title": "Review: wake recall of Day 1."
-              }
-            ]
-          },
-          {
             "id": "gotham-micro-d02-t013",
             "title": "Evening mixed MCQs — 25 questions (15 today, 5 from three days ago and 5 from seven days ago where available)",
             "guide": "Complete approximately 25 multiple-choice questions. Use the daily mix from the source plan.",
@@ -11008,6 +10992,18 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 1",
+            "guide": "Closed-book retrieval of Day 1. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d02-wake-d1",
+            "members": [
+              {
+                "title": "Retrieve Day 1",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -11070,22 +11066,6 @@
             ],
             "sourceRefs": [
               "micro-d03-ref011"
-            ]
-          },
-          {
-            "id": "gotham-micro-d03-t010",
-            "title": "Wake recall — Day 2",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d03-wake",
-            "sourceRefs": [
-              "micro-recall-d03-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d03-t009-detail-01",
-                "title": "Review: wake recall of Day 2."
-              }
             ]
           },
           {
@@ -11174,32 +11154,6 @@
             ],
             "sourceRefs": [
               "micro-d04-ref012"
-            ]
-          },
-          {
-            "id": "gotham-micro-d04-t009",
-            "title": "Wake recall — Day 3",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d04-wake",
-            "sourceRefs": [
-              "micro-recall-d04-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d04-t010-detail-01",
-                "title": "Review: wake recall of Day 3. Flashcards: Day 1."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d04-t010",
-            "title": "Flashcard recall — Day 1",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d04-flash",
-            "sourceRefs": [
-              "micro-recall-d04-flash"
             ]
           },
           {
@@ -11487,6 +11441,18 @@
                 "title": "prophylaxis"
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 2",
+            "guide": "Closed-book retrieval of Day 2. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d03-wake-d2",
+            "members": [
+              {
+                "title": "Retrieve Day 2",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -11564,32 +11530,6 @@
             ],
             "sourceRefs": [
               "micro-d05-ref012"
-            ]
-          },
-          {
-            "id": "gotham-micro-d05-t012",
-            "title": "Wake recall — Day 4",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d05-wake",
-            "sourceRefs": [
-              "micro-recall-d05-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d05-t010-detail-01",
-                "title": "Review: wake recall of Day 4. Flashcards: Day 2."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d05-t013",
-            "title": "Flashcard recall — Day 2",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d05-flash",
-            "sourceRefs": [
-              "micro-recall-d05-flash"
             ]
           },
           {
@@ -11836,6 +11776,30 @@
                 "title": "Map physical barriers, phagocytes and complement. Distinguish antigen, epitope, immunogen and hapten with a clinical example."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 3",
+            "guide": "Closed-book retrieval of Day 3. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d04-wake-d3",
+            "members": [
+              {
+                "title": "Retrieve Day 3",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 1",
+            "guide": "Closed-book retrieval of Day 1. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d04-flash-d1",
+            "members": [
+              {
+                "title": "Retrieve Day 1",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -11898,32 +11862,6 @@
             ],
             "sourceRefs": [
               "micro-d06-ref012"
-            ]
-          },
-          {
-            "id": "gotham-micro-d06-t014",
-            "title": "Wake recall — Day 5",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d06-wake",
-            "sourceRefs": [
-              "micro-recall-d06-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d06-t010-detail-01",
-                "title": "Review: wake recall of Day 5. Flashcards: Day 3."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d06-t015",
-            "title": "Flashcard recall — Day 3",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d06-flash",
-            "sourceRefs": [
-              "micro-recall-d06-flash"
             ]
           },
           {
@@ -12170,6 +12108,30 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 4",
+            "guide": "Closed-book retrieval of Day 4. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d05-wake-d4",
+            "members": [
+              {
+                "title": "Retrieve Day 4",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 2",
+            "guide": "Closed-book retrieval of Day 2. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d05-flash-d2",
+            "members": [
+              {
+                "title": "Retrieve Day 2",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -12251,32 +12213,6 @@
             ],
             "sourceRefs": [
               "micro-d07-ref012"
-            ]
-          },
-          {
-            "id": "gotham-micro-d07-t013",
-            "title": "Wake recall — Day 6",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d07-wake",
-            "sourceRefs": [
-              "micro-recall-d07-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d07-t009-detail-01",
-                "title": "Review: wake recall of Day 6. Flashcards: Day 4."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d07-t014",
-            "title": "Flashcard recall — Day 4",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d07-flash",
-            "sourceRefs": [
-              "micro-recall-d07-flash"
             ]
           },
           {
@@ -12374,42 +12310,6 @@
             ],
             "sourceRefs": [
               "micro-d08-ref012"
-            ]
-          },
-          {
-            "id": "gotham-micro-d08-t012",
-            "title": "Wake recall — Day 7",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d08-wake",
-            "sourceRefs": [
-              "micro-recall-d08-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d08-t010-detail-01",
-                "title": "Review: wake recall of Day 7. Flashcards: Day 5. MCQs: Day 1."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d08-t013",
-            "title": "Flashcard recall — Day 5",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d08-flash",
-            "sourceRefs": [
-              "micro-recall-d08-flash"
-            ]
-          },
-          {
-            "id": "gotham-micro-d08-t014",
-            "title": "Seven-day MCQ retrieval — Day 1",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d08-mcq",
-            "sourceRefs": [
-              "micro-recall-d08-mcq"
             ]
           },
           {
@@ -12646,6 +12546,30 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 5",
+            "guide": "Closed-book retrieval of Day 5. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d06-wake-d5",
+            "members": [
+              {
+                "title": "Retrieve Day 5",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 3",
+            "guide": "Closed-book retrieval of Day 3. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d06-flash-d3",
+            "members": [
+              {
+                "title": "Retrieve Day 3",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -12723,42 +12647,6 @@
             ],
             "sourceRefs": [
               "micro-d09-ref012"
-            ]
-          },
-          {
-            "id": "gotham-micro-d09-t015",
-            "title": "Wake recall — Day 8",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d09-wake",
-            "sourceRefs": [
-              "micro-recall-d09-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d09-t010-detail-01",
-                "title": "Review: wake recall of Day 8. Flashcards: Day 6. MCQs: Day 2."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d09-t016",
-            "title": "Flashcard recall — Day 6",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d09-flash",
-            "sourceRefs": [
-              "micro-recall-d09-flash"
-            ]
-          },
-          {
-            "id": "gotham-micro-d09-t017",
-            "title": "Seven-day MCQ retrieval — Day 2",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d09-mcq",
-            "sourceRefs": [
-              "micro-recall-d09-mcq"
             ]
           },
           {
@@ -13043,6 +12931,30 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 6",
+            "guide": "Closed-book retrieval of Day 6. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d07-wake-d6",
+            "members": [
+              {
+                "title": "Retrieve Day 6",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 4",
+            "guide": "Closed-book retrieval of Day 4. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d07-flash-d4",
+            "members": [
+              {
+                "title": "Retrieve Day 4",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -13105,42 +13017,6 @@
             ],
             "sourceRefs": [
               "micro-d10-ref012"
-            ]
-          },
-          {
-            "id": "gotham-micro-d10-t012",
-            "title": "Wake recall — Day 9",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d10-wake",
-            "sourceRefs": [
-              "micro-recall-d10-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d10-t010-detail-01",
-                "title": "Review: wake recall of Day 9. Flashcards: Day 7. MCQs: Day 3."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d10-t013",
-            "title": "Flashcard recall — Day 7",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d10-flash",
-            "sourceRefs": [
-              "micro-recall-d10-flash"
-            ]
-          },
-          {
-            "id": "gotham-micro-d10-t014",
-            "title": "Seven-day MCQ retrieval — Day 3",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d10-mcq",
-            "sourceRefs": [
-              "micro-recall-d10-mcq"
             ]
           },
           {
@@ -13431,6 +13307,42 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 7",
+            "guide": "Closed-book retrieval of Day 7. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d08-wake-d7",
+            "members": [
+              {
+                "title": "Retrieve Day 7",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 5",
+            "guide": "Closed-book retrieval of Day 5. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d08-flash-d5",
+            "members": [
+              {
+                "title": "Retrieve Day 5",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Seven-day MCQ retrieval — Day 1",
+            "guide": "Closed-book retrieval of Day 1. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d08-mcq-d1",
+            "members": [
+              {
+                "title": "Retrieve Day 1",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -13493,42 +13405,6 @@
             ],
             "sourceRefs": [
               "micro-d11-ref013"
-            ]
-          },
-          {
-            "id": "gotham-micro-d11-t011",
-            "title": "Wake recall — Day 10",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d11-wake",
-            "sourceRefs": [
-              "micro-recall-d11-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d11-t011-detail-01",
-                "title": "Review: wake recall of Day 10. Flashcards: Day 8. MCQs: Day 4."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d11-t012",
-            "title": "Flashcard recall — Day 8",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d11-flash",
-            "sourceRefs": [
-              "micro-recall-d11-flash"
-            ]
-          },
-          {
-            "id": "gotham-micro-d11-t013",
-            "title": "Seven-day MCQ retrieval — Day 4",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d11-mcq",
-            "sourceRefs": [
-              "micro-recall-d11-mcq"
             ]
           },
           {
@@ -13920,6 +13796,42 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 8",
+            "guide": "Closed-book retrieval of Day 8. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d09-wake-d8",
+            "members": [
+              {
+                "title": "Retrieve Day 8",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 6",
+            "guide": "Closed-book retrieval of Day 6. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d09-flash-d6",
+            "members": [
+              {
+                "title": "Retrieve Day 6",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Seven-day MCQ retrieval — Day 2",
+            "guide": "Closed-book retrieval of Day 2. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d09-mcq-d2",
+            "members": [
+              {
+                "title": "Retrieve Day 2",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -13997,42 +13909,6 @@
             ],
             "sourceRefs": [
               "micro-d13-ref012"
-            ]
-          },
-          {
-            "id": "gotham-micro-d13-t010",
-            "title": "Wake recall — Day 12",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d13-wake",
-            "sourceRefs": [
-              "micro-recall-d13-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d13-t010-detail-01",
-                "title": "Review: wake recall of Day 12. Flashcards: Day 10. MCQs: Day 6."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d13-t011",
-            "title": "Flashcard recall — Day 10",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d13-flash",
-            "sourceRefs": [
-              "micro-recall-d13-flash"
-            ]
-          },
-          {
-            "id": "gotham-micro-d13-t012",
-            "title": "Seven-day MCQ retrieval — Day 6",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d13-mcq",
-            "sourceRefs": [
-              "micro-recall-d13-mcq"
             ]
           },
           {
@@ -14304,6 +14180,42 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 9",
+            "guide": "Closed-book retrieval of Day 9. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d10-wake-d9",
+            "members": [
+              {
+                "title": "Retrieve Day 9",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 7",
+            "guide": "Closed-book retrieval of Day 7. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d10-flash-d7",
+            "members": [
+              {
+                "title": "Retrieve Day 7",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Seven-day MCQ retrieval — Day 3",
+            "guide": "Closed-book retrieval of Day 3. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d10-mcq-d3",
+            "members": [
+              {
+                "title": "Retrieve Day 3",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -14366,42 +14278,6 @@
             ],
             "sourceRefs": [
               "micro-d14-ref013"
-            ]
-          },
-          {
-            "id": "gotham-micro-d14-t011",
-            "title": "Wake recall — Day 13",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d14-wake",
-            "sourceRefs": [
-              "micro-recall-d14-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d14-t011-detail-01",
-                "title": "Review: wake recall of Day 13. Flashcards: Day 11. MCQs: Day 7."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d14-t012",
-            "title": "Flashcard recall — Day 11",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d14-flash",
-            "sourceRefs": [
-              "micro-recall-d14-flash"
-            ]
-          },
-          {
-            "id": "gotham-micro-d14-t013",
-            "title": "Seven-day MCQ retrieval — Day 7",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d14-mcq",
-            "sourceRefs": [
-              "micro-recall-d14-mcq"
             ]
           },
           {
@@ -14683,6 +14559,42 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 10",
+            "guide": "Closed-book retrieval of Day 10. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d11-wake-d10",
+            "members": [
+              {
+                "title": "Retrieve Day 10",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 8",
+            "guide": "Closed-book retrieval of Day 8. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d11-flash-d8",
+            "members": [
+              {
+                "title": "Retrieve Day 8",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Seven-day MCQ retrieval — Day 4",
+            "guide": "Closed-book retrieval of Day 4. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d11-mcq-d4",
+            "members": [
+              {
+                "title": "Retrieve Day 4",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -14745,42 +14657,6 @@
             ],
             "sourceRefs": [
               "micro-d15-ref013"
-            ]
-          },
-          {
-            "id": "gotham-micro-d15-t009",
-            "title": "Wake recall — Day 14",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d15-wake",
-            "sourceRefs": [
-              "micro-recall-d15-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d15-t011-detail-01",
-                "title": "Review: wake recall of Day 14. Flashcards: Day 12. MCQs: Day 8. Matrix sweep (+14): Days 1-2."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d15-t010",
-            "title": "Flashcard recall — Day 12",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d15-flash",
-            "sourceRefs": [
-              "micro-recall-d15-flash"
-            ]
-          },
-          {
-            "id": "gotham-micro-d15-t011",
-            "title": "Seven-day MCQ retrieval — Day 8",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d15-mcq",
-            "sourceRefs": [
-              "micro-recall-d15-mcq"
             ]
           },
           {
@@ -15082,6 +14958,42 @@
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
               }
             ]
+          },
+          {
+            "title": "Wake recall — Day 11",
+            "guide": "Closed-book retrieval of Day 11. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d12-wake-d11",
+            "members": [
+              {
+                "title": "Retrieve Day 11",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 9",
+            "guide": "Closed-book retrieval of Day 9. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d12-flash-d9",
+            "members": [
+              {
+                "title": "Retrieve Day 9",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Seven-day MCQ retrieval — Day 5",
+            "guide": "Closed-book retrieval of Day 5. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d12-mcq-d5",
+            "members": [
+              {
+                "title": "Retrieve Day 5",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
           }
         ],
         "brief": [
@@ -15112,7 +15024,7 @@
             "title": "Mock 3 — 67 MCQs on Theory Topics 1–95",
             "kind": "exam",
             "ref": "micro-D16-MOCK3",
-            "guide": "Complete the third cumulative mock covering all topics through Day 15. Mark immediately, repair every error and update the Red/Amber list.",
+            "guide": "Complete the final cumulative mock covering all 98 theory topics and the 30 practicals. Attempt under timed, closed-book conditions, mark immediately, repair every error and update the Red/Amber list.",
             "members": [
               {
                 "ref": "micro-d16-mock3",
@@ -15218,42 +15130,6 @@
                 "ref": "micro-d17-t16-moreinfo",
                 "title": "Consolidation — 10. Redo only Red and Amber topics. Keep the evening light and sleep early."
               }
-            ]
-          },
-          {
-            "id": "gotham-micro-d16-t010",
-            "title": "Wake recall — Day 15",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d16-wake",
-            "sourceRefs": [
-              "micro-recall-d16-wake"
-            ],
-            "members": [
-              {
-                "ref": "micro-d16-t011-detail-01",
-                "title": "Review: wake recall of Day 15. Flashcards: Day 13. MCQs: Day 9. Matrix sweep (+14): Days 3-4."
-              }
-            ]
-          },
-          {
-            "id": "gotham-micro-d16-t011",
-            "title": "Flashcard recall — Day 13",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d16-flash",
-            "sourceRefs": [
-              "micro-recall-d16-flash"
-            ]
-          },
-          {
-            "id": "gotham-micro-d16-t012",
-            "title": "Seven-day MCQ retrieval — Day 9",
-            "guide": "Closed-book retrieval. Attempt first, then check the source and log every missed point.",
-            "kind": "drill",
-            "ref": "micro-recall-d16-mcq",
-            "sourceRefs": [
-              "micro-recall-d16-mcq"
             ]
           },
           {
@@ -15596,6 +15472,42 @@
               {
                 "ref": "micro-d16-t11-detail1",
                 "title": "Use the topic's must-know line as the learning boundary; explain the mechanism, clinical relevance and diagnostic implication without notes."
+              }
+            ]
+          },
+          {
+            "title": "Wake recall — Day 12",
+            "guide": "Closed-book retrieval of Day 12. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d13-wake-d12",
+            "members": [
+              {
+                "title": "Retrieve Day 12",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Flashcard recall — Day 10",
+            "guide": "Closed-book retrieval of Day 10. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d13-flash-d10",
+            "members": [
+              {
+                "title": "Retrieve Day 10",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
+              }
+            ]
+          },
+          {
+            "title": "Seven-day MCQ retrieval — Day 6",
+            "guide": "Closed-book retrieval of Day 6. Attempt before opening notes, check against the source plan and record every missed point in the error log.",
+            "kind": "drill",
+            "ref": "micro-recall-corrected-d13-mcq-d6",
+            "members": [
+              {
+                "title": "Retrieve Day 6",
+                "guide": "No rereading first. Recall headings, key facts and diagnostic distinctions, then check and correct."
               }
             ]
           }

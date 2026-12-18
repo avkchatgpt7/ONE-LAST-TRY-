@@ -16,7 +16,7 @@ export function DayBriefing({ subject, day }: { subject: Subject; day: number })
     <div className="brief-grouping-note"><Icon name="layers" size={15} /><p><strong>Main-task hierarchy.</strong> Each theory, practical, dissection, laboratory, slide, recall and assessment task is checked independently. Supporting subtopics and explanations stay nested under MORE INFO.</p></div>
     <BriefList items={plan.brief || []} />
     <details className="field-details"><summary>Subject protocol<Icon name="down" size={14} /></summary><BriefList items={subject.protocol || []} /></details>
-    {day === NIGHTS && <details className="field-details"><summary>Final revision handoff<Icon name="down" size={14} /></summary><BriefList items={subject.handoff || []} /></details>}
+    
   </div>;
 }
 
@@ -36,20 +36,20 @@ export function RevisionQueue({ save, subject, dispatch, onGrade }: { save: Save
   const [showResolved, setShowResolved] = useState(false);
   const shown = notes.filter(n => showResolved || !n.resolved);
   const exportNotes = () => {
-    const entries = save.notes.map(n => `${SUBJECTS.find(s => s.id === n.sid)?.name} | Night ${n.day} | ${n.category} | ${n.resolved ? "Rechecked" : "Open"}\n${n.text}`);
+    const entries = save.notes.map(n => `${SUBJECTS.find(s => s.id === n.sid)?.name} | Day ${n.day} | ${n.category} | ${n.resolved ? "Rechecked" : "Open"}\n${n.text}`);
     for (const [id, mask] of Object.entries(save.gates)) {
       const m = TASK_INDEX.get(id);
-      if (m && mask !== 7) entries.push(`Neuroanatomy | Night ${m.day} | ${gateColour(mask)}\n${m.task.ref}. ${m.task.title}`);
+      if (m && mask !== 7) entries.push(`Neuroanatomy | Day ${m.day} | ${gateColour(mask)}\n${m.task.ref}. ${m.task.title}`);
     }
-    const url = URL.createObjectURL(new Blob([`GOTHAM PROTOCOL\n17-day campaign revision handoff | 14 Dec - 30 Dec 2026\n\n${entries.join("\n\n") || "No entries recorded."}`], { type: "text/plain;charset=utf-8" }));
-    const a = document.createElement("a"); a.href = url; a.download = "gotham-final-revision-handoff.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    const url = URL.createObjectURL(new Blob([`MISSION MISTAKE\nTwo-day mission revision handoff\n\n${entries.join("\n\n") || "No entries recorded."}`], { type: "text/plain;charset=utf-8" }));
+    const a = document.createElement("a"); a.href = url; a.download = "mission-mistake-revision-handoff.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   return <div className="study-sheet rise-in">
     <p className="eyebrow">PERSISTENT FIELD NOTES</p><h3>Revision queue</h3>
     <p className="sheet-intro">Keep the exact thing you missed. Re-test it at the next recall, then mark it cleared.</p>
     {failed.map(([id, mask]) => {
       const m = TASK_INDEX.get(id)!;
-      return <button key={id} className="recall-entry" onClick={() => onGrade(id)}><span className={`grade-light ${gateColour(mask)}`} /><span><small>{gateColour(mask).toUpperCase()} / {m.day < save.day ? "DUE FOR RECALL" : m.day === NIGHTS ? "FINAL REVISION QUEUE" : `RECALL NIGHT ${String(m.day + 1).padStart(2, "0")}`}</small>{m.task.ref}. {m.task.title}</span><Icon name="arrow" size={16} /></button>;
+      return <button key={id} className="recall-entry" onClick={() => onGrade(id)}><span className={`grade-light ${gateColour(mask)}`} /><span><small>{gateColour(mask).toUpperCase()} / {m.day < save.day ? "DUE FOR RECALL" : m.day === NIGHTS ? "FINAL REVISION QUEUE" : `RECALL DAY ${String(m.day + 1).padStart(2, "0")}`}</small>{m.task.ref}. {m.task.title}</span><Icon name="arrow" size={16} /></button>;
     })}
     <form className="note-form" onSubmit={e => {
       e.preventDefault(); if (!text.trim()) return;
@@ -62,7 +62,7 @@ export function RevisionQueue({ save, subject, dispatch, onGrade }: { save: Save
       <button className="secondary-control" disabled={!text.trim()}><Icon name="plus" size={15} />Add field note</button>
     </form>
     <div className="queue-heading"><span>{notes.filter(n => !n.resolved).length} OPEN NOTES</span><button onClick={() => setShowResolved(p => !p)}>{showResolved ? "Hide cleared" : "Show cleared"}</button></div>
-    {shown.length === 0 && <p className="empty-note">No {showResolved ? "saved" : "open"} notes for this subject through Night {save.day}.</p>}
+    {shown.length === 0 && <p className="empty-note">No {showResolved ? "saved" : "open"} notes for this subject through Day {save.day}.</p>}
     {shown.map(n => <div className={`saved-note ${n.resolved ? "resolved" : ""}`} key={n.id}>
       <button className="note-check" aria-label={n.resolved ? "Reopen note" : "Mark note rechecked"} aria-pressed={n.resolved} onClick={() => dispatch({ type: "note-toggle", id: n.id })}>{n.resolved && <Icon name="check" size={14} />}</button>
       <div><small>N{String(n.day).padStart(2, "0")} / {n.category}</small><p>{n.text}</p></div>
@@ -94,12 +94,12 @@ export function GateReview({ id, save, onClose, onSave }: { id: string; save: Sa
 export function MissionBriefing({ onClose, onStart, save }: { onClose: () => void; onStart: () => void; save: Save }) {
   const [tab, setTab] = useState<"overview" | "handoff">("overview");
   return <Modal label="Mission briefing" onClose={onClose}><div className="modal-pad">
-    <SheetHeader kicker="WAYNE ENTERPRISES / FIELD MANUAL" title="Mission briefing" close={onClose} />
-    <div className="study-tabs"><button className={tab === "overview" ? "selected" : ""} onClick={() => setTab("overview")}>Campaign protocol</button><button className={tab === "handoff" ? "selected" : ""} onClick={() => setTab("handoff")}>Final revision handoff</button></div>
-    {tab === "overview" ? <><BriefList items={[["Your mission", `Complete six subject dossiers across 17 days, 14–30 December 2026. There are ${TOTAL_TASKS} independently checkable tasks.`], ["The 17-day campaign", "The uploaded 17 day Plan.docx is mapped across 14–30 December. Main theory, practical, dissection, laboratory, slide, recall and assessment items are separate tasks; supporting subtopics stay nested under MORE INFO."], ["Major quests", `Each subject keeps its daily syllabus items, practicals, slides, speaking drills, calculations, MCQs and checkpoints as separate independently checkable quests. There are ${TOTAL_TASKS} checkable quests.`], ["Secure a quest", "Use the numbered control after studying. Each neuroanatomy theory quest uses three self-assessed gates: closed-book recall, diagram reproduction and verbal explanation. Practicals, microbiology labs, slide sets and assessments remain independently checkable."], ["Build your streak", "Complete every subject and its triage to secure a night. Each sector earns 250 bonus XP. A full night earns 1,000 XP plus 100 times its consecutive-night streak. A 90-second momentum chain increases quest XP up to 2x."], ["Focus and records", "Choose a 25- or 50-minute focus vigil. Every full 25 minutes logged earns 150 XP. Your quests, review notes, ranks and best nights are saved on this device."], ["Field controls", "Enter: deploy. 1-6: select a subject. Left/right: change day. F: focus timer. M: sound. P: pause session. Escape: close a dialog."]]}/>
+    <SheetHeader kicker="MISSION MISTAKE / FIELD MANUAL" title="Mission briefing" close={onClose} />
+    <div className="study-tabs"><button className={tab === "overview" ? "selected" : ""} onClick={() => setTab("overview")}>Mission protocol</button><button className={tab === "handoff" ? "selected" : ""} onClick={() => setTab("handoff")}>Field notes</button></div>
+    {tab === "overview" ? <><BriefList items={[["Your mission", `Complete all ${TOTAL_TASKS} tasks carried forward from Days 1, 2 and 3 of the six-subject planner, across two mission days.`], ["The two-day operation", "Every task from the original first three days is retained and redistributed across two days. Theory, practical, dissection, laboratory, slide, recall and assessment tasks remain separate; supporting subtopics stay nested under MORE INFO."], ["Major quests", `Each subject keeps its original task titles, types, linked details and supporting materials. No original task is intentionally dropped.`], ["Secure a quest", "Use the numbered control after studying. Each neuroanatomy theory quest uses three self-assessed gates: closed-book recall, diagram reproduction and verbal explanation. Practicals, microbiology labs, slide sets and assessments remain independently checkable."], ["Build your streak", "Complete every subject to secure a mission day. Each sector earns 250 bonus XP. A full night earns 1,000 XP plus 100 times its consecutive-night streak. A 90-second momentum chain increases quest XP up to 2x."], ["Focus and records", "Choose a 25- or 50-minute focus vigil. Every full 25 minutes logged earns 150 XP. Your quests, review notes, ranks and best nights are saved on this device."], ["Field controls", "Enter: deploy. 1-6: select a subject. Left/right: change day. F: focus timer. M: sound. P: pause session. Escape: close a dialog."]]}/>
     {save.migrated !== undefined && <p className="migration-note">Your previous campaign remains untouched. {save.migrated} unambiguous legacy objectives were carried into this run; review the new syllabus before relying on old checks.</p>}
     {SUBJECTS.map(s => <details key={s.id} className="field-details"><summary>{s.name}<Icon name="down" size={14} /></summary><BriefList items={s.protocol || []}/></details>)}
-    <button className="primary-control mt-5" onClick={onStart}>Enter night {String(save.day).padStart(2, "0")}<Icon name="arrow" size={16} /></button></> : <><p className="sheet-intro">The 17-day campaign runs from 14–30 December 2026. All six subjects remain available throughout; there is no Part 1/Part 2 unlock.</p>{SUBJECTS.map(s => <details key={s.id} className="field-details" open={s.id === "neuro" || undefined}><summary>{s.name}<Icon name="down" size={14} /></summary><BriefList items={s.handoff || []}/></details>)}</>}
+    <button className="primary-control mt-5" onClick={onStart}>Enter night {String(save.day).padStart(2, "0")}<Icon name="arrow" size={16} /></button></> : <><p className="sheet-intro">Mission Mistake has two undated days. All six subjects are available on both days.</p>{SUBJECTS.map(s => <details key={s.id} className="field-details" open={s.id === "neuro" || undefined}><summary>{s.name}<Icon name="down" size={14} /></summary><BriefList items={s.handoff || []}/></details>)}</>}
   </div></Modal>;
 }
 export function InstallGuide({ onClose }: { onClose: () => void }) {

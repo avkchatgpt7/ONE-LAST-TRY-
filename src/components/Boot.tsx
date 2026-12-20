@@ -55,7 +55,7 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
 
         <section className="dossier-area home-width" id="dossiers" aria-labelledby="dossiers-title">
           <div className="section-heading">
-            <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />13 days. Six subjects. Every assigned task has its own quest.</p></div>
+            <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />11 days. Six subjects. Every assigned task has its own quest.</p></div>
             <span className="section-meta"><Icon name="layers" size={15} />06 SECTORS</span>
           </div>
           <div className="dossier-grid">

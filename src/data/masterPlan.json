@@ -3153,6 +3153,16 @@
             "sourceRefs": [
               "organs-source-day-4-task-11"
             ]
+          },
+          {
+            "id": "gp-organs-d4-checkpoint",
+            "title": "Checkpoint 1 — cumulative slides, essay and viva",
+            "guide": "8 random slides (5 from Days 3 and 4, 3 from Days 1 and 2), one 10-minute essay, and five viva questions aloud. Use the reserve if the score is below the pass line.",
+            "kind": "exam",
+            "ref": "organs-checkpoint-4",
+            "sourceRefs": [
+              "organs-checkpoint-4"
+            ]
           }
         ],
         "brief": [
@@ -3667,6 +3677,16 @@
             "sourceRefs": [
               "organs-source-day-7-task-17"
             ]
+          },
+          {
+            "id": "gp-organs-d7-checkpoint",
+            "title": "Checkpoint 2 — cumulative slides, essay and viva",
+            "guide": "8 random slides (4 from Days 5–7, 4 from Days 1–4), one timed essay, and five viva questions aloud. At least two questions must come from before Day 5.",
+            "kind": "exam",
+            "ref": "organs-checkpoint-7",
+            "sourceRefs": [
+              "organs-checkpoint-7"
+            ]
           }
         ],
         "brief": [
@@ -4150,6 +4170,16 @@
             "id": "gp-organs-d10-t11",
             "sourceRefs": [
               "organs-source-day-10-task-11"
+            ]
+          },
+          {
+            "id": "gp-organs-d10-checkpoint",
+            "title": "Checkpoint 3 — fully cumulative slides, essay and viva",
+            "guide": "10 random slides across Days 1–10 (at most three from Days 9 and 10), one timed essay from a system studied before Day 6, and five viva questions. Put every miss on the Red list.",
+            "kind": "exam",
+            "ref": "organs-checkpoint-10",
+            "sourceRefs": [
+              "organs-checkpoint-10"
             ]
           }
         ],
@@ -6167,6 +6197,16 @@
             "sourceRefs": [
               "neuro-source-day-2-task-9"
             ]
+          },
+          {
+            "id": "gp-neuro-d2-slides",
+            "title": "Histology slides 6–9",
+            "guide": "Identify the four slides assigned for Day 2, using the source's slide work and look-alike comparisons.",
+            "kind": "slide",
+            "ref": "neuro-slides-6-9",
+            "sourceRefs": [
+              "neuro-slides-6-9"
+            ]
           }
         ],
         "brief": [
@@ -6500,6 +6540,16 @@
             "id": "gp-neuro-d5-t9",
             "sourceRefs": [
               "neuro-source-day-5-task-9"
+            ]
+          },
+          {
+            "id": "gp-neuro-d5-slides",
+            "title": "Histology slides 4 and 5",
+            "guide": "Identify slides 4 and 5 as assigned with the cerebellum, thalamus, epithalamus and metathalamus block.",
+            "kind": "slide",
+            "ref": "neuro-slides-4-5",
+            "sourceRefs": [
+              "neuro-slides-4-5"
             ]
           }
         ],

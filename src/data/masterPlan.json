@@ -5074,8 +5074,8 @@
             ]
           },
           {
-            "title": "TOPIC 24 — Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of",
-            "guide": "action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis.",
+            "title": "TOPIC 24 — Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis.",
+            "guide": "",
             "kind": "theory",
             "ref": "2",
             "id": "gp-micro-d3-t2",
@@ -5222,8 +5222,8 @@
             ]
           },
           {
-            "title": "TOPIC 16 — Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and",
-            "guide": "phagocytosis.",
+            "title": "TOPIC 16 — Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis.",
+            "guide": "",
             "kind": "theory",
             "ref": "2",
             "id": "gp-micro-d4-t2",
@@ -5312,8 +5312,8 @@
             ]
           },
           {
-            "title": "PRACTICAL 14 — Microbiological diagnosis of infections due to viridans streptococci and",
-            "guide": "enterococci.",
+            "title": "PRACTICAL 14 — Microbiological diagnosis of infections due to viridans streptococci and enterococci.",
+            "guide": "",
             "kind": "lab",
             "ref": "11",
             "id": "gp-micro-d4-t11",
@@ -8718,8 +8718,8 @@
             ]
           },
           {
-            "title": "TOPIC 39 — Secondary prevention: screening. Criteria for screening. Sensitivity, specificity",
-            "guide": "and predictive values of screening test. Screening programmes. Jungner criteria; screening 2x2 table (sensitivity, specificity, PPV, NPV; PPV rises with prevalence); lead-time, length, and volunteer bias. End of day: skim all Part II cards once, redo the Days 7-11 error log, then write one Part I and one Part II theory skeleton from memory. ================================================================ ===== NOTES ================================================================ ===== - Since revision days are removed, the daily recall and the error log are your revision. Do not skip the recall step. - If you fall behind, protect Days 2, 3, 5, and 11 first. They produce the most MCQs (calculations, designs, mortality indicators, screening). - If you have spare time on Day 11, do a mixed set of 30 MCQs from the bank across both parts.",
+            "title": "TOPIC 39 — Secondary prevention: screening. Criteria for screening. Sensitivity, specificity and predictive values of screening test. Screening programmes.",
+            "guide": "",
             "kind": "theory",
             "ref": "3",
             "id": "gp-social-d11-t3",
@@ -8729,7 +8729,7 @@
           },
           {
             "title": "High-yield facts and calculations",
-            "guide": "Focus: Bradshaw's four types of need; inequality vs inequity; sex vs gender; Wilson- Jungner criteria; screening 2x2 table (sensitivity, specificity, PPV, NPV; PPV rises with prevalence); lead-time, length, and volunteer bias. End of day: skim all Part II cards once, redo the Days 7-11 error log, then write one Part I and one Part II theory skeleton from memory. ================================================================ ===== NOTES ================================================================ ===== - Since revision days are removed, the daily recall and the error log are your revision. Do not skip the recall step. - If you fall behind, protect Days 2, 3, 5, and 11 first. They produce the most MCQs (calculations, designs, mortality indicators, screening). - If you have spare time on Day 11, do a mixed set of 30 MCQs from the bank across both parts.",
+            "guide": "Focus: Bradshaw's four types of need; inequality vs inequity; sex vs gender; Wilson–Jungner criteria; screening 2x2 table (sensitivity, specificity, PPV, NPV; PPV rises with prevalence); lead-time, length, and volunteer bias. End of day: skim all Part II cards once, redo the Days 7–11 error log, then write one Part I and one Part II theory skeleton from memory.",
             "kind": "drill",
             "ref": "4",
             "id": "gp-social-d11-t4",
@@ -8755,6 +8755,16 @@
             "ref": "social-spaced-recall",
             "sourceRefs": [
               "social-day-11-task-6"
+            ]
+          },
+          {
+            "id": "gp-social-d11-plan-rules",
+            "title": "Plan-wide revision and priority rules",
+            "guide": "Since revision days are removed, the daily recall and error log are your revision; do not skip recall. If behind, protect Days 2, 3, 5 and 11 first because they produce the most MCQs (calculations, designs, mortality indicators and screening). If time remains on Day 11, complete a mixed set of 30 MCQs from the bank across both parts.",
+            "kind": "drill",
+            "ref": "social-plan-rules",
+            "sourceRefs": [
+              "social-plan-notes"
             ]
           }
         ],

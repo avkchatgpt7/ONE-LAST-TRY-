@@ -43,7 +43,7 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
           <div className="hero-content home-width">
             <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> APPLIED SCIENCES DIVISION <span className="kicker-slash">/</span> DECEMBER 2026</div>
             <h1 className="entrance enter-2"><span>GOTHAM</span><strong>PROTOCOL</strong></h1>
-            <p className="hero-copy entrance enter-3">Thirteen days. Six subjects. One mission.</p>
+            <p className="hero-copy entrance enter-3">Eleven days. Six subjects. One mission.</p>
             <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-18">18 DEC</time><span className="date-rule" /><time dateTime="2026-12-30">30 DEC 2026</time></div>
             <div className="hero-actions entrance enter-4">
               <button className="deploy-button" onClick={() => onStart()}><Icon name="play" size={14} /><span>{resume ? "Resume" : "Initiate"} level {number(save.day)}</span><Icon className="deploy-arrow" name="arrow" size={17} /></button>

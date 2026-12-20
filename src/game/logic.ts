@@ -21,7 +21,7 @@ export interface Save {
   records: { best: number; nights: NightRecord[]; campaigns: number };
 }
 
-export const SAVE_KEY = "gotham-protocol-one-last-try-20261218-13d-v1";
+export const SAVE_KEY = "gotham-protocol-one-last-try-20261220-11d-v1";
 export function freshSave(campaigns = 1): Save {
   return { v: 6, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
 }

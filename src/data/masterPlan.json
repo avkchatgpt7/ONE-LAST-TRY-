@@ -1340,7 +1340,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Vocab: pages 1–2. Viva Q1–6.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "7",
             "id": "gp-bg-d1-t7",
             "sourceRefs": [
@@ -1369,7 +1369,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": true
+        "replacesRecall": false
       },
       {
         "title": "DAY 2: Nouns, numbers, adjectives",
@@ -1478,7 +1478,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Vocab: pages 3–4. Viva Q7–10.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "11",
             "id": "gp-bg-d2-t11",
             "sourceRefs": [
@@ -1507,7 +1507,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": true
+        "replacesRecall": false
       },
       {
         "title": "DAY 3: Pronouns, possessives, body and pain",
@@ -1606,7 +1606,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Vocab: pages 5–6. Viva Q11–14.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "10",
             "id": "gp-bg-d3-t10",
             "sourceRefs": [
@@ -1635,7 +1635,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": true
+        "replacesRecall": false
       },
       {
         "title": "DAY 4: Present tense family",
@@ -1734,7 +1734,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Vocab: pages 7–8. Viva Q15–18.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "10",
             "id": "gp-bg-d4-t10",
             "sourceRefs": [
@@ -1763,7 +1763,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": true
+        "replacesRecall": false
       },
       {
         "title": "DAY 5: Time basics + checkpoint",
@@ -1862,7 +1862,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Checkpoint: your revision weeks S1W15 and S2W15. Answer 10 spoken prompts  Vocab: pages 9–10. Viva Q19–22.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "10",
             "id": "gp-bg-d5-t10",
             "sourceRefs": [
@@ -1877,6 +1877,16 @@
             "id": "gp-bg-d5-t11",
             "sourceRefs": [
               "bg-source-day-5-task-11"
+            ]
+          },
+          {
+            "id": "gp-bg-d5-checkpoint",
+            "title": "Checkpoint — S1W15 and S2W15",
+            "guide": "Answer 10 spoken prompts and write 10 forms, then mark the red list.",
+            "kind": "exam",
+            "ref": "bg-checkpoint-5",
+            "sourceRefs": [
+              "bg-checkpoint-5"
             ]
           }
         ],
@@ -1960,7 +1970,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Viva Q23–26.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "7",
             "id": "gp-bg-d6-t7",
             "sourceRefs": [
@@ -1989,7 +1999,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": true
+        "replacesRecall": false
       },
       {
         "title": "DAY 7: Past simple, compound imperative",
@@ -2068,7 +2078,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Viva Q27–30.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "8",
             "id": "gp-bg-d7-t8",
             "sourceRefs": [
@@ -2097,7 +2107,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": true
+        "replacesRecall": false
       },
       {
         "title": "DAY 8: Medical Sem 3 + Sem 4 start",
@@ -2166,7 +2176,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Viva: say Q1–15 from memory.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "7",
             "id": "gp-bg-d8-t7",
             "sourceRefs": [
@@ -2195,7 +2205,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": true
+        "replacesRecall": false
       },
       {
         "title": "DAY 9: Reflexive, passive, compound clauses",
@@ -2254,7 +2264,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Viva: say Q16–30 from memory.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "6",
             "id": "gp-bg-d9-t6",
             "sourceRefs": [
@@ -2283,7 +2293,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": true
+        "replacesRecall": false
       },
       {
         "title": "DAY 10: Present perfect + written mock",
@@ -2352,7 +2362,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Viva: all 30 questions plus the Wk 2 and Wk 7 dialogues.",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "7",
             "id": "gp-bg-d10-t7",
             "sourceRefs": [
@@ -2367,6 +2377,16 @@
             "id": "gp-bg-d10-t8",
             "sourceRefs": [
               "bg-source-day-10-task-8"
+            ]
+          },
+          {
+            "id": "gp-bg-d10-checkpoint",
+            "title": "Written mock and full viva",
+            "guide": "Complete the written mock using S4W8, all 30 viva questions, and the Wk2/Wk7 dialogues.",
+            "kind": "exam",
+            "ref": "bg-checkpoint-10",
+            "sourceRefs": [
+              "bg-checkpoint-10"
             ]
           }
         ],
@@ -2440,7 +2460,7 @@
           {
             "title": "Viva and checkpoint practice",
             "guide": "Final mocks: a written test with one item from each of the 20 synopsis topics, and a Viva track",
-            "kind": "exam",
+            "kind": "drill",
             "ref": "6",
             "id": "gp-bg-d11-t6",
             "sourceRefs": [
@@ -2455,6 +2475,16 @@
             "id": "gp-bg-d11-t7",
             "sourceRefs": [
               "bg-source-day-11-task-7"
+            ]
+          },
+          {
+            "id": "gp-bg-d11-checkpoint",
+            "title": "Final written and oral mocks",
+            "guide": "Written test: one item from each of the 20 synopsis topics; complete the full oral mock viva as doctor and patient.",
+            "kind": "exam",
+            "ref": "bg-checkpoint-11",
+            "sourceRefs": [
+              "bg-checkpoint-11"
             ]
           }
         ],
@@ -2497,7 +2527,7 @@
     "hue": "#8ed8c8",
     "days": [
       {
-        "title": "DAY 1: Oral cavity, tonsils, salivary",
+        "title": "DAY 1: Oral cavity, tonsils, salivary glands",
         "load": "Standard",
         "tasks": [
           {
@@ -2664,7 +2694,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "Oral cavity, tonsils, salivary"
+            "Oral cavity, tonsils, salivary glands"
           ],
           [
             "SOURCE",
@@ -3011,7 +3041,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 4: Liver, biliary tree, exocrine",
+        "title": "DAY 4: Liver, biliary tree, exocrine pancreas (CHECKPOINT 1)",
         "load": "Standard",
         "tasks": [
           {
@@ -3128,7 +3158,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "Liver, biliary tree, exocrine"
+            "Liver, biliary tree, exocrine pancreas (CHECKPOINT 1)"
           ],
           [
             "SOURCE",
@@ -3136,7 +3166,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": false
+        "replacesRecall": true
       },
       {
         "title": "DAY 5: Nose, larynx, lymphoid slides",
@@ -3287,7 +3317,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: Lower airway, lungs, pleura,",
+        "title": "DAY 6: Lower airway, lungs, pleura, heart slides",
         "load": "Standard",
         "tasks": [
           {
@@ -3454,7 +3484,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "Lower airway, lungs, pleura,"
+            "Lower airway, lungs, pleura, heart slides"
           ],
           [
             "SOURCE",
@@ -3465,7 +3495,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 7: Urinary system and vessels",
+        "title": "DAY 7: Urinary system and vessels (CHECKPOINT 2)",
         "load": "Standard",
         "tasks": [
           {
@@ -3642,7 +3672,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "Urinary system and vessels"
+            "Urinary system and vessels (CHECKPOINT 2)"
           ],
           [
             "SOURCE",
@@ -3650,7 +3680,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": false
+        "replacesRecall": true
       },
       {
         "title": "DAY 8: Male genital system",
@@ -3821,7 +3851,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 9: Female genital system and",
+        "title": "DAY 9: Female genital system and perineum",
         "load": "Standard",
         "tasks": [
           {
@@ -3998,7 +4028,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "Female genital system and"
+            "Female genital system and perineum"
           ],
           [
             "SOURCE",
@@ -4009,7 +4039,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: Breast, pituitary, pineal",
+        "title": "DAY 10: Breast, pituitary, pineal (CHECKPOINT 3, cumulative)",
         "load": "Standard",
         "tasks": [
           {
@@ -4126,7 +4156,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "Breast, pituitary, pineal"
+            "Breast, pituitary, pineal (CHECKPOINT 3, cumulative)"
           ],
           [
             "SOURCE",
@@ -4134,10 +4164,10 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": false
+        "replacesRecall": true
       },
       {
-        "title": "DAY 11: Thyroid, suprarenal,",
+        "title": "DAY 11: Thyroid, suprarenal, endocrine pancreas, FINAL MOCK",
         "load": "Standard",
         "tasks": [
           {
@@ -4231,120 +4261,30 @@
             ]
           },
           {
-            "title": "Dissection — 12 random slides across all 56.",
-            "guide": "",
-            "kind": "practical",
-            "ref": "10",
-            "id": "gp-organs-d11-t10",
+            "id": "gp-organs-d11-final-mock",
+            "title": "Final mock — 12 slides, timed essay and viva",
+            "guide": "12 random slides across all 56; one timed essay (12 min); five viva questions on dissection relations. Score against the gate, then rest and sleep.",
+            "kind": "exam",
+            "ref": "organs-final-mock",
             "sourceRefs": [
-              "organs-source-day-11-task-10"
+              "organs-final-mock"
             ]
           },
           {
-            "title": "Dissection — 1 timed essay (12 min).",
-            "guide": "",
-            "kind": "practical",
-            "ref": "11",
-            "id": "gp-organs-d11-t11",
+            "id": "gp-organs-d11-red-list",
+            "title": "Red-list retest rules and close-out",
+            "guide": "Missed items go on the Red list and are retested in the next day's warm-up. An item missed twice gets a 3-minute drill at the start of each following day. If a checkpoint falls below the pass line, use the reserve for the Red list. If time is missed, do not double up; fold material into warm-ups. Never cut retrieval, slides or close-out; no new content in the last hour before sleep; sleep at least 7 hours.",
+            "kind": "drill",
+            "ref": "organs-red-list",
             "sourceRefs": [
-              "organs-source-day-11-task-11"
-            ]
-          },
-          {
-            "title": "Dissection — 5 viva questions on dissection relations.",
-            "guide": "",
-            "kind": "practical",
-            "ref": "12",
-            "id": "gp-organs-d11-t12",
-            "sourceRefs": [
-              "organs-source-day-11-task-12"
-            ]
-          },
-          {
-            "title": "Dissection — Score it against the gate below, then rest and sleep.",
-            "guide": "Measurable gate Pass line (move on) Target (9.6 = 96%) Te <PARSED TEXT FOR PAGE: 30 / 67> t Sli 90% of checklist points (organ, stain, 3 features, 96% look-alike, function) Es 20 of 25 skeleton points 24 of 25 Vi 5 of 5, with at most 1 4 of 5 without prompting minor prompt <PARSED TEXT FOR PAGE: 31 / 67>",
-            "kind": "practical",
-            "ref": "13",
-            "id": "gp-organs-d11-t13",
-            "sourceRefs": [
-              "organs-source-day-11-task-13"
-            ]
-          },
-          {
-            "title": "Dissection — Missed items go on the Red list and are retested in the next day's",
-            "guide": "warm-up.",
-            "kind": "practical",
-            "ref": "14",
-            "id": "gp-organs-d11-t14",
-            "sourceRefs": [
-              "organs-source-day-11-task-14"
-            ]
-          },
-          {
-            "title": "Dissection — An item missed twice gets a 3-min drill at the start of each following",
-            "guide": "day until it passes.",
-            "kind": "practical",
-            "ref": "15",
-            "id": "gp-organs-d11-t15",
-            "sourceRefs": [
-              "organs-source-day-11-task-15"
-            ]
-          },
-          {
-            "title": "Dissection — If a checkpoint falls below the pass line, use the reserve that day for",
-            "guide": "the Red list, not for new content. Rules",
-            "kind": "practical",
-            "ref": "16",
-            "id": "gp-organs-d11-t16",
-            "sourceRefs": [
-              "organs-source-day-11-task-16"
-            ]
-          },
-          {
-            "title": "Dissection — If you miss time, don't double up. Fold the material into the next warm-",
-            "guide": "ups.",
-            "kind": "practical",
-            "ref": "17",
-            "id": "gp-organs-d11-t17",
-            "sourceRefs": [
-              "organs-source-day-11-task-17"
-            ]
-          },
-          {
-            "title": "Dissection — If a day overruns, shorten only the dissection (to 12 min, using atlas or",
-            "guide": "video). Never cut retrieval, slides or the close-out.",
-            "kind": "practical",
-            "ref": "18",
-            "id": "gp-organs-d11-t18",
-            "sourceRefs": [
-              "organs-source-day-11-task-18"
-            ]
-          },
-          {
-            "title": "Dissection — No new content in the last hour before sleep. Only recall.",
-            "guide": "",
-            "kind": "practical",
-            "ref": "19",
-            "id": "gp-organs-d11-t19",
-            "sourceRefs": [
-              "organs-source-day-11-task-19"
-            ]
-          },
-          {
-            "title": "Dissection — Sleep 7 hours or more. The spacing and retrieval benefits depend on it.",
-            "guide": "Microbiology",
-            "kind": "practical",
-            "ref": "20",
-            "id": "gp-organs-d11-t20",
-            "sourceRefs": [
-              "organs-source-day-11-task-20"
+              "organs-red-list"
             ]
           }
         ],
         "brief": [
           [
             "TODAY'S FOCUS",
-            "Thyroid, suprarenal,"
+            "Thyroid, suprarenal, endocrine pancreas, FINAL MOCK"
           ],
           [
             "SOURCE",
@@ -4352,7 +4292,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": false
+        "replacesRecall": true
       }
     ],
     "protocol": [
@@ -4522,7 +4462,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: GROWTH, METABOLISM, GENETICS > CULTURE, BIOCHEMISTRY,",
+        "title": "DAY 2: GROWTH, METABOLISM, GENETICS > CULTURE, BIOCHEMISTRY, STERILIZATION",
         "load": "Standard",
         "tasks": [
           {
@@ -4639,7 +4579,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "GROWTH, METABOLISM, GENETICS > CULTURE, BIOCHEMISTRY,"
+            "GROWTH, METABOLISM, GENETICS > CULTURE, BIOCHEMISTRY, STERILIZATION"
           ],
           [
             "SOURCE",
@@ -4926,7 +4866,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 5: TOXIN-PRODUCING GRAM-POSITIVE RODS > IMMUNOPROPHYLAXIS >",
+        "title": "DAY 5: TOXIN-PRODUCING GRAM-POSITIVE RODS > IMMUNOPROPHYLAXIS > WOUNDS",
         "load": "Standard",
         "tasks": [
           {
@@ -5073,7 +5013,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "TOXIN-PRODUCING GRAM-POSITIVE RODS > IMMUNOPROPHYLAXIS >"
+            "TOXIN-PRODUCING GRAM-POSITIVE RODS > IMMUNOPROPHYLAXIS > WOUNDS"
           ],
           [
             "SOURCE",
@@ -5400,7 +5340,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 8: REMAINING GRAM-NEGATIVES + GI, RESPIRATORY, BLOOD",
+        "title": "DAY 8: REMAINING GRAM-NEGATIVES + GI, RESPIRATORY, BLOOD DIAGNOSIS",
         "load": "Standard",
         "tasks": [
           {
@@ -5537,7 +5477,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "REMAINING GRAM-NEGATIVES + GI, RESPIRATORY, BLOOD"
+            "REMAINING GRAM-NEGATIVES + GI, RESPIRATORY, BLOOD DIAGNOSIS"
           ],
           [
             "SOURCE",
@@ -5548,7 +5488,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 9: ADAPTIVE IMMUNITY > ATYPICAL PNEUMONIA AGENTS,",
+        "title": "DAY 9: ADAPTIVE IMMUNITY > ATYPICAL PNEUMONIA AGENTS, SPIROCHETES, MYCOPLASMA, CHLAMYDIA",
         "load": "Standard",
         "tasks": [
           {
@@ -5675,7 +5615,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "ADAPTIVE IMMUNITY > ATYPICAL PNEUMONIA AGENTS,"
+            "ADAPTIVE IMMUNITY > ATYPICAL PNEUMONIA AGENTS, SPIROCHETES, MYCOPLASMA, CHLAMYDIA"
           ],
           [
             "SOURCE",
@@ -5686,7 +5626,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: VIROLOGY FRAMEWORK > HEPATITIS, HERPESVIRUSES > FUNGI",
+        "title": "DAY 10: VIROLOGY FRAMEWORK > HEPATITIS, HERPESVIRUSES > FUNGI AND CANDIDA",
         "load": "Standard",
         "tasks": [
           {
@@ -5813,7 +5753,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "VIROLOGY FRAMEWORK > HEPATITIS, HERPESVIRUSES > FUNGI"
+            "VIROLOGY FRAMEWORK > HEPATITIS, HERPESVIRUSES > FUNGI AND CANDIDA"
           ],
           [
             "SOURCE",
@@ -5997,7 +5937,7 @@
     "hue": "#78baff",
     "days": [
       {
-        "title": "DAY 1: FRAME, MENINGES, CISTERNS, SINUSES, BASAL ARTERIES, SPINAL",
+        "title": "DAY 1: FRAME, MENINGES, CISTERNS, SINUSES, BASAL ARTERIES, SPINAL CORD EXTERNAL FORM",
         "load": "Standard",
         "tasks": [
           {
@@ -6124,7 +6064,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "FRAME, MENINGES, CISTERNS, SINUSES, BASAL ARTERIES, SPINAL"
+            "FRAME, MENINGES, CISTERNS, SINUSES, BASAL ARTERIES, SPINAL CORD EXTERNAL FORM"
           ],
           [
             "SOURCE",
@@ -6135,7 +6075,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: SPINAL CORD GREY AND WHITE MATTER, SPINAL NERVE, XI AND XII,",
+        "title": "DAY 2: SPINAL CORD GREY AND WHITE MATTER, SPINAL NERVE, XI AND XII, SLIDES 6–9",
         "load": "Standard",
         "tasks": [
           {
@@ -6232,7 +6172,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "SPINAL CORD GREY AND WHITE MATTER, SPINAL NERVE, XI AND XII,"
+            "SPINAL CORD GREY AND WHITE MATTER, SPINAL NERVE, XI AND XII, SLIDES 6–9"
           ],
           [
             "SOURCE",
@@ -6469,7 +6409,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 5: CEREBELLUM, THALAMUS, EPITHALAMUS AND METATHALAMUS,",
+        "title": "DAY 5: CEREBELLUM, THALAMUS, EPITHALAMUS AND METATHALAMUS, SLIDES 4 AND 5",
         "load": "Standard",
         "tasks": [
           {
@@ -6566,7 +6506,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "CEREBELLUM, THALAMUS, EPITHALAMUS AND METATHALAMUS,"
+            "CEREBELLUM, THALAMUS, EPITHALAMUS AND METATHALAMUS, SLIDES 4 AND 5"
           ],
           [
             "SOURCE",
@@ -6577,7 +6517,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: HYPOTHALAMUS, THIRD VENTRICLE, SULCI AND GYRI, CORTEX (core",
+        "title": "DAY 6: HYPOTHALAMUS, THIRD VENTRICLE, SULCI AND GYRI, CORTEX (CORE PIN-TEST DAY)",
         "load": "Standard",
         "tasks": [
           {
@@ -6669,12 +6609,22 @@
             "sourceRefs": [
               "neuro-source-day-6-task-9"
             ]
+          },
+          {
+            "id": "gp-neuro-d6-pin-gate",
+            "title": "Core pin-test gate",
+            "guide": "Complete the Day 6 core pin test from the source plan. Meet the 80% daily gate before moving on.",
+            "kind": "exam",
+            "ref": "neuro-day6-gate",
+            "sourceRefs": [
+              "neuro-day6-gate"
+            ]
           }
         ],
         "brief": [
           [
             "TODAY'S FOCUS",
-            "HYPOTHALAMUS, THIRD VENTRICLE, SULCI AND GYRI, CORTEX (core"
+            "HYPOTHALAMUS, THIRD VENTRICLE, SULCI AND GYRI, CORTEX (CORE PIN-TEST DAY)"
           ],
           [
             "SOURCE",
@@ -6682,7 +6632,7 @@
           ]
         ],
         "recall": "Complete the recall and error-log work prescribed in the source plan before closing the day.",
-        "replacesRecall": false
+        "replacesRecall": true
       },
       {
         "title": "DAY 7: CALLOSUM, LATERAL VENTRICLE, CSF, LIMBIC SYSTEM, FORNIX",
@@ -6813,7 +6763,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 8: WHITE MATTER, INTERNAL CAPSULE, BASAL NUCLEI, PYRAMIDAL",
+        "title": "DAY 8: WHITE MATTER, INTERNAL CAPSULE, BASAL NUCLEI, PYRAMIDAL SYSTEM, LOCALIZATION",
         "load": "Standard",
         "tasks": [
           {
@@ -6930,7 +6880,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "WHITE MATTER, INTERNAL CAPSULE, BASAL NUCLEI, PYRAMIDAL"
+            "WHITE MATTER, INTERNAL CAPSULE, BASAL NUCLEI, PYRAMIDAL SYSTEM, LOCALIZATION"
           ],
           [
             "SOURCE",
@@ -7049,7 +6999,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 10: FACIAL LEVEL 2, AUDITORY, VESTIBULAR, OCULOMOTOR, IX X V",
+        "title": "DAY 10: FACIAL LEVEL 2, AUDITORY, VESTIBULAR, OCULOMOTOR, IX X V LEVEL 2",
         "load": "Standard",
         "tasks": [
           {
@@ -7186,7 +7136,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "FACIAL LEVEL 2, AUDITORY, VESTIBULAR, OCULOMOTOR, IX X V"
+            "FACIAL LEVEL 2, AUDITORY, VESTIBULAR, OCULOMOTOR, IX X V LEVEL 2"
           ],
           [
             "SOURCE",
@@ -7382,7 +7332,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 2: EPIDEMIOLOGY BASICS, MEASURES, COMPARISONS (Medium-heavy,",
+        "title": "DAY 2: EPIDEMIOLOGY BASICS, MEASURES, COMPARISONS (Medium-heavy, formulas)",
         "load": "heavy",
         "tasks": [
           {
@@ -7439,7 +7389,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "EPIDEMIOLOGY BASICS, MEASURES, COMPARISONS (Medium-heavy,"
+            "EPIDEMIOLOGY BASICS, MEASURES, COMPARISONS (Medium-heavy, formulas)"
           ],
           [
             "SOURCE",
@@ -7518,7 +7468,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 4: EXPERIMENTAL STUDIES, CAUSATION, POPULATION STRUCTURE",
+        "title": "DAY 4: EXPERIMENTAL STUDIES, CAUSATION, POPULATION STRUCTURE (Medium)",
         "load": "Standard",
         "tasks": [
           {
@@ -7575,7 +7525,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "EXPERIMENTAL STUDIES, CAUSATION, POPULATION STRUCTURE"
+            "EXPERIMENTAL STUDIES, CAUSATION, POPULATION STRUCTURE (Medium)"
           ],
           [
             "SOURCE",
@@ -7654,7 +7604,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 6: INFANT MORTALITY, LIFE EXPECTANCY, MORBIDITY, END OF PART I",
+        "title": "DAY 6: INFANT MORTALITY, LIFE EXPECTANCY, MORBIDITY, END OF PART I (Medium)",
         "load": "Standard",
         "tasks": [
           {
@@ -7721,7 +7671,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "INFANT MORTALITY, LIFE EXPECTANCY, MORBIDITY, END OF PART I"
+            "INFANT MORTALITY, LIFE EXPECTANCY, MORBIDITY, END OF PART I (Medium)"
           ],
           [
             "SOURCE",
@@ -7898,7 +7848,7 @@
         "replacesRecall": false
       },
       {
-        "title": "DAY 9: INTERNATIONAL HEALTH, PHC, HEALTH PROMOTION, HEALTH",
+        "title": "DAY 9: INTERNATIONAL HEALTH, PHC, HEALTH PROMOTION, HEALTH EDUCATION (Medium)",
         "load": "Standard",
         "tasks": [
           {
@@ -7975,7 +7925,7 @@
         "brief": [
           [
             "TODAY'S FOCUS",
-            "INTERNATIONAL HEALTH, PHC, HEALTH PROMOTION, HEALTH"
+            "INTERNATIONAL HEALTH, PHC, HEALTH PROMOTION, HEALTH EDUCATION (Medium)"
           ],
           [
             "SOURCE",

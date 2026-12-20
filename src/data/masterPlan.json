@@ -5064,7 +5064,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 17 — Normal microbial flora of the human body.",
+            "title": "TOPIC 24 — Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis.",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -5212,8 +5212,8 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement",
-            "guide": "system, lysozyme, interferons.",
+            "title": "TOPIC 16 — Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis.",
+            "guide": "",
             "kind": "theory",
             "ref": "1",
             "id": "gp-micro-d4-t1",
@@ -5282,7 +5282,7 @@
             ]
           },
           {
-            "title": "PRACTICAL 11 — Microbiological diagnosis of infections due to staphylococci.",
+            "title": "PRACTICAL 14 — Microbiological diagnosis of infections due to viridans streptococci and enterococci.",
             "guide": "",
             "kind": "lab",
             "ref": "8",
@@ -7926,8 +7926,8 @@
         "load": "heavy",
         "tasks": [
           {
-            "title": "TOPIC 5 — Epidemiology: definition and scope. Achievements in epidemiology. Uses of",
-            "guide": "epidemiology. Basic concepts: risk, risk factors, population at risk, rate, ratio, proportion.",
+            "title": "TOPIC 5 — Epidemiology: definition and scope. Achievements in epidemiology. Uses of epidemiology. Basic concepts: risk, risk factors, population at risk, rate, ratio, proportion.",
+            "guide": "",
             "kind": "theory",
             "ref": "1",
             "id": "gp-social-d2-t1",
@@ -8014,8 +8014,8 @@
             ]
           },
           {
-            "title": "TOPIC 9 — Cohort studies: types, design, conducting, advantages and disadvantages of",
-            "guide": "cohort studies. Potential errors in cohort studies.",
+            "title": "TOPIC 9 — Cohort studies: types, design, conducting, advantages and disadvantages of cohort studies. Potential errors in cohort studies.",
+            "guide": "",
             "kind": "theory",
             "ref": "2",
             "id": "gp-social-d3-t2",
@@ -8092,8 +8092,8 @@
             ]
           },
           {
-            "title": "TOPIC 12 — Causation in epidemiology. The concept of cause. Establishing the cause of",
-            "guide": "disease.",
+            "title": "TOPIC 12 — Causation in epidemiology. The concept of cause. Establishing the cause of disease.",
+            "guide": "",
             "kind": "theory",
             "ref": "2",
             "id": "gp-social-d4-t2",
@@ -8552,8 +8552,8 @@
             ]
           },
           {
-            "title": "TOPIC 41 — Health education: definition, objectives, content, principles. Communication in",
-            "guide": "health education. Practice of health education. 8 PHC elements; 5 Ottawa action areas; communication model.",
+            "title": "TOPIC 41 — Health education: definition, objectives, content, principles. Communication in health education. Practice of health education.",
+            "guide": "",
             "kind": "theory",
             "ref": "5",
             "id": "gp-social-d9-t5",

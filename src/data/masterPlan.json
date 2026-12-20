@@ -2851,7 +2851,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Oral cavity. Hard and soft palate. (12)",
+            "title": "Oral cavity. Hard and soft palate. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -2861,7 +2861,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Tongue. (10)",
+            "title": "Tongue. (10)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -2871,7 +2871,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Isthmus faucium. Tonsils. (8)",
+            "title": "Isthmus faucium. Tonsils. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -2881,7 +2881,7 @@
             ]
           },
           {
-            "title": "TOPIC 90 — Principal salivary glands. (10)",
+            "title": "Principal salivary glands. (10)",
             "guide": "",
             "kind": "theory",
             "ref": "4",
@@ -3029,7 +3029,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Pharynx. (10)",
+            "title": "Pharynx. (10)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -3039,7 +3039,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Oesophagus. (8)",
+            "title": "Oesophagus. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -3049,7 +3049,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Stomach. (16)",
+            "title": "Stomach. (16)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -3059,7 +3059,7 @@
             ]
           },
           {
-            "title": "TOPIC 90 — Duodenum. (12)",
+            "title": "Duodenum. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "4",
@@ -3217,7 +3217,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Small intestine. (12)",
+            "title": "Small intestine. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -3227,7 +3227,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Large intestine - coecum, appendix, colon. (14)",
+            "title": "Large intestine - coecum, appendix, colon. (14)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -3237,7 +3237,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Large intestine - rectum. (8)",
+            "title": "Large intestine - rectum. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -3247,7 +3247,7 @@
             ]
           },
           {
-            "title": "TOPIC 90 — Peritoneum. (12)",
+            "title": "Peritoneum. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "4",
@@ -3385,7 +3385,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Liver. (20)",
+            "title": "Liver. (20)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -3395,7 +3395,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Intra-and extrahepatal biliary ducts. Gall bladder. (13)",
+            "title": "Intra-and extrahepatal biliary ducts. Gall bladder. (13)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -3405,7 +3405,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Exocrine pancreas. (12)",
+            "title": "Exocrine pancreas. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -3533,7 +3533,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — External nose. Nasal cavity. Paranasal sinuses. (12)",
+            "title": "External nose. Nasal cavity. Paranasal sinuses. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -3543,7 +3543,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Larynx - cartilaginous skeleton. Principal structure. (15)",
+            "title": "Larynx - cartilaginous skeleton. Principal structure. (15)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -3553,7 +3553,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Larynx - skeletal and proper muscles. Laryngeal cavity. (18)",
+            "title": "Larynx - skeletal and proper muscles. Laryngeal cavity. (18)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -3691,7 +3691,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Respiratory system - general review and growth. (8, as a summary of Days 5 and 6)",
+            "title": "Respiratory system - general review and growth. (8, as a summary of Days 5 and 6)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -3701,7 +3701,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Trachea. Bronchi. (8)",
+            "title": "Trachea. Bronchi. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -3711,7 +3711,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Lungs. (16)",
+            "title": "Lungs. (16)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -3721,7 +3721,7 @@
             ]
           },
           {
-            "title": "TOPIC 90 — Pleura. Pleural cavity. (12)",
+            "title": "Pleura. Pleural cavity. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "4",
@@ -3879,7 +3879,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Urinary system - general review and growth. (8)",
+            "title": "Urinary system - general review and growth. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -3889,7 +3889,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Kidney. (18)",
+            "title": "Kidney. (18)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -3899,7 +3899,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Renal pelvis. Ureter. Urinary bladder. (10)",
+            "title": "Renal pelvis. Ureter. Urinary bladder. (10)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -3909,7 +3909,7 @@
             ]
           },
           {
-            "title": "TOPIC 90 — Urethra in males and females. (8)",
+            "title": "Urethra in males and females. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "4",
@@ -4087,7 +4087,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Genitals - general review and growth. (6, as an introduction)",
+            "title": "Genitals - general review and growth. (6, as an introduction)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -4097,7 +4097,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Testis. (12)",
+            "title": "Testis. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -4107,7 +4107,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Epididymis. Seminal duct. Spermatic cord. (10)",
+            "title": "Epididymis. Seminal duct. Spermatic cord. (10)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -4117,7 +4117,7 @@
             ]
           },
           {
-            "title": "TOPIC 90 — Seminal vesicles. Prostate. Bulbo-urethral gland. (8)",
+            "title": "Seminal vesicles. Prostate. Bulbo-urethral gland. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "4",
@@ -4127,7 +4127,7 @@
             ]
           },
           {
-            "title": "TOPIC 91 — Penis. Scrotum. (8)",
+            "title": "Penis. Scrotum. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "5",
@@ -4265,7 +4265,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Ovary. (12)",
+            "title": "Ovary. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -4275,7 +4275,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Uterine tube. (7)",
+            "title": "Uterine tube. (7)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -4285,7 +4285,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Uterus. (15)",
+            "title": "Uterus. (15)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -4295,7 +4295,7 @@
             ]
           },
           {
-            "title": "TOPIC 90 — Vagina. External female genitals. (8)",
+            "title": "Vagina. External female genitals. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "4",
@@ -4305,7 +4305,7 @@
             ]
           },
           {
-            "title": "TOPIC 91 — Perineum. Muscles and fascias. (8)",
+            "title": "Perineum. Muscles and fascias. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "5",
@@ -4463,7 +4463,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Mammary gland. (12)",
+            "title": "Mammary gland. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -4473,7 +4473,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Pituitary gland. (10)",
+            "title": "Pituitary gland. (10)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -4483,7 +4483,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Epiphysis. (8)",
+            "title": "Epiphysis. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -4611,7 +4611,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 87 — Thyroid gland, parathyroid glands. (12)",
+            "title": "Thyroid gland, parathyroid glands. (12)",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -4621,7 +4621,7 @@
             ]
           },
           {
-            "title": "TOPIC 88 — Suprarenal gland. Paraganglia. (10)",
+            "title": "Suprarenal gland. Paraganglia. (10)",
             "guide": "",
             "kind": "theory",
             "ref": "2",
@@ -4631,7 +4631,7 @@
             ]
           },
           {
-            "title": "TOPIC 89 — Endocrine pancreas. Gastro-entero-pancreatic system. (8)",
+            "title": "Endocrine pancreas. Gastro-entero-pancreatic system. (8)",
             "guide": "",
             "kind": "theory",
             "ref": "3",
@@ -5064,7 +5064,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 24 — Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis.",
+            "title": "TOPIC 17 — Normal microbial flora of the human body.",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -5212,7 +5212,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "TOPIC 16 — Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis.",
+            "title": "TOPIC 15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons.",
             "guide": "",
             "kind": "theory",
             "ref": "1",
@@ -5282,7 +5282,7 @@
             ]
           },
           {
-            "title": "PRACTICAL 14 — Microbiological diagnosis of infections due to viridans streptococci and enterococci.",
+            "title": "PRACTICAL 11 — Microbiological diagnosis of infections due to staphylococci.",
             "guide": "",
             "kind": "lab",
             "ref": "8",
@@ -5323,7 +5323,7 @@
           },
           {
             "title": "Memory outputs, MCQs and error log",
-            "guide": "- Complement pathways diagram - Phagocytosis steps - Discriminator table: hemolysis, catalase, coagulase, bacitracin, optochin, bile - Diagnostic flowcharts for practicals 11-14 - FULL TIMED ESSAY (40 min): S. pyogenes: virulence factors, diseases, laboratory - 20 MCQs",
+            "guide": "- Complement pathways diagram. - Phagocytosis steps. - Discriminator table: hemolysis, catalase, coagulase, bacitracin, optochin, bile solubility, bile-esculin, CAMP, PYR, 6.5% NaCl. - Diagnostic flowcharts for practicals 11–14. - FULL TIMED ESSAY (40 min): S. pyogenes: virulence factors, diseases, laboratory diagnosis, prevention. - 20 MCQs.",
             "kind": "drill",
             "ref": "12",
             "id": "gp-micro-d4-t12",

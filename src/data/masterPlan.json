@@ -119,6 +119,26 @@
             "sourceRefs": [
               "anat-source-day-1-task-11"
             ]
+          },
+          {
+            "id": "gp-anat-d1-launch-setup",
+            "title": "Launch and Anki setup",
+            "guide": "Set up Anki tags UL, LL, V, P; tracker; atlas bookmarks for Days 1 and 2; Latin spelling list; complete the 5-minute baseline page. This replaces the recall ladder today.",
+            "kind": "drill",
+            "ref": "anat-launch-setup",
+            "sourceRefs": [
+              "anat-launch-setup"
+            ]
+          },
+          {
+            "id": "gp-anat-d1-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
+            ]
           }
         ],
         "brief": [
@@ -226,6 +246,26 @@
             "id": "gp-anat-d2-t9",
             "sourceRefs": [
               "anat-source-day-2-task-9"
+            ]
+          },
+          {
+            "id": "gp-anat-d2-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d2-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
             ]
           }
         ],
@@ -375,6 +415,26 @@
             "sourceRefs": [
               "anat-source-day-3-task-13"
             ]
+          },
+          {
+            "id": "gp-anat-d3-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d3-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
+            ]
           }
         ],
         "brief": [
@@ -472,6 +532,26 @@
             "id": "gp-anat-d4-t8",
             "sourceRefs": [
               "anat-source-day-4-task-8"
+            ]
+          },
+          {
+            "id": "gp-anat-d4-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d4-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
             ]
           }
         ],
@@ -581,6 +661,26 @@
             "sourceRefs": [
               "anat-source-day-5-task-9"
             ]
+          },
+          {
+            "id": "gp-anat-d5-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d5-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
+            ]
           }
         ],
         "brief": [
@@ -678,6 +778,26 @@
             "id": "gp-anat-d6-t8",
             "sourceRefs": [
               "anat-source-day-6-task-8"
+            ]
+          },
+          {
+            "id": "gp-anat-d6-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d6-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
             ]
           }
         ],
@@ -807,6 +927,26 @@
             "sourceRefs": [
               "anat-source-day-7-task-11"
             ]
+          },
+          {
+            "id": "gp-anat-d7-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d7-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
+            ]
           }
         ],
         "brief": [
@@ -914,6 +1054,26 @@
             "id": "gp-anat-d8-t9",
             "sourceRefs": [
               "anat-source-day-8-task-9"
+            ]
+          },
+          {
+            "id": "gp-anat-d8-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d8-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
             ]
           }
         ],
@@ -1033,6 +1193,26 @@
             "sourceRefs": [
               "anat-source-day-9-task-10"
             ]
+          },
+          {
+            "id": "gp-anat-d9-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d9-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
+            ]
           }
         ],
         "brief": [
@@ -1141,6 +1321,26 @@
             "sourceRefs": [
               "anat-source-day-10-task-9"
             ]
+          },
+          {
+            "id": "gp-anat-d10-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
+            ]
+          },
+          {
+            "id": "gp-anat-d10-pin-lane",
+            "title": "Practical pin lane — today's assigned topics",
+            "guide": "Use an unlabelled atlas image or specimen. For each assigned topic, identify region and structure class, say and spell the exact Latin name, practise left/right and relations. Spend about one third of each topic pinning; target one minute per pin.",
+            "kind": "practical",
+            "ref": "anat-pin-lane",
+            "sourceRefs": [
+              "anat-pin-lane"
+            ]
           }
         ],
         "brief": [
@@ -1228,6 +1428,16 @@
             "id": "gp-anat-d11-t7",
             "sourceRefs": [
               "anat-source-day-11-task-7"
+            ]
+          },
+          {
+            "id": "gp-anat-d11-recall-ladder",
+            "title": "Recall ladder — yesterday, Anki, 3-day and 7-day cards",
+            "guide": "Blank-page recall of yesterday's topics, then Anki. Add five cards from three days ago and five from seven days ago once those days exist. From Day 2, retrieve origin, insertion, nerve and function for earlier muscles and write five nerve–function–lesion chains.",
+            "kind": "drill",
+            "ref": "anat-recall-ladder",
+            "sourceRefs": [
+              "anat-recall-ladder"
             ]
           }
         ],
@@ -1355,6 +1565,16 @@
             "id": "gp-bg-d1-t8",
             "sourceRefs": [
               "bg-source-day-1-task-8"
+            ]
+          },
+          {
+            "id": "gp-bg-d1-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
             ]
           }
         ],
@@ -1494,6 +1714,16 @@
             "sourceRefs": [
               "bg-source-day-2-task-12"
             ]
+          },
+          {
+            "id": "gp-bg-d2-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -1622,6 +1852,16 @@
             "sourceRefs": [
               "bg-source-day-3-task-11"
             ]
+          },
+          {
+            "id": "gp-bg-d3-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -1749,6 +1989,16 @@
             "id": "gp-bg-d4-t11",
             "sourceRefs": [
               "bg-source-day-4-task-11"
+            ]
+          },
+          {
+            "id": "gp-bg-d4-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
             ]
           }
         ],
@@ -1888,6 +2138,16 @@
             "sourceRefs": [
               "bg-checkpoint-5"
             ]
+          },
+          {
+            "id": "gp-bg-d5-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -1985,6 +2245,16 @@
             "id": "gp-bg-d6-t8",
             "sourceRefs": [
               "bg-source-day-6-task-8"
+            ]
+          },
+          {
+            "id": "gp-bg-d6-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
             ]
           }
         ],
@@ -2094,6 +2364,16 @@
             "sourceRefs": [
               "bg-source-day-7-task-9"
             ]
+          },
+          {
+            "id": "gp-bg-d7-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -2192,6 +2472,16 @@
             "sourceRefs": [
               "bg-source-day-8-task-8"
             ]
+          },
+          {
+            "id": "gp-bg-d8-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -2279,6 +2569,16 @@
             "id": "gp-bg-d9-t7",
             "sourceRefs": [
               "bg-source-day-9-task-7"
+            ]
+          },
+          {
+            "id": "gp-bg-d9-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
             ]
           }
         ],
@@ -2388,6 +2688,16 @@
             "sourceRefs": [
               "bg-checkpoint-10"
             ]
+          },
+          {
+            "id": "gp-bg-d10-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -2485,6 +2795,16 @@
             "ref": "bg-checkpoint-11",
             "sourceRefs": [
               "bg-checkpoint-11"
+            ]
+          },
+          {
+            "id": "gp-bg-d11-spaced-recall",
+            "title": "Spaced recall — previous and three-day-old lessons",
+            "guide": "Retrieve the previous day's grammar and vocabulary without rereading, then recall the material from three days earlier. Write ten forms from memory and correct errors against the source.",
+            "kind": "drill",
+            "ref": "bg-spaced-recall",
+            "sourceRefs": [
+              "bg-spaced-recall"
             ]
           }
         ],
@@ -2867,6 +3187,16 @@
             "sourceRefs": [
               "organs-source-day-2-task-16"
             ]
+          },
+          {
+            "id": "gp-organs-d2-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
+            ]
           }
         ],
         "brief": [
@@ -3025,6 +3355,16 @@
             "sourceRefs": [
               "organs-source-day-3-task-14"
             ]
+          },
+          {
+            "id": "gp-organs-d3-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
+            ]
           }
         ],
         "brief": [
@@ -3162,6 +3502,16 @@
             "ref": "organs-checkpoint-4",
             "sourceRefs": [
               "organs-checkpoint-4"
+            ]
+          },
+          {
+            "id": "gp-organs-d4-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
             ]
           }
         ],
@@ -3310,6 +3660,16 @@
             "id": "gp-organs-d5-t13",
             "sourceRefs": [
               "organs-source-day-5-task-13"
+            ]
+          },
+          {
+            "id": "gp-organs-d5-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
             ]
           }
         ],
@@ -3488,6 +3848,16 @@
             "id": "gp-organs-d6-t16",
             "sourceRefs": [
               "organs-source-day-6-task-16"
+            ]
+          },
+          {
+            "id": "gp-organs-d6-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
             ]
           }
         ],
@@ -3687,6 +4057,16 @@
             "sourceRefs": [
               "organs-checkpoint-7"
             ]
+          },
+          {
+            "id": "gp-organs-d7-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
+            ]
           }
         ],
         "brief": [
@@ -3854,6 +4234,16 @@
             "id": "gp-organs-d8-t15",
             "sourceRefs": [
               "organs-source-day-8-task-15"
+            ]
+          },
+          {
+            "id": "gp-organs-d8-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
             ]
           }
         ],
@@ -4043,6 +4433,16 @@
             "sourceRefs": [
               "organs-source-day-9-task-17"
             ]
+          },
+          {
+            "id": "gp-organs-d9-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
+            ]
           }
         ],
         "brief": [
@@ -4181,6 +4581,16 @@
             "sourceRefs": [
               "organs-checkpoint-10"
             ]
+          },
+          {
+            "id": "gp-organs-d10-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
+            ]
           }
         ],
         "brief": [
@@ -4308,6 +4718,16 @@
             "ref": "organs-red-list",
             "sourceRefs": [
               "organs-red-list"
+            ]
+          },
+          {
+            "id": "gp-organs-d11-recall-warmup",
+            "title": "Daily 1-, 3-, 7- and 14-day recall warm-up",
+            "guide": "Start with blank-page recall, then check against the source. Add missed structures and slide features to the Red list for retesting.",
+            "kind": "drill",
+            "ref": "organs-recall-warmup",
+            "sourceRefs": [
+              "organs-recall-warmup"
             ]
           }
         ],
@@ -4476,6 +4896,16 @@
             "sourceRefs": [
               "micro-source-day-1-task-12"
             ]
+          },
+          {
+            "id": "gp-micro-d1-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Baseline recall: write what you already know about bacterial structure, virulence and microscopy before learning.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
+            ]
           }
         ],
         "brief": [
@@ -4603,6 +5033,16 @@
             "id": "gp-micro-d2-t11",
             "sourceRefs": [
               "micro-source-day-2-task-11"
+            ]
+          },
+          {
+            "id": "gp-micro-d2-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Day 1.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
             ]
           }
         ],
@@ -4742,6 +5182,16 @@
             "sourceRefs": [
               "micro-source-day-3-task-12"
             ]
+          },
+          {
+            "id": "gp-micro-d3-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Day 2.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
+            ]
           }
         ],
         "brief": [
@@ -4879,6 +5329,16 @@
             "id": "gp-micro-d4-t12",
             "sourceRefs": [
               "micro-source-day-4-task-12"
+            ]
+          },
+          {
+            "id": "gp-micro-d4-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Days 3 and 1.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
             ]
           }
         ],
@@ -5038,6 +5498,16 @@
             "sourceRefs": [
               "micro-source-day-5-task-14"
             ]
+          },
+          {
+            "id": "gp-micro-d5-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Days 4 and 2.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
+            ]
           }
         ],
         "brief": [
@@ -5195,6 +5665,16 @@
             "id": "gp-micro-d6-t14",
             "sourceRefs": [
               "micro-source-day-6-task-14"
+            ]
+          },
+          {
+            "id": "gp-micro-d6-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Days 5 and 3.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
             ]
           }
         ],
@@ -5354,6 +5834,16 @@
             "sourceRefs": [
               "micro-source-day-7-task-14"
             ]
+          },
+          {
+            "id": "gp-micro-d7-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Days 6, 4 and 1.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
+            ]
           }
         ],
         "brief": [
@@ -5502,6 +5992,16 @@
             "sourceRefs": [
               "micro-source-day-8-task-13"
             ]
+          },
+          {
+            "id": "gp-micro-d8-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Days 7, 5 and 2.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
+            ]
           }
         ],
         "brief": [
@@ -5640,6 +6140,16 @@
             "sourceRefs": [
               "micro-source-day-9-task-12"
             ]
+          },
+          {
+            "id": "gp-micro-d9-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Days 8, 6 and 3.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
+            ]
           }
         ],
         "brief": [
@@ -5777,6 +6287,16 @@
             "id": "gp-micro-d10-t12",
             "sourceRefs": [
               "micro-source-day-10-task-12"
+            ]
+          },
+          {
+            "id": "gp-micro-d10-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Days 9, 7, 4 and 1.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
             ]
           }
         ],
@@ -5925,6 +6445,16 @@
             "id": "gp-micro-d11-t13",
             "sourceRefs": [
               "micro-source-day-11-task-13"
+            ]
+          },
+          {
+            "id": "gp-micro-d11-scheduled-retrieval",
+            "title": "Scheduled retrieval before new learning",
+            "guide": "Recall Days 10, 8, 5 and 2.",
+            "kind": "drill",
+            "ref": "micro-scheduled-retrieval",
+            "sourceRefs": [
+              "micro-scheduled-retrieval"
             ]
           }
         ],
@@ -7366,6 +7896,16 @@
             "sourceRefs": [
               "social-source-day-1-task-6"
             ]
+          },
+          {
+            "id": "gp-social-d1-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -7433,6 +7973,16 @@
             "id": "gp-social-d2-t5",
             "sourceRefs": [
               "social-source-day-2-task-5"
+            ]
+          },
+          {
+            "id": "gp-social-d2-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
             ]
           }
         ],
@@ -7502,6 +8052,16 @@
             "sourceRefs": [
               "social-source-day-3-task-5"
             ]
+          },
+          {
+            "id": "gp-social-d3-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -7570,6 +8130,16 @@
             "sourceRefs": [
               "social-source-day-4-task-5"
             ]
+          },
+          {
+            "id": "gp-social-d4-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -7637,6 +8207,16 @@
             "id": "gp-social-d5-t5",
             "sourceRefs": [
               "social-source-day-5-task-5"
+            ]
+          },
+          {
+            "id": "gp-social-d5-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
             ]
           }
         ],
@@ -7716,6 +8296,16 @@
             "sourceRefs": [
               "social-source-day-6-task-6"
             ]
+          },
+          {
+            "id": "gp-social-d6-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -7793,6 +8383,16 @@
             "id": "gp-social-d7-t6",
             "sourceRefs": [
               "social-source-day-7-task-6"
+            ]
+          },
+          {
+            "id": "gp-social-d7-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
             ]
           }
         ],
@@ -7882,6 +8482,16 @@
             "sourceRefs": [
               "social-source-day-8-task-7"
             ]
+          },
+          {
+            "id": "gp-social-d8-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -7970,6 +8580,16 @@
             "sourceRefs": [
               "social-source-day-9-task-7"
             ]
+          },
+          {
+            "id": "gp-social-d9-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -8048,6 +8668,16 @@
             "sourceRefs": [
               "social-source-day-10-task-6"
             ]
+          },
+          {
+            "id": "gp-social-d10-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
+            ]
           }
         ],
         "brief": [
@@ -8115,6 +8745,16 @@
             "id": "gp-social-d11-t5",
             "sourceRefs": [
               "social-source-day-11-task-5"
+            ]
+          },
+          {
+            "id": "gp-social-d11-spaced-recall",
+            "title": "Closed-book recall and error-log review",
+            "guide": "Retrieve yesterday's concepts and the three-day-old headings before reading. Revisit errors from the question bank and keep the repeated-question pattern list active.",
+            "kind": "drill",
+            "ref": "social-spaced-recall",
+            "sourceRefs": [
+              "social-spaced-recall"
             ]
           }
         ],

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type MutableRefObject } from "react";
-import { Bat, CheckIcon, Chevron, Ring } from "./Art";
+import { ArcReactor as Bat, CheckIcon, Chevron, Ring } from "./Art";
 import { NIGHT_BONUS, QUOTES, SUBJECTS, TRIAGE, STREAK_STEP, recallAssessment } from "../data";
 import type { Derived, Save } from "../game/logic";
 
@@ -9,15 +9,15 @@ function NightCard({ save, d }: { save: Save; d: Derived }) {
   const secured = d.secured[day - 1];
   return (
     <div className="hud-card clip-notch p-4">
-      <p className="font-tech text-[10px] tracking-[0.26em] text-dim">NIGHT STATUS</p>
+      <p className="font-tech text-[10px] tracking-[0.26em] text-dim">DAY STATUS</p>
       <div className="mt-3 flex items-center gap-4">
         <Ring pct={pct} size={84} stroke={6} color={secured ? "#46E0A5" : "#2F9DFF"}>
           <span className="font-display font-bold text-xl text-steel">{Math.round(pct * 100)}<span className="text-xs text-dim">%</span></span>
         </Ring>
         <div className="flex-1 font-tech text-[11px] space-y-1.5">
           <p className="flex justify-between text-dim"><span>OBJECTIVES</span><span className="text-steel">{d.nightTasksDone[day - 1]}/{d.nightTasksTotal[day - 1]}</span></p>
-          <p className="flex justify-between text-dim"><span>TRIAGE</span><span className="text-steel">{d.triageCount[day - 1]}/6</span></p>
-          <p className="flex justify-between text-dim"><span>NIGHT XP</span><span className="text-ice">{d.nightXp[day - 1].toLocaleString()}</span></p>
+          
+          <p className="flex justify-between text-dim"><span>DAY XP</span><span className="text-ice">{d.nightXp[day - 1].toLocaleString()}</span></p>
           <p className={`font-display font-bold tracking-[0.18em] text-sm ${secured ? "text-toxin" : "text-volt"}`}>
             {secured ? "■ SECURED" : pct > 0 ? "■ IN PROGRESS" : "■ AWAITING ORDERS"}
           </p>
@@ -32,12 +32,10 @@ function NightCard({ save, d }: { save: Save; d: Derived }) {
             </div>
           );
         })}
-        <div className="h-1.5 flex-1 bg-abyss/80" title="Triage">
-          <div className="h-full bg-steel" style={{ width: `${(d.triageCount[day - 1] / 5) * 100}%`, transition: "width 0.4s" }} />
-        </div>
+
       </div>
       <p className="mt-2 font-tech text-[9px] tracking-[0.14em] text-dim/80">
-        FULL SWEEP PAYS +{NIGHT_BONUS} XP + {STREAK_STEP}×STREAK · SECTORS +250 EACH
+        FULL CAMPAIGN DAY PAYS +{NIGHT_BONUS} XP + {STREAK_STEP}×STREAK · SECTORS +250 EACH
       </p>
     </div>
   );
@@ -52,10 +50,10 @@ function TriageCard({ save, d, onToggle }: {
   return (
     <div className="hud-card clip-notch p-4">
       <div className="flex items-center justify-between">
-        <p className="font-tech text-[10px] tracking-[0.26em] text-dim">NIGHT TRIAGE · ALL SECTORS</p>
+        <p className="font-tech text-[10px] tracking-[0.26em] text-dim">RECALL / DAILY ORDERS</p>
         <span className={`font-tech text-[10px] ${all ? "text-toxin" : "text-dim"}`}>{d.triageCount[day - 1]}/6</span>
       </div>
-      <p className="mt-1 text-[11px] text-dim italic">The debrief is mandatory. It counts toward securing the night.</p>
+      <p className="mt-1 text-[11px] text-dim italic">Follow the source-plan recall tasks listed on today’s board.</p>
       <div className="mt-2.5 space-y-1.5">
         {TRIAGE.map((t, i) => {
           const done = d.triageDone[day - 1][i];
@@ -198,6 +196,7 @@ function IntelCard({ day }: { day: number }) {
   );
 }
 
+
 export default function Side({ save, d, onTriage, onVigil, vigilRef }: {
   save: Save; d: Derived;
   onTriage: (sid: string, x: number, y: number) => void;
@@ -207,7 +206,7 @@ export default function Side({ save, d, onTriage, onVigil, vigilRef }: {
   return (
     <aside className="space-y-3 lg:sticky lg:top-[76px] self-start" aria-label="Command column">
       <NightCard save={save} d={d} />
-      <TriageCard save={save} d={d} onToggle={onTriage} />
+      {TRIAGE.length > 0 && <TriageCard save={save} d={d} onToggle={onTriage} />}
       <VigilCard onLog={onVigil} apiRef={vigilRef} />
       <IntelCard day={save.day} />
     </aside>

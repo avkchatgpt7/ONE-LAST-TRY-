@@ -1,6 +1,6 @@
-.command-home{--iceblue:#57b5ff;--hairline:#26313e;background:#080c12;color:#ecf1f8;min-height:100svh;position:relative;z-index:3}
+.command-home{--iceblue:#e05a4f;--hairline:#42352e;background:#090b10;color:#ecf1f8;min-height:100svh;position:relative;z-index:3}
 .home-width{width:calc(100% - clamp(40px,9.5vw,168px));max-width:1510px;margin-inline:auto}
-.home-header{height:76px;background:#080b10;border-bottom:1px solid #26303a;position:relative;z-index:4}
+.home-header{height:76px;background:#080b10;border-bottom:1px solid #463a30;position:relative;z-index:4}
 /* Respect the iPhone status-bar / Dynamic Island safe area in browser and installed-PWA modes. */
 .home-header{height:calc(76px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);box-sizing:border-box}
 
@@ -11,7 +11,7 @@
 .wayne-wordmark>span{display:block;font:400 8px/1.4 "Share Tech Mono",monospace;letter-spacing:2.55px;margin-top:4px;color:#aeb9c8}
 .home-nav{display:flex;align-items:stretch;align-self:stretch;gap:31px;margin-left:clamp(48px,7vw,112px)}
 .home-nav>a,.home-nav>button{display:flex;align-items:center;gap:9px;font:600 13px "Barlow",sans-serif;color:#94a0b0;position:relative;white-space:nowrap;transition:color .18s}
-.home-nav .nav-current{color:#e3ecf6}.home-nav .nav-current svg{color:#53aaff}
+.home-nav .nav-current{color:#e3ecf6}.home-nav .nav-current svg{color:#e7b653}
 .nav-current:after{content:"";position:absolute;bottom:-1px;height:2px;left:0;right:0;background:#50aaff}
 .home-nav>button:hover,.home-nav>a:hover{color:var(--iceblue)}
 .terminal-status{display:flex;align-items:center;gap:9px;margin-left:auto;font:400 10px "Share Tech Mono",monospace;letter-spacing:1.5px;color:#a9b5c3;white-space:nowrap}
@@ -20,26 +20,26 @@
 .sound-switch:hover{background:#12202e;border-color:#5e7898}
 .campaign-hero{height:clamp(472px,37.2vw,594px);position:relative;isolation:isolate;overflow:hidden;background:#070e17}
 .hero-art,.hero-shade{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
-.hero-art{object-fit:cover;object-position:50% 27%;transform-origin:73% 35%;animation:scene-reveal 1.9s ease-out both}
-.hero-shade{z-index:-1;background:linear-gradient(90deg,rgba(5,10,17,.91) 0%,rgba(5,10,17,.63) 26%,rgba(5,10,17,.13) 50%,transparent 71%),linear-gradient(0deg,#060b13b0,transparent 16%)}
+.hero-art{object-fit:cover;object-position:0% 27%;transform-origin:73% 35%;animation:scene-reveal 1.9s ease-out both}
+.hero-shade{z-index:-1;background:linear-gradient(90deg,rgba(5,9,14,.94) 0%,rgba(5,10,17,.63) 26%,rgba(5,10,17,.13) 50%,transparent 71%),linear-gradient(0deg,#060b13b0,transparent 16%)}
 .hero-content{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:2px;padding-bottom:4px}
 .hero-kicker,.eyebrow,.section-meta,.mission-dates,.dossier-top,.dossier-code,.timeline-heading>span,.home-footer{font-family:"Share Tech Mono",monospace}
 .hero-kicker{display:flex;align-items:center;gap:9px;font-size:10px;letter-spacing:2.05px;color:#9ec7eb;margin-bottom:21px}
 .kicker-slash{color:#607a93;margin-inline:2px}.signal-stripes{display:flex;gap:3px;transform:skew(-25deg);margin-right:5px}.signal-stripes i{width:3px;height:10px;background:#55b0fc}.signal-stripes i:nth-child(2){opacity:.65}.signal-stripes i:last-child{opacity:.3}
 .campaign-hero h1{font:800 clamp(89px,7.6vw,122px)/.86 "Barlow Condensed",Impact,sans-serif;letter-spacing:-.025em;margin:0 0 22px -3px}
-.campaign-hero h1 span,.campaign-hero h1 strong{display:block}.campaign-hero h1 span{color:#f0f2f5}.campaign-hero h1 strong{font-weight:800;background:linear-gradient(100deg,#66bafa,#379df4 80%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:2px}
+.campaign-hero h1 span,.campaign-hero h1 strong{display:block}.campaign-hero h1 span{color:#f0f2f5}.campaign-hero h1 strong{font-weight:800;background:linear-gradient(100deg,#f0c46a,#e05a4f 80%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:2px}
 .hero-copy{color:#ccd5e2;font:400 clamp(16px,1.35vw,21px)/1.3 "Barlow",sans-serif;letter-spacing:.1px}
 .mission-dates{display:flex;align-items:center;gap:10px;color:#9eafc3;font-size:11px;letter-spacing:1.25px;margin-top:15px}.mission-dates svg{color:#8b9caf}.date-rule{height:1px;width:24px;background:#6f8196}
 .hero-actions{display:flex;gap:12px;align-items:center;margin-top:30px}
 .deploy-button,.brief-button,.primary-control,.secondary-control{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 14px/1.2 "Barlow",sans-serif;transition:background .18s,transform .18s,color .18s,border-color .18s;min-height:43px;border-radius:3px}
-.deploy-button{background:#50aafb;color:#06121e;padding:0 22px;min-width:194px;height:47px;box-shadow:inset 0 1px 0 #b7deff55}
-.deploy-button .deploy-arrow{margin-left:16px;transition:transform .2s}.deploy-button:hover{background:#79c4ff}.deploy-button:hover .deploy-arrow{transform:translateX(3px)}
+.deploy-button{background:#e05a4f;color:#06121e;padding:0 22px;min-width:194px;height:47px;box-shadow:inset 0 1px 0 #b7deff55}
+.deploy-button .deploy-arrow{margin-left:16px;transition:transform .2s}.deploy-button:hover{background:#f0c46a}.deploy-button:hover .deploy-arrow{transform:translateX(3px)}
 .brief-button{height:47px;border:1px solid #45515f;background:#0b131d80;color:#d7e0ea;padding:0 20px}.brief-button:hover{border-color:#8daacb;background:#182534}
 .deploy-button:active,.brief-button:active,.dossier-button:active{transform:translateY(1px)}
-.hero-edge{height:1px;position:absolute;bottom:0;left:0;right:0;background:#334356;display:flex;gap:3px;padding-left:4.75%}.hero-edge i{width:42px;height:2px;background:#489cea}.hero-edge i:nth-child(2){width:11px;opacity:.65}.hero-edge i:last-child{width:5px;opacity:.35}
+.hero-edge{height:1px;position:absolute;bottom:0;left:0;right:0;background:#334356;display:flex;gap:3px;padding-left:4.75%}.hero-edge i{width:42px;height:2px;background:#e05a4f}.hero-edge i:nth-child(2){width:11px;opacity:.65}.hero-edge i:last-child{width:5px;opacity:.35}
 .dossier-area{padding-top:33px;padding-bottom:33px}
 .section-heading,.timeline-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
-.eyebrow{display:flex;align-items:center;gap:9px;letter-spacing:1.7px;font-size:9px;color:#77b4e8;line-height:1.4;margin-bottom:5px}.mini-rule{height:2px;width:17px;background:#4a9ff0}
+.eyebrow{display:flex;align-items:center;gap:9px;letter-spacing:1.7px;font-size:9px;color:#77b4e8;line-height:1.4;margin-bottom:5px}.mini-rule{height:2px;width:17px;background:#e7b653}
 .section-heading h2,.timeline-heading h2{font:600 33px/1.05 "Barlow Condensed",sans-serif;letter-spacing:.2px;color:#e4eaf2}
 .section-meta{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:1.5px;color:#8d9aab;margin-bottom:4px}
 .dossier-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin-top:21px}
@@ -71,3 +71,7 @@
 /* Secure cross-device campaign backup */
 .cloud-trigger{position:fixed;z-index:70;right:16px;bottom:14px;display:flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid #315477;background:#091522ed;color:#b9d9f8;font:10px "Share Tech Mono",monospace;letter-spacing:1.15px;box-shadow:0 8px 30px #0009;backdrop-filter:blur(12px)}.cloud-trigger:hover{border-color:#5daeff;color:#fff}.cloud-backdrop{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:18px;background:#02060bd9;backdrop-filter:blur(8px)}.cloud-panel{position:relative;width:min(100%,470px);padding:30px;border:1px solid #315477;background:linear-gradient(145deg,#101b28,#070c13);box-shadow:0 25px 90px #000b;color:#c4d0dc}.cloud-panel h2{margin:8px 0 14px;color:#edf6ff;font:600 34px "Barlow Condensed",sans-serif;letter-spacing:.5px}.cloud-panel p{font-size:13px;line-height:1.65;color:#a9b9ca}.cloud-eyebrow{display:flex;align-items:center;gap:8px!important;color:#79bfff!important;font:10px "Share Tech Mono",monospace!important;letter-spacing:1.3px}.cloud-close{position:absolute;right:16px;top:16px;color:#9fb0c2}.cloud-panel label{display:grid;gap:6px;margin-top:14px;color:#a9bfd4;font:10px "Share Tech Mono",monospace;letter-spacing:1px;text-transform:uppercase}.cloud-panel input{width:100%;padding:11px 12px;border:1px solid #34475a;background:#070d15;color:#eff7ff;font:14px "Barlow",sans-serif;outline:none}.cloud-panel input:focus{border-color:#55aaff}.cloud-actions{display:flex;gap:10px;margin-top:19px;flex-wrap:wrap}.cloud-actions button{padding:10px 13px;border:1px solid #426b91;background:#10283e;color:#d7eaff;font:10px "Share Tech Mono",monospace;letter-spacing:.8px}.cloud-actions button+button{background:transparent;border-color:#344253;color:#aebdcb}.cloud-actions button:disabled{opacity:.4}.cloud-hint{margin-top:17px!important;padding-top:13px;border-top:1px solid #243444;color:#8193a6!important;font-size:11px!important}.cloud-account{font:10px "Share Tech Mono",monospace!important;letter-spacing:1px}.cloud-account strong{display:block;margin-top:5px;color:#d8eaff}.cloud-state{padding:12px;border-left:2px solid #54aaff;background:#0b1b2a}.cloud-message{margin-top:14px!important;color:#8ee5b4!important}.cloud-message.is-error{color:#ff9b9b!important}
 @media(max-width:540px){.cloud-trigger{right:10px;bottom:10px;padding:9px 10px;font-size:9px}.cloud-panel{padding:25px 21px}.cloud-panel h2{font-size:30px}}
+/* JARVIS × Kurukshetra title hierarchy */
+.campaign-hero h1 strong{font-size:clamp(46px,5.1vw,82px);letter-spacing:-.02em;line-height:.96;max-width:100%}
+@media(max-width:760px){.campaign-hero h1 strong{font-size:clamp(38px,7.2vw,58px);line-height:.98}}
+@media(max-width:540px){.campaign-hero h1 strong{font-size:clamp(34px,7.4vw,47px);line-height:1}}

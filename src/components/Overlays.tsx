@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Bat, Ring } from "./Art";
+import { ArcReactor as Bat, Ring } from "./Art";
 import { NIGHTS, QUOTES, SUBJECTS, TOTAL_TASKS, campaignClock, dateOf, fmtDate } from "../data";
 import { BADGES, unlockedBadges, type Derived, type Save } from "../game/logic";
 
@@ -46,7 +46,7 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
         <div className="flex items-center justify-between">
           <div>
             <p className="font-tech text-[10px] tracking-[0.26em] text-dim">OPERATION CALENDAR</p>
-            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">THIRTEEN DAYS OF GOTHAM</h2>
+            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">FIFTY DAYS OF KURUKSHETRA</h2>
           </div>
           <CloseBtn onClose={onClose} />
         </div>
@@ -58,7 +58,7 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
             const tonight = clock.phase === "live" && clock.night === day;
             const load = Math.max(...SUBJECTS.map(s => LOAD_RANK[s.days[i].load.toLowerCase()] ?? 1));
             return (
-              <button key={day} onClick={() => onPick(day)} aria-label={`Deploy to night ${day}, ${fmtDate(dateOf(day))}`}
+              <button key={day} onClick={() => onPick(day)} aria-label={`Open campaign day ${day}, ${fmtDate(dateOf(day))}`}
                 className={`btn-press clip-notch-sm border p-2.5 text-left transition-colors ${current ? "border-volt bg-volt/15" : secured ? "border-toxin/40 bg-toxin/5 hover:border-toxin" : "border-line bg-panel/60 hover:border-volt/50"}`}>
                 <div className="flex items-center justify-between">
                   <span className="font-tech text-[9px] text-dim tracking-widest">N{String(day).padStart(2, "0")}</span>
@@ -70,7 +70,7 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
                   </Ring>
                   <div className="text-right">
                     <p className="font-display font-semibold text-[11px] text-steel leading-tight">{fmtDate(dateOf(day)).replace(/^\w+\s/, "")}</p>
-                    {tonight && <p className="font-tech text-[8px] text-toxin tracking-widest">TONIGHT</p>}
+                    {tonight && <p className="font-tech text-[8px] text-toxin tracking-widest">TODAY</p>}
                   </div>
                 </div>
               </button>
@@ -81,7 +81,7 @@ export function MapOverlay({ save, d, onPick, onClose }: { save: Save; d: Derive
           {["LIGHT", "STEADY", "SURGE", "HEAVY", "FINAL"].map((l, i) => (
             <span key={l} className="flex items-center gap-1.5"><span className="w-2 h-2 rounded-full" style={{ background: LOAD_DOT[i] }} />{l}</span>
           ))}
-          <span className="ml-auto">ANY NIGHT CAN BE SCOUTED OR CLEARED</span>
+          <span className="ml-auto">ANY CAMPAIGN DAY CAN BE SCOUTED OR CLEARED</span>
         </div>
       </div>
     </Modal>
@@ -106,7 +106,7 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
         <div className="flex items-center justify-between">
           <div>
             <p className="font-tech text-[10px] tracking-[0.26em] text-dim">GCPD ARCHIVE · LOCAL RECORDS</p>
-            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">HALL OF THE DARK KNIGHT</h2>
+            <h2 className="font-display font-bold text-2xl text-steel tracking-wide">KURUKSHETRA CAMPAIGN RECORDS</h2>
           </div>
           <CloseBtn onClose={onClose} />
         </div>
@@ -137,14 +137,14 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
           ))}
         </div>
 
-        <p className="mt-5 font-tech text-[10px] tracking-[0.26em] text-dim">TOP SECURED NIGHTS — HIGH SCORES</p>
+        <p className="mt-5 font-tech text-[10px] tracking-[0.26em] text-dim">TOP CAMPAIGN DAYS — HIGH SCORES</p>
         <div className="mt-2 border border-line">
           {save.records.nights.length === 0 ? (
-            <p className="p-4 text-sm text-dim italic">No secured nights yet. Clear all six sectors plus triage to post a score.</p>
+            <p className="p-4 text-sm text-dim italic">No secured campaign days yet. Clear all active subject sectors to post a score.</p>
           ) : save.records.nights.map((n, i) => (
             <div key={n.at} className={`flex items-center gap-3 px-3 py-2 ${i > 0 ? "border-t border-line/60" : ""} ${i === 0 ? "bg-amberx/5" : ""}`}>
               <span className={`font-display font-bold w-6 ${i === 0 ? "text-amberx" : "text-dim"}`}>{i + 1}</span>
-              <span className="font-display font-semibold text-steel flex-1">{n.legacy ? "ARCHIVE · " : ""}NIGHT {String(n.day).padStart(2, "0")} <span className="font-tech text-[10px] text-dim ml-2">{fmtDate(n.legacy ? new Date(2026, 10, 25 + n.day) : dateOf(Math.min(n.day, NIGHTS)))}</span></span>
+              <span className="font-display font-semibold text-steel flex-1">{n.legacy ? "ARCHIVE · " : ""}DAY {String(n.day).padStart(2, "0")} <span className="font-tech text-[10px] text-dim ml-2">{fmtDate(n.legacy ? new Date(2026, 10, 25 + n.day) : dateOf(Math.min(n.day, NIGHTS)))}</span></span>
               {i === 0 && <Bat className="w-5 text-amberx" />}
               <span className="font-tech text-ice">{n.xp.toLocaleString()} XP</span>
             </div>
@@ -170,7 +170,7 @@ export function RecordsOverlay({ save, d, onClose, onReset }: { save: Save; d: D
         </div>
 
         <div className="mt-5 border-t border-line pt-4">
-          <p className="font-tech text-[9px] text-dim tracking-wider">SAVED LOCALLY ON THIS DEVICE · SURVIVES RELOADS & OFFLINE NIGHTS</p>
+          <p className="font-tech text-[9px] text-dim tracking-wider">SAVED LOCALLY ON THIS DEVICE · SURVIVES RELOADS & OFFLINE SESSIONS</p>
         </div>
       </div>
     </Modal>
@@ -189,13 +189,13 @@ export function VictoryOverlay({ day, d, campaign, onNext, onClose, onRecords, o
           <div className="absolute inset-0 -m-12 rounded-full" style={{ background: `radial-gradient(circle, ${campaign ? "rgba(70,224,165,0.25)" : "rgba(47,157,255,0.25)"}, transparent 65%)` }} />
           <Bat className={`relative w-40 signal-pulse ${campaign ? "text-toxin" : "text-volt"}`} />
         </div>
-        <p className="mt-4 font-tech text-[11px] tracking-[0.3em] text-dim">{campaign ? "ALL THIRTEEN DAYS · ALL SIX SECTORS" : `OPERATION NIGHT ${String(day).padStart(2, "0")}`}</p>
+        <p className="mt-4 font-tech text-[11px] tracking-[0.3em] text-dim">{campaign ? "ALL 50 DAYS · EIGHT SUBJECTS" : `OPERATION DAY ${String(day).padStart(2, "0")}`}</p>
         <h2 className={`font-display font-bold text-4xl sm:text-6xl tracking-[0.1em] glow-text ${campaign ? "text-toxin" : "text-steel"}`}>
-          {campaign ? "GOTHAM IS SAFE" : "NIGHT SECURED"}
+          {campaign ? "KURUKSHETRA CONQUERED" : "DAY SECURED"}
         </h2>
         <div className="mt-5 grid grid-cols-3 gap-2 max-w-md mx-auto">
           <div className="border border-line bg-panel/70 clip-notch-sm py-2.5">
-            <p className="font-tech text-[9px] text-dim tracking-widest">NIGHT XP</p>
+            <p className="font-tech text-[9px] text-dim tracking-widest">DAY XP</p>
             <p className="font-display font-bold text-xl text-ice">{d.nightXp[day - 1].toLocaleString()}</p>
           </div>
           <div className="border border-amberx/40 bg-amberx/10 clip-notch-sm py-2.5">
@@ -224,7 +224,7 @@ export function VictoryOverlay({ day, d, campaign, onNext, onClose, onRecords, o
             <>
               {day < NIGHTS && (
                 <button onClick={onNext} className="btn-press clip-notch bg-volt text-abyss font-display font-bold tracking-[0.2em] px-8 py-3.5 hover:bg-ice shadow-[0_0_30px_rgba(47,157,255,0.4)]">
-                  NEXT NIGHT ▸
+                  NEXT DAY ▸
                 </button>
               )}
               <button onClick={onClose} className="btn-press clip-notch-sm border border-line text-steel font-display font-semibold tracking-[0.18em] px-6 py-3.5 hover:border-volt/50">STAY & REVIEW</button>

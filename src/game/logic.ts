@@ -21,9 +21,9 @@ export interface Save {
   records: { best: number; nights: NightRecord[]; campaigns: number };
 }
 
-export const SAVE_KEY = "gotham-protocol-one-last-try-20261220-11d-v1";
+export const SAVE_KEY = "jarvis-operation-kurukshetra-20261221-50d-v1";
 export function freshSave(campaigns = 1): Save {
-  return { v: 6, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
+  return { v: 7, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
 }
 const validCompletion = (c: Completion) => c && Number.isFinite(c.at) && Number.isFinite(c.xp) && c.xp >= 0;
 export function migrateLegacy(old: Save): Save {
@@ -56,11 +56,24 @@ export function migrateLegacy(old: Save): Save {
 export function loadSave(): Save {
   try {
     const raw = localStorage.getItem(SAVE_KEY);
-    if (!raw) return freshSave();
-    const s = JSON.parse(raw) as Save;
-    if (!s || s.v !== 6 || !s.done) return freshSave();
-    const done = Object.fromEntries(Object.entries(s.done).filter(([id, c]) => validCompletion(c) && (TASK_INDEX.has(id) || /^tri:(neuro|anat|micro|bg|organs|social):([1-9]|1\\d|2[0-5])$/.test(id))));
-    return { ...freshSave(), ...s, done, notes: Array.isArray(s.notes) ? s.notes : [], gates: s.gates || {}, day: Math.min(NIGHTS, Math.max(1, Math.floor(s.day) || 1)), records: { ...freshSave().records, ...s.records } };
+    if (raw) {
+      const s = JSON.parse(raw) as Save;
+      if (s && s.v === 7 && s.done) {
+        const done = Object.fromEntries(Object.entries(s.done).filter(([id, c]) => validCompletion(c) && TASK_INDEX.has(id)));
+        return { ...freshSave(), ...s, done, notes: Array.isArray(s.notes) ? s.notes : [], gates: s.gates || {}, day: Math.min(NIGHTS, Math.max(1, Math.floor(s.day) || 1)), records: { ...freshSave().records, ...s.records } };
+      }
+    }
+    const legacyRaw = localStorage.getItem("gotham-protocol-one-last-try-20261220-11d-v1");
+    if (legacyRaw) {
+      const old = JSON.parse(legacyRaw) as Save;
+      const next = freshSave((old.records?.campaigns || 1) + 1);
+      next.muted = Boolean(old.muted);
+      next.vigil = Math.max(0, Number(old.vigil) || 0);
+      next.notes = Array.isArray(old.notes) ? old.notes : [];
+      next.records = { best: old.records?.best || 0, nights: (old.records?.nights || []).map(n => ({ ...n, legacy: true })), campaigns: (old.records?.campaigns || 1) + 1 };
+      return next;
+    }
+    return freshSave();
   } catch { return freshSave(); }
 }
 export function persist(s: Save) { try { localStorage.setItem(SAVE_KEY, JSON.stringify(s)); return true; } catch { return false; } }
@@ -217,11 +230,11 @@ export function derive(s: Save): Derived {
       sec.secured = sec.total > 0 && sec.done >= sec.total;
       if (sec.secured) nightXp[d] += SECTOR_BONUS;
     }
-    if (triageCount[d] === TRIAGE.length) nightXp[d] += TRIAGE_BONUS;
+    if (TRIAGE.length > 0 && triageCount[d] === TRIAGE.length) nightXp[d] += TRIAGE_BONUS;
   }
 
   const secured = Array.from({ length: NIGHTS }, (_, d) =>
-    SUBJECTS.every(sub => sector[sub.id][d].secured) && triageCount[d] === TRIAGE.length);
+    SUBJECTS.every(sub => !sub.days[d]?.tasks.length || sector[sub.id][d].secured));
 
   const runEndingAt = Array(NIGHTS).fill(0);
   let bestRun = 0;
@@ -249,7 +262,7 @@ export function derive(s: Save): Derived {
     nightTasksTotal[d] += sector[sub.id][d].total;
   }
   const nightPct = Array.from({ length: NIGHTS }, (_, d) =>
-    (nightTasksDone[d] + triageCount[d]) / (nightTasksTotal[d] + TRIAGE.length));
+    (nightTasksTotal[d] ? nightTasksDone[d] / nightTasksTotal[d] : 0));
 
   return {
     totalXp, rankIdx, rankName: RANKS[rankIdx].name, nextRankXp, rankProgress,
@@ -263,16 +276,16 @@ export interface Badge { id: string; name: string; desc: string; test: (d: Deriv
 export const BADGES: Badge[] = [
   { id: "first", name: "FIRST STRIKE", desc: "Secure your first objective.", test: d => d.doneCount >= 1 },
   { id: "sector", name: "SECTOR SECURED", desc: "Clear every quest of one subject in a night.", test: d => SUBJECTS.some(su => d.sector[su.id].some(x => x.secured)) },
-  { id: "night1", name: "CLEAN SWEEP", desc: "Fully secure a night — all six sectors plus triage.", test: d => d.secured.some(Boolean) },
+  { id: "night1", name: "CLEAN SWEEP", desc: "Fully secure a campaign day — all active subject sectors.", test: d => d.secured.some(Boolean) },
   { id: "prac10", name: "HANDS OF STEEL", desc: "Complete 10 practicals or labs.", test: d => ((d.kindCount.practical || 0) + (d.kindCount.lab || 0)) >= 10 },
   { id: "slide15", name: "EVIDENCE LOCKER", desc: "Identify 15 slides.", test: d => (d.kindCount.slide || 0) >= 15 },
   { id: "exam5", name: "TRIAL BY FIRE", desc: "Pass 5 checkpoints or mocks.", test: d => (d.kindCount.exam || 0) >= 5 },
-  { id: "streak3", name: "THREE NIGHT PATROL", desc: "Secure 3 consecutive nights.", test: d => Math.max(d.bestRun, 0) >= 3 },
-  { id: "streak7", name: "WEEK OF SHADOWS", desc: "Secure 7 consecutive nights.", test: d => d.bestRun >= 7 },
+  { id: "streak3", name: "THREE-DAY STREAK", desc: "Secure 3 consecutive campaign days.", test: d => Math.max(d.bestRun, 0) >= 3 },
+  { id: "streak7", name: "SEVEN-DAY STREAK", desc: "Secure 7 consecutive campaign days.", test: d => d.bestRun >= 7 },
   { id: "tasks100", name: "CENTURION", desc: "Secure 100 objectives.", test: d => d.doneCount >= 100 },
   { id: "half", name: "THE LONG HALLOWEEN", desc: `Secure half the campaign (${Math.floor(TOTAL_TASKS / 2)} objectives).`, test: d => d.doneCount >= Math.floor(TOTAL_TASKS / 2) },
-  { id: "vigil", name: "NIGHT WATCH", desc: "Log 2 hours of focused vigil.", test: (_d, s) => s.vigil >= 7200 },
-  { id: "legend", name: "LEGEND OF GOTHAM", desc: `Secure all ${NIGHTS} nights. The city is safe.`, test: d => d.campaignDone },
+  { id: "vigil", name: "FOCUS WATCH", desc: "Log 2 hours of focused vigil.", test: (_d, s) => s.vigil >= 7200 },
+  { id: "legend", name: "KURUKSHETRA VICTOR", desc: `Secure all ${NIGHTS} nights. The city is safe.`, test: d => d.campaignDone },
 ];
 
 export function unlockedBadges(d: Derived, s: Save): string[] {

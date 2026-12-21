@@ -1,17 +1,17 @@
 import type { CSSProperties } from "react";
-import { Bat } from "./Art";
+import { ArcReactor } from "./Art";
 import { Icon } from "./Icons";
 import { dateOf, NIGHTS, SUBJECTS } from "../data";
 import type { Derived, Save } from "../game/logic";
-import watch from "../assets/gotham-watch.webp";
+import watch from "../assets/kurukshetra-command.webp";
 import brain from "../assets/neuro.webp";
 import skeleton from "../assets/anat.webp";
 import bacteria from "../assets/micro.webp";
 import book from "../assets/bg.webp";
 import heart from "../assets/organs.webp";
 
-const art = [skeleton, book, heart, bacteria, brain, book];
-const scope = ["Anatomy theory / practicals / pins", "Bulgarian grammar / vocabulary / speaking", "Internal organs / dissection / histology slides", "Microbiology theory / lab practicals", "Neuroanatomy theory / pathways / pins", "Social Medicine / MCQs / calculations"];
+const art = [skeleton, heart, brain, bacteria, book, skeleton, bacteria, book];
+const scope = ["Theory / practical dissection / pin identification", "Theory / practical dissection / histology slides", "Theory / pathways / specimen identification", "Theory / laboratory practicals", "Grammar / vocabulary / medical speaking", "MCQs / calculations / public health", "Formulas / calculations / interpretation", "Principles / cases / ethical reasoning"];
 export type HomePanel = "map" | "records" | "briefing" | "install";
 type Props = { save: Save; d: Derived; onStart: (day?: number, sid?: string) => void; onPanel: (panel: HomePanel) => void; onMute: () => void };
 
@@ -22,9 +22,9 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
     <div className="command-home">
       <header className="home-header">
         <div className="home-width header-row">
-          <a className="wayne-lockup" href="#overview" aria-label="Wayne Enterprises, command center">
-            <Bat className="wayne-bat" />
-            <span className="wayne-wordmark">WAYNE<span>ENTERPRISES</span></span>
+          <a className="wayne-lockup" href="#overview" aria-label="Stark Industries, Kurukshetra command center">
+            <ArcReactor className="wayne-bat" />
+            <span className="wayne-wordmark">STARK<span>INDUSTRIES // KURUKSHETRA</span></span>
           </a>
           <nav className="home-nav" aria-label="Main navigation">
             <a className="nav-current" href="#overview"><Icon name="grid" size={14} /><span>Command center</span></a>
@@ -37,14 +37,14 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
       </header>
 
       <main id="overview">
-        <section className="campaign-hero" aria-label="Gotham Protocol campaign">
-          <img className="hero-art" src={watch} alt="The Dark Knight on a rooftop overlooking the moonlit Gotham skyline." fetchPriority="high" />
+        <section className="campaign-hero" aria-label="JARVIS Operation Kurukshetra campaign">
+          <img className="hero-art" src={watch} alt="A cinematic night skyline prepared for the Stark Industries command centre." fetchPriority="high" />
           <div className="hero-shade" />
           <div className="hero-content home-width">
-            <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> APPLIED SCIENCES DIVISION <span className="kicker-slash">/</span> DECEMBER 2026</div>
-            <h1 className="entrance enter-2"><span>GOTHAM</span><strong>PROTOCOL</strong></h1>
-            <p className="hero-copy entrance enter-3">Eleven days. Six subjects. One mission.</p>
-            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-20">20 DEC</time><span className="date-rule" /><time dateTime="2026-12-30">30 DEC 2026</time></div>
+            <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> STARK INDUSTRIES / JARVIS COMMAND <span className="kicker-slash">/</span> OPERATION KURUKSHETRA</div>
+            <h1 className="entrance enter-2"><span>JARVIS</span><strong>OPERATION KURUKSHETRA</strong></h1>
+            <p className="hero-copy entrance enter-3">Fifty days. Eight disciplines. One campaign.</p>
+            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-21">21 DEC 2026</time><span className="date-rule" /><time dateTime="2027-02-08">08 FEB 2027</time></div>
             <div className="hero-actions entrance enter-4">
               <button className="deploy-button" onClick={() => onStart()}><Icon name="play" size={14} /><span>{resume ? "Resume" : "Initiate"} level {number(save.day)}</span><Icon className="deploy-arrow" name="arrow" size={17} /></button>
               <button className="brief-button" onClick={() => onPanel("briefing")}><Icon name="file" size={16} />Mission briefing</button>
@@ -55,8 +55,8 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
 
         <section className="dossier-area home-width" id="dossiers" aria-labelledby="dossiers-title">
           <div className="section-heading">
-            <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />11 days. Six subjects. Every assigned task has its own quest.</p></div>
-            <span className="section-meta"><Icon name="layers" size={15} />06 SECTORS</span>
+            <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />50 days. Eight subjects. Every main learning objective has its own quest.</p></div>
+            <span className="section-meta"><Icon name="layers" size={15} />08 SUBJECTS</span>
           </div>
           <div className="dossier-grid">
             {SUBJECTS.map((subject, i) => {
@@ -79,7 +79,7 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
           </button>)}</div>
         </section>
       </main>
-      <footer className="home-footer"><div className="home-width"><span><Icon name="shield" size={14} />LOCAL-FIRST BATCOMPUTER</span><button onClick={() => onPanel("install")}><Icon name="phone" size={14} />Home screen setup<Icon name="diagonal" size={12} /></button></div></footer>
+      <footer className="home-footer"><div className="home-width"><span><Icon name="shield" size={14} />JARVIS LOCAL-FIRST COMMAND SYSTEM</span><button onClick={() => onPanel("install")}><Icon name="phone" size={14} />Home screen setup<Icon name="diagonal" size={12} /></button></div></footer>
     </div>
   );
 }

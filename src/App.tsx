@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from "react";
-import { Atmosphere, Bat } from "./components/Art";
+import { Atmosphere, ArcReactor as Bat } from "./components/Art";
 import Boot, { type HomePanel } from "./components/Boot";
 import HUD from "./components/HUD";
 import { SectorRail, TaskBoard } from "./components/Board";
@@ -39,6 +39,7 @@ export default function App() {
   const pausedCombo = useRef(0);
   const [storageOK, setStorageOK] = useState(true);
   const [boardKey, setBoardKey] = useState(0);
+  const [counselOpen, setCounselOpen] = useState(false);
 
   useEffect(() => { setStorageOK(persist(save)); }, [save]);
   useEffect(() => { setMuted(save.muted); }, [save.muted]);
@@ -76,7 +77,7 @@ export default function App() {
     const t = Date.now();
     if (grade !== undefined && grade !== 7) {
       dispatch({ type: "assess", id, mask: grade, at: t, xp: 0 });
-      sfx("tap"); pushToast({ kind: "info", name: "RECALL QUEUED", desc: meta.day === NIGHTS ? "Saved to your final revision queue." : `This topic returns in Night ${meta.day + 1}'s recall. No extra quest added.` });
+      sfx("tap"); pushToast({ kind: "info", name: "RECALL QUEUED", desc: meta.day === NIGHTS ? "Saved to your final revision queue." : `This topic returns in Day ${meta.day + 1}'s recall. No extra quest added.` });
       return;
     }
     const chain = t < combo.until ? combo.chain + 1 : 1;
@@ -234,7 +235,7 @@ export default function App() {
       if (e.key === "Escape" || e.key.toLowerCase() === "p") { e.preventDefault(); pause(); return; }
       if (e.key === "ArrowLeft") { e.preventDefault(); goDay(save.day - 1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); goDay(save.day + 1); }
-      else if (e.key >= "1" && e.key <= "6") { setSid(SUBJECTS[Number(e.key) - 1].id); sfx("tap"); }
+      else if (e.key >= "1" && e.key <= "8") { setSid(SUBJECTS[Number(e.key) - 1].id); sfx("tap"); }
       else if (e.key === "f" || e.key === "F") { vigilRef.current?.toggle(); sfx("tap"); }
     };
     window.addEventListener("keydown", onKey);
@@ -262,7 +263,7 @@ export default function App() {
           </main>
           <footer className="relative z-10 pb-10 pt-4 text-center px-4">
             <p className="font-tech text-[9px] tracking-[0.24em] text-dim/70 leading-relaxed">
-              ONE LAST TRY / 15 DEC - 30 DEC 2026 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
+              ONE LAST TRY / 21 DEC 2026 - 08 FEB 2027 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
             </p>
           </footer>
         </div>
@@ -280,7 +281,7 @@ export default function App() {
       {overlay?.type === "gates" && <GateReview key={overlay.id} id={overlay.id} save={save} onClose={close} onSave={mask => { award(overlay.id, overlay.x, overlay.y, mask); setOverlay(null); }} />}
       {overlay?.type === "briefing" && <MissionBriefing save={save} onClose={close} onStart={() => start()} />}
       {overlay?.type === "install" && <InstallGuide onClose={close} />}
-      {overlay?.type === "pause" && <Modal label="Session paused" onClose={close}><div className="modal-pad pause-content"><Bat className="w-16 text-volt mb-4"/><p className="eyebrow">NIGHT {String(save.day).padStart(2, "0")} / STANDBY</p><h2>Session paused</h2><p className="sheet-intro">Your focus timer and momentum are paused. Your completed objectives stay saved.</p><div className="modal-actions"><button className="primary-control" onClick={close}><Icon name="play" size={14}/>Resume session</button><button className="secondary-control" onClick={goHome}>Command center</button></div></div></Modal>}
+      {overlay?.type === "pause" && <Modal label="Session paused" onClose={close}><div className="modal-pad pause-content"><Bat className="w-16 text-volt mb-4"/><p className="eyebrow">CAMPAIGN DAY {String(save.day).padStart(2, "0")} / STANDBY</p><h2>Session paused</h2><p className="sheet-intro">Your focus timer and momentum are paused. Your completed objectives stay saved.</p><div className="modal-actions"><button className="primary-control" onClick={close}><Icon name="play" size={14}/>Resume session</button><button className="secondary-control" onClick={goHome}>Command center</button></div></div></Modal>}
       {(overlay?.type === "night" || overlay?.type === "campaign") && (
         <VictoryOverlay
           day={overlay.day} d={d} campaign={overlay.type === "campaign"}
@@ -290,6 +291,21 @@ export default function App() {
           onReset={resetCampaign}
         />
       )}
+      <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2" style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}>
+        {counselOpen && <div className="w-[min(330px,calc(100vw-32px))] hud-card border border-amberx/50 bg-[#10141b]/95 p-4 shadow-2xl">
+          <p className="font-tech text-[10px] tracking-[0.2em] text-amberx">KRISHNA'S COUNSEL / FIELD GUIDANCE</p>
+          <p className="mt-2 text-sm leading-relaxed text-steel">Arjuna, do not fight all fifty days at once. Face the next duty with a steady mind.</p>
+          <ol className="mt-3 space-y-2 text-xs leading-relaxed text-steel/90 list-decimal pl-4">
+            <li>Pause and take five slow breaths.</li>
+            <li>Choose one main quest. Give it twenty focused minutes.</li>
+            <li>Close the book and retrieve what you know. Fix one gap, then continue.</li>
+          </ol>
+          <p className="mt-3 text-[11px] italic text-amberx">“Bring the wandering mind back, again and again.” — Bhagavad Gita 6 (paraphrased)</p>
+        </div>}
+        <button onClick={() => setCounselOpen(v => !v)} aria-expanded={counselOpen} className="btn-press flex items-center gap-2 rounded-full border border-amberx/60 bg-[#10141b]/95 px-4 py-3 text-amberx shadow-[0_0_24px_rgba(217,164,65,.2)] hover:bg-amberx/10">
+          <span className="text-lg">✦</span><span className="font-tech text-[10px] tracking-[0.14em]">{counselOpen ? "CLOSE COUNSEL" : "KRISHNA'S COUNSEL"}</span>
+        </button>
+      </div>
       <CloudSync save={save} onRemote={applyCloudSave} />
       <ToastView toast={toast} />
     </div>

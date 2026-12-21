@@ -1,9 +1,15 @@
-# 13-day plan data QA
+# JARVIS // OPERATION KURUKSHETRA — campaign audit
 
-- Source of truth: uploaded `13 DAY The FINAL(1).docx`.
-- Campaign dates: 18–30 December 2026.
-- Subjects: Anatomy, Bulgarian, Internal Organs & Histology, Microbiology, Neuroanatomy, Social Medicine.
-- Required QA: all 13 days per subject; distinct main theory, practical/dissection, lab, slide, recall and assessment tasks; supporting detail nested under MORE INFO.
-- Preserve the existing Gotham interface, animations, audio, XP, ranks, focus tools and PWA behavior.
-- Previous campaign completion data must not leak into the new campaign save.
-- Deployment is not verified until the production URL is checked.
+- Campaign: 50 days, 21 Dec 2026–8 Feb 2027.
+- Core subjects (Days 1–50): Anatomy, Internal Organs & Histology, Neuroanatomy.
+- Microbiology Days 1–25; Bulgarian Days 1–15; Social Medicine Days 1–17.
+- Medical Statistics Days 16–32; Medical Ethics Days 26–38.
+- Main theory, practical/dissection, lab, slide, recall, MCQ, calculation, mock and review headings are independent quests where the source plan identifies them. Supporting detail is nested under MORE INFO.
+- Total quest count is computed from the JSON catalogue at runtime; source plan day content remains in `src/data/kurukshetraPlan.json`.
+- Save version is isolated from the 11-day Gotham task IDs. Old task completion ticks are not blindly mapped to new tasks; user notes and historical records are retained.
+- Supabase table/schema remains compatible with the existing save client. Cloudflare Pages build: `npm ci && npm run build`; output: `dist`.
+
+## Verification status
+- Campaign data and window audit: passed.
+- Static TypeScript / Vite production build: not yet verified in this environment because `npm ci` timed out while retrieving dependencies.
+- Production deployment: not performed.

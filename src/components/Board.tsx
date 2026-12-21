@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type Dispatch } from "react";
-import { Bat, CheckIcon, Ring } from "./Art";
+import { ArcReactor as Bat, CheckIcon, Ring } from "./Art";
 import { KIND_LABEL, SUBJECTS, loadTone, taskId, type Kind, type Subject, type Task } from "../data";
 import { dueGates, gateColour, taskBaseXp, type Action, type Completion, type Derived, type Save } from "../game/logic";
 import { DayBriefing, RevisionQueue } from "./StudyTools";
@@ -50,7 +50,7 @@ export function SectorRail({ save, d, activeSid, onSelect }: {
       })}
       <div className="hidden lg:block hud-card clip-notch-sm px-3 py-2.5 mt-1">
         <p className="font-tech text-[9px] tracking-[0.2em] text-dim">FIELD KEYS</p>
-        <p className="font-tech text-[10px] text-dim mt-1 leading-relaxed">1–5 SECTOR · ←→ NIGHT<br />F VIGIL · M MUTE · ESC CLOSE</p>
+        <p className="font-tech text-[10px] text-dim mt-1 leading-relaxed">1–8 SUBJECTS · ←→ DAY<br />F VIGIL · M MUTE · ESC CLOSE</p>
       </div>
     </nav>
   );
@@ -171,7 +171,7 @@ export function TaskBoard({ save, d, subject, onToggle, dispatch, onGrade }: {
           <Bat className="w-8 text-volt stamp-in" />
           <div>
             <p className="font-display font-bold tracking-[0.2em] text-ice">SECTOR SECURED</p>
-            <p className="font-tech text-[10px] text-dim tracking-wider">+250 XP BONUS BANKED · {subject.code} GOES DARK TONIGHT</p>
+            <p className="font-tech text-[10px] text-dim tracking-wider">+250 XP BONUS BANKED · {subject.code} IS SECURED TODAY</p>
           </div>
         </div>
       )}
@@ -181,6 +181,7 @@ export function TaskBoard({ save, d, subject, onToggle, dispatch, onGrade }: {
       {tab === "notes" && <RevisionQueue key={subject.id} save={save} subject={subject} dispatch={dispatch} onGrade={onGrade} />}
       {tab === "quests" && <>{due.length > 0 && <button className="recall-alert" onClick={() => setTab("notes")}>{due.length} flagged {due.length === 1 ? "topic" : "topics"} due for recall. Review before new material.</button>}
       <div className="space-y-2" key={`${subject.id}-${day}`}>
+        {plan.tasks.length === 0 && <div className="hud-card border border-dashed border-line p-5 text-sm text-dim"><p className="font-tech text-[10px] tracking-[0.2em] text-amberx">SUBJECT WINDOW NOT ACTIVE</p><p className="mt-2">{subject.name} is scheduled for a different part of the 50-day campaign. Its quests will appear on the assigned start day.</p></div>}
         {plan.tasks.map((t, i) => (
           <TaskRow key={i} task={t} hue={subject.hue} idx={i} mask={save.gates[taskId(subject.id, day, i)]} done={save.done[taskId(subject.id, day, i)]} onToggle={onToggle} />
         ))}

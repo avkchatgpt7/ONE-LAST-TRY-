@@ -21,6 +21,9 @@ export function DayBriefing({ subject, day }: { subject: Subject; day: number })
 }
 
 const logOptions: Record<string, string[]> = {
+  stats: ["Formula / method", "Calculation", "Interpretation", "Weak topic"],
+  ethics: ["Ethical principle", "Case analysis", "Argumentation", "Weak topic"],
+  social: ["MCQ error", "Definition / classification", "Calculation", "PYQ skeleton"],
   anat: ["I / Identification", "L / Latin spelling", "O / Orientation", "R / Relationship"],
   neuro: ["Recall", "Diagram", "Verbal explanation", "Pin identification"],
   micro: ["Retrieval", "Practical interpretation", "Clinical comparison"],
@@ -36,20 +39,20 @@ export function RevisionQueue({ save, subject, dispatch, onGrade }: { save: Save
   const [showResolved, setShowResolved] = useState(false);
   const shown = notes.filter(n => showResolved || !n.resolved);
   const exportNotes = () => {
-    const entries = save.notes.map(n => `${SUBJECTS.find(s => s.id === n.sid)?.name} | Night ${n.day} | ${n.category} | ${n.resolved ? "Rechecked" : "Open"}\n${n.text}`);
+    const entries = save.notes.map(n => `${SUBJECTS.find(s => s.id === n.sid)?.name} | Day ${n.day} | ${n.category} | ${n.resolved ? "Rechecked" : "Open"}\n${n.text}`);
     for (const [id, mask] of Object.entries(save.gates)) {
       const m = TASK_INDEX.get(id);
-      if (m && mask !== 7) entries.push(`Neuroanatomy | Night ${m.day} | ${gateColour(mask)}\n${m.task.ref}. ${m.task.title}`);
+      if (m && mask !== 7) entries.push(`Neuroanatomy | Day ${m.day} | ${gateColour(mask)}\n${m.task.ref}. ${m.task.title}`);
     }
-    const url = URL.createObjectURL(new Blob([`GOTHAM PROTOCOL\n11-day campaign revision handoff | 20 Dec - 30 Dec 2026\n\n${entries.join("\n\n") || "No entries recorded."}`], { type: "text/plain;charset=utf-8" }));
-    const a = document.createElement("a"); a.href = url; a.download = "gotham-final-revision-handoff.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    const url = URL.createObjectURL(new Blob([`JARVIS // OPERATION KURUKSHETRA\n50-day campaign revision handoff | 21 Dec 2026 - 8 Feb 2027\n\n${entries.join("\n\n") || "No entries recorded."}`], { type: "text/plain;charset=utf-8" }));
+    const a = document.createElement("a"); a.href = url; a.download = "jarvis-kurukshetra-revision-handoff.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   return <div className="study-sheet rise-in">
     <p className="eyebrow">PERSISTENT FIELD NOTES</p><h3>Revision queue</h3>
     <p className="sheet-intro">Keep the exact thing you missed. Re-test it at the next recall, then mark it cleared.</p>
     {failed.map(([id, mask]) => {
       const m = TASK_INDEX.get(id)!;
-      return <button key={id} className="recall-entry" onClick={() => onGrade(id)}><span className={`grade-light ${gateColour(mask)}`} /><span><small>{gateColour(mask).toUpperCase()} / {m.day < save.day ? "DUE FOR RECALL" : m.day === NIGHTS ? "FINAL REVISION QUEUE" : `RECALL NIGHT ${String(m.day + 1).padStart(2, "0")}`}</small>{m.task.ref}. {m.task.title}</span><Icon name="arrow" size={16} /></button>;
+      return <button key={id} className="recall-entry" onClick={() => onGrade(id)}><span className={`grade-light ${gateColour(mask)}`} /><span><small>{gateColour(mask).toUpperCase()} / {m.day < save.day ? "DUE FOR RECALL" : m.day === NIGHTS ? "FINAL REVISION QUEUE" : `RECALL DAY ${String(m.day + 1).padStart(2, "0")}`}</small>{m.task.ref}. {m.task.title}</span><Icon name="arrow" size={16} /></button>;
     })}
     <form className="note-form" onSubmit={e => {
       e.preventDefault(); if (!text.trim()) return;
@@ -85,7 +88,7 @@ export function GateReview({ id, save, onClose, onSave }: { id: string; save: Sa
     <p className="assessment-title">{task.task.title}</p><p className="sheet-intro">Select the gates you passed. They verify one objective, not three separate tasks.</p>
     {members.length > 1 && <div className="gate-bundle-note"><Icon name="layers" size={15} /><span>{members.length} topics in this quest: {members.map(m => `${m.ref}. ${m.title}`).join(" + ")}. Pass the gates for every included topic.</span></div>}
     <div className="gate-options">{gates.map(([name, desc], i) => <button key={name} aria-pressed={!!(mask & 1 << i)} onClick={() => setMask(m => m ^ 1 << i)} className={mask & 1 << i ? "passed" : ""}><span className="gate-number">{mask & 1 << i ? <Icon name="check" size={16}/> : `0${i + 1}`}</span><span><strong>{name}</strong><small>{desc}</small></span></button>)}</div>
-    <p className="grade-result"><span className={`grade-light ${gateColour(mask)}`} />{mask === 7 ? "Green: objective cleared for completion." : `${gateColour(mask) === "amber" ? "Amber" : "Red"}: saved to ${task.day === NIGHTS ? "your final revision queue" : "the next night's recall"}. No XP until all gates pass.`}</p>
+    <p className="grade-result"><span className={`grade-light ${gateColour(mask)}`} />{mask === 7 ? "Green: objective cleared for completion." : `${gateColour(mask) === "amber" ? "Amber" : "Red"}: saved to ${task.day === NIGHTS ? "your final revision queue" : "the next day's recall"}. No XP until all gates pass.`}</p>
     {mask === 7 && <p className="mt-3 font-tech text-xs text-ice">+{taskBaseXp(task.task.kind, members.length || 1)} BASE XP / ONE QUEST</p>}
     <div className="modal-actions"><button className="primary-control" onClick={() => onSave(mask)}>{mask === 7 ? "Secure objective" : "Save for recall"}<Icon name="arrow" size={16}/></button>{mask !== 7 && <button className="secondary-control" onClick={() => onSave(7)}><Icon name="check" size={14} />Confirm all three passed</button>}</div>
   </div></Modal>;
@@ -94,12 +97,12 @@ export function GateReview({ id, save, onClose, onSave }: { id: string; save: Sa
 export function MissionBriefing({ onClose, onStart, save }: { onClose: () => void; onStart: () => void; save: Save }) {
   const [tab, setTab] = useState<"overview" | "handoff">("overview");
   return <Modal label="Mission briefing" onClose={onClose}><div className="modal-pad">
-    <SheetHeader kicker="WAYNE ENTERPRISES / FIELD MANUAL" title="Mission briefing" close={onClose} />
+    <SheetHeader kicker="STARK INDUSTRIES / JARVIS FIELD MANUAL" title="Mission briefing" close={onClose} />
     <div className="study-tabs"><button className={tab === "overview" ? "selected" : ""} onClick={() => setTab("overview")}>Campaign protocol</button><button className={tab === "handoff" ? "selected" : ""} onClick={() => setTab("handoff")}>Final revision handoff</button></div>
-    {tab === "overview" ? <><BriefList items={[["Your mission", `Complete six subject dossiers across 11 days, 20–30 December 2026. There are ${TOTAL_TASKS} independently checkable tasks.`], ["The 11-day campaign", "The uploaded 11-day final plan is mapped across 20–30 December. Main theory, practical, dissection, laboratory, slide, recall and assessment items are separate tasks; supporting subtopics stay nested under MORE INFO."], ["Major quests", `Each subject keeps its daily syllabus items, practicals, slides, speaking drills, calculations, MCQs and checkpoints as separate independently checkable quests. There are ${TOTAL_TASKS} checkable quests.`], ["Secure a quest", "Use the numbered control after studying. Each neuroanatomy theory quest uses three self-assessed gates: closed-book recall, diagram reproduction and verbal explanation. Practicals, microbiology labs, slide sets and assessments remain independently checkable."], ["Build your streak", "Complete every subject and its triage to secure a night. Each sector earns 250 bonus XP. A full night earns 1,000 XP plus 100 times its consecutive-night streak. A 90-second momentum chain increases quest XP up to 2x."], ["Focus and records", "Choose a 25- or 50-minute focus vigil. Every full 25 minutes logged earns 150 XP. Your quests, review notes, ranks and best nights are saved on this device."], ["Field controls", "Enter: deploy. 1-6: select a subject. Left/right: change day. F: focus timer. M: sound. P: pause session. Escape: close a dialog."]]}/>
+    {tab === "overview" ? <><BriefList items={[["Your mission", `Complete eight subject dossiers across 50 days, 21 December 2026–8 February 2027. There are ${TOTAL_TASKS} independently checkable tasks.`], ["The 50-day campaign", "All eight source plans are mapped to their assigned campaign windows. Main theory, practical, dissection, laboratory, slide, recall and assessment items are separate tasks; supporting subtopics stay nested under MORE INFO."], ["Major quests", `Each subject keeps its daily syllabus items, practicals, slides, speaking drills, calculations, MCQs and checkpoints as separate independently checkable quests. There are ${TOTAL_TASKS} checkable quests.`], ["Secure a quest", "Use the numbered control after studying. Each neuroanatomy theory quest uses three self-assessed gates: closed-book recall, diagram reproduction and verbal explanation. Practicals, microbiology labs, slide sets and assessments remain independently checkable."], ["Build your streak", "Complete every subject active on that campaign day to secure it. Each sector earns 250 bonus XP. A fully secured day earns 1,000 XP plus 100 times its consecutive-day streak. A 90-second momentum chain increases quest XP up to 2x."], ["Focus and records", "Choose a 25- or 50-minute focus vigil. Every full 25 minutes logged earns 150 XP. Your quests, review notes, ranks and best nights are saved on this device."], ["Field controls", "Enter: deploy. 1-8: select a subject. Left/right: change day. F: focus timer. M: sound. P: pause session. Escape: close a dialog."]]}/>
     {save.migrated !== undefined && <p className="migration-note">Your previous campaign remains untouched. {save.migrated} unambiguous legacy objectives were carried into this run; review the new syllabus before relying on old checks.</p>}
     {SUBJECTS.map(s => <details key={s.id} className="field-details"><summary>{s.name}<Icon name="down" size={14} /></summary><BriefList items={s.protocol || []}/></details>)}
-    <button className="primary-control mt-5" onClick={onStart}>Enter night {String(save.day).padStart(2, "0")}<Icon name="arrow" size={16} /></button></> : <><p className="sheet-intro">The 11-day campaign runs from 20–30 December 2026. All six subject dossiers remain available throughout the campaign.</p>{SUBJECTS.map(s => <details key={s.id} className="field-details" open={s.id === "neuro" || undefined}><summary>{s.name}<Icon name="down" size={14} /></summary><BriefList items={s.handoff || []}/></details>)}</>}
+    <button className="primary-control mt-5" onClick={onStart}>Enter campaign day {String(save.day).padStart(2, "0")}<Icon name="arrow" size={16} /></button></> : <><p className="sheet-intro">The 50-day campaign runs from 21 December 2026 to 8 February 2027. Subject availability follows each subject’s assigned campaign window.</p>{SUBJECTS.map(s => <details key={s.id} className="field-details" open={s.id === "neuro" || undefined}><summary>{s.name}<Icon name="down" size={14} /></summary><BriefList items={s.handoff || []}/></details>)}</>}
   </div></Modal>;
 }
 export function InstallGuide({ onClose }: { onClose: () => void }) {
@@ -110,7 +113,7 @@ export function InstallGuide({ onClose }: { onClose: () => void }) {
     try {
       let blob: Blob;
       if (import.meta.env.DEV) {
-        const res = await fetch("./downloads/gotham-protocol.zip");
+        const res = await fetch("./downloads/jarvis-kurukshetra-offline.zip");
         if (!res.ok || res.headers.get("content-type")?.includes("text/html")) throw new Error();
         blob = await res.blob();
       } else {
@@ -121,14 +124,14 @@ export function InstallGuide({ onClose }: { onClose: () => void }) {
         }));
         blob = new Blob([new Uint8Array(zipSync(files, { level: 6 })).buffer], { type: "application/zip" });
       }
-      const url = URL.createObjectURL(blob); const a = document.createElement("a"); a.href = url; a.download = "one-last-try-offline.zip"; a.click();
+      const url = URL.createObjectURL(blob); const a = document.createElement("a"); a.href = url; a.download = "jarvis-kurukshetra-offline.zip"; a.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
     } catch { setError("The package could not be downloaded. Open the hosted planner online and try again."); }
     finally { setBusy(false); }
   };
   return <Modal label="Home screen setup" onClose={onClose}><div className="modal-pad">
     <SheetHeader kicker="PERSONAL BATCOMPUTER" title="Home screen setup" close={onClose} />
-    <div className="install-preview"><img src="./icons/icon-192.png" width="58" height="58" alt="Gotham app icon"/><div><strong>One Last Try</strong><small>11-day study campaign</small></div></div>
+    <div className="install-preview"><img src="./icons/icon-192.png" width="58" height="58" alt="JARVIS app icon"/><div><strong>JARVIS // KURUKSHETRA</strong><small>50-day exam campaign</small></div></div>
     <BriefList items={[["iPhone / Safari", "Open your hosted planner in Safari. Tap Share, choose Add to Home Screen, enable Open as Web App if shown, then Add."], ["Android / Chrome", "Open the hosted planner in Chrome. Use the three-dot menu, choose Install app or Add to Home screen, then confirm."], ["Deploy with Cloudflare Pages", "Connect the GitHub repository to Cloudflare Pages. Use npm ci && npm run build as the build command and dist as the output directory. Add the two VITE_SUPABASE environment variables in the Cloudflare Pages project settings, then redeploy."], ["Offline and local saves", "Open the hosted app once online so it can cache the game. Progress is local to this browser and site address, not synced between devices. Clearing site data also clears the save."]]} />
     <button className="primary-control" onClick={download} disabled={busy}><Icon name="download" size={16}/>{busy ? "Preparing package..." : "Download offline site package"}</button>{error && <p role="alert" className="text-alarm mt-3 text-sm">{error}</p>}
   </div></Modal>;

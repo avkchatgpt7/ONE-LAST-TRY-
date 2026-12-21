@@ -1,5 +1,16 @@
 import type { ReactNode } from "react";
 
+
+export function ArcReactor({ className = "" }: { className?: string }) {
+  return <svg viewBox="0 0 64 64" className={className} fill="none" aria-hidden="true">
+    <circle cx="32" cy="32" r="27" stroke="currentColor" strokeWidth="2.2" opacity=".55"/>
+    <circle cx="32" cy="32" r="20" stroke="#D9A441" strokeWidth="2"/>
+    <circle cx="32" cy="32" r="13" stroke="currentColor" strokeWidth="2.5"/>
+    <path d="M32 6v10M32 48v10M6 32h10M48 32h10M13.6 13.6l7.1 7.1m22.6 22.6 7.1 7.1m0-36.8-7.1 7.1M20.7 43.3l-7.1 7.1" stroke="#D9A441" strokeWidth="2"/>
+    <path d="m32 20 4 8 8 4-8 4-4 8-4-8-8-4 8-4z" fill="currentColor"/>
+  </svg>;
+}
+
 export const BAT_PATH =
   "M1 12 22 15 36 11 42 20 46 20 47 8 50 14 53 8 54 20 58 20 64 11 78 15 99 12 88 27 Q79 22 74 33 Q63 27 58 40 Q53 37 50 51 Q47 37 42 40 Q37 27 26 33 Q21 22 12 27 Z";
 
@@ -39,7 +50,7 @@ export function Atmosphere() {
   return (
     <>
       <div className="fixed inset-0 z-0 pointer-events-none" style={{
-        background: "radial-gradient(ellipse 90% 55% at 50% -8%, rgba(24,52,96,0.55), transparent 62%), radial-gradient(ellipse 60% 40% at 82% 108%, rgba(14,34,64,0.5), transparent 70%), linear-gradient(180deg, #060b16 0%, #04070d 45%, #030509 100%)",
+        background: "radial-gradient(ellipse 90% 55% at 50% -8%, rgba(25,65,98,0.52), transparent 62%), radial-gradient(ellipse 60% 40% at 82% 108%, rgba(67,35,32,0.42), transparent 70%), linear-gradient(180deg, #060b16 0%, #04070d 45%, #030509 100%)",
       }} />
       <div className="beam" />
       <div className="rain" />

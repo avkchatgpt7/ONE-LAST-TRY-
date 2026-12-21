@@ -1,13 +1,13 @@
 {
-  "name": "One Last Try | Gotham Protocol",
-  "short_name": "ONE LAST TRY",
-  "description": "A Batman-themed 11-day study campaign across six subjects. 20–30 December 2026.",
+  "name": "JARVIS | Operation Kurukshetra",
+  "short_name": "JARVIS",
+  "description": "A 50-day Stark Industries and Kurukshetra medical exam campaign across eight subjects. 21 December 2026–8 February 2027.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#04070d",
-  "theme_color": "#04070d",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
   "icons": [
     {
       "src": "icons/icon-192.png",

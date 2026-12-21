@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Bat } from "./Art";
+import { ArcReactor } from "./Art";
 import { campaignClock, dateOf, fmtDate, NIGHTS } from "../data";
 import type { Derived, Save } from "../game/logic";
 
@@ -50,25 +50,25 @@ export default function HUD({
     <header className="mission-hud sticky top-0 z-40 border-b border-line bg-abyss/85 backdrop-blur-md">
       <div className="hud-inner mx-auto max-w-[1500px] px-3 sm:px-5 py-2 flex flex-wrap items-center gap-x-4 gap-y-2">
         <button className="hud-brand flex items-center gap-2.5 min-w-0 text-left" onClick={onHome} aria-label="Return to command center">
-          <Bat className="w-10 text-volt signal-pulse shrink-0" />
+          <ArcReactor className="w-10 text-volt signal-pulse shrink-0" />
           <div className="leading-none">
-            <p className="font-display font-bold tracking-[0.18em] text-steel text-sm sm:text-base">GOTHAM <span className="text-volt">PROTOCOL</span></p>
-            <p className="hidden md:block font-tech text-[9px] tracking-[0.24em] text-dim mt-1">WAYNE ENTERPRISES // APPLIED SCIENCES</p>
+            <p className="font-display font-bold tracking-[0.18em] text-steel text-sm sm:text-base">JARVIS <span className="text-volt">KURUKSHETRA</span></p>
+            <p className="hidden md:block font-tech text-[9px] tracking-[0.24em] text-dim mt-1">STARK INDUSTRIES // FIELD COMMAND</p>
           </div>
         </button>
 
         <div className="hud-day flex items-center gap-1.5 order-3 sm:order-none w-full sm:w-auto justify-center">
-          <button onClick={() => onDay(save.day - 1)} disabled={save.day <= 1} aria-label="Previous night"
+          <button onClick={() => onDay(save.day - 1)} disabled={save.day <= 1} aria-label="Previous campaign day"
             className="btn-press clip-notch-sm w-9 h-9 border border-line bg-panel/70 text-steel disabled:opacity-30 hover:border-volt/50 font-display font-bold text-lg">‹</button>
           <div className="text-center px-2 min-w-[128px]">
             <p className="font-tech text-[10px] tracking-[0.22em] text-dim">
-              NIGHT {String(save.day).padStart(2, "0")} / {NIGHTS}
+              DAY {String(save.day).padStart(2, "0")} / {NIGHTS}
               {clock.phase === "live" && clock.night === save.day && <span className="ml-2 text-toxin">● LIVE</span>}
               {d.secured[save.day - 1] && <span className="ml-2 text-volt">SECURED ✓</span>}
             </p>
             <p className="font-display font-bold text-steel tracking-[0.14em] text-base leading-tight">{fmtDate(dateOf(save.day))}</p>
           </div>
-          <button onClick={() => onDay(save.day + 1)} disabled={save.day >= NIGHTS} aria-label="Next night"
+          <button onClick={() => onDay(save.day + 1)} disabled={save.day >= NIGHTS} aria-label="Next campaign day"
             className="btn-press clip-notch-sm w-9 h-9 border border-line bg-panel/70 text-steel disabled:opacity-30 hover:border-volt/50 font-display font-bold text-lg">›</button>
         </div>
 
@@ -81,11 +81,11 @@ export default function HUD({
           )}
 
           <div className={`hud-streak clip-notch-sm border px-2.5 py-1.5 flex items-center gap-1.5 ${streak > 0 ? "border-amberx/50 bg-amberx/10" : "border-line bg-panel/70"}`}
-            title={`Night streak: ${streak} · Best: ${Math.max(d.bestRun, save.records.best)}`}>
+            title={`Campaign streak: ${streak} · Best: ${Math.max(d.bestRun, save.records.best)}`}>
             <svg viewBox="0 0 24 24" className={`w-4 h-4 ${streak > 0 ? "text-amberx" : "text-dim"}`} fill="currentColor" aria-hidden>
               <path d="M12 2 C13 6 17 8 17 13 A5 5 0 0 1 7 13 C7 11 8 9.5 9 8 C9 10 10 11 11 11 C10.5 8 11 4.5 12 2 Z" />
             </svg>
-            <span className={`font-display font-bold text-sm leading-none ${streak > 0 ? "text-amberx" : "text-dim"}`}>{streak}<span className="text-[10px]"> NIGHT{streak === 1 ? "" : "S"}</span></span>
+            <span className={`font-display font-bold text-sm leading-none ${streak > 0 ? "text-amberx" : "text-dim"}`}>{streak}<span className="text-[10px]"> DAY{streak === 1 ? "" : "S"}</span></span>
           </div>
 
           <div className="hud-xp text-right leading-none">

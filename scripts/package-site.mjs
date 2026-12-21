@@ -6,6 +6,6 @@ const files = Object.fromEntries(await Promise.all(paths.map(async path => [path
 const archive = zipSync(files, { level: 6 });
 for (const folder of ["public/downloads", "dist/downloads"]) {
   await mkdir(folder, { recursive: true });
-  await writeFile(`${folder}/one-last-try.zip`, archive);
+  await writeFile(`${folder}/jarvis-kurukshetra-offline.zip`, archive);
 }
-console.log(`Offline site package ready: dist/downloads/one-last-try.zip (${Math.round(archive.length / 1024)} KB)`);
+console.log(`Offline site package ready: dist/downloads/jarvis-kurukshetra-offline.zip (${Math.round(archive.length / 1024)} KB)`);

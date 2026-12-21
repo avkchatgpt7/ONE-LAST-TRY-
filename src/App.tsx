@@ -6,7 +6,7 @@ import { SectorRail, TaskBoard } from "./components/Board";
 import Side, { TIMER_KEY, type VigilApi } from "./components/Side";
 import FXCanvas from "./components/FX";
 import { MapOverlay, Modal, RecordsOverlay, ToastView, VictoryOverlay, type Toast } from "./components/Overlays";
-import { SUBJECTS, NIGHTS, TASK_INDEX, TRIAGE_XP, VIGIL_BLOCK, VIGIL_XP, recallAssessment, taskId, triageId } from "./data";
+import { activeSubjects, SUBJECTS, NIGHTS, TASK_INDEX, TRIAGE_XP, VIGIL_BLOCK, VIGIL_XP, recallAssessment, taskId, triageId } from "./data";
 import { BADGES, comboXp, derive, loadSave, persist, prerequisite, reducer, unlockedBadges } from "./game/logic";
 import { GateReview, InstallGuide, MissionBriefing } from "./components/StudyTools";
 import { Icon } from "./components/Icons";
@@ -67,7 +67,9 @@ export default function App() {
     return () => clearTimeout(id);
   }, [toast]);
 
-  const subject = SUBJECTS.find(s => s.id === sid) ?? SUBJECTS[0];
+  const daySubjects = activeSubjects(save.day);
+  const activeSid = daySubjects.some(s => s.id === sid) ? sid : (daySubjects[0]?.id ?? SUBJECTS[0].id);
+  const subject = SUBJECTS.find(s => s.id === activeSid) ?? SUBJECTS[0];
   const applyCloudSave = useCallback((remote: typeof save) => dispatch({ type: "hydrate", save: remote }), []);
 
   const award = useCallback((id: string, x: number, y: number, grade?: number) => {
@@ -95,11 +97,11 @@ export default function App() {
   }, [save.done, combo, d, shake, pushToast]);
 
   const toggleTask = (i: number, x: number, y: number) => {
-    const id = taskId(sid, save.day, i);
+    const id = taskId(activeSid, save.day, i);
     if (save.done[id]) { dispatch({ type: "toggle", id, xp: 0, at: Date.now() }); setCombo({ chain: 0, until: 0 }); sfx("off"); return; }
     const reason = prerequisite(save, id);
     if (reason) { pushToast({ kind: "info", name: "BLOCK A FIRST", desc: reason }); return; }
-    if (sid === "neuro" && TASK_INDEX.get(id)?.task.kind === "theory") { setOverlay({ type: "gates", id, x, y }); return; }
+    if (activeSid === "neuro" && TASK_INDEX.get(id)?.task.kind === "theory") { setOverlay({ type: "gates", id, x, y }); return; }
     award(id, x, y);
   };
 
@@ -235,7 +237,7 @@ export default function App() {
       if (e.key === "Escape" || e.key.toLowerCase() === "p") { e.preventDefault(); pause(); return; }
       if (e.key === "ArrowLeft") { e.preventDefault(); goDay(save.day - 1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); goDay(save.day + 1); }
-      else if (e.key >= "1" && e.key <= "8") { setSid(SUBJECTS[Number(e.key) - 1].id); sfx("tap"); }
+      else if (e.key >= "1" && e.key <= "8") { const selected = activeSubjects(save.day)[Number(e.key) - 1]; if (selected) { setSid(selected.id); sfx("tap"); } }
       else if (e.key === "f" || e.key === "F") { vigilRef.current?.toggle(); sfx("tap"); }
     };
     window.addEventListener("keydown", onKey);
@@ -257,8 +259,8 @@ export default function App() {
             onRecords={() => { setOverlay({ type: "records" }); sfx("tap"); }}
           />
           <main className="relative z-10 mx-auto max-w-[1500px] px-3 sm:px-5 py-4 grid gap-3 lg:grid-cols-[248px_minmax(0,1fr)_330px] items-start">
-            <SectorRail save={save} d={d} activeSid={sid} onSelect={(s) => { setSid(s); sfx("tap"); }} />
-            <TaskBoard key={`${sid}:${save.day}:${boardKey}`} save={save} d={d} subject={subject} dispatch={dispatch} onGrade={id => setOverlay({ type: "gates", id, x: innerWidth / 2, y: innerHeight / 2 })} onToggle={(i, _kind, x, y) => toggleTask(i, x, y)} />
+            <SectorRail save={save} d={d} activeSid={activeSid} onSelect={(s) => { setSid(s); sfx("tap"); }} />
+            <TaskBoard key={`${activeSid}:${save.day}:${boardKey}`} save={save} d={d} subject={subject} dispatch={dispatch} onGrade={id => setOverlay({ type: "gates", id, x: innerWidth / 2, y: innerHeight / 2 })} onToggle={(i, _kind, x, y) => toggleTask(i, x, y)} />
             <Side save={save} d={d} onTriage={toggleTriage} onVigil={onVigil} vigilRef={vigilRef} />
           </main>
           <footer className="relative z-10 pb-10 pt-4 text-center px-4">

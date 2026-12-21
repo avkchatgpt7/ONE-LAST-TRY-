@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { ArcReactor } from "./Art";
 import { Icon } from "./Icons";
-import { dateOf, NIGHTS, SUBJECTS } from "../data";
+import { activeSubjects, dateOf, NIGHTS } from "../data";
 import type { Derived, Save } from "../game/logic";
 import watch from "../assets/kurukshetra-command.webp";
 import brain from "../assets/neuro.webp";
@@ -10,14 +10,24 @@ import bacteria from "../assets/micro.webp";
 import book from "../assets/bg.webp";
 import heart from "../assets/organs.webp";
 
-const art = [skeleton, heart, brain, bacteria, book, skeleton, bacteria, book];
-const scope = ["Theory / practical dissection / pin identification", "Theory / practical dissection / histology slides", "Theory / pathways / specimen identification", "Theory / laboratory practicals", "Grammar / vocabulary / medical speaking", "MCQs / calculations / public health", "Formulas / calculations / interpretation", "Principles / cases / ethical reasoning"];
+const art: Record<string, string> = { anat: skeleton, organs: heart, neuro: brain, micro: bacteria, bg: book, social: skeleton, stats: bacteria, ethics: book };
+const scope: Record<string, string> = {
+  anat: "Theory / practical dissection / pin identification",
+  organs: "Theory / practical dissection / histology slides",
+  neuro: "Theory / pathways / specimen identification",
+  micro: "Theory / laboratory practicals",
+  bg: "Grammar / vocabulary / medical speaking",
+  social: "MCQs / calculations / public health",
+  stats: "Formulas / calculations / interpretation",
+  ethics: "Principles / cases / ethical reasoning",
+};
 export type HomePanel = "map" | "records" | "briefing" | "install";
 type Props = { save: Save; d: Derived; onStart: (day?: number, sid?: string) => void; onPanel: (panel: HomePanel) => void; onMute: () => void };
 
 export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
   const number = (n: number) => String(n).padStart(2, "0");
   const resume = d.doneCount > 0 || save.vigil > 0;
+  const visibleSubjects = activeSubjects(save.day);
   return (
     <div className="command-home">
       <header className="home-header">
@@ -56,16 +66,16 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
         <section className="dossier-area home-width" id="dossiers" aria-labelledby="dossiers-title">
           <div className="section-heading">
             <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />50 days. Eight subjects. Every main learning objective has its own quest.</p></div>
-            <span className="section-meta"><Icon name="layers" size={15} />08 SUBJECTS</span>
+            <span className="section-meta"><Icon name="layers" size={15} />{number(visibleSubjects.length)} ACTIVE SUBJECTS</span>
           </div>
           <div className="dossier-grid">
-            {SUBJECTS.map((subject, i) => {
+            {visibleSubjects.map((subject, i) => {
               const total = d.sector[subject.id].reduce((a, v) => a + v.total, 0);
               const done = d.sector[subject.id].reduce((a, v) => a + v.done, 0);
               return <button key={subject.id} className="dossier-button" onClick={() => onStart(save.day, subject.id)} aria-label={`Open ${subject.name} dossier`} style={{ "--sector-color": subject.hue, "--entry-delay": `${85 + i * 45}ms` } as CSSProperties}>
                 <div className="dossier-top"><span><i />SECTOR {number(i + 1)}</span><Icon name="diagonal" size={14} /></div>
-                <div className={`specimen-art specimen-${subject.id}`}><div className="specimen-grid"/><img src={art[i]} alt="" /></div>
-                <div className="dossier-copy"><p className="dossier-code">{subject.code}</p><h3>{subject.name}</h3><p className="dossier-scope">{scope[i]}</p></div>
+                <div className={`specimen-art specimen-${subject.id}`}><div className="specimen-grid"/><img src={art[subject.id]} alt="" /></div>
+                <div className="dossier-copy"><p className="dossier-code">{subject.code}</p><h3>{subject.name}</h3><p className="dossier-scope">{scope[subject.id]}</p></div>
                 <span className="dossier-track"><span style={{ width: `${done / total * 100}%` }} /></span>
               </button>;
             })}

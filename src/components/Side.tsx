@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type MutableRefObject } from "react";
 import { ArcReactor as Bat, CheckIcon, Chevron, Ring } from "./Art";
-import { NIGHT_BONUS, QUOTES, SUBJECTS, TRIAGE, STREAK_STEP, recallAssessment } from "../data";
+import { activeSubjects, NIGHT_BONUS, QUOTES, TRIAGE, STREAK_STEP, recallAssessment } from "../data";
 import type { Derived, Save } from "../game/logic";
 
 function NightCard({ save, d }: { save: Save; d: Derived }) {
@@ -24,7 +24,7 @@ function NightCard({ save, d }: { save: Save; d: Derived }) {
         </div>
       </div>
       <div className="mt-3 flex gap-1">
-        {SUBJECTS.map(s => {
+        {activeSubjects(day).map(s => {
           const sec = d.sector[s.id][day - 1];
           return (
             <div key={s.id} className="h-1.5 flex-1 bg-abyss/80" title={`${s.name} ${sec.done}/${sec.total}`}>

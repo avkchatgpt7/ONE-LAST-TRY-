@@ -3,6 +3,8 @@ import type { Kind, Subject } from "./types";
 
 export * from "./types";
 export const SUBJECTS = RAW as unknown as Subject[];
+/** Subjects with scheduled quests on the selected campaign day. */
+export const activeSubjects = (day: number) => SUBJECTS.filter(subject => (subject.days[day - 1]?.tasks.length ?? 0) > 0);
 export const NIGHTS = 50;
 export const START = new Date(2026, 11, 21);
 export const dateOf = (day: number) => new Date(2026, 11, 20 + day);

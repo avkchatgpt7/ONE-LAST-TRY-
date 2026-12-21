@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type Dispatch } from "react";
 import { ArcReactor as Bat, CheckIcon, Ring } from "./Art";
-import { KIND_LABEL, SUBJECTS, loadTone, taskId, type Kind, type Subject, type Task } from "../data";
+import { activeSubjects, KIND_LABEL, loadTone, taskId, type Kind, type Subject, type Task } from "../data";
 import { dueGates, gateColour, taskBaseXp, type Action, type Completion, type Derived, type Save } from "../game/logic";
 import { DayBriefing, RevisionQueue } from "./StudyTools";
 import { Icon } from "./Icons";
@@ -26,7 +26,7 @@ export function SectorRail({ save, d, activeSid, onSelect }: {
   }, [activeSid]);
   return (
     <nav ref={nav} aria-label="Sectors" className="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible -mx-3 px-3 lg:mx-0 lg:px-0 pb-1 lg:pb-0 lg:sticky lg:top-[76px]">
-      {SUBJECTS.map((s, i) => {
+      {activeSubjects(save.day).map((s, i) => {
         const sec = d.sector[s.id][save.day - 1];
         const active = s.id === activeSid;
         return (

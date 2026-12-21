@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { SUBJECTS, NIGHTS, TOTAL_TASKS, TASK_INDEX, TRIAGE, dateOf, campaignClock, taskId } from "../src/data";
+import { activeSubjects, SUBJECTS, NIGHTS, TOTAL_TASKS, TASK_INDEX, TRIAGE, dateOf, campaignClock, taskId } from "../src/data";
 import { derive, freshSave, reducer, dueGates, gateColour, taskBaseXp, type Save } from "../src/game/logic";
 
 const windows: Record<string, [number, number]> = {
@@ -13,6 +13,11 @@ assert.equal(campaignClock(new Date(2026, 11, 21)).night, 1);
 assert.equal(campaignClock(new Date(2027, 1, 8)).night, 50);
 assert.equal(campaignClock(new Date(2027, 1, 9)).phase, "post");
 assert.equal(TRIAGE.length, 0, "recall is represented by explicit source-plan quests, not generic filler tasks");
+for (let day = 1; day <= NIGHTS; day++) {
+  const visible = activeSubjects(day);
+  assert.deepEqual(visible.map(s => s.id), SUBJECTS.filter(s => s.days[day - 1].tasks.length > 0).map(s => s.id));
+  assert.ok(visible.length >= 3 && visible.length <= 6, `visible subject count on day ${day}`);
+}
 
 const ids = new Set<string>();
 for (const s of SUBJECTS) {

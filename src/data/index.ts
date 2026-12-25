@@ -5,13 +5,13 @@ export * from "./types";
 export const SUBJECTS = RAW as unknown as Subject[];
 /** Subjects with scheduled quests on the selected campaign day. */
 export const activeSubjects = (day: number) => SUBJECTS.filter(subject => (subject.days[day - 1]?.tasks.length ?? 0) > 0);
-export const NIGHTS = 50;
-export const START = new Date(2026, 11, 21);
-export const dateOf = (day: number) => new Date(2026, 11, 20 + day);
+export const NIGHTS = 46;
+export const START = new Date(2026, 11, 25);
+export const dateOf = (day: number) => new Date(START.getFullYear(), START.getMonth(), START.getDate() + day - 1);
 export const fmtDate = (d: Date) => d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }).toUpperCase().replace(/,/g, "");
 export function campaignClock(now = new Date()) {
   const a = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  const diff = Math.round((a - Date.UTC(2026, 11, 21)) / 86400000) + 1;
+  const diff = Math.round((a - Date.UTC(2026, 11, 25)) / 86400000) + 1;
   return { night: Math.min(NIGHTS, Math.max(1, diff)), phase: diff < 1 ? "pre" : diff > NIGHTS ? "post" : "live", tminus: 1 - diff };
 }
 export const XP: Record<Kind, number> = { theory: 100, practical: 150, lab: 150, slide: 80, exam: 250, drill: 90 };

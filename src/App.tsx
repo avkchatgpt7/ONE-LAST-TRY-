@@ -265,7 +265,7 @@ export default function App() {
           </main>
           <footer className="relative z-10 pb-10 pt-4 text-center px-4">
             <p className="font-tech text-[9px] tracking-[0.24em] text-dim/70 leading-relaxed">
-              ONE LAST TRY / 21 DEC 2026 - 08 FEB 2027 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
+              ONE LAST TRY / 25 DEC 2026 - 08 FEB 2027 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
             </p>
           </footer>
         </div>
@@ -296,7 +296,7 @@ export default function App() {
       <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2" style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}>
         {counselOpen && <div className="w-[min(330px,calc(100vw-32px))] hud-card border border-amberx/50 bg-[#10141b]/95 p-4 shadow-2xl">
           <p className="font-tech text-[10px] tracking-[0.2em] text-amberx">KRISHNA'S COUNSEL / FIELD GUIDANCE</p>
-          <p className="mt-2 text-sm leading-relaxed text-steel">Arjuna, do not fight all fifty days at once. Face the next duty with a steady mind.</p>
+          <p className="mt-2 text-sm leading-relaxed text-steel">Arjuna, do not fight all forty-six days at once. Face the next duty with a steady mind.</p>
           <ol className="mt-3 space-y-2 text-xs leading-relaxed text-steel/90 list-decimal pl-4">
             <li>Pause and take five slow breaths.</li>
             <li>Choose one main quest. Give it twenty focused minutes.</li>

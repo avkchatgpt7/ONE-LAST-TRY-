@@ -21,9 +21,9 @@ export interface Save {
   records: { best: number; nights: NightRecord[]; campaigns: number };
 }
 
-export const SAVE_KEY = "jarvis-operation-kurukshetra-20261221-50d-v1";
+export const SAVE_KEY = "jarvis-operation-kurukshetra-20261225-46d-v1";
 export function freshSave(campaigns = 1): Save {
-  return { v: 7, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
+  return { v: 8, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
 }
 const validCompletion = (c: Completion) => c && Number.isFinite(c.at) && Number.isFinite(c.xp) && c.xp >= 0;
 export function migrateLegacy(old: Save): Save {
@@ -58,7 +58,7 @@ export function loadSave(): Save {
     const raw = localStorage.getItem(SAVE_KEY);
     if (raw) {
       const s = JSON.parse(raw) as Save;
-      if (s && s.v === 7 && s.done) {
+      if (s && s.v === 8 && s.done) {
         const done = Object.fromEntries(Object.entries(s.done).filter(([id, c]) => validCompletion(c) && TASK_INDEX.has(id)));
         return { ...freshSave(), ...s, done, notes: Array.isArray(s.notes) ? s.notes : [], gates: s.gates || {}, day: Math.min(NIGHTS, Math.max(1, Math.floor(s.day) || 1)), records: { ...freshSave().records, ...s.records } };
       }

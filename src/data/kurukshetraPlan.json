@@ -13649,31 +13649,121 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryo… Theory: BLOCK 1 T1. The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryotes. Bacteria: general characteristics. T2. Morphology and structure of bacteria. Ribosomes. Nucleoid. Cytoplasmic membrane. T3. Cell wall. Peptidoglycan. Special components of the cell wall in Gram-positive and Gram-negative bacteria. P1. Microscopic observation of bacteria in unstained conditions. P2. Microscopic observation of bacteria in stained preparations: Loeffler's methylene blue and Gram stain",
+            "title": "T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryotes. Bacteria: general characteristics",
             "kind": "theory",
             "ref": "MICRO-1",
-            "guide": "T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryo… Theory: BLOCK 1 T1. The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryotes. Bacteria: general characteristics. T2. Morphology and structure of bacteria. Ribosomes. Nucleoid. Cytoplasmic membrane. T3. Cell wall. Peptidoglycan. Special components of the cell wall in Gram-positive and Gram-negative bacteria. P1. Microscopic observation of bacteria in unstained conditions. P2. Microscopic observation of bacteria in stained preparations: Loeffler's methylene blue and Gram stain",
-            "id": "MICRO-1-theory-t1-the-science-of-microbiology-basic-groups-of-microorg",
+            "guide": "T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryotes. Bacteria: general characteristics",
+            "id": "MICRO-1-theory-t1-the-science-of-microbiology-basic-groups-of-mic",
             "sourceRefs": [
               "MICRO-1"
             ]
           },
           {
-            "title": "T4 — Capsule, glycocalyx, slime. Flagella. Pili. Endospores. P3. Microscopic observation of bacteria in stained pre… Theory: BLOCK 2 T4. Capsule, glycocalyx, slime. Flagella. Pili. Endospores. P3. Microscopic observation of bacteria in stained preparations: acid-fast stain (Ziehl- Neelsen stain) and staining procedures for spores. T5. Taxonomy of bacteria. Approaches to taxonomy. Classification. Nomenclature. T6. Classification of medically important bacteria. T7. The growth and reproduction of bacteria. Growth cycle",
+            "title": "T2 — Morphology and structure of bacteria. Ribosomes. Nucleoid. Cytoplasmic membrane",
             "kind": "theory",
             "ref": "MICRO-1",
-            "guide": "T4 — Capsule, glycocalyx, slime. Flagella. Pili. Endospores. P3. Microscopic observation of bacteria in stained pre… Theory: BLOCK 2 T4. Capsule, glycocalyx, slime. Flagella. Pili. Endospores. P3. Microscopic observation of bacteria in stained preparations: acid-fast stain (Ziehl- Neelsen stain) and staining procedures for spores. T5. Taxonomy of bacteria. Approaches to taxonomy. Classification. Nomenclature. T6. Classification of medically important bacteria. T7. The growth and reproduction of bacteria. Growth cycle",
-            "id": "MICRO-1-theory-t4-capsule-glycocalyx-slime-flagella-pili-endospores-p3",
+            "guide": "T2 — Morphology and structure of bacteria. Ribosomes. Nucleoid. Cytoplasmic membrane",
+            "id": "MICRO-1-theory-t2-morphology-and-structure-of-bacteria-ribosomes-",
             "sourceRefs": [
               "MICRO-1"
             ]
           },
           {
-            "title": "T13 — Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; fact… Theory: BLOCK 3 T13. Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; factors for escaping host defenses, invasion, toxins. T14. Infection. Stages of a typical acute infectious disease. Types of bacterial infections. \"Koch's postulates\"",
+            "title": "T3 — Cell wall. Peptidoglycan. Special components of the cell wall in Gram-positive and Gram-negative bacteria",
             "kind": "theory",
             "ref": "MICRO-1",
-            "guide": "T13 — Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; fact… Theory: BLOCK 3 T13. Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; factors for escaping host defenses, invasion, toxins. T14. Infection. Stages of a typical acute infectious disease. Types of bacterial infections. \"Koch's postulates\"",
-            "id": "MICRO-1-theory-t13-pathogenesis-of-bacterial-infections-virulence-fact",
+            "guide": "T3 — Cell wall. Peptidoglycan. Special components of the cell wall in Gram-positive and Gram-negative bacteria",
+            "id": "MICRO-1-theory-t3-cell-wall-peptidoglycan-special-components-of-t",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "P1 — Microscopic observation of bacteria in unstained conditions",
+            "kind": "practical",
+            "ref": "MICRO-1",
+            "guide": "P1 — Microscopic observation of bacteria in unstained conditions",
+            "id": "MICRO-1-practical-p1-microscopic-observation-of-bacteria-in-unstaine",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "P2 — Microscopic observation of bacteria in stained preparations: Loeffler's methylene blue and Gram stain T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryo… Theory: BLOCK 1",
+            "kind": "practical",
+            "ref": "MICRO-1",
+            "guide": "P2 — Microscopic observation of bacteria in stained preparations: Loeffler's methylene blue and Gram stain T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryo… Theory: BLOCK 1",
+            "id": "MICRO-1-practical-p2-microscopic-observation-of-bacteria-in-stained-",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "P3 — Microscopic observation of bacteria in stained pre… Theory: BLOCK 2",
+            "kind": "practical",
+            "ref": "MICRO-1",
+            "guide": "P3 — Microscopic observation of bacteria in stained pre… Theory: BLOCK 2",
+            "id": "MICRO-1-practical-p3-microscopic-observation-of-bacteria-in-stained-",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "T4 — Capsule, glycocalyx, slime. Flagella. Pili. Endospores",
+            "kind": "theory",
+            "ref": "MICRO-1",
+            "guide": "T4 — Capsule, glycocalyx, slime. Flagella. Pili. Endospores",
+            "id": "MICRO-1-theory-t4-capsule-glycocalyx-slime-flagella-pili-endospor",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "T5 — Taxonomy of bacteria. Approaches to taxonomy. Classification. Nomenclature",
+            "kind": "theory",
+            "ref": "MICRO-1",
+            "guide": "T5 — Taxonomy of bacteria. Approaches to taxonomy. Classification. Nomenclature",
+            "id": "MICRO-1-theory-t5-taxonomy-of-bacteria-approaches-to-taxonomy-cla",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "T6 — Classification of medically important bacteria",
+            "kind": "theory",
+            "ref": "MICRO-1",
+            "guide": "T6 — Classification of medically important bacteria",
+            "id": "MICRO-1-theory-t6-classification-of-medically-important-bacteria",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "T7 — The growth and reproduction of bacteria. Growth cycle T4 — Capsule, glycocalyx, slime. Flagella. Pili. Endospores",
+            "kind": "theory",
+            "ref": "MICRO-1",
+            "guide": "T7 — The growth and reproduction of bacteria. Growth cycle T4 — Capsule, glycocalyx, slime. Flagella. Pili. Endospores",
+            "id": "MICRO-1-theory-t7-the-growth-and-reproduction-of-bacteria-growth-",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "T13 — Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; factors for escaping host defenses, invasion, toxins",
+            "kind": "theory",
+            "ref": "MICRO-1",
+            "guide": "T13 — Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; factors for escaping host defenses, invasion, toxins",
+            "id": "MICRO-1-theory-t13-pathogenesis-of-bacterial-infections-virulence",
+            "sourceRefs": [
+              "MICRO-1"
+            ]
+          },
+          {
+            "title": "T14 — Infection. Stages of a typical acute infectious disease. Types of bacterial infections. \"Koch's postulates\" T13 — Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; fact… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-1",
+            "guide": "T14 — Infection. Stages of a typical acute infectious disease. Types of bacterial infections. \"Koch's postulates\" T13 — Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; fact… Theory: BLOCK 3",
+            "id": "MICRO-1-theory-t14-infection-stages-of-a-typical-acute-infectious",
             "sourceRefs": [
               "MICRO-1"
             ]
@@ -13683,7 +13773,7 @@
             "kind": "drill",
             "ref": "MICRO-1",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-1-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-1-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-1"
             ]
@@ -13701,31 +13791,111 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T8 — Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation. T9. A… Theory: BLOCK 1 T8. Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation. T9. Aerobic and anaerobic bacteria. Biosynthetic pathways. Synthesis of peptidoglycan. P4. Cultivation and isolation of bacteria in vitro. Culture media. Methods for aerobic and anaerobic cultivation",
+            "title": "T9 — A… Theory: BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-2",
-            "guide": "T8 — Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation. T9. A… Theory: BLOCK 1 T8. Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation. T9. Aerobic and anaerobic bacteria. Biosynthetic pathways. Synthesis of peptidoglycan. P4. Cultivation and isolation of bacteria in vitro. Culture media. Methods for aerobic and anaerobic cultivation",
-            "id": "MICRO-2-theory-t8-bacterial-metabolism-heterotrophic-bacteria-glucose-",
+            "guide": "T9 — A… Theory: BLOCK 1",
+            "id": "MICRO-2-theory-t9-a-theory-block-1",
             "sourceRefs": [
               "MICRO-2"
             ]
           },
           {
-            "title": "P5 — Conventional methods for biochemical identification of bacteria. P6. Rapid biochemical tests for identificatio… Theory: BLOCK 2 P5. Conventional methods for biochemical identification of bacteria. P6. Rapid biochemical tests for identification of bacteria. P10. Disinfection and sterilization",
+            "title": "T8 — Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation",
+            "kind": "theory",
+            "ref": "MICRO-2",
+            "guide": "T8 — Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation",
+            "id": "MICRO-2-theory-t8-bacterial-metabolism-heterotrophic-bacteria-glu",
+            "sourceRefs": [
+              "MICRO-2"
+            ]
+          },
+          {
+            "title": "P4 — Cultivation and isolation of bacteria in vitro. Culture media. Methods for aerobic and anaerobic cultivation T8 — Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation",
             "kind": "practical",
             "ref": "MICRO-2",
-            "guide": "P5 — Conventional methods for biochemical identification of bacteria. P6. Rapid biochemical tests for identificatio… Theory: BLOCK 2 P5. Conventional methods for biochemical identification of bacteria. P6. Rapid biochemical tests for identification of bacteria. P10. Disinfection and sterilization",
-            "id": "MICRO-2-practical-p5-conventional-methods-for-biochemical-identification-",
+            "guide": "P4 — Cultivation and isolation of bacteria in vitro. Culture media. Methods for aerobic and anaerobic cultivation T8 — Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation",
+            "id": "MICRO-2-practical-p4-cultivation-and-isolation-of-bacteria-in-vitro-",
             "sourceRefs": [
               "MICRO-2"
             ]
           },
           {
-            "title": "T10 — Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons. T11. Bacterial mutations. Tr… Theory: BLOCK 3 T10. Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons. T11. Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation. T12. Transduction. Transformation. T24. Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis. T25. Beta-lactam antibiotics",
+            "title": "P6 — Rapid biochemical tests for identificatio… Theory: BLOCK 2",
+            "kind": "practical",
+            "ref": "MICRO-2",
+            "guide": "P6 — Rapid biochemical tests for identificatio… Theory: BLOCK 2",
+            "id": "MICRO-2-practical-p6-rapid-biochemical-tests-for-identificatio-theor",
+            "sourceRefs": [
+              "MICRO-2"
+            ]
+          },
+          {
+            "title": "P5 — Conventional methods for biochemical identification of bacteria",
+            "kind": "practical",
+            "ref": "MICRO-2",
+            "guide": "P5 — Conventional methods for biochemical identification of bacteria",
+            "id": "MICRO-2-practical-p5-conventional-methods-for-biochemical-identifica",
+            "sourceRefs": [
+              "MICRO-2"
+            ]
+          },
+          {
+            "title": "P10 — Disinfection and sterilization P5 — Conventional methods for biochemical identification of bacteria",
+            "kind": "practical",
+            "ref": "MICRO-2",
+            "guide": "P10 — Disinfection and sterilization P5 — Conventional methods for biochemical identification of bacteria",
+            "id": "MICRO-2-practical-p10-disinfection-and-sterilization-p5-conventional",
+            "sourceRefs": [
+              "MICRO-2"
+            ]
+          },
+          {
+            "title": "T11 — Bacterial mutations. Tr… Theory: BLOCK 3",
             "kind": "theory",
             "ref": "MICRO-2",
-            "guide": "T10 — Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons. T11. Bacterial mutations. Tr… Theory: BLOCK 3 T10. Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons. T11. Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation. T12. Transduction. Transformation. T24. Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis. T25. Beta-lactam antibiotics",
-            "id": "MICRO-2-theory-t10-microbial-genetics-bacterial-chromosome-plasmids-ba",
+            "guide": "T11 — Bacterial mutations. Tr… Theory: BLOCK 3",
+            "id": "MICRO-2-theory-t11-bacterial-mutations-tr-theory-block-3",
+            "sourceRefs": [
+              "MICRO-2"
+            ]
+          },
+          {
+            "title": "T10 — Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons",
+            "kind": "theory",
+            "ref": "MICRO-2",
+            "guide": "T10 — Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons",
+            "id": "MICRO-2-theory-t10-microbial-genetics-bacterial-chromosome-plasmi",
+            "sourceRefs": [
+              "MICRO-2"
+            ]
+          },
+          {
+            "title": "T12 — Transduction. Transformation",
+            "kind": "theory",
+            "ref": "MICRO-2",
+            "guide": "T12 — Transduction. Transformation",
+            "id": "MICRO-2-theory-t12-transduction-transformation",
+            "sourceRefs": [
+              "MICRO-2"
+            ]
+          },
+          {
+            "title": "T24 — Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis",
+            "kind": "theory",
+            "ref": "MICRO-2",
+            "guide": "T24 — Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis",
+            "id": "MICRO-2-theory-t24-antimicrobial-chemotherapy-desired-properties-",
+            "sourceRefs": [
+              "MICRO-2"
+            ]
+          },
+          {
+            "title": "T25 — Beta-lactam antibiotics T10 — Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons",
+            "kind": "theory",
+            "ref": "MICRO-2",
+            "guide": "T25 — Beta-lactam antibiotics T10 — Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons",
+            "id": "MICRO-2-theory-t25-beta-lactam-antibiotics-t10-microbial-genetics",
             "sourceRefs": [
               "MICRO-2"
             ]
@@ -13735,7 +13905,7 @@
             "kind": "drill",
             "ref": "MICRO-2",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-2-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-2-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-2"
             ]
@@ -13753,31 +13923,111 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complemen… Theory: WARM-UP: recall Day 2 and Day 1. BLOCK 1 T15. Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons. T16. Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis. T17. Normal microbial flora of the human body",
+            "title": "T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons",
             "kind": "theory",
             "ref": "MICRO-3",
-            "guide": "T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complemen… Theory: WARM-UP: recall Day 2 and Day 1. BLOCK 1 T15. Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons. T16. Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis. T17. Normal microbial flora of the human body",
-            "id": "MICRO-3-theory-t15-nonspecific-host-defenses-physical-barriers-humoral",
+            "guide": "T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons",
+            "id": "MICRO-3-theory-t15-nonspecific-host-defenses-physical-barriers-hu",
             "sourceRefs": [
               "MICRO-3"
             ]
           },
           {
-            "title": "T26 — Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes. T27. Inhibitors of protein synthesis… Theory: BLOCK 2 T26. Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes. T27. Inhibitors of protein synthesis. Inhibitors of 50S subunit of ribosomes. T28. Inhibitors of nucleic acid synthesis. T29. Cell membrane inhibitors. Drugs with antibacterial and antifungal activity",
+            "title": "T16 — Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis",
             "kind": "theory",
             "ref": "MICRO-3",
-            "guide": "T26 — Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes. T27. Inhibitors of protein synthesis… Theory: BLOCK 2 T26. Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes. T27. Inhibitors of protein synthesis. Inhibitors of 50S subunit of ribosomes. T28. Inhibitors of nucleic acid synthesis. T29. Cell membrane inhibitors. Drugs with antibacterial and antifungal activity",
-            "id": "MICRO-3-theory-t26-inhibitors-of-protein-synthesis-inhibitors-of-30s-s",
+            "guide": "T16 — Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis",
+            "id": "MICRO-3-theory-t16-cell-factors-of-nonspecific-defenses-phagocyte",
             "sourceRefs": [
               "MICRO-3"
             ]
           },
           {
-            "title": "T30 — Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance. T31… Theory: BLOCK 3 T30. Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance. T31. Antibiotic use. Factors for selection of antimicrobial drugs for therapy. Antimicrobial combinations. Prophylaxis with antimicrobial agents. P8. Methods for testing antimicrobial susceptibility. Bacterial broth dilution method. P9. Methods for testing antimicrobial susceptibility. Bacterial disk diffusion method",
+            "title": "T17 — Normal microbial flora of the human body T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complemen… Theory: WARM-UP: recall Day 2 and Day 1. BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-3",
-            "guide": "T30 — Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance. T31… Theory: BLOCK 3 T30. Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance. T31. Antibiotic use. Factors for selection of antimicrobial drugs for therapy. Antimicrobial combinations. Prophylaxis with antimicrobial agents. P8. Methods for testing antimicrobial susceptibility. Bacterial broth dilution method. P9. Methods for testing antimicrobial susceptibility. Bacterial disk diffusion method",
-            "id": "MICRO-3-theory-t30-resistance-to-antimicrobial-drugs-basic-mechanisms-",
+            "guide": "T17 — Normal microbial flora of the human body T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complemen… Theory: WARM-UP: recall Day 2 and Day 1. BLOCK 1",
+            "id": "MICRO-3-theory-t17-normal-microbial-flora-of-the-human-body-t15-n",
+            "sourceRefs": [
+              "MICRO-3"
+            ]
+          },
+          {
+            "title": "T27 — Inhibitors of protein synthesis… Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-3",
+            "guide": "T27 — Inhibitors of protein synthesis… Theory: BLOCK 2",
+            "id": "MICRO-3-theory-t27-inhibitors-of-protein-synthesis-theory-block-2",
+            "sourceRefs": [
+              "MICRO-3"
+            ]
+          },
+          {
+            "title": "T26 — Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes",
+            "kind": "theory",
+            "ref": "MICRO-3",
+            "guide": "T26 — Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes",
+            "id": "MICRO-3-theory-t26-inhibitors-of-protein-synthesis-inhibitors-of-",
+            "sourceRefs": [
+              "MICRO-3"
+            ]
+          },
+          {
+            "title": "T28 — Inhibitors of nucleic acid synthesis",
+            "kind": "theory",
+            "ref": "MICRO-3",
+            "guide": "T28 — Inhibitors of nucleic acid synthesis",
+            "id": "MICRO-3-theory-t28-inhibitors-of-nucleic-acid-synthesis",
+            "sourceRefs": [
+              "MICRO-3"
+            ]
+          },
+          {
+            "title": "T29 — Cell membrane inhibitors. Drugs with antibacterial and antifungal activity T26 — Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes",
+            "kind": "theory",
+            "ref": "MICRO-3",
+            "guide": "T29 — Cell membrane inhibitors. Drugs with antibacterial and antifungal activity T26 — Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes",
+            "id": "MICRO-3-theory-t29-cell-membrane-inhibitors-drugs-with-antibacter",
+            "sourceRefs": [
+              "MICRO-3"
+            ]
+          },
+          {
+            "title": "T30 — Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance",
+            "kind": "theory",
+            "ref": "MICRO-3",
+            "guide": "T30 — Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance",
+            "id": "MICRO-3-theory-t30-resistance-to-antimicrobial-drugs-basic-mechan",
+            "sourceRefs": [
+              "MICRO-3"
+            ]
+          },
+          {
+            "title": "T31 — Antibiotic use. Factors for selection of antimicrobial drugs for therapy. Antimicrobial combinations. Prophylaxis with antimicrobial agents",
+            "kind": "theory",
+            "ref": "MICRO-3",
+            "guide": "T31 — Antibiotic use. Factors for selection of antimicrobial drugs for therapy. Antimicrobial combinations. Prophylaxis with antimicrobial agents",
+            "id": "MICRO-3-theory-t31-antibiotic-use-factors-for-selection-of-antimi",
+            "sourceRefs": [
+              "MICRO-3"
+            ]
+          },
+          {
+            "title": "P8 — Methods for testing antimicrobial susceptibility. Bacterial broth dilution method",
+            "kind": "practical",
+            "ref": "MICRO-3",
+            "guide": "P8 — Methods for testing antimicrobial susceptibility. Bacterial broth dilution method",
+            "id": "MICRO-3-practical-p8-methods-for-testing-antimicrobial-susceptibilit",
+            "sourceRefs": [
+              "MICRO-3"
+            ]
+          },
+          {
+            "title": "P9 — Methods for testing antimicrobial susceptibility. Bacterial disk diffusion method T30 — Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance. T31… Theory: BLOCK 3",
+            "kind": "practical",
+            "ref": "MICRO-3",
+            "guide": "P9 — Methods for testing antimicrobial susceptibility. Bacterial disk diffusion method T30 — Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance. T31… Theory: BLOCK 3",
+            "id": "MICRO-3-practical-p9-methods-for-testing-antimicrobial-susceptibilit",
             "sourceRefs": [
               "MICRO-3"
             ]
@@ -13787,7 +14037,7 @@
             "kind": "drill",
             "ref": "MICRO-3",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-3-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-3-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-3"
             ]
@@ -13805,31 +14055,71 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T18 — Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis o… Theory: BLOCK 1 T18. Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis of the immune system. T19. Humoral immunity. Antibodies",
+            "title": "T18 — Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis of the immune system",
             "kind": "theory",
             "ref": "MICRO-4",
-            "guide": "T18 — Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis o… Theory: BLOCK 1 T18. Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis of the immune system. T19. Humoral immunity. Antibodies",
-            "id": "MICRO-4-theory-t18-specific-immunity-active-and-passive-acquired-immun",
+            "guide": "T18 — Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis of the immune system",
+            "id": "MICRO-4-theory-t18-specific-immunity-active-and-passive-acquired-",
             "sourceRefs": [
               "MICRO-4"
             ]
           },
           {
-            "title": "T20 — Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses. T21. Hypersensitivity.… Theory: BLOCK 2 T20. Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses. T21. Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity. T22. Immune-complex hypersensitivity. Delayed (cell-mediated) hypersensitivity",
+            "title": "T19 — Humoral immunity. Antibodies T18 — Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis o… Theory: BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-4",
-            "guide": "T20 — Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses. T21. Hypersensitivity.… Theory: BLOCK 2 T20. Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses. T21. Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity. T22. Immune-complex hypersensitivity. Delayed (cell-mediated) hypersensitivity",
-            "id": "MICRO-4-theory-t20-cell-mediated-immunity-immune-responses-innate-resp",
+            "guide": "T19 — Humoral immunity. Antibodies T18 — Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis o… Theory: BLOCK 1",
+            "id": "MICRO-4-theory-t19-humoral-immunity-antibodies-t18-specific-immun",
             "sourceRefs": [
               "MICRO-4"
             ]
           },
           {
-            "title": "T23 — Immunoprophylaxis and immunotherapy of infectious diseases. P7. Immunological methods for diagnosis of infect… Theory: BLOCK 3 T23. Immunoprophylaxis and immunotherapy of infectious diseases. P7. Immunological methods for diagnosis of infectious diseases. Diagnostic agglutination reactions",
+            "title": "T21 — Hypersensitivity.… Theory: BLOCK 2",
             "kind": "theory",
             "ref": "MICRO-4",
-            "guide": "T23 — Immunoprophylaxis and immunotherapy of infectious diseases. P7. Immunological methods for diagnosis of infect… Theory: BLOCK 3 T23. Immunoprophylaxis and immunotherapy of infectious diseases. P7. Immunological methods for diagnosis of infectious diseases. Diagnostic agglutination reactions",
-            "id": "MICRO-4-theory-t23-immunoprophylaxis-and-immunotherapy-of-infectious-d",
+            "guide": "T21 — Hypersensitivity.… Theory: BLOCK 2",
+            "id": "MICRO-4-theory-t21-hypersensitivity-theory-block-2",
+            "sourceRefs": [
+              "MICRO-4"
+            ]
+          },
+          {
+            "title": "T20 — Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses",
+            "kind": "theory",
+            "ref": "MICRO-4",
+            "guide": "T20 — Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses",
+            "id": "MICRO-4-theory-t20-cell-mediated-immunity-immune-responses-innate",
+            "sourceRefs": [
+              "MICRO-4"
+            ]
+          },
+          {
+            "title": "T22 — Immune-complex hypersensitivity. Delayed (cell-mediated) hypersensitivity T20 — Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses",
+            "kind": "theory",
+            "ref": "MICRO-4",
+            "guide": "T22 — Immune-complex hypersensitivity. Delayed (cell-mediated) hypersensitivity T20 — Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses",
+            "id": "MICRO-4-theory-t22-immune-complex-hypersensitivity-delayed-cell-m",
+            "sourceRefs": [
+              "MICRO-4"
+            ]
+          },
+          {
+            "title": "P7 — Immunological methods for diagnosis of infect… Theory: BLOCK 3",
+            "kind": "practical",
+            "ref": "MICRO-4",
+            "guide": "P7 — Immunological methods for diagnosis of infect… Theory: BLOCK 3",
+            "id": "MICRO-4-practical-p7-immunological-methods-for-diagnosis-of-infect-t",
+            "sourceRefs": [
+              "MICRO-4"
+            ]
+          },
+          {
+            "title": "T23 — Immunoprophylaxis and immunotherapy of infectious diseases",
+            "kind": "theory",
+            "ref": "MICRO-4",
+            "guide": "T23 — Immunoprophylaxis and immunotherapy of infectious diseases",
+            "id": "MICRO-4-theory-t23-immunoprophylaxis-and-immunotherapy-of-infecti",
             "sourceRefs": [
               "MICRO-4"
             ]
@@ -13839,7 +14129,7 @@
             "kind": "drill",
             "ref": "MICRO-4",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-4-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-4-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-4"
             ]
@@ -13857,31 +14147,91 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T32 — Genus Staphylococcus. S. aureus. CoNS. P11. Microbiological diagnosis of infections due to staphylococci. Theory: BLOCK 1 T32. Genus Staphylococcus. S. aureus. CoNS. P11. Microbiological diagnosis of infections due to staphylococci",
-            "kind": "theory",
+            "title": "P11 — Microbiological diagnosis of infections due to staphylococci. Theory: BLOCK 1",
+            "kind": "practical",
             "ref": "MICRO-5",
-            "guide": "T32 — Genus Staphylococcus. S. aureus. CoNS. P11. Microbiological diagnosis of infections due to staphylococci. Theory: BLOCK 1 T32. Genus Staphylococcus. S. aureus. CoNS. P11. Microbiological diagnosis of infections due to staphylococci",
-            "id": "MICRO-5-theory-t32-genus-staphylococcus-s-aureus-cons-p11-microbiologi",
+            "guide": "P11 — Microbiological diagnosis of infections due to staphylococci. Theory: BLOCK 1",
+            "id": "MICRO-5-practical-p11-microbiological-diagnosis-of-infections-due-to",
             "sourceRefs": [
               "MICRO-5"
             ]
           },
           {
-            "title": "T33 — Genus Streptococcus. S. pyogenes. T34. Genus Streptococcus. S. agalactiae. Viridans streptococci. P12. Microb… Theory: BLOCK 2 T33. Genus Streptococcus. S. pyogenes. T34. Genus Streptococcus. S. agalactiae. Viridans streptococci. P12. Microbiological diagnosis of infections due to β-hemolytic streptococci",
+            "title": "T32 — Genus Staphylococcus. S. aureus. CoNS",
             "kind": "theory",
             "ref": "MICRO-5",
-            "guide": "T33 — Genus Streptococcus. S. pyogenes. T34. Genus Streptococcus. S. agalactiae. Viridans streptococci. P12. Microb… Theory: BLOCK 2 T33. Genus Streptococcus. S. pyogenes. T34. Genus Streptococcus. S. agalactiae. Viridans streptococci. P12. Microbiological diagnosis of infections due to β-hemolytic streptococci",
-            "id": "MICRO-5-theory-t33-genus-streptococcus-s-pyogenes-t34-genus-streptococ",
+            "guide": "T32 — Genus Staphylococcus. S. aureus. CoNS",
+            "id": "MICRO-5-theory-t32-genus-staphylococcus-s-aureus-cons",
             "sourceRefs": [
               "MICRO-5"
             ]
           },
           {
-            "title": "T35 — Genus Streptococcus. S. pneumoniae. T36. Genus Enterococcus. P13. Microbiological diagnosis of infections due… Theory: BLOCK 3 T35. Genus Streptococcus. S. pneumoniae. T36. Genus Enterococcus. P13. Microbiological diagnosis of infections due to S. pneumoniae. P14. Microbiological diagnosis of infections due to viridans streptococci and enterococci",
+            "title": "T34 — Genus Streptococcus. S. agalactiae. Viridans streptococci",
             "kind": "theory",
             "ref": "MICRO-5",
-            "guide": "T35 — Genus Streptococcus. S. pneumoniae. T36. Genus Enterococcus. P13. Microbiological diagnosis of infections due… Theory: BLOCK 3 T35. Genus Streptococcus. S. pneumoniae. T36. Genus Enterococcus. P13. Microbiological diagnosis of infections due to S. pneumoniae. P14. Microbiological diagnosis of infections due to viridans streptococci and enterococci",
-            "id": "MICRO-5-theory-t35-genus-streptococcus-s-pneumoniae-t36-genus-enteroco",
+            "guide": "T34 — Genus Streptococcus. S. agalactiae. Viridans streptococci",
+            "id": "MICRO-5-theory-t34-genus-streptococcus-s-agalactiae-viridans-stre",
+            "sourceRefs": [
+              "MICRO-5"
+            ]
+          },
+          {
+            "title": "P12 — Microb… Theory: BLOCK 2",
+            "kind": "practical",
+            "ref": "MICRO-5",
+            "guide": "P12 — Microb… Theory: BLOCK 2",
+            "id": "MICRO-5-practical-p12-microb-theory-block-2",
+            "sourceRefs": [
+              "MICRO-5"
+            ]
+          },
+          {
+            "title": "T33 — Genus Streptococcus. S. pyogenes",
+            "kind": "theory",
+            "ref": "MICRO-5",
+            "guide": "T33 — Genus Streptococcus. S. pyogenes",
+            "id": "MICRO-5-theory-t33-genus-streptococcus-s-pyogenes",
+            "sourceRefs": [
+              "MICRO-5"
+            ]
+          },
+          {
+            "title": "T36 — Genus Enterococcus",
+            "kind": "theory",
+            "ref": "MICRO-5",
+            "guide": "T36 — Genus Enterococcus",
+            "id": "MICRO-5-theory-t36-genus-enterococcus",
+            "sourceRefs": [
+              "MICRO-5"
+            ]
+          },
+          {
+            "title": "P13 — Microbiological diagnosis of infections due… Theory: BLOCK 3",
+            "kind": "practical",
+            "ref": "MICRO-5",
+            "guide": "P13 — Microbiological diagnosis of infections due… Theory: BLOCK 3",
+            "id": "MICRO-5-practical-p13-microbiological-diagnosis-of-infections-due-th",
+            "sourceRefs": [
+              "MICRO-5"
+            ]
+          },
+          {
+            "title": "T35 — Genus Streptococcus. S. pneumoniae",
+            "kind": "theory",
+            "ref": "MICRO-5",
+            "guide": "T35 — Genus Streptococcus. S. pneumoniae",
+            "id": "MICRO-5-theory-t35-genus-streptococcus-s-pneumoniae",
+            "sourceRefs": [
+              "MICRO-5"
+            ]
+          },
+          {
+            "title": "P14 — Microbiological diagnosis of infections due to viridans streptococci and enterococci T35 — Genus Streptococcus. S. pneumoniae",
+            "kind": "practical",
+            "ref": "MICRO-5",
+            "guide": "P14 — Microbiological diagnosis of infections due to viridans streptococci and enterococci T35 — Genus Streptococcus. S. pneumoniae",
+            "id": "MICRO-5-practical-p14-microbiological-diagnosis-of-infections-due-to",
             "sourceRefs": [
               "MICRO-5"
             ]
@@ -13891,7 +14241,7 @@
             "kind": "drill",
             "ref": "MICRO-5",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-5-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-5-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-5"
             ]
@@ -13909,31 +14259,111 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T37 — Genus Neisseria. N. gonorrhoeae. T38. Genus Neisseria. N. meningitidis. P19. Microbiological diagnosis of inf… Theory: BLOCK 1 T37. Genus Neisseria. N. gonorrhoeae. T38. Genus Neisseria. N. meningitidis. P19. Microbiological diagnosis of infections due to N. meningitidis. P20. Microbiological diagnosis of infections due to N. gonorrhoeae",
+            "title": "T38 — Genus Neisseria. N. meningitidis",
             "kind": "theory",
             "ref": "MICRO-6",
-            "guide": "T37 — Genus Neisseria. N. gonorrhoeae. T38. Genus Neisseria. N. meningitidis. P19. Microbiological diagnosis of inf… Theory: BLOCK 1 T37. Genus Neisseria. N. gonorrhoeae. T38. Genus Neisseria. N. meningitidis. P19. Microbiological diagnosis of infections due to N. meningitidis. P20. Microbiological diagnosis of infections due to N. gonorrhoeae",
-            "id": "MICRO-6-theory-t37-genus-neisseria-n-gonorrhoeae-t38-genus-neisseria-n",
+            "guide": "T38 — Genus Neisseria. N. meningitidis",
+            "id": "MICRO-6-theory-t38-genus-neisseria-n-meningitidis",
             "sourceRefs": [
               "MICRO-6"
             ]
           },
           {
-            "title": "T51 — Genus Haemophilus. H. influenzae. P21. Microbiological diagnosis of infections due to H. influenzae. T53. Gen… Theory: BLOCK 2 T51. Genus Haemophilus. H. influenzae. P21. Microbiological diagnosis of infections due to H. influenzae. T53. Genus Bordetella. B. pertussis. P17. Microbiological diagnosis of whooping cough",
-            "kind": "theory",
+            "title": "P19 — Microbiological diagnosis of inf… Theory: BLOCK 1",
+            "kind": "practical",
             "ref": "MICRO-6",
-            "guide": "T51 — Genus Haemophilus. H. influenzae. P21. Microbiological diagnosis of infections due to H. influenzae. T53. Gen… Theory: BLOCK 2 T51. Genus Haemophilus. H. influenzae. P21. Microbiological diagnosis of infections due to H. influenzae. T53. Genus Bordetella. B. pertussis. P17. Microbiological diagnosis of whooping cough",
-            "id": "MICRO-6-theory-t51-genus-haemophilus-h-influenzae-p21-microbiological-",
+            "guide": "P19 — Microbiological diagnosis of inf… Theory: BLOCK 1",
+            "id": "MICRO-6-practical-p19-microbiological-diagnosis-of-inf-theory-block-",
             "sourceRefs": [
               "MICRO-6"
             ]
           },
           {
-            "title": "T52 — Genus Legionella. L. pneumophila. T56. Genus Listeria. L. monocytogenes. P18. Microbiological diagnosis of in… Theory: BLOCK 3 T52. Genus Legionella. L. pneumophila. T56. Genus Listeria. L. monocytogenes. P18. Microbiological diagnosis of infections due to L. monocytogenes. CLOSING TASK: build a meningitis comparison table (S. pneumoniae, N. meningitidis, H. influenzae, S. agalactiae, Listeria: Gram picture, culture, CSF findings, vaccine, drug)",
+            "title": "T37 — Genus Neisseria. N. gonorrhoeae",
             "kind": "theory",
             "ref": "MICRO-6",
-            "guide": "T52 — Genus Legionella. L. pneumophila. T56. Genus Listeria. L. monocytogenes. P18. Microbiological diagnosis of in… Theory: BLOCK 3 T52. Genus Legionella. L. pneumophila. T56. Genus Listeria. L. monocytogenes. P18. Microbiological diagnosis of infections due to L. monocytogenes. CLOSING TASK: build a meningitis comparison table (S. pneumoniae, N. meningitidis, H. influenzae, S. agalactiae, Listeria: Gram picture, culture, CSF findings, vaccine, drug)",
-            "id": "MICRO-6-theory-t52-genus-legionella-l-pneumophila-t56-genus-listeria-l",
+            "guide": "T37 — Genus Neisseria. N. gonorrhoeae",
+            "id": "MICRO-6-theory-t37-genus-neisseria-n-gonorrhoeae",
+            "sourceRefs": [
+              "MICRO-6"
+            ]
+          },
+          {
+            "title": "P20 — Microbiological diagnosis of infections due to N. gonorrhoeae T37 — Genus Neisseria. N. gonorrhoeae",
+            "kind": "practical",
+            "ref": "MICRO-6",
+            "guide": "P20 — Microbiological diagnosis of infections due to N. gonorrhoeae T37 — Genus Neisseria. N. gonorrhoeae",
+            "id": "MICRO-6-practical-p20-microbiological-diagnosis-of-infections-due-to",
+            "sourceRefs": [
+              "MICRO-6"
+            ]
+          },
+          {
+            "title": "P21 — Microbiological diagnosis of infections due to H. influenzae",
+            "kind": "practical",
+            "ref": "MICRO-6",
+            "guide": "P21 — Microbiological diagnosis of infections due to H. influenzae",
+            "id": "MICRO-6-practical-p21-microbiological-diagnosis-of-infections-due-to",
+            "sourceRefs": [
+              "MICRO-6"
+            ]
+          },
+          {
+            "title": "T53 — Gen… Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-6",
+            "guide": "T53 — Gen… Theory: BLOCK 2",
+            "id": "MICRO-6-theory-t53-gen-theory-block-2",
+            "sourceRefs": [
+              "MICRO-6"
+            ]
+          },
+          {
+            "title": "T51 — Genus Haemophilus. H. influenzae",
+            "kind": "theory",
+            "ref": "MICRO-6",
+            "guide": "T51 — Genus Haemophilus. H. influenzae",
+            "id": "MICRO-6-theory-t51-genus-haemophilus-h-influenzae",
+            "sourceRefs": [
+              "MICRO-6"
+            ]
+          },
+          {
+            "title": "P17 — Microbiological diagnosis of whooping cough T51 — Genus Haemophilus. H. influenzae",
+            "kind": "practical",
+            "ref": "MICRO-6",
+            "guide": "P17 — Microbiological diagnosis of whooping cough T51 — Genus Haemophilus. H. influenzae",
+            "id": "MICRO-6-practical-p17-microbiological-diagnosis-of-whooping-cough-t5",
+            "sourceRefs": [
+              "MICRO-6"
+            ]
+          },
+          {
+            "title": "T56 — Genus Listeria. L. monocytogenes",
+            "kind": "theory",
+            "ref": "MICRO-6",
+            "guide": "T56 — Genus Listeria. L. monocytogenes",
+            "id": "MICRO-6-theory-t56-genus-listeria-l-monocytogenes",
+            "sourceRefs": [
+              "MICRO-6"
+            ]
+          },
+          {
+            "title": "P18 — Microbiological diagnosis of in… Theory: BLOCK 3",
+            "kind": "practical",
+            "ref": "MICRO-6",
+            "guide": "P18 — Microbiological diagnosis of in… Theory: BLOCK 3",
+            "id": "MICRO-6-practical-p18-microbiological-diagnosis-of-in-theory-block-3",
+            "sourceRefs": [
+              "MICRO-6"
+            ]
+          },
+          {
+            "title": "T52 — Genus Legionella. L. pneumophila",
+            "kind": "theory",
+            "ref": "MICRO-6",
+            "guide": "T52 — Genus Legionella. L. pneumophila",
+            "id": "MICRO-6-theory-t52-genus-legionella-l-pneumophila",
             "sourceRefs": [
               "MICRO-6"
             ]
@@ -13943,7 +14373,7 @@
             "kind": "drill",
             "ref": "MICRO-6",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-6-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-6-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-6"
             ]
@@ -13961,31 +14391,101 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T55 — Genus Corynebacterium. C. diphtheriae. P16. Microbiological diagnosis of dip… Theory: WARM-UP: recall Day 6 and Day 4. BLOCK 1 T55. Genus Corynebacterium. C. diphtheriae. P16. Microbiological diagnosis of diphtheria. T60. Genus Bacillus. B. anthracis. B. cereus. P15. Microbiological diagnosis of anthrax",
-            "kind": "theory",
+            "title": "P16 — Microbiological diagnosis of dip… Theory: WARM-UP: recall Day 6 and Day 4. BLOCK 1",
+            "kind": "practical",
             "ref": "MICRO-7",
-            "guide": "T55 — Genus Corynebacterium. C. diphtheriae. P16. Microbiological diagnosis of dip… Theory: WARM-UP: recall Day 6 and Day 4. BLOCK 1 T55. Genus Corynebacterium. C. diphtheriae. P16. Microbiological diagnosis of diphtheria. T60. Genus Bacillus. B. anthracis. B. cereus. P15. Microbiological diagnosis of anthrax",
-            "id": "MICRO-7-theory-t55-genus-corynebacterium-c-diphtheriae-p16-microbiolog",
+            "guide": "P16 — Microbiological diagnosis of dip… Theory: WARM-UP: recall Day 6 and Day 4. BLOCK 1",
+            "id": "MICRO-7-practical-p16-microbiological-diagnosis-of-dip-theory-warm-u",
             "sourceRefs": [
               "MICRO-7"
             ]
           },
           {
-            "title": "T54 — Genus Brucella. T61. Genus Clostridium. C. perfringens and other histotoxic clostridia. P28. Microbiological… Theory: BLOCK 2 T54. Genus Brucella. T61. Genus Clostridium. C. perfringens and other histotoxic clostridia. P28. Microbiological diagnosis of infections due to C. perfringens",
+            "title": "T55 — Genus Corynebacterium. C. diphtheriae",
             "kind": "theory",
             "ref": "MICRO-7",
-            "guide": "T54 — Genus Brucella. T61. Genus Clostridium. C. perfringens and other histotoxic clostridia. P28. Microbiological… Theory: BLOCK 2 T54. Genus Brucella. T61. Genus Clostridium. C. perfringens and other histotoxic clostridia. P28. Microbiological diagnosis of infections due to C. perfringens",
-            "id": "MICRO-7-theory-t54-genus-brucella-t61-genus-clostridium-c-perfringens-",
+            "guide": "T55 — Genus Corynebacterium. C. diphtheriae",
+            "id": "MICRO-7-theory-t55-genus-corynebacterium-c-diphtheriae",
             "sourceRefs": [
               "MICRO-7"
             ]
           },
           {
-            "title": "T62 — Genus Clostridium. C. tetani. T63. Genus Clostridium. C. botulinum. T64. Genus Clostridium. C. difficile. Theory: BLOCK 3 T62. Genus Clostridium. C. tetani. T63. Genus Clostridium. C. botulinum. T64. Genus Clostridium. C. difficile",
+            "title": "T60 — Genus Bacillus. B. anthracis. B. cereus",
             "kind": "theory",
             "ref": "MICRO-7",
-            "guide": "T62 — Genus Clostridium. C. tetani. T63. Genus Clostridium. C. botulinum. T64. Genus Clostridium. C. difficile. Theory: BLOCK 3 T62. Genus Clostridium. C. tetani. T63. Genus Clostridium. C. botulinum. T64. Genus Clostridium. C. difficile",
-            "id": "MICRO-7-theory-t62-genus-clostridium-c-tetani-t63-genus-clostridium-c-",
+            "guide": "T60 — Genus Bacillus. B. anthracis. B. cereus",
+            "id": "MICRO-7-theory-t60-genus-bacillus-b-anthracis-b-cereus",
+            "sourceRefs": [
+              "MICRO-7"
+            ]
+          },
+          {
+            "title": "P15 — Microbiological diagnosis of anthrax T55 — Genus Corynebacterium. C. diphtheriae",
+            "kind": "practical",
+            "ref": "MICRO-7",
+            "guide": "P15 — Microbiological diagnosis of anthrax T55 — Genus Corynebacterium. C. diphtheriae",
+            "id": "MICRO-7-practical-p15-microbiological-diagnosis-of-anthrax-t55-genus",
+            "sourceRefs": [
+              "MICRO-7"
+            ]
+          },
+          {
+            "title": "T61 — Genus Clostridium. C. perfringens and other histotoxic clostridia",
+            "kind": "theory",
+            "ref": "MICRO-7",
+            "guide": "T61 — Genus Clostridium. C. perfringens and other histotoxic clostridia",
+            "id": "MICRO-7-theory-t61-genus-clostridium-c-perfringens-and-other-hist",
+            "sourceRefs": [
+              "MICRO-7"
+            ]
+          },
+          {
+            "title": "P28 — Microbiological… Theory: BLOCK 2",
+            "kind": "practical",
+            "ref": "MICRO-7",
+            "guide": "P28 — Microbiological… Theory: BLOCK 2",
+            "id": "MICRO-7-practical-p28-microbiological-theory-block-2",
+            "sourceRefs": [
+              "MICRO-7"
+            ]
+          },
+          {
+            "title": "T54 — Genus Brucella",
+            "kind": "theory",
+            "ref": "MICRO-7",
+            "guide": "T54 — Genus Brucella",
+            "id": "MICRO-7-theory-t54-genus-brucella",
+            "sourceRefs": [
+              "MICRO-7"
+            ]
+          },
+          {
+            "title": "T63 — Genus Clostridium. C. botulinum",
+            "kind": "theory",
+            "ref": "MICRO-7",
+            "guide": "T63 — Genus Clostridium. C. botulinum",
+            "id": "MICRO-7-theory-t63-genus-clostridium-c-botulinum",
+            "sourceRefs": [
+              "MICRO-7"
+            ]
+          },
+          {
+            "title": "T64 — Genus Clostridium. C. difficile. Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-7",
+            "guide": "T64 — Genus Clostridium. C. difficile. Theory: BLOCK 3",
+            "id": "MICRO-7-theory-t64-genus-clostridium-c-difficile-theory-block-3",
+            "sourceRefs": [
+              "MICRO-7"
+            ]
+          },
+          {
+            "title": "T62 — Genus Clostridium. C. tetani",
+            "kind": "theory",
+            "ref": "MICRO-7",
+            "guide": "T62 — Genus Clostridium. C. tetani",
+            "id": "MICRO-7-theory-t62-genus-clostridium-c-tetani",
             "sourceRefs": [
               "MICRO-7"
             ]
@@ -13995,7 +14495,7 @@
             "kind": "drill",
             "ref": "MICRO-7",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-7-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-7-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-7"
             ]
@@ -14013,31 +14513,101 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T39 — Order Enterobacterales – general characteristics. T40. Genus Escherichia. P25. Microbiological diagnosis of i… Theory: BLOCK 1 T39. Order Enterobacterales – general characteristics. T40. Genus Escherichia. P25. Microbiological diagnosis of infections due to E. coli",
+            "title": "T40 — Genus Escherichia",
             "kind": "theory",
             "ref": "MICRO-8",
-            "guide": "T39 — Order Enterobacterales – general characteristics. T40. Genus Escherichia. P25. Microbiological diagnosis of i… Theory: BLOCK 1 T39. Order Enterobacterales – general characteristics. T40. Genus Escherichia. P25. Microbiological diagnosis of infections due to E. coli",
-            "id": "MICRO-8-theory-t39-order-enterobacterales-general-characteristics-t40-",
+            "guide": "T40 — Genus Escherichia",
+            "id": "MICRO-8-theory-t40-genus-escherichia",
             "sourceRefs": [
               "MICRO-8"
             ]
           },
           {
-            "title": "T41 — Genus Shigella. P22. Microbiological diagnosis of shigellosis. T42. Genus Salmonella. Theory: BLOCK 2 T41. Genus Shigella. P22. Microbiological diagnosis of shigellosis. T42. Genus Salmonella",
-            "kind": "theory",
-            "ref": "MICRO-8",
-            "guide": "T41 — Genus Shigella. P22. Microbiological diagnosis of shigellosis. T42. Genus Salmonella. Theory: BLOCK 2 T41. Genus Shigella. P22. Microbiological diagnosis of shigellosis. T42. Genus Salmonella",
-            "id": "MICRO-8-theory-t41-genus-shigella-p22-microbiological-diagnosis-of-shi",
-            "sourceRefs": [
-              "MICRO-8"
-            ]
-          },
-          {
-            "title": "P23 — Microbiological diagnosis of typhoid fever. P24. Microbiological diagnosis of enterocolitis due to Salmonella… Theory: BLOCK 3 P23. Microbiological diagnosis of typhoid fever. P24. Microbiological diagnosis of enterocolitis due to Salmonella spp. T43. Klebsiella-Enterobacter-Serratia group. T44. Proteus-Providencia-Morganella group. EVENING: write a lactose, H2S, motility, urease and indole table for the whole family. 15 MCQs. LINK: this uses the Day 2 biochemistry directly",
+            "title": "P25 — Microbiological diagnosis of i… Theory: BLOCK 1",
             "kind": "practical",
             "ref": "MICRO-8",
-            "guide": "P23 — Microbiological diagnosis of typhoid fever. P24. Microbiological diagnosis of enterocolitis due to Salmonella… Theory: BLOCK 3 P23. Microbiological diagnosis of typhoid fever. P24. Microbiological diagnosis of enterocolitis due to Salmonella spp. T43. Klebsiella-Enterobacter-Serratia group. T44. Proteus-Providencia-Morganella group. EVENING: write a lactose, H2S, motility, urease and indole table for the whole family. 15 MCQs. LINK: this uses the Day 2 biochemistry directly",
-            "id": "MICRO-8-practical-p23-microbiological-diagnosis-of-typhoid-fever-p24-micr",
+            "guide": "P25 — Microbiological diagnosis of i… Theory: BLOCK 1",
+            "id": "MICRO-8-practical-p25-microbiological-diagnosis-of-i-theory-block-1",
+            "sourceRefs": [
+              "MICRO-8"
+            ]
+          },
+          {
+            "title": "T39 — Order Enterobacterales – general characteristics",
+            "kind": "theory",
+            "ref": "MICRO-8",
+            "guide": "T39 — Order Enterobacterales – general characteristics",
+            "id": "MICRO-8-theory-t39-order-enterobacterales-general-characteristics",
+            "sourceRefs": [
+              "MICRO-8"
+            ]
+          },
+          {
+            "title": "P22 — Microbiological diagnosis of shigellosis",
+            "kind": "practical",
+            "ref": "MICRO-8",
+            "guide": "P22 — Microbiological diagnosis of shigellosis",
+            "id": "MICRO-8-practical-p22-microbiological-diagnosis-of-shigellosis",
+            "sourceRefs": [
+              "MICRO-8"
+            ]
+          },
+          {
+            "title": "T42 — Genus Salmonella. Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-8",
+            "guide": "T42 — Genus Salmonella. Theory: BLOCK 2",
+            "id": "MICRO-8-theory-t42-genus-salmonella-theory-block-2",
+            "sourceRefs": [
+              "MICRO-8"
+            ]
+          },
+          {
+            "title": "T41 — Genus Shigella",
+            "kind": "theory",
+            "ref": "MICRO-8",
+            "guide": "T41 — Genus Shigella",
+            "id": "MICRO-8-theory-t41-genus-shigella",
+            "sourceRefs": [
+              "MICRO-8"
+            ]
+          },
+          {
+            "title": "P24 — Microbiological diagnosis of enterocolitis due to Salmonella… Theory: BLOCK 3",
+            "kind": "practical",
+            "ref": "MICRO-8",
+            "guide": "P24 — Microbiological diagnosis of enterocolitis due to Salmonella… Theory: BLOCK 3",
+            "id": "MICRO-8-practical-p24-microbiological-diagnosis-of-enterocolitis-due",
+            "sourceRefs": [
+              "MICRO-8"
+            ]
+          },
+          {
+            "title": "P23 — Microbiological diagnosis of typhoid fever",
+            "kind": "practical",
+            "ref": "MICRO-8",
+            "guide": "P23 — Microbiological diagnosis of typhoid fever",
+            "id": "MICRO-8-practical-p23-microbiological-diagnosis-of-typhoid-fever",
+            "sourceRefs": [
+              "MICRO-8"
+            ]
+          },
+          {
+            "title": "T43 — Klebsiella-Enterobacter-Serratia group",
+            "kind": "theory",
+            "ref": "MICRO-8",
+            "guide": "T43 — Klebsiella-Enterobacter-Serratia group",
+            "id": "MICRO-8-theory-t43-klebsiella-enterobacter-serratia-group",
+            "sourceRefs": [
+              "MICRO-8"
+            ]
+          },
+          {
+            "title": "T44 — Proteus-Providencia-Morganella group. EVENING: write a lactose, H2S, motility, urease and indole table for the whole family. 15 MCQs. LINK: this uses the Day 2 biochemistry directly P23 — Microbiological diagnosis of typhoid fever",
+            "kind": "theory",
+            "ref": "MICRO-8",
+            "guide": "T44 — Proteus-Providencia-Morganella group. EVENING: write a lactose, H2S, motility, urease and indole table for the whole family. 15 MCQs. LINK: this uses the Day 2 biochemistry directly P23 — Microbiological diagnosis of typhoid fever",
+            "id": "MICRO-8-theory-t44-proteus-providencia-morganella-group-evening-w",
             "sourceRefs": [
               "MICRO-8"
             ]
@@ -14047,7 +14617,7 @@
             "kind": "drill",
             "ref": "MICRO-8",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-8-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-8-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-8"
             ]
@@ -14065,31 +14635,91 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T45 — Genus Yersinia. Y. enterocolitica. T46. Genus Yersinia. Y. pestis. (Compare both Yersinia in one table.) Theory: BLOCK 1 T45. Genus Yersinia. Y. enterocolitica. T46. Genus Yersinia. Y. pestis. (Compare both Yersinia in one table",
+            "title": "T46 — Genus Yersinia. Y. pestis. (Compare both Yersinia in one table.) Theory: BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-9",
-            "guide": "T45 — Genus Yersinia. Y. enterocolitica. T46. Genus Yersinia. Y. pestis. (Compare both Yersinia in one table.) Theory: BLOCK 1 T45. Genus Yersinia. Y. enterocolitica. T46. Genus Yersinia. Y. pestis. (Compare both Yersinia in one table",
-            "id": "MICRO-9-theory-t45-genus-yersinia-y-enterocolitica-t46-genus-yersinia-",
+            "guide": "T46 — Genus Yersinia. Y. pestis. (Compare both Yersinia in one table.) Theory: BLOCK 1",
+            "id": "MICRO-9-theory-t46-genus-yersinia-y-pestis-compare-both-yersinia-",
             "sourceRefs": [
               "MICRO-9"
             ]
           },
           {
-            "title": "T47 — Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios. P26. Microbiological diagnosis of cholera.… Theory: BLOCK 2 T47. Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios. P26. Microbiological diagnosis of cholera. T48. Genus Campylobacter. T49. Genus Helicobacter. H. pylori",
+            "title": "T45 — Genus Yersinia. Y. enterocolitica",
             "kind": "theory",
             "ref": "MICRO-9",
-            "guide": "T47 — Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios. P26. Microbiological diagnosis of cholera.… Theory: BLOCK 2 T47. Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios. P26. Microbiological diagnosis of cholera. T48. Genus Campylobacter. T49. Genus Helicobacter. H. pylori",
-            "id": "MICRO-9-theory-t47-genus-vibrio-v-cholerae-v-parahaemolyticus-and-othe",
+            "guide": "T45 — Genus Yersinia. Y. enterocolitica",
+            "id": "MICRO-9-theory-t45-genus-yersinia-y-enterocolitica",
             "sourceRefs": [
               "MICRO-9"
             ]
           },
           {
-            "title": "T50 — Genus Pseudomonas and other Gram-negative nonfermentors. P27. Microbiological diagnosis of infections due to… Theory: BLOCK 3 T50. Genus Pseudomonas and other Gram-negative nonfermentors. P27. Microbiological diagnosis of infections due to P. aeruginosa. T97. Microbiological diagnosis of gastrointestinal tract infections",
+            "title": "P26 — Microbiological diagnosis of cholera.… Theory: BLOCK 2",
+            "kind": "practical",
+            "ref": "MICRO-9",
+            "guide": "P26 — Microbiological diagnosis of cholera.… Theory: BLOCK 2",
+            "id": "MICRO-9-practical-p26-microbiological-diagnosis-of-cholera-theory-bl",
+            "sourceRefs": [
+              "MICRO-9"
+            ]
+          },
+          {
+            "title": "T47 — Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios",
             "kind": "theory",
             "ref": "MICRO-9",
-            "guide": "T50 — Genus Pseudomonas and other Gram-negative nonfermentors. P27. Microbiological diagnosis of infections due to… Theory: BLOCK 3 T50. Genus Pseudomonas and other Gram-negative nonfermentors. P27. Microbiological diagnosis of infections due to P. aeruginosa. T97. Microbiological diagnosis of gastrointestinal tract infections",
-            "id": "MICRO-9-theory-t50-genus-pseudomonas-and-other-gram-negative-nonfermen",
+            "guide": "T47 — Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios",
+            "id": "MICRO-9-theory-t47-genus-vibrio-v-cholerae-v-parahaemolyticus-and",
+            "sourceRefs": [
+              "MICRO-9"
+            ]
+          },
+          {
+            "title": "T48 — Genus Campylobacter",
+            "kind": "theory",
+            "ref": "MICRO-9",
+            "guide": "T48 — Genus Campylobacter",
+            "id": "MICRO-9-theory-t48-genus-campylobacter",
+            "sourceRefs": [
+              "MICRO-9"
+            ]
+          },
+          {
+            "title": "T49 — Genus Helicobacter. H. pylori T47 — Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios",
+            "kind": "theory",
+            "ref": "MICRO-9",
+            "guide": "T49 — Genus Helicobacter. H. pylori T47 — Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios",
+            "id": "MICRO-9-theory-t49-genus-helicobacter-h-pylori-t47-genus-vibrio-v",
+            "sourceRefs": [
+              "MICRO-9"
+            ]
+          },
+          {
+            "title": "P27 — Microbiological diagnosis of infections due to… Theory: BLOCK 3",
+            "kind": "practical",
+            "ref": "MICRO-9",
+            "guide": "P27 — Microbiological diagnosis of infections due to… Theory: BLOCK 3",
+            "id": "MICRO-9-practical-p27-microbiological-diagnosis-of-infections-due-to",
+            "sourceRefs": [
+              "MICRO-9"
+            ]
+          },
+          {
+            "title": "T50 — Genus Pseudomonas and other Gram-negative nonfermentors",
+            "kind": "theory",
+            "ref": "MICRO-9",
+            "guide": "T50 — Genus Pseudomonas and other Gram-negative nonfermentors",
+            "id": "MICRO-9-theory-t50-genus-pseudomonas-and-other-gram-negative-nonf",
+            "sourceRefs": [
+              "MICRO-9"
+            ]
+          },
+          {
+            "title": "T97 — Microbiological diagnosis of gastrointestinal tract infections T50 — Genus Pseudomonas and other Gram-negative nonfermentors",
+            "kind": "theory",
+            "ref": "MICRO-9",
+            "guide": "T97 — Microbiological diagnosis of gastrointestinal tract infections T50 — Genus Pseudomonas and other Gram-negative nonfermentors",
+            "id": "MICRO-9-theory-t97-microbiological-diagnosis-of-gastrointestinal-",
             "sourceRefs": [
               "MICRO-9"
             ]
@@ -14099,7 +14729,7 @@
             "kind": "drill",
             "ref": "MICRO-9",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-9-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-9-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-9"
             ]
@@ -14117,31 +14747,81 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T57 — Genus Mycobacterium. M. tuberculosis. P29. Microbiological diagnosis of tuberculosis. Theory: BLOCK 1 T57. Genus Mycobacterium. M. tuberculosis. P29. Microbiological diagnosis of tuberculosis",
-            "kind": "theory",
+            "title": "P29 — Microbiological diagnosis of tuberculosis. Theory: BLOCK 1",
+            "kind": "practical",
             "ref": "MICRO-10",
-            "guide": "T57 — Genus Mycobacterium. M. tuberculosis. P29. Microbiological diagnosis of tuberculosis. Theory: BLOCK 1 T57. Genus Mycobacterium. M. tuberculosis. P29. Microbiological diagnosis of tuberculosis",
-            "id": "MICRO-10-theory-t57-genus-mycobacterium-m-tuberculosis-p29-microbiologi",
+            "guide": "P29 — Microbiological diagnosis of tuberculosis. Theory: BLOCK 1",
+            "id": "MICRO-10-practical-p29-microbiological-diagnosis-of-tuberculosis-theo",
             "sourceRefs": [
               "MICRO-10"
             ]
           },
           {
-            "title": "T58 — Genus Mycobacterium. Atypical mycobacteria. T59. Genus Mycobacterium. M. leprae. T70. Fungi: general characte… Theory: BLOCK 2 T58. Genus Mycobacterium. Atypical mycobacteria. T59. Genus Mycobacterium. M. leprae. T70. Fungi: general characteristics. Medically important fungi",
+            "title": "T57 — Genus Mycobacterium. M. tuberculosis",
             "kind": "theory",
             "ref": "MICRO-10",
-            "guide": "T58 — Genus Mycobacterium. Atypical mycobacteria. T59. Genus Mycobacterium. M. leprae. T70. Fungi: general characte… Theory: BLOCK 2 T58. Genus Mycobacterium. Atypical mycobacteria. T59. Genus Mycobacterium. M. leprae. T70. Fungi: general characteristics. Medically important fungi",
-            "id": "MICRO-10-theory-t58-genus-mycobacterium-atypical-mycobacteria-t59-genus",
+            "guide": "T57 — Genus Mycobacterium. M. tuberculosis",
+            "id": "MICRO-10-theory-t57-genus-mycobacterium-m-tuberculosis",
             "sourceRefs": [
               "MICRO-10"
             ]
           },
           {
-            "title": "T71 — Genus Candida. P30. Microbiological diagnosis of infections due to Candida spp. T94. Microbiological diagnosi… Theory: BLOCK 3 T71. Genus Candida. P30. Microbiological diagnosis of infections due to Candida spp. T94. Microbiological diagnosis of respiratory tract infections",
+            "title": "T59 — Genus Mycobacterium. M. leprae",
             "kind": "theory",
             "ref": "MICRO-10",
-            "guide": "T71 — Genus Candida. P30. Microbiological diagnosis of infections due to Candida spp. T94. Microbiological diagnosi… Theory: BLOCK 3 T71. Genus Candida. P30. Microbiological diagnosis of infections due to Candida spp. T94. Microbiological diagnosis of respiratory tract infections",
-            "id": "MICRO-10-theory-t71-genus-candida-p30-microbiological-diagnosis-of-infe",
+            "guide": "T59 — Genus Mycobacterium. M. leprae",
+            "id": "MICRO-10-theory-t59-genus-mycobacterium-m-leprae",
+            "sourceRefs": [
+              "MICRO-10"
+            ]
+          },
+          {
+            "title": "T70 — Fungi: general characte… Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-10",
+            "guide": "T70 — Fungi: general characte… Theory: BLOCK 2",
+            "id": "MICRO-10-theory-t70-fungi-general-characte-theory-block-2",
+            "sourceRefs": [
+              "MICRO-10"
+            ]
+          },
+          {
+            "title": "T58 — Genus Mycobacterium. Atypical mycobacteria",
+            "kind": "theory",
+            "ref": "MICRO-10",
+            "guide": "T58 — Genus Mycobacterium. Atypical mycobacteria",
+            "id": "MICRO-10-theory-t58-genus-mycobacterium-atypical-mycobacteria",
+            "sourceRefs": [
+              "MICRO-10"
+            ]
+          },
+          {
+            "title": "P30 — Microbiological diagnosis of infections due to Candida spp",
+            "kind": "practical",
+            "ref": "MICRO-10",
+            "guide": "P30 — Microbiological diagnosis of infections due to Candida spp",
+            "id": "MICRO-10-practical-p30-microbiological-diagnosis-of-infections-due-to",
+            "sourceRefs": [
+              "MICRO-10"
+            ]
+          },
+          {
+            "title": "T94 — Microbiological diagnosi… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-10",
+            "guide": "T94 — Microbiological diagnosi… Theory: BLOCK 3",
+            "id": "MICRO-10-theory-t94-microbiological-diagnosi-theory-block-3",
+            "sourceRefs": [
+              "MICRO-10"
+            ]
+          },
+          {
+            "title": "T71 — Genus Candida",
+            "kind": "theory",
+            "ref": "MICRO-10",
+            "guide": "T71 — Genus Candida",
+            "id": "MICRO-10-theory-t71-genus-candida",
             "sourceRefs": [
               "MICRO-10"
             ]
@@ -14151,7 +14831,7 @@
             "kind": "drill",
             "ref": "MICRO-10",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-10-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-10-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-10"
             ]
@@ -14169,31 +14849,71 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T65 — Genus Treponema. T. pallidum. T66. Genus Borrelia. B. recurrentis. B. burgdorferi. T67. Genus Leptospira. Theory: BLOCK 1 T65. Genus Treponema. T. pallidum. T66. Genus Borrelia. B. recurrentis. B. burgdorferi. T67. Genus Leptospira",
+            "title": "T66 — Genus Borrelia. B. recurrentis. B. burgdorferi",
             "kind": "theory",
             "ref": "MICRO-11",
-            "guide": "T65 — Genus Treponema. T. pallidum. T66. Genus Borrelia. B. recurrentis. B. burgdorferi. T67. Genus Leptospira. Theory: BLOCK 1 T65. Genus Treponema. T. pallidum. T66. Genus Borrelia. B. recurrentis. B. burgdorferi. T67. Genus Leptospira",
-            "id": "MICRO-11-theory-t65-genus-treponema-t-pallidum-t66-genus-borrelia-b-rec",
+            "guide": "T66 — Genus Borrelia. B. recurrentis. B. burgdorferi",
+            "id": "MICRO-11-theory-t66-genus-borrelia-b-recurrentis-b-burgdorferi",
             "sourceRefs": [
               "MICRO-11"
             ]
           },
           {
-            "title": "T68 — Genus Mycoplasma. Genus Ureaplasma. T69. Genus Chlamydia. Theory: BLOCK 2 T68. Genus Mycoplasma. Genus Ureaplasma. T69. Genus Chlamydia",
+            "title": "T67 — Genus Leptospira. Theory: BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-11",
-            "guide": "T68 — Genus Mycoplasma. Genus Ureaplasma. T69. Genus Chlamydia. Theory: BLOCK 2 T68. Genus Mycoplasma. Genus Ureaplasma. T69. Genus Chlamydia",
-            "id": "MICRO-11-theory-t68-genus-mycoplasma-genus-ureaplasma-t69-genus-chlamyd",
+            "guide": "T67 — Genus Leptospira. Theory: BLOCK 1",
+            "id": "MICRO-11-theory-t67-genus-leptospira-theory-block-1",
             "sourceRefs": [
               "MICRO-11"
             ]
           },
           {
-            "title": "T95 — Microbiological diagnosis of urinary tract infections. T96. Microbiological diagnosis of sexually transmitted… Theory: BLOCK 3 T95. Microbiological diagnosis of urinary tract infections. T96. Microbiological diagnosis of sexually transmitted infections",
+            "title": "T65 — Genus Treponema. T. pallidum",
             "kind": "theory",
             "ref": "MICRO-11",
-            "guide": "T95 — Microbiological diagnosis of urinary tract infections. T96. Microbiological diagnosis of sexually transmitted… Theory: BLOCK 3 T95. Microbiological diagnosis of urinary tract infections. T96. Microbiological diagnosis of sexually transmitted infections",
-            "id": "MICRO-11-theory-t95-microbiological-diagnosis-of-urinary-tract-infectio",
+            "guide": "T65 — Genus Treponema. T. pallidum",
+            "id": "MICRO-11-theory-t65-genus-treponema-t-pallidum",
+            "sourceRefs": [
+              "MICRO-11"
+            ]
+          },
+          {
+            "title": "T69 — Genus Chlamydia. Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-11",
+            "guide": "T69 — Genus Chlamydia. Theory: BLOCK 2",
+            "id": "MICRO-11-theory-t69-genus-chlamydia-theory-block-2",
+            "sourceRefs": [
+              "MICRO-11"
+            ]
+          },
+          {
+            "title": "T68 — Genus Mycoplasma. Genus Ureaplasma",
+            "kind": "theory",
+            "ref": "MICRO-11",
+            "guide": "T68 — Genus Mycoplasma. Genus Ureaplasma",
+            "id": "MICRO-11-theory-t68-genus-mycoplasma-genus-ureaplasma",
+            "sourceRefs": [
+              "MICRO-11"
+            ]
+          },
+          {
+            "title": "T96 — Microbiological diagnosis of sexually transmitted… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-11",
+            "guide": "T96 — Microbiological diagnosis of sexually transmitted… Theory: BLOCK 3",
+            "id": "MICRO-11-theory-t96-microbiological-diagnosis-of-sexually-transmit",
+            "sourceRefs": [
+              "MICRO-11"
+            ]
+          },
+          {
+            "title": "T95 — Microbiological diagnosis of urinary tract infections",
+            "kind": "theory",
+            "ref": "MICRO-11",
+            "guide": "T95 — Microbiological diagnosis of urinary tract infections",
+            "id": "MICRO-11-theory-t95-microbiological-diagnosis-of-urinary-tract-inf",
             "sourceRefs": [
               "MICRO-11"
             ]
@@ -14203,7 +14923,7 @@
             "kind": "drill",
             "ref": "MICRO-11",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-11-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-11-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-11"
             ]
@@ -14221,31 +14941,81 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T72 — General properties of viruses. T73. Hepatitis viruses A, E. T74. Hepatitis viruses B, C, D. Theory: BLOCK 1 T72. General properties of viruses. T73. Hepatitis viruses A, E. T74. Hepatitis viruses B, C, D",
+            "title": "T73 — Hepatitis viruses A, E",
             "kind": "theory",
             "ref": "MICRO-12",
-            "guide": "T72 — General properties of viruses. T73. Hepatitis viruses A, E. T74. Hepatitis viruses B, C, D. Theory: BLOCK 1 T72. General properties of viruses. T73. Hepatitis viruses A, E. T74. Hepatitis viruses B, C, D",
-            "id": "MICRO-12-theory-t72-general-properties-of-viruses-t73-hepatitis-viruses",
+            "guide": "T73 — Hepatitis viruses A, E",
+            "id": "MICRO-12-theory-t73-hepatitis-viruses-a-e",
             "sourceRefs": [
               "MICRO-12"
             ]
           },
           {
-            "title": "T75 — Adenovirus. T81. Human poliovirus. T82. Human coxsackievirus. Theory: BLOCK 2 T75. Adenovirus. T81. Human poliovirus. T82. Human coxsackievirus",
+            "title": "T74 — Hepatitis viruses B, C, D. Theory: BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-12",
-            "guide": "T75 — Adenovirus. T81. Human poliovirus. T82. Human coxsackievirus. Theory: BLOCK 2 T75. Adenovirus. T81. Human poliovirus. T82. Human coxsackievirus",
-            "id": "MICRO-12-theory-t75-adenovirus-t81-human-poliovirus-t82-human-coxsackie",
+            "guide": "T74 — Hepatitis viruses B, C, D. Theory: BLOCK 1",
+            "id": "MICRO-12-theory-t74-hepatitis-viruses-b-c-d-theory-block-1",
             "sourceRefs": [
               "MICRO-12"
             ]
           },
           {
-            "title": "T83 — Human echovirus. T88. Rotaviruses. Theory: BLOCK 3 T83. Human echovirus. T88. Rotaviruses",
+            "title": "T72 — General properties of viruses",
             "kind": "theory",
             "ref": "MICRO-12",
-            "guide": "T83 — Human echovirus. T88. Rotaviruses. Theory: BLOCK 3 T83. Human echovirus. T88. Rotaviruses",
-            "id": "MICRO-12-theory-t83-human-echovirus-t88-rotaviruses-theory-block-3-t83-",
+            "guide": "T72 — General properties of viruses",
+            "id": "MICRO-12-theory-t72-general-properties-of-viruses",
+            "sourceRefs": [
+              "MICRO-12"
+            ]
+          },
+          {
+            "title": "T81 — Human poliovirus",
+            "kind": "theory",
+            "ref": "MICRO-12",
+            "guide": "T81 — Human poliovirus",
+            "id": "MICRO-12-theory-t81-human-poliovirus",
+            "sourceRefs": [
+              "MICRO-12"
+            ]
+          },
+          {
+            "title": "T82 — Human coxsackievirus. Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-12",
+            "guide": "T82 — Human coxsackievirus. Theory: BLOCK 2",
+            "id": "MICRO-12-theory-t82-human-coxsackievirus-theory-block-2",
+            "sourceRefs": [
+              "MICRO-12"
+            ]
+          },
+          {
+            "title": "T75 — Adenovirus",
+            "kind": "theory",
+            "ref": "MICRO-12",
+            "guide": "T75 — Adenovirus",
+            "id": "MICRO-12-theory-t75-adenovirus",
+            "sourceRefs": [
+              "MICRO-12"
+            ]
+          },
+          {
+            "title": "T88 — Rotaviruses. Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-12",
+            "guide": "T88 — Rotaviruses. Theory: BLOCK 3",
+            "id": "MICRO-12-theory-t88-rotaviruses-theory-block-3",
+            "sourceRefs": [
+              "MICRO-12"
+            ]
+          },
+          {
+            "title": "T83 — Human echovirus",
+            "kind": "theory",
+            "ref": "MICRO-12",
+            "guide": "T83 — Human echovirus",
+            "id": "MICRO-12-theory-t83-human-echovirus",
             "sourceRefs": [
               "MICRO-12"
             ]
@@ -14255,7 +15025,7 @@
             "kind": "drill",
             "ref": "MICRO-12",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-12-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-12-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-12"
             ]
@@ -14273,21 +15043,71 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T76 — Herpes simplex viruses 1,2. T77. Varicella-zoster virus. T78. Human cytomegalovirus. BLOCK 2 T79. Epstein-Bar… Theory: BLOCK 1 T76. Herpes simplex viruses 1,2. T77. Varicella-zoster virus. T78. Human cytomegalovirus. BLOCK 2 T79. Epstein-Barr virus. T80. Human papillomavirus",
+            "title": "T77 — Varicella-zoster virus",
             "kind": "theory",
             "ref": "MICRO-13",
-            "guide": "T76 — Herpes simplex viruses 1,2. T77. Varicella-zoster virus. T78. Human cytomegalovirus. BLOCK 2 T79. Epstein-Bar… Theory: BLOCK 1 T76. Herpes simplex viruses 1,2. T77. Varicella-zoster virus. T78. Human cytomegalovirus. BLOCK 2 T79. Epstein-Barr virus. T80. Human papillomavirus",
-            "id": "MICRO-13-theory-t76-herpes-simplex-viruses-1-2-t77-varicella-zoster-vir",
+            "guide": "T77 — Varicella-zoster virus",
+            "id": "MICRO-13-theory-t77-varicella-zoster-virus",
             "sourceRefs": [
               "MICRO-13"
             ]
           },
           {
-            "title": "T90 — Family Retroviridae. HIV-1 and HIV-2. T93. Microbiological diagnosis of bloodstream infections. Theory: BLOCK 3 T90. Family Retroviridae. HIV-1 and HIV-2. T93. Microbiological diagnosis of bloodstream infections",
+            "title": "T78 — Human cytomegalovirus. BLOCK 2",
             "kind": "theory",
             "ref": "MICRO-13",
-            "guide": "T90 — Family Retroviridae. HIV-1 and HIV-2. T93. Microbiological diagnosis of bloodstream infections. Theory: BLOCK 3 T90. Family Retroviridae. HIV-1 and HIV-2. T93. Microbiological diagnosis of bloodstream infections",
-            "id": "MICRO-13-theory-t90-family-retroviridae-hiv-1-and-hiv-2-t93-microbiolog",
+            "guide": "T78 — Human cytomegalovirus. BLOCK 2",
+            "id": "MICRO-13-theory-t78-human-cytomegalovirus-block-2",
+            "sourceRefs": [
+              "MICRO-13"
+            ]
+          },
+          {
+            "title": "T79 — Epstein-Bar… Theory: BLOCK 1",
+            "kind": "theory",
+            "ref": "MICRO-13",
+            "guide": "T79 — Epstein-Bar… Theory: BLOCK 1",
+            "id": "MICRO-13-theory-t79-epstein-bar-theory-block-1",
+            "sourceRefs": [
+              "MICRO-13"
+            ]
+          },
+          {
+            "title": "T76 — Herpes simplex viruses 1,2",
+            "kind": "theory",
+            "ref": "MICRO-13",
+            "guide": "T76 — Herpes simplex viruses 1,2",
+            "id": "MICRO-13-theory-t76-herpes-simplex-viruses-1-2",
+            "sourceRefs": [
+              "MICRO-13"
+            ]
+          },
+          {
+            "title": "T80 — Human papillomavirus T76 — Herpes simplex viruses 1,2",
+            "kind": "theory",
+            "ref": "MICRO-13",
+            "guide": "T80 — Human papillomavirus T76 — Herpes simplex viruses 1,2",
+            "id": "MICRO-13-theory-t80-human-papillomavirus-t76-herpes-simplex-viruse",
+            "sourceRefs": [
+              "MICRO-13"
+            ]
+          },
+          {
+            "title": "T93 — Microbiological diagnosis of bloodstream infections. Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-13",
+            "guide": "T93 — Microbiological diagnosis of bloodstream infections. Theory: BLOCK 3",
+            "id": "MICRO-13-theory-t93-microbiological-diagnosis-of-bloodstream-infec",
+            "sourceRefs": [
+              "MICRO-13"
+            ]
+          },
+          {
+            "title": "T90 — Family Retroviridae. HIV-1 and HIV-2",
+            "kind": "theory",
+            "ref": "MICRO-13",
+            "guide": "T90 — Family Retroviridae. HIV-1 and HIV-2",
+            "id": "MICRO-13-theory-t90-family-retroviridae-hiv-1-and-hiv-2",
             "sourceRefs": [
               "MICRO-13"
             ]
@@ -14297,7 +15117,7 @@
             "kind": "drill",
             "ref": "MICRO-13",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-13-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-13-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-13"
             ]
@@ -14315,31 +15135,81 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T84 — Influenza virus. T85. Virus parotitidis (Mums virus). T86. Virus morbillorum (Measles virus). T87. Rubella vi… Theory: BLOCK 1 T84. Influenza virus. T85. Virus parotitidis (Mums virus). T86. Virus morbillorum (Measles virus). T87. Rubella virus",
+            "title": "T85 — Virus parotitidis (Mums virus)",
             "kind": "theory",
             "ref": "MICRO-14",
-            "guide": "T84 — Influenza virus. T85. Virus parotitidis (Mums virus). T86. Virus morbillorum (Measles virus). T87. Rubella vi… Theory: BLOCK 1 T84. Influenza virus. T85. Virus parotitidis (Mums virus). T86. Virus morbillorum (Measles virus). T87. Rubella virus",
-            "id": "MICRO-14-theory-t84-influenza-virus-t85-virus-parotitidis-mums-virus-t8",
+            "guide": "T85 — Virus parotitidis (Mums virus)",
+            "id": "MICRO-14-theory-t85-virus-parotitidis-mums-virus-",
             "sourceRefs": [
               "MICRO-14"
             ]
           },
           {
-            "title": "T89 — Rabies virus. T91. Laboratory diagnosis of viral diseases. Theory: BLOCK 2 T89. Rabies virus. T91. Laboratory diagnosis of viral diseases",
+            "title": "T86 — Virus morbillorum (Measles virus)",
             "kind": "theory",
             "ref": "MICRO-14",
-            "guide": "T89 — Rabies virus. T91. Laboratory diagnosis of viral diseases. Theory: BLOCK 2 T89. Rabies virus. T91. Laboratory diagnosis of viral diseases",
-            "id": "MICRO-14-theory-t89-rabies-virus-t91-laboratory-diagnosis-of-viral-dise",
+            "guide": "T86 — Virus morbillorum (Measles virus)",
+            "id": "MICRO-14-theory-t86-virus-morbillorum-measles-virus-",
             "sourceRefs": [
               "MICRO-14"
             ]
           },
           {
-            "title": "T92 — Microbiological diagnosis of central nervous system infections. T98. Microbiological diagnosis of wound infec… Theory: BLOCK 3 T92. Microbiological diagnosis of central nervous system infections. T98. Microbiological diagnosis of wound infections",
+            "title": "T87 — Rubella vi… Theory: BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-14",
-            "guide": "T92 — Microbiological diagnosis of central nervous system infections. T98. Microbiological diagnosis of wound infec… Theory: BLOCK 3 T92. Microbiological diagnosis of central nervous system infections. T98. Microbiological diagnosis of wound infections",
-            "id": "MICRO-14-theory-t92-microbiological-diagnosis-of-central-nervous-system",
+            "guide": "T87 — Rubella vi… Theory: BLOCK 1",
+            "id": "MICRO-14-theory-t87-rubella-vi-theory-block-1",
+            "sourceRefs": [
+              "MICRO-14"
+            ]
+          },
+          {
+            "title": "T84 — Influenza virus",
+            "kind": "theory",
+            "ref": "MICRO-14",
+            "guide": "T84 — Influenza virus",
+            "id": "MICRO-14-theory-t84-influenza-virus",
+            "sourceRefs": [
+              "MICRO-14"
+            ]
+          },
+          {
+            "title": "T91 — Laboratory diagnosis of viral diseases. Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-14",
+            "guide": "T91 — Laboratory diagnosis of viral diseases. Theory: BLOCK 2",
+            "id": "MICRO-14-theory-t91-laboratory-diagnosis-of-viral-diseases-theory-",
+            "sourceRefs": [
+              "MICRO-14"
+            ]
+          },
+          {
+            "title": "T89 — Rabies virus",
+            "kind": "theory",
+            "ref": "MICRO-14",
+            "guide": "T89 — Rabies virus",
+            "id": "MICRO-14-theory-t89-rabies-virus",
+            "sourceRefs": [
+              "MICRO-14"
+            ]
+          },
+          {
+            "title": "T98 — Microbiological diagnosis of wound infec… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-14",
+            "guide": "T98 — Microbiological diagnosis of wound infec… Theory: BLOCK 3",
+            "id": "MICRO-14-theory-t98-microbiological-diagnosis-of-wound-infec-theor",
+            "sourceRefs": [
+              "MICRO-14"
+            ]
+          },
+          {
+            "title": "T92 — Microbiological diagnosis of central nervous system infections",
+            "kind": "theory",
+            "ref": "MICRO-14",
+            "guide": "T92 — Microbiological diagnosis of central nervous system infections",
+            "id": "MICRO-14-theory-t92-microbiological-diagnosis-of-central-nervous-s",
             "sourceRefs": [
               "MICRO-14"
             ]
@@ -14349,7 +15219,7 @@
             "kind": "drill",
             "ref": "MICRO-14",
             "guide": "Closed-book recall — today’s organisms, mechanisms and diagnostic features.",
-            "id": "MICRO-14-drill-closed-book-recall-today-s-organisms-mechanisms-and-dia",
+            "id": "MICRO-14-drill-closed-book-recall-today-s-organisms-mechanisms-an",
             "sourceRefs": [
               "MICRO-14"
             ]
@@ -14367,41 +15237,201 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T72 — General properties of viruses. T73. Hepatitis viruses A, E. T74. Hepatitis viruses B, C, D. T75. Adenovirus.… Theory: BLOCK 1 T72. General properties of viruses. T73. Hepatitis viruses A, E. T74. Hepatitis viruses B, C, D. T75. Adenovirus. T76. Herpes simplex viruses 1,2. T77. Varicella-zoster virus. T78. Human cytomegalovirus",
+            "title": "T73 — Hepatitis viruses A, E",
             "kind": "theory",
             "ref": "MICRO-15",
-            "guide": "T72 — General properties of viruses. T73. Hepatitis viruses A, E. T74. Hepatitis viruses B, C, D. T75. Adenovirus.… Theory: BLOCK 1 T72. General properties of viruses. T73. Hepatitis viruses A, E. T74. Hepatitis viruses B, C, D. T75. Adenovirus. T76. Herpes simplex viruses 1,2. T77. Varicella-zoster virus. T78. Human cytomegalovirus",
-            "id": "MICRO-15-theory-t72-general-properties-of-viruses-t73-hepatitis-viruses",
+            "guide": "T73 — Hepatitis viruses A, E",
+            "id": "MICRO-15-theory-t73-hepatitis-viruses-a-e",
             "sourceRefs": [
               "MICRO-15"
             ]
           },
           {
-            "title": "T79 — Epstein-Barr virus. T80. Human papillomavirus. T81. Human poliovirus. T82. Human coxsackievirus. T83. Human e… Theory: BLOCK 2 T79. Epstein-Barr virus. T80. Human papillomavirus. T81. Human poliovirus. T82. Human coxsackievirus. T83. Human echovirus. T84. Influenza virus",
+            "title": "T74 — Hepatitis viruses B, C, D",
             "kind": "theory",
             "ref": "MICRO-15",
-            "guide": "T79 — Epstein-Barr virus. T80. Human papillomavirus. T81. Human poliovirus. T82. Human coxsackievirus. T83. Human e… Theory: BLOCK 2 T79. Epstein-Barr virus. T80. Human papillomavirus. T81. Human poliovirus. T82. Human coxsackievirus. T83. Human echovirus. T84. Influenza virus",
-            "id": "MICRO-15-theory-t79-epstein-barr-virus-t80-human-papillomavirus-t81-hum",
+            "guide": "T74 — Hepatitis viruses B, C, D",
+            "id": "MICRO-15-theory-t74-hepatitis-viruses-b-c-d",
             "sourceRefs": [
               "MICRO-15"
             ]
           },
           {
-            "title": "T85 — Virus parotitidis (Mums virus). T86. Virus morbillorum (Measles virus). T87. Rubella virus. T88. Rotaviruses.… Theory: BLOCK 3 T85. Virus parotitidis (Mums virus). T86. Virus morbillorum (Measles virus). T87. Rubella virus. T88. Rotaviruses. T89. Rabies virus. T90. Family Retroviridae. HIV-1 and HIV-2. T91. Laboratory diagnosis of viral diseases",
+            "title": "T75 — Adenovirus.… Theory: BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-15",
-            "guide": "T85 — Virus parotitidis (Mums virus). T86. Virus morbillorum (Measles virus). T87. Rubella virus. T88. Rotaviruses.… Theory: BLOCK 3 T85. Virus parotitidis (Mums virus). T86. Virus morbillorum (Measles virus). T87. Rubella virus. T88. Rotaviruses. T89. Rabies virus. T90. Family Retroviridae. HIV-1 and HIV-2. T91. Laboratory diagnosis of viral diseases",
-            "id": "MICRO-15-theory-t85-virus-parotitidis-mums-virus-t86-virus-morbillorum-",
+            "guide": "T75 — Adenovirus.… Theory: BLOCK 1",
+            "id": "MICRO-15-theory-t75-adenovirus-theory-block-1",
             "sourceRefs": [
               "MICRO-15"
             ]
           },
           {
-            "title": "P7 — Immunological methods for diagnosis of infectious diseases.: Diagnostic agglutination reactions. ESSAY: one outline from the Special Virology category",
-            "kind": "practical",
+            "title": "T72 — General properties of viruses",
+            "kind": "theory",
             "ref": "MICRO-15",
-            "guide": "P7 — Immunological methods for diagnosis of infectious diseases.: Diagnostic agglutination reactions. ESSAY: one outline from the Special Virology category",
-            "id": "MICRO-15-practical-p7-immunological-methods-for-diagnosis-of-infectious-di",
+            "guide": "T72 — General properties of viruses",
+            "id": "MICRO-15-theory-t72-general-properties-of-viruses",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T76 — Herpes simplex viruses 1,2",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T76 — Herpes simplex viruses 1,2",
+            "id": "MICRO-15-theory-t76-herpes-simplex-viruses-1-2",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T77 — Varicella-zoster virus",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T77 — Varicella-zoster virus",
+            "id": "MICRO-15-theory-t77-varicella-zoster-virus",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T78 — Human cytomegalovirus T72 — General properties of viruses",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T78 — Human cytomegalovirus T72 — General properties of viruses",
+            "id": "MICRO-15-theory-t78-human-cytomegalovirus-t72-general-properties-o",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T80 — Human papillomavirus",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T80 — Human papillomavirus",
+            "id": "MICRO-15-theory-t80-human-papillomavirus",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T81 — Human poliovirus",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T81 — Human poliovirus",
+            "id": "MICRO-15-theory-t81-human-poliovirus",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T82 — Human coxsackievirus",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T82 — Human coxsackievirus",
+            "id": "MICRO-15-theory-t82-human-coxsackievirus",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T83 — Human e… Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T83 — Human e… Theory: BLOCK 2",
+            "id": "MICRO-15-theory-t83-human-e-theory-block-2",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T79 — Epstein-Barr virus",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T79 — Epstein-Barr virus",
+            "id": "MICRO-15-theory-t79-epstein-barr-virus",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T84 — Influenza virus T79 — Epstein-Barr virus",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T84 — Influenza virus T79 — Epstein-Barr virus",
+            "id": "MICRO-15-theory-t84-influenza-virus-t79-epstein-barr-virus",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T86 — Virus morbillorum (Measles virus)",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T86 — Virus morbillorum (Measles virus)",
+            "id": "MICRO-15-theory-t86-virus-morbillorum-measles-virus-",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T87 — Rubella virus",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T87 — Rubella virus",
+            "id": "MICRO-15-theory-t87-rubella-virus",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T88 — Rotaviruses.… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T88 — Rotaviruses.… Theory: BLOCK 3",
+            "id": "MICRO-15-theory-t88-rotaviruses-theory-block-3",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T85 — Virus parotitidis (Mums virus)",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T85 — Virus parotitidis (Mums virus)",
+            "id": "MICRO-15-theory-t85-virus-parotitidis-mums-virus-",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T89 — Rabies virus",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T89 — Rabies virus",
+            "id": "MICRO-15-theory-t89-rabies-virus",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T90 — Family Retroviridae. HIV-1 and HIV-2",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T90 — Family Retroviridae. HIV-1 and HIV-2",
+            "id": "MICRO-15-theory-t90-family-retroviridae-hiv-1-and-hiv-2",
+            "sourceRefs": [
+              "MICRO-15"
+            ]
+          },
+          {
+            "title": "T91 — Laboratory diagnosis of viral diseases T85 — Virus parotitidis (Mums virus)",
+            "kind": "theory",
+            "ref": "MICRO-15",
+            "guide": "T91 — Laboratory diagnosis of viral diseases T85 — Virus parotitidis (Mums virus)",
+            "id": "MICRO-15-theory-t91-laboratory-diagnosis-of-viral-diseases-t85-vir",
             "sourceRefs": [
               "MICRO-15"
             ]
@@ -14411,7 +15441,7 @@
             "kind": "drill",
             "ref": "MICRO-15",
             "guide": "Revision drill — organism recall, practical stations and MCQ error repair.",
-            "id": "MICRO-15-drill-revision-drill-organism-recall-practical-stations-and-m",
+            "id": "MICRO-15-drill-revision-drill-organism-recall-practical-stations-",
             "sourceRefs": [
               "MICRO-15"
             ]
@@ -14429,31 +15459,161 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T45 — Genus Yersinia. Y. enterocolitica. T46. Genus Yersinia. Y. pestis. T47. Genus Vibrio. V. cholerae. V. parahae… Theory: BLOCK 1 T45. Genus Yersinia. Y. enterocolitica. T46. Genus Yersinia. Y. pestis. T47. Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios. T48. Genus Campylobacter. T49. Genus Helicobacter. H. pylori. T50. Genus Pseudomonas and other Gram-negative nonfermentors",
+            "title": "T46 — Genus Yersinia. Y. pestis",
             "kind": "theory",
             "ref": "MICRO-16",
-            "guide": "T45 — Genus Yersinia. Y. enterocolitica. T46. Genus Yersinia. Y. pestis. T47. Genus Vibrio. V. cholerae. V. parahae… Theory: BLOCK 1 T45. Genus Yersinia. Y. enterocolitica. T46. Genus Yersinia. Y. pestis. T47. Genus Vibrio. V. cholerae. V. parahaemolyticus and other vibrios. T48. Genus Campylobacter. T49. Genus Helicobacter. H. pylori. T50. Genus Pseudomonas and other Gram-negative nonfermentors",
-            "id": "MICRO-16-theory-t45-genus-yersinia-y-enterocolitica-t46-genus-yersinia-",
+            "guide": "T46 — Genus Yersinia. Y. pestis",
+            "id": "MICRO-16-theory-t46-genus-yersinia-y-pestis",
             "sourceRefs": [
               "MICRO-16"
             ]
           },
           {
-            "title": "T57 — Genus Mycobacterium. M. tuberculosis. T58. Genus Mycobacterium. Atypical mycobacteria. T59. Genus Mycobacteri… Theory: BLOCK 2 T57. Genus Mycobacterium. M. tuberculosis. T58. Genus Mycobacterium. Atypical mycobacteria. T59. Genus Mycobacterium. M. leprae. T65. Genus Treponema. T. pallidum. T66. Genus Borrelia. B. recurrentis. B. burgdorferi",
+            "title": "T47 — Genus Vibrio. V. cholerae. V. parahae… Theory: BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-16",
-            "guide": "T57 — Genus Mycobacterium. M. tuberculosis. T58. Genus Mycobacterium. Atypical mycobacteria. T59. Genus Mycobacteri… Theory: BLOCK 2 T57. Genus Mycobacterium. M. tuberculosis. T58. Genus Mycobacterium. Atypical mycobacteria. T59. Genus Mycobacterium. M. leprae. T65. Genus Treponema. T. pallidum. T66. Genus Borrelia. B. recurrentis. B. burgdorferi",
-            "id": "MICRO-16-theory-t57-genus-mycobacterium-m-tuberculosis-t58-genus-mycoba",
+            "guide": "T47 — Genus Vibrio. V. cholerae. V. parahae… Theory: BLOCK 1",
+            "id": "MICRO-16-theory-t47-genus-vibrio-v-cholerae-v-parahae-theory-block",
             "sourceRefs": [
               "MICRO-16"
             ]
           },
           {
-            "title": "T67 — Genus Leptospira. T68. Genus Mycoplasma. Genus Ureaplasma. T69. Genus Chlamydia. T70. Fungi: general characte… Theory: BLOCK 3 T67. Genus Leptospira. T68. Genus Mycoplasma. Genus Ureaplasma. T69. Genus Chlamydia. T70. Fungi: general characteristics. Medically important fungi. T71. Genus Candida",
+            "title": "T45 — Genus Yersinia. Y. enterocolitica",
             "kind": "theory",
             "ref": "MICRO-16",
-            "guide": "T67 — Genus Leptospira. T68. Genus Mycoplasma. Genus Ureaplasma. T69. Genus Chlamydia. T70. Fungi: general characte… Theory: BLOCK 3 T67. Genus Leptospira. T68. Genus Mycoplasma. Genus Ureaplasma. T69. Genus Chlamydia. T70. Fungi: general characteristics. Medically important fungi. T71. Genus Candida",
-            "id": "MICRO-16-theory-t67-genus-leptospira-t68-genus-mycoplasma-genus-ureapla",
+            "guide": "T45 — Genus Yersinia. Y. enterocolitica",
+            "id": "MICRO-16-theory-t45-genus-yersinia-y-enterocolitica",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T48 — Genus Campylobacter",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T48 — Genus Campylobacter",
+            "id": "MICRO-16-theory-t48-genus-campylobacter",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T49 — Genus Helicobacter. H. pylori",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T49 — Genus Helicobacter. H. pylori",
+            "id": "MICRO-16-theory-t49-genus-helicobacter-h-pylori",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T50 — Genus Pseudomonas and other Gram-negative nonfermentors T45 — Genus Yersinia. Y. enterocolitica",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T50 — Genus Pseudomonas and other Gram-negative nonfermentors T45 — Genus Yersinia. Y. enterocolitica",
+            "id": "MICRO-16-theory-t50-genus-pseudomonas-and-other-gram-negative-nonf",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T58 — Genus Mycobacterium. Atypical mycobacteria",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T58 — Genus Mycobacterium. Atypical mycobacteria",
+            "id": "MICRO-16-theory-t58-genus-mycobacterium-atypical-mycobacteria",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T59 — Genus Mycobacteri… Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T59 — Genus Mycobacteri… Theory: BLOCK 2",
+            "id": "MICRO-16-theory-t59-genus-mycobacteri-theory-block-2",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T57 — Genus Mycobacterium. M. tuberculosis",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T57 — Genus Mycobacterium. M. tuberculosis",
+            "id": "MICRO-16-theory-t57-genus-mycobacterium-m-tuberculosis",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T65 — Genus Treponema. T. pallidum",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T65 — Genus Treponema. T. pallidum",
+            "id": "MICRO-16-theory-t65-genus-treponema-t-pallidum",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T66 — Genus Borrelia. B. recurrentis. B. burgdorferi T57 — Genus Mycobacterium. M. tuberculosis",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T66 — Genus Borrelia. B. recurrentis. B. burgdorferi T57 — Genus Mycobacterium. M. tuberculosis",
+            "id": "MICRO-16-theory-t66-genus-borrelia-b-recurrentis-b-burgdorferi-t57",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T68 — Genus Mycoplasma. Genus Ureaplasma",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T68 — Genus Mycoplasma. Genus Ureaplasma",
+            "id": "MICRO-16-theory-t68-genus-mycoplasma-genus-ureaplasma",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T69 — Genus Chlamydia",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T69 — Genus Chlamydia",
+            "id": "MICRO-16-theory-t69-genus-chlamydia",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T70 — Fungi: general characte… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T70 — Fungi: general characte… Theory: BLOCK 3",
+            "id": "MICRO-16-theory-t70-fungi-general-characte-theory-block-3",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T67 — Genus Leptospira",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T67 — Genus Leptospira",
+            "id": "MICRO-16-theory-t67-genus-leptospira",
+            "sourceRefs": [
+              "MICRO-16"
+            ]
+          },
+          {
+            "title": "T71 — Genus Candida T67 — Genus Leptospira",
+            "kind": "theory",
+            "ref": "MICRO-16",
+            "guide": "T71 — Genus Candida T67 — Genus Leptospira",
+            "id": "MICRO-16-theory-t71-genus-candida-t67-genus-leptospira",
             "sourceRefs": [
               "MICRO-16"
             ]
@@ -14463,7 +15623,7 @@
             "kind": "drill",
             "ref": "MICRO-16",
             "guide": "Revision drill — organism recall, practical stations and MCQ error repair.",
-            "id": "MICRO-16-drill-revision-drill-organism-recall-practical-stations-and-m",
+            "id": "MICRO-16-drill-revision-drill-organism-recall-practical-stations-",
             "sourceRefs": [
               "MICRO-16"
             ]
@@ -14481,31 +15641,191 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T37 — Genus Neisseria. N. gonorrhoeae. T38. Genus Neiss… Theory: RODS, TOXIN RODS, ENTEROBACTERALES (T37-44, T51-56, T60-64) BLOCK 1 T37. Genus Neisseria. N. gonorrhoeae. T38. Genus Neisseria. N. meningitidis. T51. Genus Haemophilus. H. influenzae. T52. Genus Legionella. L. pneumophila. T53. Genus Bordetella. B. pertussis. T54. Genus Brucella",
+            "title": "T38 — Genus Neiss… Theory: RODS, TOXIN RODS, ENTEROBACTERALES (T37-44, T51-56, T60-64) BLOCK 1",
             "kind": "theory",
             "ref": "MICRO-17",
-            "guide": "T37 — Genus Neisseria. N. gonorrhoeae. T38. Genus Neiss… Theory: RODS, TOXIN RODS, ENTEROBACTERALES (T37-44, T51-56, T60-64) BLOCK 1 T37. Genus Neisseria. N. gonorrhoeae. T38. Genus Neisseria. N. meningitidis. T51. Genus Haemophilus. H. influenzae. T52. Genus Legionella. L. pneumophila. T53. Genus Bordetella. B. pertussis. T54. Genus Brucella",
-            "id": "MICRO-17-theory-t37-genus-neisseria-n-gonorrhoeae-t38-genus-neiss-theor",
+            "guide": "T38 — Genus Neiss… Theory: RODS, TOXIN RODS, ENTEROBACTERALES (T37-44, T51-56, T60-64) BLOCK 1",
+            "id": "MICRO-17-theory-t38-genus-neiss-theory-rods-toxin-rods-enterobacte",
             "sourceRefs": [
               "MICRO-17"
             ]
           },
           {
-            "title": "T55 — Genus Corynebacterium. C. diphtheriae. T56. Genus Listeria. L. monocytogenes. T60. Genus Bacillus. B. anthrac… Theory: BLOCK 2 T55. Genus Corynebacterium. C. diphtheriae. T56. Genus Listeria. L. monocytogenes. T60. Genus Bacillus. B. anthracis. B. cereus. T61. Genus Clostridium. C. perfringens and other histotoxic clostridia. T62. Genus Clostridium. C. tetani. T63. Genus Clostridium. C. botulinum. T64. Genus Clostridium. C. difficile",
+            "title": "T37 — Genus Neisseria. N. gonorrhoeae",
             "kind": "theory",
             "ref": "MICRO-17",
-            "guide": "T55 — Genus Corynebacterium. C. diphtheriae. T56. Genus Listeria. L. monocytogenes. T60. Genus Bacillus. B. anthrac… Theory: BLOCK 2 T55. Genus Corynebacterium. C. diphtheriae. T56. Genus Listeria. L. monocytogenes. T60. Genus Bacillus. B. anthracis. B. cereus. T61. Genus Clostridium. C. perfringens and other histotoxic clostridia. T62. Genus Clostridium. C. tetani. T63. Genus Clostridium. C. botulinum. T64. Genus Clostridium. C. difficile",
-            "id": "MICRO-17-theory-t55-genus-corynebacterium-c-diphtheriae-t56-genus-liste",
+            "guide": "T37 — Genus Neisseria. N. gonorrhoeae",
+            "id": "MICRO-17-theory-t37-genus-neisseria-n-gonorrhoeae",
             "sourceRefs": [
               "MICRO-17"
             ]
           },
           {
-            "title": "T39 — Order Enterobacterales – general characteristics. T40. Genus Escherichia. T41. Genus Shigella. T42. Genus Sal… Theory: BLOCK 3 T39. Order Enterobacterales – general characteristics. T40. Genus Escherichia. T41. Genus Shigella. T42. Genus Salmonella. T43. Klebsiella-Enterobacter-Serratia group. T44. Proteus-Providencia-Morganella group",
+            "title": "T51 — Genus Haemophilus. H. influenzae",
             "kind": "theory",
             "ref": "MICRO-17",
-            "guide": "T39 — Order Enterobacterales – general characteristics. T40. Genus Escherichia. T41. Genus Shigella. T42. Genus Sal… Theory: BLOCK 3 T39. Order Enterobacterales – general characteristics. T40. Genus Escherichia. T41. Genus Shigella. T42. Genus Salmonella. T43. Klebsiella-Enterobacter-Serratia group. T44. Proteus-Providencia-Morganella group",
-            "id": "MICRO-17-theory-t39-order-enterobacterales-general-characteristics-t40-",
+            "guide": "T51 — Genus Haemophilus. H. influenzae",
+            "id": "MICRO-17-theory-t51-genus-haemophilus-h-influenzae",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T52 — Genus Legionella. L. pneumophila",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T52 — Genus Legionella. L. pneumophila",
+            "id": "MICRO-17-theory-t52-genus-legionella-l-pneumophila",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T53 — Genus Bordetella. B. pertussis",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T53 — Genus Bordetella. B. pertussis",
+            "id": "MICRO-17-theory-t53-genus-bordetella-b-pertussis",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T54 — Genus Brucella T37 — Genus Neisseria. N. gonorrhoeae",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T54 — Genus Brucella T37 — Genus Neisseria. N. gonorrhoeae",
+            "id": "MICRO-17-theory-t54-genus-brucella-t37-genus-neisseria-n-gonorrhoe",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T56 — Genus Listeria. L. monocytogenes",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T56 — Genus Listeria. L. monocytogenes",
+            "id": "MICRO-17-theory-t56-genus-listeria-l-monocytogenes",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T60 — Genus Bacillus. B. anthrac… Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T60 — Genus Bacillus. B. anthrac… Theory: BLOCK 2",
+            "id": "MICRO-17-theory-t60-genus-bacillus-b-anthrac-theory-block-2",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T55 — Genus Corynebacterium. C. diphtheriae",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T55 — Genus Corynebacterium. C. diphtheriae",
+            "id": "MICRO-17-theory-t55-genus-corynebacterium-c-diphtheriae",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T61 — Genus Clostridium. C. perfringens and other histotoxic clostridia",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T61 — Genus Clostridium. C. perfringens and other histotoxic clostridia",
+            "id": "MICRO-17-theory-t61-genus-clostridium-c-perfringens-and-other-hist",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T62 — Genus Clostridium. C. tetani",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T62 — Genus Clostridium. C. tetani",
+            "id": "MICRO-17-theory-t62-genus-clostridium-c-tetani",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T63 — Genus Clostridium. C. botulinum",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T63 — Genus Clostridium. C. botulinum",
+            "id": "MICRO-17-theory-t63-genus-clostridium-c-botulinum",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T64 — Genus Clostridium. C. difficile T55 — Genus Corynebacterium. C. diphtheriae",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T64 — Genus Clostridium. C. difficile T55 — Genus Corynebacterium. C. diphtheriae",
+            "id": "MICRO-17-theory-t64-genus-clostridium-c-difficile-t55-genus-coryne",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T40 — Genus Escherichia",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T40 — Genus Escherichia",
+            "id": "MICRO-17-theory-t40-genus-escherichia",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T41 — Genus Shigella",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T41 — Genus Shigella",
+            "id": "MICRO-17-theory-t41-genus-shigella",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T42 — Genus Sal… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T42 — Genus Sal… Theory: BLOCK 3",
+            "id": "MICRO-17-theory-t42-genus-sal-theory-block-3",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T39 — Order Enterobacterales – general characteristics",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T39 — Order Enterobacterales – general characteristics",
+            "id": "MICRO-17-theory-t39-order-enterobacterales-general-characteristics",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T43 — Klebsiella-Enterobacter-Serratia group",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T43 — Klebsiella-Enterobacter-Serratia group",
+            "id": "MICRO-17-theory-t43-klebsiella-enterobacter-serratia-group",
+            "sourceRefs": [
+              "MICRO-17"
+            ]
+          },
+          {
+            "title": "T44 — Proteus-Providencia-Morganella group T39 — Order Enterobacterales – general characteristics",
+            "kind": "theory",
+            "ref": "MICRO-17",
+            "guide": "T44 — Proteus-Providencia-Morganella group T39 — Order Enterobacterales – general characteristics",
+            "id": "MICRO-17-theory-t44-proteus-providencia-morganella-group-t39-order",
             "sourceRefs": [
               "MICRO-17"
             ]
@@ -14515,7 +15835,7 @@
             "kind": "drill",
             "ref": "MICRO-17",
             "guide": "Revision drill — organism recall, practical stations and MCQ error repair.",
-            "id": "MICRO-17-drill-revision-drill-organism-recall-practical-stations-and-m",
+            "id": "MICRO-17-drill-revision-drill-organism-recall-practical-stations-",
             "sourceRefs": [
               "MICRO-17"
             ]
@@ -14533,41 +15853,231 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons.… Theory: BLOCK 1 T15. Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons. T16. Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis. T17. Normal microbial flora of the human body. T18. Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis of the immune system. T19. Humoral immunity. Antibodies. T20. Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses",
+            "title": "T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons",
             "kind": "theory",
             "ref": "MICRO-18",
-            "guide": "T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons.… Theory: BLOCK 1 T15. Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons. T16. Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis. T17. Normal microbial flora of the human body. T18. Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis of the immune system. T19. Humoral immunity. Antibodies. T20. Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses",
-            "id": "MICRO-18-theory-t15-nonspecific-host-defenses-physical-barriers-humoral",
+            "guide": "T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons",
+            "id": "MICRO-18-theory-t15-nonspecific-host-defenses-physical-barriers-hu",
             "sourceRefs": [
               "MICRO-18"
             ]
           },
           {
-            "title": "T21 — Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity. T22. Immune-complex… Theory: BLOCK 2 T21. Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity. T22. Immune-complex hypersensitivity. Delayed (cell-mediated) hypersensitivity. T23. Immunoprophylaxis and immunotherapy of infectious diseases. T24. Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis. T25. Beta-lactam antibiotics. T26. Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes. T27. Inhibitors of protein synthesis. Inhibitors of 50S subunit of ribosomes",
+            "title": "T16 — Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis",
             "kind": "theory",
             "ref": "MICRO-18",
-            "guide": "T21 — Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity. T22. Immune-complex… Theory: BLOCK 2 T21. Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity. T22. Immune-complex hypersensitivity. Delayed (cell-mediated) hypersensitivity. T23. Immunoprophylaxis and immunotherapy of infectious diseases. T24. Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis. T25. Beta-lactam antibiotics. T26. Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes. T27. Inhibitors of protein synthesis. Inhibitors of 50S subunit of ribosomes",
-            "id": "MICRO-18-theory-t21-hypersensitivity-immediate-anaphylactic-hypersensit",
+            "guide": "T16 — Cell factors of nonspecific defenses. Phagocytes. Inflammatory response and phagocytosis",
+            "id": "MICRO-18-theory-t16-cell-factors-of-nonspecific-defenses-phagocyte",
             "sourceRefs": [
               "MICRO-18"
             ]
           },
           {
-            "title": "T28 — Inhibitors of nucleic acid synthesis. T29. Cell membrane inhibitors. Drugs with antibacterial and antifungal… Theory: BLOCK 3 T28. Inhibitors of nucleic acid synthesis. T29. Cell membrane inhibitors. Drugs with antibacterial and antifungal activity. T30. Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance. T31. Antibiotic use. Factors for selection of antimicrobial drugs for therapy. Antimicrobial combinations. Prophylaxis with antimicrobial agents. T32. Genus Staphylococcus. S. aureus. CoNS. T33. Genus Streptococcus. S. pyogenes. T34. Genus Streptococcus. S. agalactiae. Viridans streptococci. T35. Genus Streptococcus. S. pneumoniae. T36. Genus Enterococcus",
+            "title": "T17 — Normal microbial flora of the human body",
             "kind": "theory",
             "ref": "MICRO-18",
-            "guide": "T28 — Inhibitors of nucleic acid synthesis. T29. Cell membrane inhibitors. Drugs with antibacterial and antifungal… Theory: BLOCK 3 T28. Inhibitors of nucleic acid synthesis. T29. Cell membrane inhibitors. Drugs with antibacterial and antifungal activity. T30. Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance. T31. Antibiotic use. Factors for selection of antimicrobial drugs for therapy. Antimicrobial combinations. Prophylaxis with antimicrobial agents. T32. Genus Staphylococcus. S. aureus. CoNS. T33. Genus Streptococcus. S. pyogenes. T34. Genus Streptococcus. S. agalactiae. Viridans streptococci. T35. Genus Streptococcus. S. pneumoniae. T36. Genus Enterococcus",
-            "id": "MICRO-18-theory-t28-inhibitors-of-nucleic-acid-synthesis-t29-cell-membr",
+            "guide": "T17 — Normal microbial flora of the human body",
+            "id": "MICRO-18-theory-t17-normal-microbial-flora-of-the-human-body",
             "sourceRefs": [
               "MICRO-18"
             ]
           },
           {
-            "title": "P14 — ESSAY: one outline from Infection and Immunity (for example, hypersensitivity type… Theory: PRACTICALS: P8, P9, P11, P12, P13, P14. ESSAY: one outline from Infection and Immunity (for example, hypersensitivity types or antibiotic resistance)",
+            "title": "T18 — Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis of the immune system",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T18 — Specific immunity. Active and passive acquired immunity. Immunogens, antigens, and epitopes. Cellular basis of the immune system",
+            "id": "MICRO-18-theory-t18-specific-immunity-active-and-passive-acquired-",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T19 — Humoral immunity. Antibodies",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T19 — Humoral immunity. Antibodies",
+            "id": "MICRO-18-theory-t19-humoral-immunity-antibodies",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T20 — Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons.… Theory: BLOCK 1",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T20 — Cell mediated immunity. Immune responses. Innate response. Antigen-specific responses T15 — Nonspecific host defenses. Physical barriers. Humoral factors: the complement system, lysozyme, interferons.… Theory: BLOCK 1",
+            "id": "MICRO-18-theory-t20-cell-mediated-immunity-immune-responses-innate",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T22 — Immune-complex… Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T22 — Immune-complex… Theory: BLOCK 2",
+            "id": "MICRO-18-theory-t22-immune-complex-theory-block-2",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T21 — Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T21 — Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity",
+            "id": "MICRO-18-theory-t21-hypersensitivity-immediate-anaphylactic-hypers",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T23 — Immunoprophylaxis and immunotherapy of infectious diseases",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T23 — Immunoprophylaxis and immunotherapy of infectious diseases",
+            "id": "MICRO-18-theory-t23-immunoprophylaxis-and-immunotherapy-of-infecti",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T24 — Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T24 — Antimicrobial chemotherapy. Desired properties of antimicrobials. Mechanisms of action of antibacterial and antifungal drugs. Inhibitors of peptidoglycan synthesis",
+            "id": "MICRO-18-theory-t24-antimicrobial-chemotherapy-desired-properties-",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T25 — Beta-lactam antibiotics",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T25 — Beta-lactam antibiotics",
+            "id": "MICRO-18-theory-t25-beta-lactam-antibiotics",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T26 — Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T26 — Inhibitors of protein synthesis. Inhibitors of 30S subunit of ribosomes",
+            "id": "MICRO-18-theory-t26-inhibitors-of-protein-synthesis-inhibitors-of-",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T27 — Inhibitors of protein synthesis. Inhibitors of 50S subunit of ribosomes T21 — Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T27 — Inhibitors of protein synthesis. Inhibitors of 50S subunit of ribosomes T21 — Hypersensitivity. Immediate (anaphylactic) hypersensitivity. Cytotoxic hypersensitivity",
+            "id": "MICRO-18-theory-t27-inhibitors-of-protein-synthesis-inhibitors-of-",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T29 — Cell membrane inhibitors. Drugs with antibacterial and antifungal… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T29 — Cell membrane inhibitors. Drugs with antibacterial and antifungal… Theory: BLOCK 3",
+            "id": "MICRO-18-theory-t29-cell-membrane-inhibitors-drugs-with-antibacter",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T28 — Inhibitors of nucleic acid synthesis",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T28 — Inhibitors of nucleic acid synthesis",
+            "id": "MICRO-18-theory-t28-inhibitors-of-nucleic-acid-synthesis",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T30 — Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T30 — Resistance to antimicrobial drugs. Basic mechanisms of bacterial resistance. Genetic basis of resistance",
+            "id": "MICRO-18-theory-t30-resistance-to-antimicrobial-drugs-basic-mechan",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T31 — Antibiotic use. Factors for selection of antimicrobial drugs for therapy. Antimicrobial combinations. Prophylaxis with antimicrobial agents",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T31 — Antibiotic use. Factors for selection of antimicrobial drugs for therapy. Antimicrobial combinations. Prophylaxis with antimicrobial agents",
+            "id": "MICRO-18-theory-t31-antibiotic-use-factors-for-selection-of-antimi",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T32 — Genus Staphylococcus. S. aureus. CoNS",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T32 — Genus Staphylococcus. S. aureus. CoNS",
+            "id": "MICRO-18-theory-t32-genus-staphylococcus-s-aureus-cons",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T33 — Genus Streptococcus. S. pyogenes",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T33 — Genus Streptococcus. S. pyogenes",
+            "id": "MICRO-18-theory-t33-genus-streptococcus-s-pyogenes",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T34 — Genus Streptococcus. S. agalactiae. Viridans streptococci",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T34 — Genus Streptococcus. S. agalactiae. Viridans streptococci",
+            "id": "MICRO-18-theory-t34-genus-streptococcus-s-agalactiae-viridans-stre",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T35 — Genus Streptococcus. S. pneumoniae",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T35 — Genus Streptococcus. S. pneumoniae",
+            "id": "MICRO-18-theory-t35-genus-streptococcus-s-pneumoniae",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "T36 — Genus Enterococcus T28 — Inhibitors of nucleic acid synthesis",
+            "kind": "theory",
+            "ref": "MICRO-18",
+            "guide": "T36 — Genus Enterococcus T28 — Inhibitors of nucleic acid synthesis",
+            "id": "MICRO-18-theory-t36-genus-enterococcus-t28-inhibitors-of-nucleic-a",
+            "sourceRefs": [
+              "MICRO-18"
+            ]
+          },
+          {
+            "title": "P14 — ESSAY: one outline from Infection and Immunity (for example, hypersensitivity types or antibiotic resistance) P14 — ESSAY: one outline from Infection and Immunity (for example, hypersensitivity type… Theory: PRACTICALS: P8, P9, P11, P12, P13",
             "kind": "practical",
             "ref": "MICRO-18",
-            "guide": "P14 — ESSAY: one outline from Infection and Immunity (for example, hypersensitivity type… Theory: PRACTICALS: P8, P9, P11, P12, P13, P14. ESSAY: one outline from Infection and Immunity (for example, hypersensitivity types or antibiotic resistance)",
-            "id": "MICRO-18-practical-p14-essay-one-outline-from-infection-and-immunity-for-e",
+            "guide": "P14 — ESSAY: one outline from Infection and Immunity (for example, hypersensitivity types or antibiotic resistance) P14 — ESSAY: one outline from Infection and Immunity (for example, hypersensitivity type… Theory: PRACTICALS: P8, P9, P11, P12, P13",
+            "id": "MICRO-18-practical-p14-essay-one-outline-from-infection-and-immunity-",
             "sourceRefs": [
               "MICRO-18"
             ]
@@ -14577,7 +16087,7 @@
             "kind": "drill",
             "ref": "MICRO-18",
             "guide": "Revision drill — organism recall, practical stations and MCQ error repair.",
-            "id": "MICRO-18-drill-revision-drill-organism-recall-practical-stations-and-m",
+            "id": "MICRO-18-drill-revision-drill-organism-recall-practical-stations-",
             "sourceRefs": [
               "MICRO-18"
             ]
@@ -14595,41 +16105,151 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryo… Theory: BLOCK 1 T1. The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryotes. Bacteria: general characteristics. T2. Morphology and structure of bacteria. Ribosomes. Nucleoid. Cytoplasmic membrane. T3. Cell wall. Peptidoglycan. Special components of the cell wall in Gram-positive and Gram-negative bacteria. T4. Capsule, glycocalyx, slime. Flagella. Pili. Endospores. T5. Taxonomy of bacteria. Approaches to taxonomy. Classification. Nomenclature. T6. Classification of medically important bacteria",
+            "title": "T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryotes. Bacteria: general characteristics",
             "kind": "theory",
             "ref": "MICRO-19",
-            "guide": "T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryo… Theory: BLOCK 1 T1. The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryotes. Bacteria: general characteristics. T2. Morphology and structure of bacteria. Ribosomes. Nucleoid. Cytoplasmic membrane. T3. Cell wall. Peptidoglycan. Special components of the cell wall in Gram-positive and Gram-negative bacteria. T4. Capsule, glycocalyx, slime. Flagella. Pili. Endospores. T5. Taxonomy of bacteria. Approaches to taxonomy. Classification. Nomenclature. T6. Classification of medically important bacteria",
-            "id": "MICRO-19-theory-t1-the-science-of-microbiology-basic-groups-of-microorg",
+            "guide": "T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryotes. Bacteria: general characteristics",
+            "id": "MICRO-19-theory-t1-the-science-of-microbiology-basic-groups-of-mic",
             "sourceRefs": [
               "MICRO-19"
             ]
           },
           {
-            "title": "T7 — The growth and reproduction of bacteria. Growth cycle. T8. Bacterial metabolism. Heterotrophic bacteria. Gluco… Theory: BLOCK 2 T7. The growth and reproduction of bacteria. Growth cycle. T8. Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation. T9. Aerobic and anaerobic bacteria. Biosynthetic pathways. Synthesis of peptidoglycan. T10. Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons",
+            "title": "T2 — Morphology and structure of bacteria. Ribosomes. Nucleoid. Cytoplasmic membrane",
             "kind": "theory",
             "ref": "MICRO-19",
-            "guide": "T7 — The growth and reproduction of bacteria. Growth cycle. T8. Bacterial metabolism. Heterotrophic bacteria. Gluco… Theory: BLOCK 2 T7. The growth and reproduction of bacteria. Growth cycle. T8. Bacterial metabolism. Heterotrophic bacteria. Glucose dissimilation pathways. Respiration. Fermentation. T9. Aerobic and anaerobic bacteria. Biosynthetic pathways. Synthesis of peptidoglycan. T10. Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons",
-            "id": "MICRO-19-theory-t7-the-growth-and-reproduction-of-bacteria-growth-cycle",
+            "guide": "T2 — Morphology and structure of bacteria. Ribosomes. Nucleoid. Cytoplasmic membrane",
+            "id": "MICRO-19-theory-t2-morphology-and-structure-of-bacteria-ribosomes-",
             "sourceRefs": [
               "MICRO-19"
             ]
           },
           {
-            "title": "T11 — Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation. T12. Transduction. Transformation.… Theory: BLOCK 3 T11. Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation. T12. Transduction. Transformation. T13. Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; factors for escaping host defenses, invasion, toxins. T14. Infection. Stages of a typical acute infectious disease. Types of bacterial infections. \"Koch's postulates\"",
+            "title": "T3 — Cell wall. Peptidoglycan. Special components of the cell wall in Gram-positive and Gram-negative bacteria",
             "kind": "theory",
             "ref": "MICRO-19",
-            "guide": "T11 — Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation. T12. Transduction. Transformation.… Theory: BLOCK 3 T11. Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation. T12. Transduction. Transformation. T13. Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; factors for escaping host defenses, invasion, toxins. T14. Infection. Stages of a typical acute infectious disease. Types of bacterial infections. \"Koch's postulates\"",
-            "id": "MICRO-19-theory-t11-bacterial-mutations-transfer-of-dna-between-bacteri",
+            "guide": "T3 — Cell wall. Peptidoglycan. Special components of the cell wall in Gram-positive and Gram-negative bacteria",
+            "id": "MICRO-19-theory-t3-cell-wall-peptidoglycan-special-components-of-t",
             "sourceRefs": [
               "MICRO-19"
             ]
           },
           {
-            "title": "P10 — ESSAY: one outline from General Microbiology (for example, the bacterial cell wal… Theory: PRACTICALS: P1, P2, P3, P4, P5, P6, P10. ESSAY: one outline from General Microbiology (for example, the bacterial cell wall, or gene transfer)",
+            "title": "T4 — Capsule, glycocalyx, slime. Flagella. Pili. Endospores",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T4 — Capsule, glycocalyx, slime. Flagella. Pili. Endospores",
+            "id": "MICRO-19-theory-t4-capsule-glycocalyx-slime-flagella-pili-endospor",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T5 — Taxonomy of bacteria. Approaches to taxonomy. Classification. Nomenclature",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T5 — Taxonomy of bacteria. Approaches to taxonomy. Classification. Nomenclature",
+            "id": "MICRO-19-theory-t5-taxonomy-of-bacteria-approaches-to-taxonomy-cla",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T6 — Classification of medically important bacteria T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryo… Theory: BLOCK 1",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T6 — Classification of medically important bacteria T1 — The science of microbiology. Basic groups of microorganisms: cellular and noncellular. Prokaryotes and eukaryo… Theory: BLOCK 1",
+            "id": "MICRO-19-theory-t6-classification-of-medically-important-bacteria-",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T8 — Bacterial metabolism. Heterotrophic bacteria. Gluco… Theory: BLOCK 2",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T8 — Bacterial metabolism. Heterotrophic bacteria. Gluco… Theory: BLOCK 2",
+            "id": "MICRO-19-theory-t8-bacterial-metabolism-heterotrophic-bacteria-glu",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T7 — The growth and reproduction of bacteria. Growth cycle",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T7 — The growth and reproduction of bacteria. Growth cycle",
+            "id": "MICRO-19-theory-t7-the-growth-and-reproduction-of-bacteria-growth-",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T9 — Aerobic and anaerobic bacteria. Biosynthetic pathways. Synthesis of peptidoglycan",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T9 — Aerobic and anaerobic bacteria. Biosynthetic pathways. Synthesis of peptidoglycan",
+            "id": "MICRO-19-theory-t9-aerobic-and-anaerobic-bacteria-biosynthetic-pat",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T10 — Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons T7 — The growth and reproduction of bacteria. Growth cycle",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T10 — Microbial genetics. Bacterial chromosome. Plasmids. Bacteriophages. Transposons T7 — The growth and reproduction of bacteria. Growth cycle",
+            "id": "MICRO-19-theory-t10-microbial-genetics-bacterial-chromosome-plasmi",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T12 — Transduction. Transformation.… Theory: BLOCK 3",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T12 — Transduction. Transformation.… Theory: BLOCK 3",
+            "id": "MICRO-19-theory-t12-transduction-transformation-theory-block-3",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T11 — Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T11 — Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation",
+            "id": "MICRO-19-theory-t11-bacterial-mutations-transfer-of-dna-between-ba",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T13 — Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; factors for escaping host defenses, invasion, toxins",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T13 — Pathogenesis of bacterial infections. Virulence factors of bacteria: adherence and colonization factors; factors for escaping host defenses, invasion, toxins",
+            "id": "MICRO-19-theory-t13-pathogenesis-of-bacterial-infections-virulence",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "T14 — Infection. Stages of a typical acute infectious disease. Types of bacterial infections. \"Koch's postulates\" T11 — Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation",
+            "kind": "theory",
+            "ref": "MICRO-19",
+            "guide": "T14 — Infection. Stages of a typical acute infectious disease. Types of bacterial infections. \"Koch's postulates\" T11 — Bacterial mutations. Transfer of DNA between bacterial cells. Conjugation",
+            "id": "MICRO-19-theory-t14-infection-stages-of-a-typical-acute-infectious",
+            "sourceRefs": [
+              "MICRO-19"
+            ]
+          },
+          {
+            "title": "P10 — ESSAY: one outline from General Microbiology (for example, the bacterial cell wall, or gene transfer) P10 — ESSAY: one outline from General Microbiology (for example, the bacterial cell wal… Theory: PRACTICALS: P1, P2, P3, P4, P5, P6",
             "kind": "practical",
             "ref": "MICRO-19",
-            "guide": "P10 — ESSAY: one outline from General Microbiology (for example, the bacterial cell wal… Theory: PRACTICALS: P1, P2, P3, P4, P5, P6, P10. ESSAY: one outline from General Microbiology (for example, the bacterial cell wall, or gene transfer)",
-            "id": "MICRO-19-practical-p10-essay-one-outline-from-general-microbiology-for-exa",
+            "guide": "P10 — ESSAY: one outline from General Microbiology (for example, the bacterial cell wall, or gene transfer) P10 — ESSAY: one outline from General Microbiology (for example, the bacterial cell wal… Theory: PRACTICALS: P1, P2, P3, P4, P5, P6",
+            "id": "MICRO-19-practical-p10-essay-one-outline-from-general-microbiology-fo",
             "sourceRefs": [
               "MICRO-19"
             ]
@@ -14639,7 +16259,7 @@
             "kind": "drill",
             "ref": "MICRO-19",
             "guide": "Revision drill — organism recall, practical stations and MCQ error repair.",
-            "id": "MICRO-19-drill-revision-drill-organism-recall-practical-stations-and-m",
+            "id": "MICRO-19-drill-revision-drill-organism-recall-practical-stations-",
             "sourceRefs": [
               "MICRO-19"
             ]
@@ -14657,11 +16277,71 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "T92 — Microbiological diagnosis of central nervous system infections. T93. Microbiological diagnosis of bloodstream… Theory: BLOCK 2 T92. Microbiological diagnosis of central nervous system infections. T93. Microbiological diagnosis of bloodstream infections. T94. Microbiological diagnosis of respiratory tract infections. T95. Microbiological diagnosis of urinary tract infections. T96. Microbiological diagnosis of sexually transmitted infections. T97. Microbiological diagnosis of gastrointestinal tract infections. T98. Microbiological diagnosis of wound infections. (For each, recall from a blank page: syndrome, organisms, specimen, tests.) BLOCK 3: PRACTICAL SWEEP Run all 30 practicals (P1-P30) at about 3 minutes each, saying aloud the specimen, stain or medium, expected finding and interpretation. Mark the weak ones for Day 21",
+            "title": "T93 — Microbiological diagnosis of bloodstream… Theory: BLOCK 2",
             "kind": "theory",
             "ref": "MICRO-20",
-            "guide": "T92 — Microbiological diagnosis of central nervous system infections. T93. Microbiological diagnosis of bloodstream… Theory: BLOCK 2 T92. Microbiological diagnosis of central nervous system infections. T93. Microbiological diagnosis of bloodstream infections. T94. Microbiological diagnosis of respiratory tract infections. T95. Microbiological diagnosis of urinary tract infections. T96. Microbiological diagnosis of sexually transmitted infections. T97. Microbiological diagnosis of gastrointestinal tract infections. T98. Microbiological diagnosis of wound infections. (For each, recall from a blank page: syndrome, organisms, specimen, tests.) BLOCK 3: PRACTICAL SWEEP Run all 30 practicals (P1-P30) at about 3 minutes each, saying aloud the specimen, stain or medium, expected finding and interpretation. Mark the weak ones for Day 21",
-            "id": "MICRO-20-theory-t92-microbiological-diagnosis-of-central-nervous-system",
+            "guide": "T93 — Microbiological diagnosis of bloodstream… Theory: BLOCK 2",
+            "id": "MICRO-20-theory-t93-microbiological-diagnosis-of-bloodstream-theor",
+            "sourceRefs": [
+              "MICRO-20"
+            ]
+          },
+          {
+            "title": "T92 — Microbiological diagnosis of central nervous system infections",
+            "kind": "theory",
+            "ref": "MICRO-20",
+            "guide": "T92 — Microbiological diagnosis of central nervous system infections",
+            "id": "MICRO-20-theory-t92-microbiological-diagnosis-of-central-nervous-s",
+            "sourceRefs": [
+              "MICRO-20"
+            ]
+          },
+          {
+            "title": "T94 — Microbiological diagnosis of respiratory tract infections",
+            "kind": "theory",
+            "ref": "MICRO-20",
+            "guide": "T94 — Microbiological diagnosis of respiratory tract infections",
+            "id": "MICRO-20-theory-t94-microbiological-diagnosis-of-respiratory-tract",
+            "sourceRefs": [
+              "MICRO-20"
+            ]
+          },
+          {
+            "title": "T95 — Microbiological diagnosis of urinary tract infections",
+            "kind": "theory",
+            "ref": "MICRO-20",
+            "guide": "T95 — Microbiological diagnosis of urinary tract infections",
+            "id": "MICRO-20-theory-t95-microbiological-diagnosis-of-urinary-tract-inf",
+            "sourceRefs": [
+              "MICRO-20"
+            ]
+          },
+          {
+            "title": "T96 — Microbiological diagnosis of sexually transmitted infections",
+            "kind": "theory",
+            "ref": "MICRO-20",
+            "guide": "T96 — Microbiological diagnosis of sexually transmitted infections",
+            "id": "MICRO-20-theory-t96-microbiological-diagnosis-of-sexually-transmit",
+            "sourceRefs": [
+              "MICRO-20"
+            ]
+          },
+          {
+            "title": "T97 — Microbiological diagnosis of gastrointestinal tract infections",
+            "kind": "theory",
+            "ref": "MICRO-20",
+            "guide": "T97 — Microbiological diagnosis of gastrointestinal tract infections",
+            "id": "MICRO-20-theory-t97-microbiological-diagnosis-of-gastrointestinal-",
+            "sourceRefs": [
+              "MICRO-20"
+            ]
+          },
+          {
+            "title": "T98 — Microbiological diagnosis of wound infections. (For each, recall from a blank page: syndrome, organisms, specimen, tests.) BLOCK 3: PRACTICAL SWEEP Run all 30 practicals (P1-P30) at about 3 minutes each, saying aloud the specimen, stain or medium, expected finding and interpretation. Mark the weak ones for Day 21 T92 — Microbiological diagnosis of central nervous system infections",
+            "kind": "theory",
+            "ref": "MICRO-20",
+            "guide": "T98 — Microbiological diagnosis of wound infections. (For each, recall from a blank page: syndrome, organisms, specimen, tests.) BLOCK 3: PRACTICAL SWEEP Run all 30 practicals (P1-P30) at about 3 minutes each, saying aloud the specimen, stain or medium, expected finding and interpretation. Mark the weak ones for Day 21 T92 — Microbiological diagnosis of central nervous system infections",
+            "id": "MICRO-20-theory-t98-microbiological-diagnosis-of-wound-infections-",
             "sourceRefs": [
               "MICRO-20"
             ]
@@ -14671,7 +16351,7 @@
             "kind": "drill",
             "ref": "MICRO-20",
             "guide": "Revision drill — organism recall, practical stations and MCQ error repair.",
-            "id": "MICRO-20-drill-revision-drill-organism-recall-practical-stations-and-m",
+            "id": "MICRO-20-drill-revision-drill-organism-recall-practical-stations-",
             "sourceRefs": [
               "MICRO-20"
             ]
@@ -14703,7 +16383,7 @@
             "kind": "drill",
             "ref": "MICRO-21",
             "guide": "Revision drill — organism recall, practical stations and MCQ error repair.",
-            "id": "MICRO-21-drill-revision-drill-organism-recall-practical-stations-and-m",
+            "id": "MICRO-21-drill-revision-drill-organism-recall-practical-stations-",
             "sourceRefs": [
               "MICRO-21"
             ]

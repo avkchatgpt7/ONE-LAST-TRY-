@@ -11926,15 +11926,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 1 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-1",
-            "guide": "Practical / slide / pathway application — Day 1 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-1-3",
             "members": [
               {
                 "ref": "NEURO-1",
-                "title": "Practical / slide / pathway application — Day 1 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12003,15 +12003,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 2 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-2",
-            "guide": "Practical / slide / pathway application — Day 2 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-2-3",
             "members": [
               {
                 "ref": "NEURO-2",
-                "title": "Practical / slide / pathway application — Day 2 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12080,15 +12080,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 3 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-3",
-            "guide": "Practical / slide / pathway application — Day 3 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-3-3",
             "members": [
               {
                 "ref": "NEURO-3",
-                "title": "Practical / slide / pathway application — Day 3 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12157,15 +12157,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 4 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-4",
-            "guide": "Practical / slide / pathway application — Day 4 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-4-3",
             "members": [
               {
                 "ref": "NEURO-4",
-                "title": "Practical / slide / pathway application — Day 4 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12234,15 +12234,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 5 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-5",
-            "guide": "Practical / slide / pathway application — Day 5 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-5-3",
             "members": [
               {
                 "ref": "NEURO-5",
-                "title": "Practical / slide / pathway application — Day 5 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12311,15 +12311,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 6 structures and pathways",
+            "title": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures",
             "kind": "practical",
             "ref": "NEURO-6",
-            "guide": "Practical / slide / pathway application — Day 6 structures and pathways",
+            "guide": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures",
             "id": "neuro-6-3",
             "members": [
               {
                 "ref": "NEURO-6",
-                "title": "Practical / slide / pathway application — Day 6 structures and pathways"
+                "title": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures"
               }
             ],
             "sourceRefs": [
@@ -12372,15 +12372,31 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "149. Meninges. PRACTICAL (SKULL): Anterior, middle and posterior cranial fossae on the internal base. Learn each foramen and its contents. (Nerve exit points are added day by day with each nerve, Days 13-19.)",
+            "title": "149. Meninges",
             "kind": "theory",
             "ref": "NEURO-7",
-            "guide": "149. Meninges. PRACTICAL (SKULL): Anterior, middle and posterior cranial fossae on the internal base. Learn each foramen and its contents. (Nerve exit points are added day by day with each nerve, Days 13-19.)",
+            "guide": "149. Meninges",
             "id": "neuro-7-1",
             "members": [
               {
                 "ref": "NEURO-7",
-                "title": "149. Meninges. PRACTICAL (SKULL): Anterior, middle and posterior cranial fossae on the internal base. Learn each foramen and its contents. (Nerve exit points are added day by day with each nerve, Days 13-19.)"
+                "title": "149. Meninges"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-7"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway identification — today’s listed structures",
+            "kind": "practical",
+            "ref": "NEURO-7",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
+            "id": "neuro-7-2",
+            "members": [
+              {
+                "ref": "NEURO-7",
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12392,7 +12408,7 @@
             "kind": "drill",
             "ref": "NEURO-7",
             "guide": "Spaced recall — Day 7: yesterday, 3-day, 7-day and 14-day retrieval as due",
-            "id": "neuro-7-2",
+            "id": "neuro-7-3",
             "members": [
               {
                 "ref": "NEURO-7",
@@ -12449,15 +12465,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 8 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-8",
-            "guide": "Practical / slide / pathway application — Day 8 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-8-3",
             "members": [
               {
                 "ref": "NEURO-8",
-                "title": "Practical / slide / pathway application — Day 8 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12510,15 +12526,15 @@
             ]
           },
           {
-            "title": "158. Median nerve. ESSAY (CNS): Spinal cord - grey matter and funicules (124, 125)",
+            "title": "158. Median nerve",
             "kind": "theory",
             "ref": "NEURO-9",
-            "guide": "158. Median nerve. ESSAY (CNS): Spinal cord - grey matter and funicules (124, 125)",
+            "guide": "158. Median nerve",
             "id": "neuro-9-2",
             "members": [
               {
                 "ref": "NEURO-9",
-                "title": "158. Median nerve. ESSAY (CNS): Spinal cord - grey matter and funicules (124, 125)"
+                "title": "158. Median nerve"
               }
             ],
             "sourceRefs": [
@@ -12648,15 +12664,31 @@
             ]
           },
           {
-            "title": "163. Lumbar plexus. CONSOLIDATE (keep to 30 min): skull pin practice (fossae and foramina), dura folds and sinuses pin practice, draw the brachial plexus from memory",
+            "title": "163. Lumbar plexus",
             "kind": "theory",
             "ref": "NEURO-11",
-            "guide": "163. Lumbar plexus. CONSOLIDATE (keep to 30 min): skull pin practice (fossae and foramina), dura folds and sinuses pin practice, draw the brachial plexus from memory",
+            "guide": "163. Lumbar plexus",
             "id": "neuro-11-2",
             "members": [
               {
                 "ref": "NEURO-11",
-                "title": "163. Lumbar plexus. CONSOLIDATE (keep to 30 min): skull pin practice (fossae and foramina), dura folds and sinuses pin practice, draw the brachial plexus from memory"
+                "title": "163. Lumbar plexus"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-11"
+            ]
+          },
+          {
+            "title": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures",
+            "kind": "practical",
+            "ref": "NEURO-11",
+            "guide": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures",
+            "id": "neuro-11-3",
+            "members": [
+              {
+                "ref": "NEURO-11",
+                "title": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures"
               }
             ],
             "sourceRefs": [
@@ -12668,7 +12700,7 @@
             "kind": "drill",
             "ref": "NEURO-11",
             "guide": "Spaced recall — Day 11: yesterday, 3-day, 7-day and 14-day retrieval as due",
-            "id": "neuro-11-3",
+            "id": "neuro-11-4",
             "members": [
               {
                 "ref": "NEURO-11",
@@ -12709,15 +12741,15 @@
             ]
           },
           {
-            "title": "165. Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches",
+            "title": "165. Peroneal nerve",
             "kind": "theory",
             "ref": "NEURO-12",
-            "guide": "165. Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches",
+            "guide": "165. Peroneal nerve",
             "id": "neuro-12-2",
             "members": [
               {
                 "ref": "NEURO-12",
-                "title": "165. Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches"
+                "title": "165. Peroneal nerve"
               }
             ],
             "sourceRefs": [
@@ -12725,15 +12757,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 12 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-12",
-            "guide": "Practical / slide / pathway application — Day 12 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-12-3",
             "members": [
               {
                 "ref": "NEURO-12",
-                "title": "Practical / slide / pathway application — Day 12 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12818,15 +12850,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 13 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-13",
-            "guide": "Practical / slide / pathway application — Day 13 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-13-3",
             "members": [
               {
                 "ref": "NEURO-13",
-                "title": "Practical / slide / pathway application — Day 13 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -12911,15 +12943,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 14 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-14",
-            "guide": "Practical / slide / pathway application — Day 14 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-14-4",
             "members": [
               {
                 "ref": "NEURO-14",
-                "title": "Practical / slide / pathway application — Day 14 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13004,15 +13036,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 15 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-15",
-            "guide": "Practical / slide / pathway application — Day 15 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-15-4",
             "members": [
               {
                 "ref": "NEURO-15",
-                "title": "Practical / slide / pathway application — Day 15 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13113,15 +13145,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 16 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-16",
-            "guide": "Practical / slide / pathway application — Day 16 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-16-4",
             "members": [
               {
                 "ref": "NEURO-16",
-                "title": "Practical / slide / pathway application — Day 16 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13206,15 +13238,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 17 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-17",
-            "guide": "Practical / slide / pathway application — Day 17 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-17-4",
             "members": [
               {
                 "ref": "NEURO-17",
-                "title": "Practical / slide / pathway application — Day 17 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13283,15 +13315,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 18 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-18",
-            "guide": "Practical / slide / pathway application — Day 18 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-18-3",
             "members": [
               {
                 "ref": "NEURO-18",
-                "title": "Practical / slide / pathway application — Day 18 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13392,15 +13424,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 19 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-19",
-            "guide": "Practical / slide / pathway application — Day 19 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-19-4",
             "members": [
               {
                 "ref": "NEURO-19",
-                "title": "Practical / slide / pathway application — Day 19 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13469,15 +13501,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 20 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-20",
-            "guide": "Practical / slide / pathway application — Day 20 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-20-3",
             "members": [
               {
                 "ref": "NEURO-20",
-                "title": "Practical / slide / pathway application — Day 20 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13530,15 +13562,31 @@
             ]
           },
           {
-            "title": "181. Autonomic plexuses and ganglia in the region of the head and neck. CONSOLIDATE (light day): For each head ganglion (ciliary, pterygopalatine, submandibular, otic) write its parasympathetic, sympathetic and sensory roots, plus the parent nerves III, VII, IX, V. Full brainstem pin check: nuclei and exit points of III-XII at the base of the brain, and the matching foramina on the skull. ESSAY (CNS): Cerebellum - fibre systems and nuclei",
+            "title": "181. Autonomic plexuses and ganglia in the region of the head and neck",
             "kind": "theory",
             "ref": "NEURO-21",
-            "guide": "181. Autonomic plexuses and ganglia in the region of the head and neck. CONSOLIDATE (light day): For each head ganglion (ciliary, pterygopalatine, submandibular, otic) write its parasympathetic, sympathetic and sensory roots, plus the parent nerves III, VII, IX, V. Full brainstem pin check: nuclei and exit points of III-XII at the base of the brain, and the matching foramina on the skull. ESSAY (CNS): Cerebellum - fibre systems and nuclei",
+            "guide": "181. Autonomic plexuses and ganglia in the region of the head and neck",
             "id": "neuro-21-2",
             "members": [
               {
                 "ref": "NEURO-21",
-                "title": "181. Autonomic plexuses and ganglia in the region of the head and neck. CONSOLIDATE (light day): For each head ganglion (ciliary, pterygopalatine, submandibular, otic) write its parasympathetic, sympathetic and sensory roots, plus the parent nerves III, VII, IX, V. Full brainstem pin check: nuclei and exit points of III-XII at the base of the brain, and the matching foramina on the skull. ESSAY (CNS): Cerebellum - fibre systems and nuclei"
+                "title": "181. Autonomic plexuses and ganglia in the region of the head and neck"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-21"
+            ]
+          },
+          {
+            "title": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures",
+            "kind": "practical",
+            "ref": "NEURO-21",
+            "guide": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures",
+            "id": "neuro-21-3",
+            "members": [
+              {
+                "ref": "NEURO-21",
+                "title": "Consolidation and practical identification — today’s listed skull, plexus, ganglion or brainstem structures"
               }
             ],
             "sourceRefs": [
@@ -13550,7 +13598,7 @@
             "kind": "drill",
             "ref": "NEURO-21",
             "guide": "Spaced recall — Day 21: yesterday, 3-day, 7-day and 14-day retrieval as due",
-            "id": "neuro-21-3",
+            "id": "neuro-21-4",
             "members": [
               {
                 "ref": "NEURO-21",
@@ -13566,7 +13614,7 @@
             "kind": "drill",
             "ref": "NEURO-21",
             "guide": "Essay outline — CNS topic from today’s scheduled essay",
-            "id": "neuro-21-4",
+            "id": "neuro-21-5",
             "members": [
               {
                 "ref": "NEURO-21",
@@ -13639,15 +13687,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 22 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-22",
-            "guide": "Practical / slide / pathway application — Day 22 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-22-4",
             "members": [
               {
                 "ref": "NEURO-22",
-                "title": "Practical / slide / pathway application — Day 22 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13716,15 +13764,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 23 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-23",
-            "guide": "Practical / slide / pathway application — Day 23 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-23-3",
             "members": [
               {
                 "ref": "NEURO-23",
-                "title": "Practical / slide / pathway application — Day 23 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13793,15 +13841,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 24 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-24",
-            "guide": "Practical / slide / pathway application — Day 24 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-24-3",
             "members": [
               {
                 "ref": "NEURO-24",
-                "title": "Practical / slide / pathway application — Day 24 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13902,15 +13950,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 25 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-25",
-            "guide": "Practical / slide / pathway application — Day 25 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-25-4",
             "members": [
               {
                 "ref": "NEURO-25",
-                "title": "Practical / slide / pathway application — Day 25 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -13995,15 +14043,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 26 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-26",
-            "guide": "Practical / slide / pathway application — Day 26 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-26-4",
             "members": [
               {
                 "ref": "NEURO-26",
-                "title": "Practical / slide / pathway application — Day 26 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -14088,15 +14136,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 27 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-27",
-            "guide": "Practical / slide / pathway application — Day 27 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-27-4",
             "members": [
               {
                 "ref": "NEURO-27",
-                "title": "Practical / slide / pathway application — Day 27 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -14197,15 +14245,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 28 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-28",
-            "guide": "Practical / slide / pathway application — Day 28 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-28-4",
             "members": [
               {
                 "ref": "NEURO-28",
-                "title": "Practical / slide / pathway application — Day 28 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -14290,15 +14338,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 29 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-29",
-            "guide": "Practical / slide / pathway application — Day 29 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-29-4",
             "members": [
               {
                 "ref": "NEURO-29",
-                "title": "Practical / slide / pathway application — Day 29 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -14399,15 +14447,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 30 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-30",
-            "guide": "Practical / slide / pathway application — Day 30 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-30-5",
             "members": [
               {
                 "ref": "NEURO-30",
-                "title": "Practical / slide / pathway application — Day 30 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [
@@ -14508,15 +14556,15 @@
             ]
           },
           {
-            "title": "Practical / slide / pathway application — Day 31 structures and pathways",
+            "title": "Practical / slide / pathway identification — today’s listed structures",
             "kind": "practical",
             "ref": "NEURO-31",
-            "guide": "Practical / slide / pathway application — Day 31 structures and pathways",
+            "guide": "Practical / slide / pathway identification — today’s listed structures",
             "id": "neuro-31-4",
             "members": [
               {
                 "ref": "NEURO-31",
-                "title": "Practical / slide / pathway application — Day 31 structures and pathways"
+                "title": "Practical / slide / pathway identification — today’s listed structures"
               }
             ],
             "sourceRefs": [

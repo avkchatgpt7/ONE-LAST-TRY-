@@ -11894,51 +11894,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "General review, phylogenesis and ontogenesis. Principal structure of the nervous system.",
-            "guide": "Theory: General review, phylogenesis and ontogenesis. Principal structure of the nervous system.",
+            "title": "122. General review, phylogenesis and ontogenesis. Principal structure of the nervous system",
             "kind": "theory",
             "ref": "NEURO-1",
+            "guide": "122. General review, phylogenesis and ontogenesis. Principal structure of the nervous system",
             "id": "neuro-1-1",
-            "sourceRefs": [
-              "neuro-source-day-1"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "General review, phylogenesis and ontogenesis. Principal structure of the nervous system."
+                "ref": "NEURO-1",
+                "title": "122. General review, phylogenesis and ontogenesis. Principal structure of the nervous system"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-1"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "123. Spinal cord - form, position, envelopes and blood supply",
+            "kind": "theory",
+            "ref": "NEURO-1",
+            "guide": "123. Spinal cord - form, position, envelopes and blood supply",
+            "id": "neuro-1-2",
+            "members": [
+              {
+                "ref": "NEURO-1",
+                "title": "123. Spinal cord - form, position, envelopes and blood supply"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-1"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 1 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-1",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-1-2",
-            "sourceRefs": [
-              "NEURO-1"
-            ],
+            "guide": "Practical / slide / pathway application — Day 1 structures and pathways",
+            "id": "neuro-1-3",
             "members": [
               {
                 "ref": "NEURO-1",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 1 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-1"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 1: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-1",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-1-3",
-            "sourceRefs": [
-              "NEURO-1"
-            ],
+            "guide": "Spaced recall — Day 1: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-1-4",
             "members": [
               {
                 "ref": "NEURO-1",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 1: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-1"
             ]
           }
         ],
@@ -11955,35 +11971,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Practical and slide identification — structures listed for today.",
-            "kind": "practical",
+            "title": "124. Grey matter of the spinal cord",
+            "kind": "theory",
             "ref": "NEURO-2",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "124. Grey matter of the spinal cord",
             "id": "neuro-2-1",
-            "sourceRefs": [
-              "NEURO-2"
-            ],
             "members": [
               {
                 "ref": "NEURO-2",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "124. Grey matter of the spinal cord"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-2"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
+            "title": "125. Funicules of the white matter of the spinal cord",
+            "kind": "theory",
             "ref": "NEURO-2",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "125. Funicules of the white matter of the spinal cord",
             "id": "neuro-2-2",
-            "sourceRefs": [
-              "NEURO-2"
-            ],
             "members": [
               {
                 "ref": "NEURO-2",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "125. Funicules of the white matter of the spinal cord"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-2"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 2 structures and pathways",
+            "kind": "practical",
+            "ref": "NEURO-2",
+            "guide": "Practical / slide / pathway application — Day 2 structures and pathways",
+            "id": "neuro-2-3",
+            "members": [
+              {
+                "ref": "NEURO-2",
+                "title": "Practical / slide / pathway application — Day 2 structures and pathways"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-2"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 2: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-2",
+            "guide": "Spaced recall — Day 2: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-2-4",
+            "members": [
+              {
+                "ref": "NEURO-2",
+                "title": "Spaced recall — Day 2: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-2"
             ]
           }
         ],
@@ -12000,35 +12048,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Practical and slide identification — structures listed for today.",
-            "kind": "practical",
+            "title": "153. Spinal nerves - formation. Spinal ganglia",
+            "kind": "theory",
             "ref": "NEURO-3",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "153. Spinal nerves - formation. Spinal ganglia",
             "id": "neuro-3-1",
-            "sourceRefs": [
-              "NEURO-3"
-            ],
             "members": [
               {
                 "ref": "NEURO-3",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "153. Spinal nerves - formation. Spinal ganglia"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-3"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
+            "title": "154. Dorsal rami of the spinal nerves",
+            "kind": "theory",
             "ref": "NEURO-3",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "154. Dorsal rami of the spinal nerves",
             "id": "neuro-3-2",
-            "sourceRefs": [
-              "NEURO-3"
-            ],
             "members": [
               {
                 "ref": "NEURO-3",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "154. Dorsal rami of the spinal nerves"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-3"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 3 structures and pathways",
+            "kind": "practical",
+            "ref": "NEURO-3",
+            "guide": "Practical / slide / pathway application — Day 3 structures and pathways",
+            "id": "neuro-3-3",
+            "members": [
+              {
+                "ref": "NEURO-3",
+                "title": "Practical / slide / pathway application — Day 3 structures and pathways"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-3"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 3: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-3",
+            "guide": "Spaced recall — Day 3: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-3-4",
+            "members": [
+              {
+                "ref": "NEURO-3",
+                "title": "Spaced recall — Day 3: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-3"
             ]
           }
         ],
@@ -12045,51 +12125,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Skin - structure. Hairs and nails.",
-            "guide": "Theory: Skin - structure. Hairs and nails.",
+            "title": "194. Skin - structure. Hairs and nails",
             "kind": "theory",
             "ref": "NEURO-4",
+            "guide": "194. Skin - structure. Hairs and nails",
             "id": "neuro-4-1",
-            "sourceRefs": [
-              "neuro-source-day-4"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Skin - structure. Hairs and nails."
-              }
-            ]
-          },
-          {
-            "title": "Skin receptors of the common sensation.",
-            "guide": "Theory: Skin receptors of the common sensation.",
-            "kind": "theory",
-            "ref": "NEURO-4",
-            "id": "neuro-4-2",
-            "sourceRefs": [
-              "neuro-source-day-4"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Skin receptors of the common sensation."
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
-            "ref": "NEURO-4",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-4-3",
-            "sourceRefs": [
-              "NEURO-4"
-            ],
             "members": [
               {
                 "ref": "NEURO-4",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "194. Skin - structure. Hairs and nails"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-4"
+            ]
+          },
+          {
+            "title": "195. Skin receptors of the common sensation",
+            "kind": "theory",
+            "ref": "NEURO-4",
+            "guide": "195. Skin receptors of the common sensation",
+            "id": "neuro-4-2",
+            "members": [
+              {
+                "ref": "NEURO-4",
+                "title": "195. Skin receptors of the common sensation"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-4"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 4 structures and pathways",
+            "kind": "practical",
+            "ref": "NEURO-4",
+            "guide": "Practical / slide / pathway application — Day 4 structures and pathways",
+            "id": "neuro-4-3",
+            "members": [
+              {
+                "ref": "NEURO-4",
+                "title": "Practical / slide / pathway application — Day 4 structures and pathways"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-4"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 4: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-4",
+            "guide": "Spaced recall — Day 4: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-4-4",
+            "members": [
+              {
+                "ref": "NEURO-4",
+                "title": "Spaced recall — Day 4: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-4"
             ]
           }
         ],
@@ -12106,51 +12202,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Intercostal nerves.",
-            "guide": "Theory: Intercostal nerves.",
+            "title": "155. Cervical plexus",
             "kind": "theory",
             "ref": "NEURO-5",
+            "guide": "155. Cervical plexus",
             "id": "neuro-5-1",
-            "sourceRefs": [
-              "neuro-source-day-5"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Intercostal nerves."
+                "ref": "NEURO-5",
+                "title": "155. Cervical plexus"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-5"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "162. Intercostal nerves",
+            "kind": "theory",
+            "ref": "NEURO-5",
+            "guide": "162. Intercostal nerves",
+            "id": "neuro-5-2",
+            "members": [
+              {
+                "ref": "NEURO-5",
+                "title": "162. Intercostal nerves"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-5"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 5 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-5",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-5-2",
-            "sourceRefs": [
-              "NEURO-5"
-            ],
+            "guide": "Practical / slide / pathway application — Day 5 structures and pathways",
+            "id": "neuro-5-3",
             "members": [
               {
                 "ref": "NEURO-5",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 5 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-5"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 5: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-5",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-5-3",
-            "sourceRefs": [
-              "NEURO-5"
-            ],
+            "guide": "Spaced recall — Day 5: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-5-4",
             "members": [
               {
                 "ref": "NEURO-5",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 5: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-5"
             ]
           }
         ],
@@ -12167,67 +12279,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Autonomic nervous system. General review.",
-            "guide": "Theory: Autonomic nervous system. General review.",
+            "title": "178. Autonomic nervous system. General review",
             "kind": "theory",
             "ref": "NEURO-6",
+            "guide": "178. Autonomic nervous system. General review",
             "id": "neuro-6-1",
-            "sourceRefs": [
-              "neuro-source-day-6"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Autonomic nervous system. General review."
+                "ref": "NEURO-6",
+                "title": "178. Autonomic nervous system. General review"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-6"
             ]
           },
           {
-            "title": "Sympathetic part of the autonomic nervous system.",
-            "guide": "Theory: Sympathetic part of the autonomic nervous system.",
+            "title": "179. Sympathetic part of the autonomic nervous system",
             "kind": "theory",
             "ref": "NEURO-6",
+            "guide": "179. Sympathetic part of the autonomic nervous system",
             "id": "neuro-6-2",
-            "sourceRefs": [
-              "neuro-source-day-6"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Sympathetic part of the autonomic nervous system."
+                "ref": "NEURO-6",
+                "title": "179. Sympathetic part of the autonomic nervous system"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-6"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "Practical / slide / pathway application — Day 6 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-6",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "Practical / slide / pathway application — Day 6 structures and pathways",
             "id": "neuro-6-3",
-            "sourceRefs": [
-              "NEURO-6"
-            ],
             "members": [
               {
                 "ref": "NEURO-6",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 6 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-6"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 6: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-6",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "Spaced recall — Day 6: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "id": "neuro-6-4",
-            "sourceRefs": [
-              "NEURO-6"
-            ],
             "members": [
               {
                 "ref": "NEURO-6",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 6: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-6"
+            ]
+          },
+          {
+            "title": "Essay outline — PNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-6",
+            "guide": "Essay outline — PNS topic from today’s scheduled essay",
+            "id": "neuro-6-5",
+            "members": [
+              {
+                "ref": "NEURO-6",
+                "title": "Essay outline — PNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-6"
             ]
           }
         ],
@@ -12244,35 +12372,35 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Practical and slide identification — structures listed for today.",
-            "kind": "practical",
+            "title": "149. Meninges. PRACTICAL (SKULL): Anterior, middle and posterior cranial fossae on the internal base. Learn each foramen and its contents. (Nerve exit points are added day by day with each nerve, Days 13-19.)",
+            "kind": "theory",
             "ref": "NEURO-7",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "149. Meninges. PRACTICAL (SKULL): Anterior, middle and posterior cranial fossae on the internal base. Learn each foramen and its contents. (Nerve exit points are added day by day with each nerve, Days 13-19.)",
             "id": "neuro-7-1",
-            "sourceRefs": [
-              "NEURO-7"
-            ],
             "members": [
               {
                 "ref": "NEURO-7",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "149. Meninges. PRACTICAL (SKULL): Anterior, middle and posterior cranial fossae on the internal base. Learn each foramen and its contents. (Nerve exit points are added day by day with each nerve, Days 13-19.)"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-7"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 7: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-7",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "Spaced recall — Day 7: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "id": "neuro-7-2",
-            "sourceRefs": [
-              "NEURO-7"
-            ],
             "members": [
               {
                 "ref": "NEURO-7",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 7: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-7"
             ]
           }
         ],
@@ -12289,67 +12417,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Venous sinuses of the dura mater (dural sinuses only today; cerebral veins on Day 29).",
-            "guide": "Theory: Venous sinuses of the dura mater (dural sinuses only today; cerebral veins on Day 29).",
+            "title": "152. Venous sinuses of the dura mater (dural sinuses only today; cerebral veins on Day 29)",
             "kind": "theory",
             "ref": "NEURO-8",
+            "guide": "152. Venous sinuses of the dura mater (dural sinuses only today; cerebral veins on Day 29)",
             "id": "neuro-8-1",
-            "sourceRefs": [
-              "neuro-source-day-8"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Venous sinuses of the dura mater (dural sinuses only today; cerebral veins on Day 29)."
+                "ref": "NEURO-8",
+                "title": "152. Venous sinuses of the dura mater (dural sinuses only today; cerebral veins on Day 29)"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-8"
             ]
           },
           {
-            "title": "Brachial plexus (roots, trunks, divisions, cords and the names of the branches from each cord; details on Days 9-10).",
-            "guide": "Theory: Brachial plexus (roots, trunks, divisions, cords and the names of the branches from each cord; details on Days 9-10).",
+            "title": "156. Brachial plexus (roots, trunks, divisions, cords and the names of the branches from each cord; details on Days 9-10)",
             "kind": "theory",
             "ref": "NEURO-8",
+            "guide": "156. Brachial plexus (roots, trunks, divisions, cords and the names of the branches from each cord; details on Days 9-10)",
             "id": "neuro-8-2",
-            "sourceRefs": [
-              "neuro-source-day-8"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Brachial plexus (roots, trunks, divisions, cords and the names of the branches from each cord; details on Days 9-10)."
+                "ref": "NEURO-8",
+                "title": "156. Brachial plexus (roots, trunks, divisions, cords and the names of the branches from each cord; details on Days 9-10)"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-8"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "Practical / slide / pathway application — Day 8 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-8",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "Practical / slide / pathway application — Day 8 structures and pathways",
             "id": "neuro-8-3",
-            "sourceRefs": [
-              "NEURO-8"
-            ],
             "members": [
               {
                 "ref": "NEURO-8",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 8 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-8"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 8: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-8",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "Spaced recall — Day 8: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "id": "neuro-8-4",
-            "sourceRefs": [
-              "NEURO-8"
-            ],
             "members": [
               {
                 "ref": "NEURO-8",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 8: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-8"
             ]
           }
         ],
@@ -12366,19 +12494,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
+            "title": "157. Ulnar nerve",
+            "kind": "theory",
             "ref": "NEURO-9",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "157. Ulnar nerve",
             "id": "neuro-9-1",
-            "sourceRefs": [
-              "NEURO-9"
-            ],
             "members": [
               {
                 "ref": "NEURO-9",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "157. Ulnar nerve"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-9"
+            ]
+          },
+          {
+            "title": "158. Median nerve. ESSAY (CNS): Spinal cord - grey matter and funicules (124, 125)",
+            "kind": "theory",
+            "ref": "NEURO-9",
+            "guide": "158. Median nerve. ESSAY (CNS): Spinal cord - grey matter and funicules (124, 125)",
+            "id": "neuro-9-2",
+            "members": [
+              {
+                "ref": "NEURO-9",
+                "title": "158. Median nerve. ESSAY (CNS): Spinal cord - grey matter and funicules (124, 125)"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-9"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 9: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-9",
+            "guide": "Spaced recall — Day 9: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-9-3",
+            "members": [
+              {
+                "ref": "NEURO-9",
+                "title": "Spaced recall — Day 9: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-9"
+            ]
+          },
+          {
+            "title": "Essay outline — CNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-9",
+            "guide": "Essay outline — CNS topic from today’s scheduled essay",
+            "id": "neuro-9-4",
+            "members": [
+              {
+                "ref": "NEURO-9",
+                "title": "Essay outline — CNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-9"
             ]
           }
         ],
@@ -12395,35 +12571,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Axillary nerve. Musculocutaneous nerve.",
-            "guide": "Theory: Axillary nerve. Musculocutaneous nerve.",
+            "title": "159. Radial nerve",
             "kind": "theory",
             "ref": "NEURO-10",
+            "guide": "159. Radial nerve",
             "id": "neuro-10-1",
-            "sourceRefs": [
-              "neuro-source-day-10"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Axillary nerve. Musculocutaneous nerve."
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
-            "ref": "NEURO-10",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-10-2",
-            "sourceRefs": [
-              "NEURO-10"
-            ],
             "members": [
               {
                 "ref": "NEURO-10",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "159. Radial nerve"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-10"
+            ]
+          },
+          {
+            "title": "160. Axillary nerve. Musculocutaneous nerve",
+            "kind": "theory",
+            "ref": "NEURO-10",
+            "guide": "160. Axillary nerve. Musculocutaneous nerve",
+            "id": "neuro-10-2",
+            "members": [
+              {
+                "ref": "NEURO-10",
+                "title": "160. Axillary nerve. Musculocutaneous nerve"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-10"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 10: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-10",
+            "guide": "Spaced recall — Day 10: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-10-3",
+            "members": [
+              {
+                "ref": "NEURO-10",
+                "title": "Spaced recall — Day 10: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-10"
             ]
           }
         ],
@@ -12440,35 +12632,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Review of the skin and muscles innervation of the upper extremity.",
-            "guide": "Theory: Review of the skin and muscles innervation of the upper extremity.",
+            "title": "161. Review of the skin and muscles innervation of the upper extremity",
             "kind": "theory",
             "ref": "NEURO-11",
+            "guide": "161. Review of the skin and muscles innervation of the upper extremity",
             "id": "neuro-11-1",
-            "sourceRefs": [
-              "neuro-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Review of the skin and muscles innervation of the upper extremity."
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
-            "ref": "NEURO-11",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-11-2",
-            "sourceRefs": [
-              "NEURO-11"
-            ],
             "members": [
               {
                 "ref": "NEURO-11",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "161. Review of the skin and muscles innervation of the upper extremity"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-11"
+            ]
+          },
+          {
+            "title": "163. Lumbar plexus. CONSOLIDATE (keep to 30 min): skull pin practice (fossae and foramina), dura folds and sinuses pin practice, draw the brachial plexus from memory",
+            "kind": "theory",
+            "ref": "NEURO-11",
+            "guide": "163. Lumbar plexus. CONSOLIDATE (keep to 30 min): skull pin practice (fossae and foramina), dura folds and sinuses pin practice, draw the brachial plexus from memory",
+            "id": "neuro-11-2",
+            "members": [
+              {
+                "ref": "NEURO-11",
+                "title": "163. Lumbar plexus. CONSOLIDATE (keep to 30 min): skull pin practice (fossae and foramina), dura folds and sinuses pin practice, draw the brachial plexus from memory"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-11"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 11: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-11",
+            "guide": "Spaced recall — Day 11: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-11-3",
+            "members": [
+              {
+                "ref": "NEURO-11",
+                "title": "Spaced recall — Day 11: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-11"
             ]
           }
         ],
@@ -12485,51 +12693,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Sacral plexus. Sciatic nerve. Tibial nerve.",
-            "guide": "Theory: Sacral plexus. Sciatic nerve. Tibial nerve.",
+            "title": "164. Sacral plexus. Sciatic nerve. Tibial nerve",
             "kind": "theory",
             "ref": "NEURO-12",
+            "guide": "164. Sacral plexus. Sciatic nerve. Tibial nerve",
             "id": "neuro-12-1",
-            "sourceRefs": [
-              "neuro-source-day-12"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Sacral plexus. Sciatic nerve. Tibial nerve."
-              }
-            ]
-          },
-          {
-            "title": "Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches. TRACT: On a cord cross-section, mark every ascending and de…",
-            "guide": "Theory: Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches. TRACT: On a cord cross-section, mark every ascending and descending tract (125). Start the Master Tract Sheet.",
-            "kind": "theory",
-            "ref": "NEURO-12",
-            "id": "neuro-12-2",
-            "sourceRefs": [
-              "neuro-source-day-12"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches. TRACT: On a cord cross-section, mark every ascending and descending tract (125). Start the Master Tract Sheet."
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
-            "ref": "NEURO-12",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-12-3",
-            "sourceRefs": [
-              "NEURO-12"
-            ],
             "members": [
               {
                 "ref": "NEURO-12",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "164. Sacral plexus. Sciatic nerve. Tibial nerve"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-12"
+            ]
+          },
+          {
+            "title": "165. Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches",
+            "kind": "theory",
+            "ref": "NEURO-12",
+            "guide": "165. Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches",
+            "id": "neuro-12-2",
+            "members": [
+              {
+                "ref": "NEURO-12",
+                "title": "165. Peroneal nerve. ESSAY (PNS): Brachial plexus and its branches"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-12"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 12 structures and pathways",
+            "kind": "practical",
+            "ref": "NEURO-12",
+            "guide": "Practical / slide / pathway application — Day 12 structures and pathways",
+            "id": "neuro-12-3",
+            "members": [
+              {
+                "ref": "NEURO-12",
+                "title": "Practical / slide / pathway application — Day 12 structures and pathways"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-12"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 12: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-12",
+            "guide": "Spaced recall — Day 12: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-12-4",
+            "members": [
+              {
+                "ref": "NEURO-12",
+                "title": "Spaced recall — Day 12: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-12"
+            ]
+          },
+          {
+            "title": "Essay outline — PNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-12",
+            "guide": "Essay outline — PNS topic from today’s scheduled essay",
+            "id": "neuro-12-5",
+            "members": [
+              {
+                "ref": "NEURO-12",
+                "title": "Essay outline — PNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-12"
             ]
           }
         ],
@@ -12546,51 +12786,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Review of the skin and muscles innervation of the lower extremity.",
-            "guide": "Theory: Review of the skin and muscles innervation of the lower extremity.",
+            "title": "166. Review of the skin and muscles innervation of the lower extremity",
             "kind": "theory",
             "ref": "NEURO-13",
+            "guide": "166. Review of the skin and muscles innervation of the lower extremity",
             "id": "neuro-13-1",
-            "sourceRefs": [
-              "neuro-source-day-13"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Review of the skin and muscles innervation of the lower extremity."
+                "ref": "NEURO-13",
+                "title": "166. Review of the skin and muscles innervation of the lower extremity"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-13"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "126. Medulla",
+            "kind": "theory",
+            "ref": "NEURO-13",
+            "guide": "126. Medulla",
+            "id": "neuro-13-2",
+            "members": [
+              {
+                "ref": "NEURO-13",
+                "title": "126. Medulla"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-13"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 13 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-13",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-13-2",
-            "sourceRefs": [
-              "NEURO-13"
-            ],
+            "guide": "Practical / slide / pathway application — Day 13 structures and pathways",
+            "id": "neuro-13-3",
             "members": [
               {
                 "ref": "NEURO-13",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 13 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-13"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 13: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-13",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-13-3",
-            "sourceRefs": [
-              "NEURO-13"
-            ],
+            "guide": "Spaced recall — Day 13: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-13-4",
             "members": [
               {
                 "ref": "NEURO-13",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 13: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-13"
             ]
           }
         ],
@@ -12607,67 +12863,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Glossopharyngeal nerve (learn the otic ganglion here).",
-            "guide": "Theory: Glossopharyngeal nerve (learn the otic ganglion here).",
+            "title": "175. Glossopharyngeal nerve (learn the otic ganglion here)",
             "kind": "theory",
             "ref": "NEURO-14",
+            "guide": "175. Glossopharyngeal nerve (learn the otic ganglion here)",
             "id": "neuro-14-1",
-            "sourceRefs": [
-              "neuro-source-day-14"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Glossopharyngeal nerve (learn the otic ganglion here)."
+                "ref": "NEURO-14",
+                "title": "175. Glossopharyngeal nerve (learn the otic ganglion here)"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-14"
             ]
           },
           {
-            "title": "Accessory nerve. Hypoglossal nerve.",
-            "guide": "Theory: Accessory nerve. Hypoglossal nerve.",
+            "title": "176. Vagus nerve",
             "kind": "theory",
             "ref": "NEURO-14",
+            "guide": "176. Vagus nerve",
             "id": "neuro-14-2",
-            "sourceRefs": [
-              "neuro-source-day-14"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Accessory nerve. Hypoglossal nerve."
+                "ref": "NEURO-14",
+                "title": "176. Vagus nerve"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-14"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "177. Accessory nerve. Hypoglossal nerve",
+            "kind": "theory",
+            "ref": "NEURO-14",
+            "guide": "177. Accessory nerve. Hypoglossal nerve",
+            "id": "neuro-14-3",
+            "members": [
+              {
+                "ref": "NEURO-14",
+                "title": "177. Accessory nerve. Hypoglossal nerve"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-14"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 14 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-14",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-14-3",
-            "sourceRefs": [
-              "NEURO-14"
-            ],
+            "guide": "Practical / slide / pathway application — Day 14 structures and pathways",
+            "id": "neuro-14-4",
             "members": [
               {
                 "ref": "NEURO-14",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 14 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-14"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 14: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-14",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-14-4",
-            "sourceRefs": [
-              "NEURO-14"
-            ],
+            "guide": "Spaced recall — Day 14: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-14-5",
             "members": [
               {
                 "ref": "NEURO-14",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 14: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-14"
             ]
           }
         ],
@@ -12684,51 +12956,99 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Facial nerve (learn pterygopalatine and submandibular ganglia, greater petrosal nerve and chorda tympani here).",
-            "guide": "Theory: Facial nerve (learn pterygopalatine and submandibular ganglia, greater petrosal nerve and chorda tympani here).",
+            "title": "130. Fourth ventricle",
             "kind": "theory",
             "ref": "NEURO-15",
+            "guide": "130. Fourth ventricle",
             "id": "neuro-15-1",
-            "sourceRefs": [
-              "neuro-source-day-15"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Facial nerve (learn pterygopalatine and submandibular ganglia, greater petrosal nerve and chorda tympani here)."
+                "ref": "NEURO-15",
+                "title": "130. Fourth ventricle"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-15"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "127. Pons",
+            "kind": "theory",
+            "ref": "NEURO-15",
+            "guide": "127. Pons",
+            "id": "neuro-15-2",
+            "members": [
+              {
+                "ref": "NEURO-15",
+                "title": "127. Pons"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-15"
+            ]
+          },
+          {
+            "title": "172. Facial nerve (learn pterygopalatine and submandibular ganglia, greater petrosal nerve and chorda tympani here)",
+            "kind": "theory",
+            "ref": "NEURO-15",
+            "guide": "172. Facial nerve (learn pterygopalatine and submandibular ganglia, greater petrosal nerve and chorda tympani here)",
+            "id": "neuro-15-3",
+            "members": [
+              {
+                "ref": "NEURO-15",
+                "title": "172. Facial nerve (learn pterygopalatine and submandibular ganglia, greater petrosal nerve and chorda tympani here)"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-15"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 15 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-15",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-15-2",
-            "sourceRefs": [
-              "NEURO-15"
-            ],
+            "guide": "Practical / slide / pathway application — Day 15 structures and pathways",
+            "id": "neuro-15-4",
             "members": [
               {
                 "ref": "NEURO-15",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 15 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-15"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 15: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-15",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-15-3",
-            "sourceRefs": [
-              "NEURO-15"
-            ],
+            "guide": "Spaced recall — Day 15: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-15-5",
             "members": [
               {
                 "ref": "NEURO-15",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 15: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-15"
+            ]
+          },
+          {
+            "title": "Essay outline — CNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-15",
+            "guide": "Essay outline — CNS topic from today’s scheduled essay",
+            "id": "neuro-15-6",
+            "members": [
+              {
+                "ref": "NEURO-15",
+                "title": "Essay outline — CNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-15"
             ]
           }
         ],
@@ -12745,67 +13065,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Cranial nerves: Trigeminal nerve /V/g - general view of its nuclei and branches.",
-            "guide": "Theory: Cranial nerves: Trigeminal nerve /V/g - general view of its nuclei and branches.",
+            "title": "168. Cranial nerves: Trigeminal nerve /V/g - general view of its nuclei and branches",
             "kind": "theory",
             "ref": "NEURO-16",
+            "guide": "168. Cranial nerves: Trigeminal nerve /V/g - general view of its nuclei and branches",
             "id": "neuro-16-1",
-            "sourceRefs": [
-              "neuro-source-day-16"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Cranial nerves: Trigeminal nerve /V/g - general view of its nuclei and branches."
+                "ref": "NEURO-16",
+                "title": "168. Cranial nerves: Trigeminal nerve /V/g - general view of its nuclei and branches"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-16"
             ]
           },
           {
-            "title": "Cranial nerves: external ocular muscle nerves /III, IV, VI/ (learn the ciliary ganglion here).",
-            "guide": "Theory: Cranial nerves: external ocular muscle nerves /III, IV, VI/ (learn the ciliary ganglion here).",
+            "title": "169. Ophthalmic nerve",
             "kind": "theory",
             "ref": "NEURO-16",
+            "guide": "169. Ophthalmic nerve",
             "id": "neuro-16-2",
-            "sourceRefs": [
-              "neuro-source-day-16"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Cranial nerves: external ocular muscle nerves /III, IV, VI/ (learn the ciliary ganglion here)."
+                "ref": "NEURO-16",
+                "title": "169. Ophthalmic nerve"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-16"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "167. Cranial nerves: external ocular muscle nerves /III, IV, VI/ (learn the ciliary ganglion here)",
+            "kind": "theory",
+            "ref": "NEURO-16",
+            "guide": "167. Cranial nerves: external ocular muscle nerves /III, IV, VI/ (learn the ciliary ganglion here)",
+            "id": "neuro-16-3",
+            "members": [
+              {
+                "ref": "NEURO-16",
+                "title": "167. Cranial nerves: external ocular muscle nerves /III, IV, VI/ (learn the ciliary ganglion here)"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-16"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 16 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-16",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-16-3",
-            "sourceRefs": [
-              "NEURO-16"
-            ],
+            "guide": "Practical / slide / pathway application — Day 16 structures and pathways",
+            "id": "neuro-16-4",
             "members": [
               {
                 "ref": "NEURO-16",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 16 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-16"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 16: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-16",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-16-4",
-            "sourceRefs": [
-              "NEURO-16"
-            ],
+            "guide": "Spaced recall — Day 16: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-16-5",
             "members": [
               {
                 "ref": "NEURO-16",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 16: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-16"
             ]
           }
         ],
@@ -12822,35 +13158,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Practical and slide identification — structures listed for today.",
-            "kind": "practical",
+            "title": "131. Midbrain",
+            "kind": "theory",
             "ref": "NEURO-17",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "131. Midbrain",
             "id": "neuro-17-1",
-            "sourceRefs": [
-              "NEURO-17"
-            ],
             "members": [
               {
                 "ref": "NEURO-17",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "131. Midbrain"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-17"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
+            "title": "170. Maxillary nerve",
+            "kind": "theory",
             "ref": "NEURO-17",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "170. Maxillary nerve",
             "id": "neuro-17-2",
-            "sourceRefs": [
-              "NEURO-17"
-            ],
             "members": [
               {
                 "ref": "NEURO-17",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "170. Maxillary nerve"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-17"
+            ]
+          },
+          {
+            "title": "171. Mandibular nerve",
+            "kind": "theory",
+            "ref": "NEURO-17",
+            "guide": "171. Mandibular nerve",
+            "id": "neuro-17-3",
+            "members": [
+              {
+                "ref": "NEURO-17",
+                "title": "171. Mandibular nerve"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-17"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 17 structures and pathways",
+            "kind": "practical",
+            "ref": "NEURO-17",
+            "guide": "Practical / slide / pathway application — Day 17 structures and pathways",
+            "id": "neuro-17-4",
+            "members": [
+              {
+                "ref": "NEURO-17",
+                "title": "Practical / slide / pathway application — Day 17 structures and pathways"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-17"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 17: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-17",
+            "guide": "Spaced recall — Day 17: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-17-5",
+            "members": [
+              {
+                "ref": "NEURO-17",
+                "title": "Spaced recall — Day 17: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-17"
             ]
           }
         ],
@@ -12867,67 +13251,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "External ear. Middle ear.",
-            "guide": "Theory: External ear. Middle ear.",
+            "title": "191. External ear. Middle ear",
             "kind": "theory",
             "ref": "NEURO-18",
+            "guide": "191. External ear. Middle ear",
             "id": "neuro-18-1",
-            "sourceRefs": [
-              "neuro-source-day-18"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "External ear. Middle ear."
+                "ref": "NEURO-18",
+                "title": "191. External ear. Middle ear"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-18"
             ]
           },
           {
-            "title": "Internal ear - osseous labyrinth.",
-            "guide": "Theory: Internal ear - osseous labyrinth.",
+            "title": "192. Internal ear - osseous labyrinth",
             "kind": "theory",
             "ref": "NEURO-18",
+            "guide": "192. Internal ear - osseous labyrinth",
             "id": "neuro-18-2",
-            "sourceRefs": [
-              "neuro-source-day-18"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Internal ear - osseous labyrinth."
+                "ref": "NEURO-18",
+                "title": "192. Internal ear - osseous labyrinth"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-18"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "Practical / slide / pathway application — Day 18 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-18",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "Practical / slide / pathway application — Day 18 structures and pathways",
             "id": "neuro-18-3",
-            "sourceRefs": [
-              "NEURO-18"
-            ],
             "members": [
               {
                 "ref": "NEURO-18",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 18 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-18"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 18: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-18",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "Spaced recall — Day 18: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "id": "neuro-18-4",
-            "sourceRefs": [
-              "NEURO-18"
-            ],
             "members": [
               {
                 "ref": "NEURO-18",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 18: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-18"
+            ]
+          },
+          {
+            "title": "Essay outline — PNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-18",
+            "guide": "Essay outline — PNS topic from today’s scheduled essay",
+            "id": "neuro-18-5",
+            "members": [
+              {
+                "ref": "NEURO-18",
+                "title": "Essay outline — PNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-18"
             ]
           }
         ],
@@ -12944,83 +13344,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Internal ear - membranaceous labyrinth.",
-            "guide": "Theory: Internal ear - membranaceous labyrinth.",
+            "title": "193. Internal ear - membranaceous labyrinth",
             "kind": "theory",
             "ref": "NEURO-19",
+            "guide": "193. Internal ear - membranaceous labyrinth",
             "id": "neuro-19-1",
-            "sourceRefs": [
-              "neuro-source-day-19"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Internal ear - membranaceous labyrinth."
+                "ref": "NEURO-19",
+                "title": "193. Internal ear - membranaceous labyrinth"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-19"
             ]
           },
           {
-            "title": "Auditory portion of the VIII nerve. Auditory pathway.",
-            "guide": "Theory: Auditory portion of the VIII nerve. Auditory pathway.",
+            "title": "173. Auditory portion of the VIII nerve. Auditory pathway",
             "kind": "theory",
             "ref": "NEURO-19",
+            "guide": "173. Auditory portion of the VIII nerve. Auditory pathway",
             "id": "neuro-19-2",
-            "sourceRefs": [
-              "neuro-source-day-19"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Auditory portion of the VIII nerve. Auditory pathway."
+                "ref": "NEURO-19",
+                "title": "173. Auditory portion of the VIII nerve. Auditory pathway"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-19"
             ]
           },
           {
-            "title": "Vestibular portion of the VIII nerve. Vestibular pathway.",
-            "guide": "Theory: Vestibular portion of the VIII nerve. Vestibular pathway.",
+            "title": "174. Vestibular portion of the VIII nerve. Vestibular pathway",
             "kind": "theory",
             "ref": "NEURO-19",
+            "guide": "174. Vestibular portion of the VIII nerve. Vestibular pathway",
             "id": "neuro-19-3",
-            "sourceRefs": [
-              "neuro-source-day-19"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Vestibular portion of the VIII nerve. Vestibular pathway."
+                "ref": "NEURO-19",
+                "title": "174. Vestibular portion of the VIII nerve. Vestibular pathway"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-19"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "Practical / slide / pathway application — Day 19 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-19",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "Practical / slide / pathway application — Day 19 structures and pathways",
             "id": "neuro-19-4",
-            "sourceRefs": [
-              "NEURO-19"
-            ],
             "members": [
               {
                 "ref": "NEURO-19",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 19 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-19"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 19: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-19",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "Spaced recall — Day 19: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "id": "neuro-19-5",
-            "sourceRefs": [
-              "NEURO-19"
-            ],
             "members": [
               {
                 "ref": "NEURO-19",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 19: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-19"
             ]
           }
         ],
@@ -13037,51 +13437,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Cerebellum - fiber system and nuclei.",
-            "guide": "Theory: Cerebellum - fiber system and nuclei.",
+            "title": "128. Cerebellum - microscopic structure of the cortex",
             "kind": "theory",
             "ref": "NEURO-20",
+            "guide": "128. Cerebellum - microscopic structure of the cortex",
             "id": "neuro-20-1",
-            "sourceRefs": [
-              "neuro-source-day-20"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Cerebellum - fiber system and nuclei."
+                "ref": "NEURO-20",
+                "title": "128. Cerebellum - microscopic structure of the cortex"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-20"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "129. Cerebellum - fiber system and nuclei",
+            "kind": "theory",
+            "ref": "NEURO-20",
+            "guide": "129. Cerebellum - fiber system and nuclei",
+            "id": "neuro-20-2",
+            "members": [
+              {
+                "ref": "NEURO-20",
+                "title": "129. Cerebellum - fiber system and nuclei"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-20"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 20 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-20",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-20-2",
-            "sourceRefs": [
-              "NEURO-20"
-            ],
+            "guide": "Practical / slide / pathway application — Day 20 structures and pathways",
+            "id": "neuro-20-3",
             "members": [
               {
                 "ref": "NEURO-20",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 20 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-20"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 20: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-20",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-20-3",
-            "sourceRefs": [
-              "NEURO-20"
-            ],
+            "guide": "Spaced recall — Day 20: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-20-4",
             "members": [
               {
                 "ref": "NEURO-20",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 20: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-20"
             ]
           }
         ],
@@ -13098,35 +13514,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Parasympathetic part of the autonomic nervous system.",
-            "guide": "Theory: Parasympathetic part of the autonomic nervous system.",
+            "title": "180. Parasympathetic part of the autonomic nervous system",
             "kind": "theory",
             "ref": "NEURO-21",
+            "guide": "180. Parasympathetic part of the autonomic nervous system",
             "id": "neuro-21-1",
-            "sourceRefs": [
-              "neuro-source-day-21"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Parasympathetic part of the autonomic nervous system."
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
-            "ref": "NEURO-21",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-21-2",
-            "sourceRefs": [
-              "NEURO-21"
-            ],
             "members": [
               {
                 "ref": "NEURO-21",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "180. Parasympathetic part of the autonomic nervous system"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-21"
+            ]
+          },
+          {
+            "title": "181. Autonomic plexuses and ganglia in the region of the head and neck. CONSOLIDATE (light day): For each head ganglion (ciliary, pterygopalatine, submandibular, otic) write its parasympathetic, sympathetic and sensory roots, plus the parent nerves III, VII, IX, V. Full brainstem pin check: nuclei and exit points of III-XII at the base of the brain, and the matching foramina on the skull. ESSAY (CNS): Cerebellum - fibre systems and nuclei",
+            "kind": "theory",
+            "ref": "NEURO-21",
+            "guide": "181. Autonomic plexuses and ganglia in the region of the head and neck. CONSOLIDATE (light day): For each head ganglion (ciliary, pterygopalatine, submandibular, otic) write its parasympathetic, sympathetic and sensory roots, plus the parent nerves III, VII, IX, V. Full brainstem pin check: nuclei and exit points of III-XII at the base of the brain, and the matching foramina on the skull. ESSAY (CNS): Cerebellum - fibre systems and nuclei",
+            "id": "neuro-21-2",
+            "members": [
+              {
+                "ref": "NEURO-21",
+                "title": "181. Autonomic plexuses and ganglia in the region of the head and neck. CONSOLIDATE (light day): For each head ganglion (ciliary, pterygopalatine, submandibular, otic) write its parasympathetic, sympathetic and sensory roots, plus the parent nerves III, VII, IX, V. Full brainstem pin check: nuclei and exit points of III-XII at the base of the brain, and the matching foramina on the skull. ESSAY (CNS): Cerebellum - fibre systems and nuclei"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-21"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 21: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-21",
+            "guide": "Spaced recall — Day 21: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-21-3",
+            "members": [
+              {
+                "ref": "NEURO-21",
+                "title": "Spaced recall — Day 21: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-21"
+            ]
+          },
+          {
+            "title": "Essay outline — CNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-21",
+            "guide": "Essay outline — CNS topic from today’s scheduled essay",
+            "id": "neuro-21-4",
+            "members": [
+              {
+                "ref": "NEURO-21",
+                "title": "Essay outline — CNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-21"
             ]
           }
         ],
@@ -13143,67 +13591,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Telencephalon. Sulci and gyri.",
-            "guide": "Theory: Telencephalon. Sulci and gyri.",
+            "title": "135. Telencephalon. Sulci and gyri",
             "kind": "theory",
             "ref": "NEURO-22",
+            "guide": "135. Telencephalon. Sulci and gyri",
             "id": "neuro-22-1",
-            "sourceRefs": [
-              "neuro-source-day-22"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Telencephalon. Sulci and gyri."
+                "ref": "NEURO-22",
+                "title": "135. Telencephalon. Sulci and gyri"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-22"
             ]
           },
           {
-            "title": "Telencephalon. Localization of the functions. Cerebral asymmetry.",
-            "guide": "Theory: Telencephalon. Localization of the functions. Cerebral asymmetry.",
+            "title": "137. Telencephalon. Localization of the functions. Cerebral asymmetry",
             "kind": "theory",
             "ref": "NEURO-22",
+            "guide": "137. Telencephalon. Localization of the functions. Cerebral asymmetry",
             "id": "neuro-22-2",
-            "sourceRefs": [
-              "neuro-source-day-22"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Telencephalon. Localization of the functions. Cerebral asymmetry."
+                "ref": "NEURO-22",
+                "title": "137. Telencephalon. Localization of the functions. Cerebral asymmetry"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-22"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "136. Telencephalon. Microscopic structure of the cerebral cortex",
+            "kind": "theory",
+            "ref": "NEURO-22",
+            "guide": "136. Telencephalon. Microscopic structure of the cerebral cortex",
+            "id": "neuro-22-3",
+            "members": [
+              {
+                "ref": "NEURO-22",
+                "title": "136. Telencephalon. Microscopic structure of the cerebral cortex"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-22"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 22 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-22",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-22-3",
-            "sourceRefs": [
-              "NEURO-22"
-            ],
+            "guide": "Practical / slide / pathway application — Day 22 structures and pathways",
+            "id": "neuro-22-4",
             "members": [
               {
                 "ref": "NEURO-22",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 22 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-22"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 22: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-22",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-22-4",
-            "sourceRefs": [
-              "NEURO-22"
-            ],
+            "guide": "Spaced recall — Day 22: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-22-5",
             "members": [
               {
                 "ref": "NEURO-22",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 22: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-22"
             ]
           }
         ],
@@ -13220,51 +13684,67 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Corpus callosum. Commissures. Fornix.",
-            "guide": "Theory: Corpus callosum. Commissures. Fornix.",
+            "title": "141. Corpus callosum. Commissures. Fornix",
             "kind": "theory",
             "ref": "NEURO-23",
+            "guide": "141. Corpus callosum. Commissures. Fornix",
             "id": "neuro-23-1",
-            "sourceRefs": [
-              "neuro-source-day-23"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Corpus callosum. Commissures. Fornix."
+                "ref": "NEURO-23",
+                "title": "141. Corpus callosum. Commissures. Fornix"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-23"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "142. Lateral ventricle",
+            "kind": "theory",
+            "ref": "NEURO-23",
+            "guide": "142. Lateral ventricle",
+            "id": "neuro-23-2",
+            "members": [
+              {
+                "ref": "NEURO-23",
+                "title": "142. Lateral ventricle"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-23"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 23 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-23",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-23-2",
-            "sourceRefs": [
-              "NEURO-23"
-            ],
+            "guide": "Practical / slide / pathway application — Day 23 structures and pathways",
+            "id": "neuro-23-3",
             "members": [
               {
                 "ref": "NEURO-23",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 23 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-23"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 23: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-23",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-23-3",
-            "sourceRefs": [
-              "NEURO-23"
-            ],
+            "guide": "Spaced recall — Day 23: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-23-4",
             "members": [
               {
                 "ref": "NEURO-23",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 23: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-23"
             ]
           }
         ],
@@ -13281,67 +13761,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Systems of fibres in the white matter of the telencephalon. Internal capsule.",
-            "guide": "Theory: Systems of fibres in the white matter of the telencephalon. Internal capsule.",
+            "title": "138. Systems of fibres in the white matter of the telencephalon. Internal capsule",
             "kind": "theory",
             "ref": "NEURO-24",
+            "guide": "138. Systems of fibres in the white matter of the telencephalon. Internal capsule",
             "id": "neuro-24-1",
-            "sourceRefs": [
-              "neuro-source-day-24"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Systems of fibres in the white matter of the telencephalon. Internal capsule."
+                "ref": "NEURO-24",
+                "title": "138. Systems of fibres in the white matter of the telencephalon. Internal capsule"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-24"
             ]
           },
           {
-            "title": "Basal nuclei of the telencephalon.",
-            "guide": "Theory: Basal nuclei of the telencephalon.",
+            "title": "139. Basal nuclei of the telencephalon",
             "kind": "theory",
             "ref": "NEURO-24",
+            "guide": "139. Basal nuclei of the telencephalon",
             "id": "neuro-24-2",
-            "sourceRefs": [
-              "neuro-source-day-24"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Basal nuclei of the telencephalon."
+                "ref": "NEURO-24",
+                "title": "139. Basal nuclei of the telencephalon"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-24"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "Practical / slide / pathway application — Day 24 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-24",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "Practical / slide / pathway application — Day 24 structures and pathways",
             "id": "neuro-24-3",
-            "sourceRefs": [
-              "NEURO-24"
-            ],
             "members": [
               {
                 "ref": "NEURO-24",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 24 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-24"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 24: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-24",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "Spaced recall — Day 24: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "id": "neuro-24-4",
-            "sourceRefs": [
-              "NEURO-24"
-            ],
             "members": [
               {
                 "ref": "NEURO-24",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 24: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-24"
+            ]
+          },
+          {
+            "title": "Essay outline — PNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-24",
+            "guide": "Essay outline — PNS topic from today’s scheduled essay",
+            "id": "neuro-24-5",
+            "members": [
+              {
+                "ref": "NEURO-24",
+                "title": "Essay outline — PNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-24"
             ]
           }
         ],
@@ -13358,67 +13854,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Diencephalon - thalamus, epithalamus, metathalamus.",
-            "guide": "Theory: Diencephalon - thalamus, epithalamus, metathalamus.",
+            "title": "132. Diencephalon - thalamus, epithalamus, metathalamus",
             "kind": "theory",
             "ref": "NEURO-25",
+            "guide": "132. Diencephalon - thalamus, epithalamus, metathalamus",
             "id": "neuro-25-1",
-            "sourceRefs": [
-              "neuro-source-day-25"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Diencephalon - thalamus, epithalamus, metathalamus."
+                "ref": "NEURO-25",
+                "title": "132. Diencephalon - thalamus, epithalamus, metathalamus"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-25"
             ]
           },
           {
-            "title": "Diencephalon - subthalamus, hypothalamus.",
-            "guide": "Theory: Diencephalon - subthalamus, hypothalamus.",
+            "title": "133. Diencephalon - subthalamus, hypothalamus",
             "kind": "theory",
             "ref": "NEURO-25",
+            "guide": "133. Diencephalon - subthalamus, hypothalamus",
             "id": "neuro-25-2",
-            "sourceRefs": [
-              "neuro-source-day-25"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Diencephalon - subthalamus, hypothalamus."
+                "ref": "NEURO-25",
+                "title": "133. Diencephalon - subthalamus, hypothalamus"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-25"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "134. Third ventricle",
+            "kind": "theory",
+            "ref": "NEURO-25",
+            "guide": "134. Third ventricle",
+            "id": "neuro-25-3",
+            "members": [
+              {
+                "ref": "NEURO-25",
+                "title": "134. Third ventricle"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-25"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 25 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-25",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-25-3",
-            "sourceRefs": [
-              "NEURO-25"
-            ],
+            "guide": "Practical / slide / pathway application — Day 25 structures and pathways",
+            "id": "neuro-25-4",
             "members": [
               {
                 "ref": "NEURO-25",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 25 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-25"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 25: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-25",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-25-4",
-            "sourceRefs": [
-              "NEURO-25"
-            ],
+            "guide": "Spaced recall — Day 25: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-25-5",
             "members": [
               {
                 "ref": "NEURO-25",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 25: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-25"
             ]
           }
         ],
@@ -13435,83 +13947,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Rhinencephalon. Limbic system.",
-            "guide": "Theory: Rhinencephalon. Limbic system.",
+            "title": "140. Rhinencephalon. Limbic system",
             "kind": "theory",
             "ref": "NEURO-26",
+            "guide": "140. Rhinencephalon. Limbic system",
             "id": "neuro-26-1",
-            "sourceRefs": [
-              "neuro-source-day-26"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Rhinencephalon. Limbic system."
+                "ref": "NEURO-26",
+                "title": "140. Rhinencephalon. Limbic system"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-26"
             ]
           },
           {
-            "title": "Organ of olfaction. Olfactory pathway.",
-            "guide": "Theory: Organ of olfaction. Olfactory pathway.",
+            "title": "183. Organ of olfaction. Olfactory pathway",
             "kind": "theory",
             "ref": "NEURO-26",
+            "guide": "183. Organ of olfaction. Olfactory pathway",
             "id": "neuro-26-2",
-            "sourceRefs": [
-              "neuro-source-day-26"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Organ of olfaction. Olfactory pathway."
+                "ref": "NEURO-26",
+                "title": "183. Organ of olfaction. Olfactory pathway"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-26"
             ]
           },
           {
-            "title": "Organ of the taste. Gustatory pathway.",
-            "guide": "Theory: Organ of the taste. Gustatory pathway.",
+            "title": "184. Organ of the taste. Gustatory pathway",
             "kind": "theory",
             "ref": "NEURO-26",
+            "guide": "184. Organ of the taste. Gustatory pathway",
             "id": "neuro-26-3",
-            "sourceRefs": [
-              "neuro-source-day-26"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Organ of the taste. Gustatory pathway."
+                "ref": "NEURO-26",
+                "title": "184. Organ of the taste. Gustatory pathway"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-26"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "Practical / slide / pathway application — Day 26 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-26",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "Practical / slide / pathway application — Day 26 structures and pathways",
             "id": "neuro-26-4",
-            "sourceRefs": [
-              "NEURO-26"
-            ],
             "members": [
               {
                 "ref": "NEURO-26",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 26 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-26"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 26: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-26",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "Spaced recall — Day 26: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "id": "neuro-26-5",
-            "sourceRefs": [
-              "NEURO-26"
-            ],
             "members": [
               {
                 "ref": "NEURO-26",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 26: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-26"
             ]
           }
         ],
@@ -13528,51 +14040,99 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception).",
-            "guide": "Theory: Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception).",
+            "title": "143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception)",
             "kind": "theory",
             "ref": "NEURO-27",
+            "guide": "143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception)",
             "id": "neuro-27-1",
-            "sourceRefs": [
-              "neuro-source-day-27"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception)."
-              }
-            ]
-          },
-          {
-            "title": "System for temperature and pain.",
-            "guide": "Theory: System for temperature and pain.",
-            "kind": "theory",
-            "ref": "NEURO-27",
-            "id": "neuro-27-2",
-            "sourceRefs": [
-              "neuro-source-day-27"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "System for temperature and pain."
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
-            "ref": "NEURO-27",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-27-3",
-            "sourceRefs": [
-              "NEURO-27"
-            ],
             "members": [
               {
                 "ref": "NEURO-27",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception)"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-27"
+            ]
+          },
+          {
+            "title": "144. System for temperature and pain",
+            "kind": "theory",
+            "ref": "NEURO-27",
+            "guide": "144. System for temperature and pain",
+            "id": "neuro-27-2",
+            "members": [
+              {
+                "ref": "NEURO-27",
+                "title": "144. System for temperature and pain"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-27"
+            ]
+          },
+          {
+            "title": "145. System for touch and pressure connected with the trigeminal nerve",
+            "kind": "theory",
+            "ref": "NEURO-27",
+            "guide": "145. System for touch and pressure connected with the trigeminal nerve",
+            "id": "neuro-27-3",
+            "members": [
+              {
+                "ref": "NEURO-27",
+                "title": "145. System for touch and pressure connected with the trigeminal nerve"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-27"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 27 structures and pathways",
+            "kind": "practical",
+            "ref": "NEURO-27",
+            "guide": "Practical / slide / pathway application — Day 27 structures and pathways",
+            "id": "neuro-27-4",
+            "members": [
+              {
+                "ref": "NEURO-27",
+                "title": "Practical / slide / pathway application — Day 27 structures and pathways"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-27"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 27: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-27",
+            "guide": "Spaced recall — Day 27: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-27-5",
+            "members": [
+              {
+                "ref": "NEURO-27",
+                "title": "Spaced recall — Day 27: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-27"
+            ]
+          },
+          {
+            "title": "Essay outline — CNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-27",
+            "guide": "Essay outline — CNS topic from today’s scheduled essay",
+            "id": "neuro-27-6",
+            "members": [
+              {
+                "ref": "NEURO-27",
+                "title": "Essay outline — CNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-27"
             ]
           }
         ],
@@ -13589,51 +14149,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "System for deep sensation (proprioreception).",
-            "guide": "Theory: System for deep sensation (proprioreception).",
+            "title": "146. System for deep sensation (proprioreception)",
             "kind": "theory",
             "ref": "NEURO-28",
+            "guide": "146. System for deep sensation (proprioreception)",
             "id": "neuro-28-1",
-            "sourceRefs": [
-              "neuro-source-day-28"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "System for deep sensation (proprioreception)."
-              }
-            ]
-          },
-          {
-            "title": "Efferent motor systems. Pyramidal system. Oculomotor system.",
-            "guide": "Theory: Efferent motor systems. Pyramidal system. Oculomotor system.",
-            "kind": "theory",
-            "ref": "NEURO-28",
-            "id": "neuro-28-2",
-            "sourceRefs": [
-              "neuro-source-day-28"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Efferent motor systems. Pyramidal system. Oculomotor system."
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
-            "ref": "NEURO-28",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-28-3",
-            "sourceRefs": [
-              "NEURO-28"
-            ],
             "members": [
               {
                 "ref": "NEURO-28",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "146. System for deep sensation (proprioreception)"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-28"
+            ]
+          },
+          {
+            "title": "147. Efferent motor systems. Pyramidal system. Oculomotor system",
+            "kind": "theory",
+            "ref": "NEURO-28",
+            "guide": "147. Efferent motor systems. Pyramidal system. Oculomotor system",
+            "id": "neuro-28-2",
+            "members": [
+              {
+                "ref": "NEURO-28",
+                "title": "147. Efferent motor systems. Pyramidal system. Oculomotor system"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-28"
+            ]
+          },
+          {
+            "title": "148. Efferent motor systems. Extrapyramidal system",
+            "kind": "theory",
+            "ref": "NEURO-28",
+            "guide": "148. Efferent motor systems. Extrapyramidal system",
+            "id": "neuro-28-3",
+            "members": [
+              {
+                "ref": "NEURO-28",
+                "title": "148. Efferent motor systems. Extrapyramidal system"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-28"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 28 structures and pathways",
+            "kind": "practical",
+            "ref": "NEURO-28",
+            "guide": "Practical / slide / pathway application — Day 28 structures and pathways",
+            "id": "neuro-28-4",
+            "members": [
+              {
+                "ref": "NEURO-28",
+                "title": "Practical / slide / pathway application — Day 28 structures and pathways"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-28"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 28: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-28",
+            "guide": "Spaced recall — Day 28: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-28-5",
+            "members": [
+              {
+                "ref": "NEURO-28",
+                "title": "Spaced recall — Day 28: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-28"
             ]
           }
         ],
@@ -13650,67 +14242,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Blood supply of the brain - cerebral and cerebellar arteries.",
-            "guide": "Theory: Blood supply of the brain - cerebral and cerebellar arteries.",
+            "title": "150. Circulation of the cerebro-spinal fluid. Cerebral cisternae",
             "kind": "theory",
             "ref": "NEURO-29",
+            "guide": "150. Circulation of the cerebro-spinal fluid. Cerebral cisternae",
             "id": "neuro-29-1",
-            "sourceRefs": [
-              "neuro-source-day-29"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Blood supply of the brain - cerebral and cerebellar arteries."
+                "ref": "NEURO-29",
+                "title": "150. Circulation of the cerebro-spinal fluid. Cerebral cisternae"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-29"
             ]
           },
           {
-            "title": "Venous sinuses of the dura mater, cerebral veins (cerebral veins only today).",
-            "guide": "Theory: Venous sinuses of the dura mater, cerebral veins (cerebral veins only today).",
+            "title": "151. Blood supply of the brain - cerebral and cerebellar arteries",
             "kind": "theory",
             "ref": "NEURO-29",
+            "guide": "151. Blood supply of the brain - cerebral and cerebellar arteries",
             "id": "neuro-29-2",
-            "sourceRefs": [
-              "neuro-source-day-29"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Venous sinuses of the dura mater, cerebral veins (cerebral veins only today)."
+                "ref": "NEURO-29",
+                "title": "151. Blood supply of the brain - cerebral and cerebellar arteries"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-29"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "152. Venous sinuses of the dura mater, cerebral veins (cerebral veins only today)",
+            "kind": "theory",
+            "ref": "NEURO-29",
+            "guide": "152. Venous sinuses of the dura mater, cerebral veins (cerebral veins only today)",
+            "id": "neuro-29-3",
+            "members": [
+              {
+                "ref": "NEURO-29",
+                "title": "152. Venous sinuses of the dura mater, cerebral veins (cerebral veins only today)"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-29"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 29 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-29",
-            "guide": "Practical and slide identification — structures listed for today.",
-            "id": "neuro-29-3",
-            "sourceRefs": [
-              "NEURO-29"
-            ],
+            "guide": "Practical / slide / pathway application — Day 29 structures and pathways",
+            "id": "neuro-29-4",
             "members": [
               {
                 "ref": "NEURO-29",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 29 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-29"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 29: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-29",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-29-4",
-            "sourceRefs": [
-              "NEURO-29"
-            ],
+            "guide": "Spaced recall — Day 29: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-29-5",
             "members": [
               {
                 "ref": "NEURO-29",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 29: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-29"
             ]
           }
         ],
@@ -13727,99 +14335,115 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Organ of the vision - general review.",
-            "guide": "Theory: Organ of the vision - general review.",
+            "title": "185. Organ of the vision - general review",
             "kind": "theory",
             "ref": "NEURO-30",
+            "guide": "185. Organ of the vision - general review",
             "id": "neuro-30-1",
-            "sourceRefs": [
-              "neuro-source-day-30"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Organ of the vision - general review."
+                "ref": "NEURO-30",
+                "title": "185. Organ of the vision - general review"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-30"
             ]
           },
           {
-            "title": "External tunic of the eyeball.",
-            "guide": "Theory: External tunic of the eyeball.",
+            "title": "186. External tunic of the eyeball",
             "kind": "theory",
             "ref": "NEURO-30",
+            "guide": "186. External tunic of the eyeball",
             "id": "neuro-30-2",
-            "sourceRefs": [
-              "neuro-source-day-30"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "External tunic of the eyeball."
+                "ref": "NEURO-30",
+                "title": "186. External tunic of the eyeball"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-30"
             ]
           },
           {
-            "title": "Middle tunic of the eyeball.",
-            "guide": "Theory: Middle tunic of the eyeball.",
+            "title": "187. Middle tunic of the eyeball",
             "kind": "theory",
             "ref": "NEURO-30",
+            "guide": "187. Middle tunic of the eyeball",
             "id": "neuro-30-3",
-            "sourceRefs": [
-              "neuro-source-day-30"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Middle tunic of the eyeball."
+                "ref": "NEURO-30",
+                "title": "187. Middle tunic of the eyeball"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-30"
             ]
           },
           {
-            "title": "Retina. Visual pathway.",
-            "guide": "Theory: Retina. Visual pathway.",
+            "title": "188. Retina. Visual pathway",
             "kind": "theory",
             "ref": "NEURO-30",
+            "guide": "188. Retina. Visual pathway",
             "id": "neuro-30-4",
-            "sourceRefs": [
-              "neuro-source-day-30"
-            ],
             "members": [
               {
-                "ref": "1",
-                "title": "Retina. Visual pathway."
+                "ref": "NEURO-30",
+                "title": "188. Retina. Visual pathway"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-30"
             ]
           },
           {
-            "title": "Practical and slide identification — structures listed for today.",
+            "title": "Practical / slide / pathway application — Day 30 structures and pathways",
             "kind": "practical",
             "ref": "NEURO-30",
-            "guide": "Practical and slide identification — structures listed for today.",
+            "guide": "Practical / slide / pathway application — Day 30 structures and pathways",
             "id": "neuro-30-5",
-            "sourceRefs": [
-              "NEURO-30"
-            ],
             "members": [
               {
                 "ref": "NEURO-30",
-                "title": "Practical and slide identification — structures listed for today."
+                "title": "Practical / slide / pathway application — Day 30 structures and pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-30"
             ]
           },
           {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "title": "Spaced recall — Day 30: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "kind": "drill",
             "ref": "NEURO-30",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
+            "guide": "Spaced recall — Day 30: yesterday, 3-day, 7-day and 14-day retrieval as due",
             "id": "neuro-30-6",
-            "sourceRefs": [
-              "NEURO-30"
-            ],
             "members": [
               {
                 "ref": "NEURO-30",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "Spaced recall — Day 30: yesterday, 3-day, 7-day and 14-day retrieval as due"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-30"
+            ]
+          },
+          {
+            "title": "Essay outline — PNS topic from today’s scheduled essay",
+            "kind": "drill",
+            "ref": "NEURO-30",
+            "guide": "Essay outline — PNS topic from today’s scheduled essay",
+            "id": "neuro-30-7",
+            "members": [
+              {
+                "ref": "NEURO-30",
+                "title": "Essay outline — PNS topic from today’s scheduled essay"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-30"
             ]
           }
         ],
@@ -13836,67 +14460,83 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Central part of the eyeball, ocular chambers.",
-            "guide": "Theory: Central part of the eyeball, ocular chambers.",
+            "title": "189. Central part of the eyeball, ocular chambers",
             "kind": "theory",
             "ref": "NEURO-31",
+            "guide": "189. Central part of the eyeball, ocular chambers",
             "id": "neuro-31-1",
-            "sourceRefs": [
-              "neuro-source-day-31"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Central part of the eyeball, ocular chambers."
-              }
-            ]
-          },
-          {
-            "title": "Subsidiary organs of the eye. Blood supply of the eye.",
-            "guide": "Theory: Subsidiary organs of the eye. Blood supply of the eye.",
-            "kind": "theory",
-            "ref": "NEURO-31",
-            "id": "neuro-31-2",
-            "sourceRefs": [
-              "neuro-source-day-31"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Subsidiary organs of the eye. Blood supply of the eye."
-              }
-            ]
-          },
-          {
-            "title": "Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities. TASK: Finish the extraocular muscle t…",
-            "guide": "Theory: Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities. TASK: Finish the extraocular muscle table from",
-            "kind": "theory",
-            "ref": "NEURO-31",
-            "id": "neuro-31-3",
-            "sourceRefs": [
-              "neuro-source-day-31"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities. TASK: Finish the extraocular muscle table from"
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "kind": "drill",
-            "ref": "NEURO-31",
-            "guide": "Closed-book recall — today’s neuroanatomy topics and pathways.",
-            "id": "neuro-31-4",
-            "sourceRefs": [
-              "NEURO-31"
-            ],
             "members": [
               {
                 "ref": "NEURO-31",
-                "title": "Closed-book recall — today’s neuroanatomy topics and pathways."
+                "title": "189. Central part of the eyeball, ocular chambers"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-31"
+            ]
+          },
+          {
+            "title": "190. Subsidiary organs of the eye. Blood supply of the eye",
+            "kind": "theory",
+            "ref": "NEURO-31",
+            "guide": "190. Subsidiary organs of the eye. Blood supply of the eye",
+            "id": "neuro-31-2",
+            "members": [
+              {
+                "ref": "NEURO-31",
+                "title": "190. Subsidiary organs of the eye. Blood supply of the eye"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-31"
+            ]
+          },
+          {
+            "title": "182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities",
+            "kind": "theory",
+            "ref": "NEURO-31",
+            "guide": "182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities",
+            "id": "neuro-31-3",
+            "members": [
+              {
+                "ref": "NEURO-31",
+                "title": "182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-31"
+            ]
+          },
+          {
+            "title": "Practical / slide / pathway application — Day 31 structures and pathways",
+            "kind": "practical",
+            "ref": "NEURO-31",
+            "guide": "Practical / slide / pathway application — Day 31 structures and pathways",
+            "id": "neuro-31-4",
+            "members": [
+              {
+                "ref": "NEURO-31",
+                "title": "Practical / slide / pathway application — Day 31 structures and pathways"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-31"
+            ]
+          },
+          {
+            "title": "Spaced recall — Day 31: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "kind": "drill",
+            "ref": "NEURO-31",
+            "guide": "Spaced recall — Day 31: yesterday, 3-day, 7-day and 14-day retrieval as due",
+            "id": "neuro-31-5",
+            "members": [
+              {
+                "ref": "NEURO-31",
+                "title": "Spaced recall — Day 31: yesterday, 3-day, 7-day and 14-day retrieval as due"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-31"
             ]
           }
         ],
@@ -13912,83 +14552,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Write headings only, from memory, for all topics 122-195.",
-            "guide": "Theory: Write headings only, from memory, for all topics 122-195.",
-            "kind": "theory",
-            "ref": "NEURO-32",
-            "id": "neuro-32-1",
-            "sourceRefs": [
-              "neuro-source-day-32"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Write headings only, from memory, for all topics 122-195."
-              }
-            ]
-          },
-          {
-            "title": "Mark each topic RED (cannot explain), AMBER (partial) or GREEN (can teach).",
-            "guide": "Theory: Mark each topic RED (cannot explain), AMBER (partial) or GREEN (can teach).",
-            "kind": "theory",
-            "ref": "NEURO-32",
-            "id": "neuro-32-2",
-            "sourceRefs": [
-              "neuro-source-day-32"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Mark each topic RED (cannot explain), AMBER (partial) or GREEN (can teach)."
-              }
-            ]
-          },
-          {
-            "title": "Quick pass: skull, meninges, sulci and gyri (point and name).",
-            "guide": "Theory: Quick pass: skull, meninges, sulci and gyri (point and name).",
-            "kind": "theory",
-            "ref": "NEURO-32",
-            "id": "neuro-32-3",
-            "sourceRefs": [
-              "neuro-source-day-32"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Quick pass: skull, meninges, sulci and gyri (point and name)."
-              }
-            ]
-          },
-          {
-            "title": "OUTPUT: your RED and AMBER lists.",
-            "guide": "Theory: OUTPUT: your RED and AMBER lists.",
-            "kind": "theory",
-            "ref": "NEURO-32",
-            "id": "neuro-32-4",
-            "sourceRefs": [
-              "neuro-source-day-32"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "OUTPUT: your RED and AMBER lists."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Diagnostic revision — all topics 122–195",
             "kind": "drill",
             "ref": "NEURO-32",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-32-5",
-            "sourceRefs": [
-              "NEURO-32"
-            ],
+            "guide": "Diagnostic revision — all topics 122–195",
+            "id": "neuro-32-1",
             "members": [
               {
                 "ref": "NEURO-32",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Diagnostic revision — all topics 122–195"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-32"
+            ]
+          },
+          {
+            "title": "R/A/G classification and 13-slide identification",
+            "kind": "drill",
+            "ref": "NEURO-32",
+            "guide": "R/A/G classification and 13-slide identification",
+            "id": "neuro-32-2",
+            "members": [
+              {
+                "ref": "NEURO-32",
+                "title": "R/A/G classification and 13-slide identification"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-32"
+            ]
+          },
+          {
+            "title": "Skull, meninges, sulci and gyri pin check",
+            "kind": "drill",
+            "ref": "NEURO-32",
+            "guide": "Skull, meninges, sulci and gyri pin check",
+            "id": "neuro-32-3",
+            "members": [
+              {
+                "ref": "NEURO-32",
+                "title": "Skull, meninges, sulci and gyri pin check"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-32"
             ]
           }
         ],
@@ -14004,67 +14612,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topics: 124, 125, 143, 144, 145, 146.",
-            "guide": "Theory: Topics: 124, 125, 143, 144, 145, 146.",
-            "kind": "theory",
-            "ref": "NEURO-33",
-            "id": "neuro-33-1",
-            "sourceRefs": [
-              "neuro-source-day-33"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Topics: 124, 125, 143, 144, 145, 146."
-              }
-            ]
-          },
-          {
-            "title": "Check each against the Master Tract Sheet at cord, medulla, pons and midbrain.",
-            "guide": "Theory: Check each against the Master Tract Sheet at cord, medulla, pons and midbrain.",
-            "kind": "theory",
-            "ref": "NEURO-33",
-            "id": "neuro-33-2",
-            "sourceRefs": [
-              "neuro-source-day-33"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Check each against the Master Tract Sheet at cord, medulla, pons and midbrain."
-              }
-            ]
-          },
-          {
-            "title": "Add: what is lost if the cord is cut on one side.",
-            "guide": "Theory: Add: what is lost if the cord is cut on one side.",
-            "kind": "theory",
-            "ref": "NEURO-33",
-            "id": "neuro-33-3",
-            "sourceRefs": [
-              "neuro-source-day-33"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Add: what is lost if the cord is cut on one side."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Ascending pathways — cord level",
             "kind": "drill",
             "ref": "NEURO-33",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-33-4",
-            "sourceRefs": [
-              "NEURO-33"
-            ],
+            "guide": "Ascending pathways — cord level",
+            "id": "neuro-33-1",
             "members": [
               {
                 "ref": "NEURO-33",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Ascending pathways — cord level"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-33"
+            ]
+          },
+          {
+            "title": "Topics 124–125, 143–146",
+            "kind": "drill",
+            "ref": "NEURO-33",
+            "guide": "Topics 124–125, 143–146",
+            "id": "neuro-33-2",
+            "members": [
+              {
+                "ref": "NEURO-33",
+                "title": "Topics 124–125, 143–146"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-33"
+            ]
+          },
+          {
+            "title": "Pathway diagrams: receptor, ganglion, decussation, thalamus and cortex",
+            "kind": "drill",
+            "ref": "NEURO-33",
+            "guide": "Pathway diagrams: receptor, ganglion, decussation, thalamus and cortex",
+            "id": "neuro-33-3",
+            "members": [
+              {
+                "ref": "NEURO-33",
+                "title": "Pathway diagrams: receptor, ganglion, decussation, thalamus and cortex"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-33"
             ]
           }
         ],
@@ -14080,67 +14672,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topics: 147, 148, 173, 174, 188 (visual pathway), 183, 184 (pathways), 138.",
-            "guide": "Theory: Topics: 147, 148, 173, 174, 188 (visual pathway), 183, 184 (pathways), 138.",
-            "kind": "theory",
-            "ref": "NEURO-34",
-            "id": "neuro-34-1",
-            "sourceRefs": [
-              "neuro-source-day-34"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Topics: 147, 148, 173, 174, 188 (visual pathway), 183, 184 (pathways), 138."
-              }
-            ]
-          },
-          {
-            "title": "Mark every tract's position in the internal capsule.",
-            "guide": "Theory: Mark every tract's position in the internal capsule.",
-            "kind": "theory",
-            "ref": "NEURO-34",
-            "id": "neuro-34-2",
-            "sourceRefs": [
-              "neuro-source-day-34"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Mark every tract's position in the internal capsule."
-              }
-            ]
-          },
-          {
-            "title": "Link: pyramidal, extrapyramidal and oculomotor to nuclei III, IV, VI.",
-            "guide": "Theory: Link: pyramidal, extrapyramidal and oculomotor to nuclei III, IV, VI.",
-            "kind": "theory",
-            "ref": "NEURO-34",
-            "id": "neuro-34-3",
-            "sourceRefs": [
-              "neuro-source-day-34"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Link: pyramidal, extrapyramidal and oculomotor to nuclei III, IV, VI."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Motor and special-sense pathways",
             "kind": "drill",
             "ref": "NEURO-34",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-34-4",
-            "sourceRefs": [
-              "NEURO-34"
-            ],
+            "guide": "Motor and special-sense pathways",
+            "id": "neuro-34-1",
             "members": [
               {
                 "ref": "NEURO-34",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Motor and special-sense pathways"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-34"
+            ]
+          },
+          {
+            "title": "Topics 147–148, 173–174, 188, 183–184, 138",
+            "kind": "drill",
+            "ref": "NEURO-34",
+            "guide": "Topics 147–148, 173–174, 188, 183–184, 138",
+            "id": "neuro-34-2",
+            "members": [
+              {
+                "ref": "NEURO-34",
+                "title": "Topics 147–148, 173–174, 188, 183–184, 138"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-34"
+            ]
+          },
+          {
+            "title": "Pathway diagrams and internal-capsule localisation",
+            "kind": "drill",
+            "ref": "NEURO-34",
+            "guide": "Pathway diagrams and internal-capsule localisation",
+            "id": "neuro-34-3",
+            "members": [
+              {
+                "ref": "NEURO-34",
+                "title": "Pathway diagrams and internal-capsule localisation"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-34"
             ]
           }
         ],
@@ -14156,35 +14732,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topics: 126, 127, 130, 131, 128, 129.",
-            "guide": "Theory: Topics: 126, 127, 130, 131, 128, 129.",
-            "kind": "theory",
-            "ref": "NEURO-35",
-            "id": "neuro-35-1",
-            "sourceRefs": [
-              "neuro-source-day-35"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Topics: 126, 127, 130, 131, 128, 129."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Brainstem and cerebellum",
             "kind": "drill",
             "ref": "NEURO-35",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-35-2",
-            "sourceRefs": [
-              "NEURO-35"
-            ],
+            "guide": "Brainstem and cerebellum",
+            "id": "neuro-35-1",
             "members": [
               {
                 "ref": "NEURO-35",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Brainstem and cerebellum"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-35"
+            ]
+          },
+          {
+            "title": "Topics 126–127, 128–131",
+            "kind": "drill",
+            "ref": "NEURO-35",
+            "guide": "Topics 126–127, 128–131",
+            "id": "neuro-35-2",
+            "members": [
+              {
+                "ref": "NEURO-35",
+                "title": "Topics 126–127, 128–131"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-35"
+            ]
+          },
+          {
+            "title": "Medulla, pons, midbrain, fourth ventricle and cerebellar pin / slide drill",
+            "kind": "drill",
+            "ref": "NEURO-35",
+            "guide": "Medulla, pons, midbrain, fourth ventricle and cerebellar pin / slide drill",
+            "id": "neuro-35-3",
+            "members": [
+              {
+                "ref": "NEURO-35",
+                "title": "Medulla, pons, midbrain, fourth ventricle and cerebellar pin / slide drill"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-35"
             ]
           }
         ],
@@ -14200,51 +14792,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "PARASYMPATHETIC Topics: 167, 168, 169, 170, 171, 172, 175, 176, 177, 180, 181, 182.",
-            "guide": "Theory: PARASYMPATHETIC Topics: 167, 168, 169, 170, 171, 172, 175, 176, 177, 180, 181, 182.",
-            "kind": "theory",
-            "ref": "NEURO-36",
-            "id": "neuro-36-1",
-            "sourceRefs": [
-              "neuro-source-day-36"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "PARASYMPATHETIC Topics: 167, 168, 169, 170, 171, 172, 175, 176, 177, 180, 181, 182."
-              }
-            ]
-          },
-          {
-            "title": "For each nerve: nuclei, exit point, foramen, branches, ganglia, targets.",
-            "guide": "Theory: For each nerve: nuclei, exit point, foramen, branches, ganglia, targets.",
-            "kind": "theory",
-            "ref": "NEURO-36",
-            "id": "neuro-36-2",
-            "sourceRefs": [
-              "neuro-source-day-36"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "For each nerve: nuclei, exit point, foramen, branches, ganglia, targets."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Cranial nerves and head / thorax parasympathetic system",
             "kind": "drill",
             "ref": "NEURO-36",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-36-3",
-            "sourceRefs": [
-              "NEURO-36"
-            ],
+            "guide": "Cranial nerves and head / thorax parasympathetic system",
+            "id": "neuro-36-1",
             "members": [
               {
                 "ref": "NEURO-36",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Cranial nerves and head / thorax parasympathetic system"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-36"
+            ]
+          },
+          {
+            "title": "Topics 167–177, 180–182",
+            "kind": "drill",
+            "ref": "NEURO-36",
+            "guide": "Topics 167–177, 180–182",
+            "id": "neuro-36-2",
+            "members": [
+              {
+                "ref": "NEURO-36",
+                "title": "Topics 167–177, 180–182"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-36"
+            ]
+          },
+          {
+            "title": "Cranial nerve nuclei, exits, foramina, branches, ganglia and targets",
+            "kind": "drill",
+            "ref": "NEURO-36",
+            "guide": "Cranial nerve nuclei, exits, foramina, branches, ganglia and targets",
+            "id": "neuro-36-3",
+            "members": [
+              {
+                "ref": "NEURO-36",
+                "title": "Cranial nerve nuclei, exits, foramina, branches, ganglia and targets"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-36"
             ]
           }
         ],
@@ -14260,35 +14852,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topics: 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 178, 179.",
-            "guide": "Theory: Topics: 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 178, 179.",
-            "kind": "theory",
-            "ref": "NEURO-37",
-            "id": "neuro-37-1",
-            "sourceRefs": [
-              "neuro-source-day-37"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Topics: 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 178, 179."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Spinal nerves, plexuses and sympathetic system",
             "kind": "drill",
             "ref": "NEURO-37",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-37-2",
-            "sourceRefs": [
-              "NEURO-37"
-            ],
+            "guide": "Spinal nerves, plexuses and sympathetic system",
+            "id": "neuro-37-1",
             "members": [
               {
                 "ref": "NEURO-37",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Spinal nerves, plexuses and sympathetic system"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-37"
+            ]
+          },
+          {
+            "title": "Topics 153–166, 178–179",
+            "kind": "drill",
+            "ref": "NEURO-37",
+            "guide": "Topics 153–166, 178–179",
+            "id": "neuro-37-2",
+            "members": [
+              {
+                "ref": "NEURO-37",
+                "title": "Topics 153–166, 178–179"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-37"
+            ]
+          },
+          {
+            "title": "Brachial, lumbar and sacral plexus diagrams; peripheral nerve slide drill",
+            "kind": "drill",
+            "ref": "NEURO-37",
+            "guide": "Brachial, lumbar and sacral plexus diagrams; peripheral nerve slide drill",
+            "id": "neuro-37-3",
+            "members": [
+              {
+                "ref": "NEURO-37",
+                "title": "Brachial, lumbar and sacral plexus diagrams; peripheral nerve slide drill"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-37"
             ]
           }
         ],
@@ -14304,35 +14912,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topics: 132, 133, 134, 138, 139, 140, 141, 142.",
-            "guide": "Theory: Topics: 132, 133, 134, 138, 139, 140, 141, 142.",
-            "kind": "theory",
-            "ref": "NEURO-38",
-            "id": "neuro-38-1",
-            "sourceRefs": [
-              "neuro-source-day-38"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Topics: 132, 133, 134, 138, 139, 140, 141, 142."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Deep forebrain",
             "kind": "drill",
             "ref": "NEURO-38",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-38-2",
-            "sourceRefs": [
-              "NEURO-38"
-            ],
+            "guide": "Deep forebrain",
+            "id": "neuro-38-1",
             "members": [
               {
                 "ref": "NEURO-38",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Deep forebrain"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-38"
+            ]
+          },
+          {
+            "title": "Topics 132–134, 138–142",
+            "kind": "drill",
+            "ref": "NEURO-38",
+            "guide": "Topics 132–134, 138–142",
+            "id": "neuro-38-2",
+            "members": [
+              {
+                "ref": "NEURO-38",
+                "title": "Topics 132–134, 138–142"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-38"
+            ]
+          },
+          {
+            "title": "Ventricles, fornix, corpus callosum, internal capsule, basal nuclei and limbic structures",
+            "kind": "drill",
+            "ref": "NEURO-38",
+            "guide": "Ventricles, fornix, corpus callosum, internal capsule, basal nuclei and limbic structures",
+            "id": "neuro-38-3",
+            "members": [
+              {
+                "ref": "NEURO-38",
+                "title": "Ventricles, fornix, corpus callosum, internal capsule, basal nuclei and limbic structures"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-38"
             ]
           }
         ],
@@ -14348,35 +14972,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topics: 135, 136, 137.",
-            "guide": "Theory: Topics: 135, 136, 137.",
-            "kind": "theory",
-            "ref": "NEURO-39",
-            "id": "neuro-39-1",
-            "sourceRefs": [
-              "neuro-source-day-39"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Topics: 135, 136, 137."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Cortex and surface anatomy",
             "kind": "drill",
             "ref": "NEURO-39",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-39-2",
-            "sourceRefs": [
-              "NEURO-39"
-            ],
+            "guide": "Cortex and surface anatomy",
+            "id": "neuro-39-1",
             "members": [
               {
                 "ref": "NEURO-39",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Cortex and surface anatomy"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-39"
+            ]
+          },
+          {
+            "title": "Topics 135–137",
+            "kind": "drill",
+            "ref": "NEURO-39",
+            "guide": "Topics 135–137",
+            "id": "neuro-39-2",
+            "members": [
+              {
+                "ref": "NEURO-39",
+                "title": "Topics 135–137"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-39"
+            ]
+          },
+          {
+            "title": "Sulci, gyri, insula and cerebral cortex slides",
+            "kind": "drill",
+            "ref": "NEURO-39",
+            "guide": "Sulci, gyri, insula and cerebral cortex slides",
+            "id": "neuro-39-3",
+            "members": [
+              {
+                "ref": "NEURO-39",
+                "title": "Sulci, gyri, insula and cerebral cortex slides"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-39"
             ]
           }
         ],
@@ -14392,35 +15032,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topics: 123, 149, 150, 151, 152.",
-            "guide": "Theory: Topics: 123, 149, 150, 151, 152.",
-            "kind": "theory",
-            "ref": "NEURO-40",
-            "id": "neuro-40-1",
-            "sourceRefs": [
-              "neuro-source-day-40"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Topics: 123, 149, 150, 151, 152."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Meninges, CSF and cerebral vessels",
             "kind": "drill",
             "ref": "NEURO-40",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-40-2",
-            "sourceRefs": [
-              "NEURO-40"
-            ],
+            "guide": "Meninges, CSF and cerebral vessels",
+            "id": "neuro-40-1",
             "members": [
               {
                 "ref": "NEURO-40",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Meninges, CSF and cerebral vessels"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-40"
+            ]
+          },
+          {
+            "title": "Topics 123, 149–152",
+            "kind": "drill",
+            "ref": "NEURO-40",
+            "guide": "Topics 123, 149–152",
+            "id": "neuro-40-2",
+            "members": [
+              {
+                "ref": "NEURO-40",
+                "title": "Topics 123, 149–152"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-40"
+            ]
+          },
+          {
+            "title": "Cranial fossae, foramina, dura folds, sinuses, cisterns and arterial circle",
+            "kind": "drill",
+            "ref": "NEURO-40",
+            "guide": "Cranial fossae, foramina, dura folds, sinuses, cisterns and arterial circle",
+            "id": "neuro-40-3",
+            "members": [
+              {
+                "ref": "NEURO-40",
+                "title": "Cranial fossae, foramina, dura folds, sinuses, cisterns and arterial circle"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-40"
             ]
           }
         ],
@@ -14436,35 +15092,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topics: 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195.",
-            "guide": "Theory: Topics: 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195.",
-            "kind": "theory",
-            "ref": "NEURO-41",
-            "id": "neuro-41-1",
-            "sourceRefs": [
-              "neuro-source-day-41"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Topics: 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Sense organs and skin",
             "kind": "drill",
             "ref": "NEURO-41",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-41-2",
-            "sourceRefs": [
-              "NEURO-41"
-            ],
+            "guide": "Sense organs and skin",
+            "id": "neuro-41-1",
             "members": [
               {
                 "ref": "NEURO-41",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Sense organs and skin"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-41"
+            ]
+          },
+          {
+            "title": "Topics 185–195",
+            "kind": "drill",
+            "ref": "NEURO-41",
+            "guide": "Topics 185–195",
+            "id": "neuro-41-2",
+            "members": [
+              {
+                "ref": "NEURO-41",
+                "title": "Topics 185–195"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-41"
+            ]
+          },
+          {
+            "title": "Eye, middle ear, cochlea and skin slide identification",
+            "kind": "drill",
+            "ref": "NEURO-41",
+            "guide": "Eye, middle ear, cochlea and skin slide identification",
+            "id": "neuro-41-3",
+            "members": [
+              {
+                "ref": "NEURO-41",
+                "title": "Eye, middle ear, cochlea and skin slide identification"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-41"
             ]
           }
         ],
@@ -14480,51 +15152,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Two essays, one PNS and one CNS, picked at random from the syllabus (45 min).",
-            "guide": "Theory: Two essays, one PNS and one CNS, picked at random from the syllabus (45 min).",
-            "kind": "theory",
-            "ref": "NEURO-42",
-            "id": "neuro-42-1",
-            "sourceRefs": [
-              "neuro-source-day-42"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Two essays, one PNS and one CNS, picked at random from the syllabus (45 min)."
-              }
-            ]
-          },
-          {
-            "title": "Mark every mistake. Update the R/A/G list.",
-            "guide": "Theory: Mark every mistake. Update the R/A/G list.",
-            "kind": "theory",
-            "ref": "NEURO-42",
-            "id": "neuro-42-2",
-            "sourceRefs": [
-              "neuro-source-day-42"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Mark every mistake. Update the R/A/G list."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Full mock examination — pins, all 13 slides and two essays",
             "kind": "drill",
             "ref": "NEURO-42",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-42-3",
-            "sourceRefs": [
-              "NEURO-42"
-            ],
+            "guide": "Full mock examination — pins, all 13 slides and two essays",
+            "id": "neuro-42-1",
             "members": [
               {
                 "ref": "NEURO-42",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Full mock examination — pins, all 13 slides and two essays"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-42"
+            ]
+          },
+          {
+            "title": "Timed PNS and CNS examination simulation",
+            "kind": "drill",
+            "ref": "NEURO-42",
+            "guide": "Timed PNS and CNS examination simulation",
+            "id": "neuro-42-2",
+            "members": [
+              {
+                "ref": "NEURO-42",
+                "title": "Timed PNS and CNS examination simulation"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-42"
+            ]
+          },
+          {
+            "title": "Mark errors and update the R/A/G list",
+            "kind": "drill",
+            "ref": "NEURO-42",
+            "guide": "Mark errors and update the R/A/G list",
+            "id": "neuro-42-3",
+            "members": [
+              {
+                "ref": "NEURO-42",
+                "title": "Mark errors and update the R/A/G list"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-42"
             ]
           }
         ],
@@ -14540,35 +15212,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Rewrite your worst essay.",
-            "guide": "Theory: Rewrite your worst essay.",
-            "kind": "theory",
-            "ref": "NEURO-43",
-            "id": "neuro-43-1",
-            "sourceRefs": [
-              "neuro-source-day-43"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Rewrite your worst essay."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Mock repair — missed pins, slides, pathways and weakest essay",
             "kind": "drill",
             "ref": "NEURO-43",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-43-2",
-            "sourceRefs": [
-              "NEURO-43"
-            ],
+            "guide": "Mock repair — missed pins, slides, pathways and weakest essay",
+            "id": "neuro-43-1",
             "members": [
               {
                 "ref": "NEURO-43",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Mock repair — missed pins, slides, pathways and weakest essay"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-43"
+            ]
+          },
+          {
+            "title": "Clear red-list items from diagnostic and mock",
+            "kind": "drill",
+            "ref": "NEURO-43",
+            "guide": "Clear red-list items from diagnostic and mock",
+            "id": "neuro-43-2",
+            "members": [
+              {
+                "ref": "NEURO-43",
+                "title": "Clear red-list items from diagnostic and mock"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-43"
+            ]
+          },
+          {
+            "title": "Retest every corrected error",
+            "kind": "drill",
+            "ref": "NEURO-43",
+            "guide": "Retest every corrected error",
+            "id": "neuro-43-3",
+            "members": [
+              {
+                "ref": "NEURO-43",
+                "title": "Retest every corrected error"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-43"
             ]
           }
         ],
@@ -14584,19 +15272,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Essay day — four timed essays",
             "kind": "drill",
             "ref": "NEURO-44",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
+            "guide": "Essay day — four timed essays",
             "id": "neuro-44-1",
-            "sourceRefs": [
-              "NEURO-44"
-            ],
             "members": [
               {
                 "ref": "NEURO-44",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Essay day — four timed essays"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-44"
+            ]
+          },
+          {
+            "title": "Two PNS and two CNS essays from the source essay bank",
+            "kind": "drill",
+            "ref": "NEURO-44",
+            "guide": "Two PNS and two CNS essays from the source essay bank",
+            "id": "neuro-44-2",
+            "members": [
+              {
+                "ref": "NEURO-44",
+                "title": "Two PNS and two CNS essays from the source essay bank"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-44"
+            ]
+          },
+          {
+            "title": "Mark structure, completeness and accuracy",
+            "kind": "drill",
+            "ref": "NEURO-44",
+            "guide": "Mark structure, completeness and accuracy",
+            "id": "neuro-44-3",
+            "members": [
+              {
+                "ref": "NEURO-44",
+                "title": "Mark structure, completeness and accuracy"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-44"
             ]
           }
         ],
@@ -14612,83 +15332,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Explain 20 random topics aloud, 2 min each, as if to an examiner.",
-            "guide": "Theory: Explain 20 random topics aloud, 2 min each, as if to an examiner.",
-            "kind": "theory",
-            "ref": "NEURO-45",
-            "id": "neuro-45-1",
-            "sourceRefs": [
-              "neuro-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Explain 20 random topics aloud, 2 min each, as if to an examiner."
-              }
-            ]
-          },
-          {
-            "title": "Order: pathways, cranial nerves, plexuses, brainstem sections, ventricles, vessels.",
-            "guide": "Theory: Order: pathways, cranial nerves, plexuses, brainstem sections, ventricles, vessels.",
-            "kind": "theory",
-            "ref": "NEURO-45",
-            "id": "neuro-45-2",
-            "sourceRefs": [
-              "neuro-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Order: pathways, cranial nerves, plexuses, brainstem sections, ventricles, vessels."
-              }
-            ]
-          },
-          {
-            "title": "Practise \"show me\" prompts: point to structures on your diagrams while naming them.",
-            "guide": "Theory: Practise \"show me\" prompts: point to structures on your diagrams while naming them.",
-            "kind": "theory",
-            "ref": "NEURO-45",
-            "id": "neuro-45-3",
-            "sourceRefs": [
-              "neuro-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Practise \"show me\" prompts: point to structures on your diagrams while naming them."
-              }
-            ]
-          },
-          {
-            "title": "Record yourself or teach a wall. Repeat anything you stumbled on.",
-            "guide": "Theory: Record yourself or teach a wall. Repeat anything you stumbled on.",
-            "kind": "theory",
-            "ref": "NEURO-45",
-            "id": "neuro-45-4",
-            "sourceRefs": [
-              "neuro-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Record yourself or teach a wall. Repeat anything you stumbled on."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Viva day — 20 random topics",
             "kind": "drill",
             "ref": "NEURO-45",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-45-5",
-            "sourceRefs": [
-              "NEURO-45"
-            ],
+            "guide": "Viva day — 20 random topics",
+            "id": "neuro-45-1",
             "members": [
               {
                 "ref": "NEURO-45",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Viva day — 20 random topics"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-45"
+            ]
+          },
+          {
+            "title": "Oral explanation and show-me diagram prompts",
+            "kind": "drill",
+            "ref": "NEURO-45",
+            "guide": "Oral explanation and show-me diagram prompts",
+            "id": "neuro-45-2",
+            "members": [
+              {
+                "ref": "NEURO-45",
+                "title": "Oral explanation and show-me diagram prompts"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-45"
+            ]
+          },
+          {
+            "title": "Repeat weak answers",
+            "kind": "drill",
+            "ref": "NEURO-45",
+            "guide": "Repeat weak answers",
+            "id": "neuro-45-3",
+            "members": [
+              {
+                "ref": "NEURO-45",
+                "title": "Repeat weak answers"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-45"
             ]
           }
         ],
@@ -14704,67 +15392,51 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Go through the RED list only.",
-            "guide": "Theory: Go through the RED list only.",
-            "kind": "theory",
-            "ref": "NEURO-46",
-            "id": "neuro-46-1",
-            "sourceRefs": [
-              "neuro-source-day-46"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Go through the RED list only."
-              }
-            ]
-          },
-          {
-            "title": "One last PNS essay and one CNS essay (weakest topics).",
-            "guide": "Theory: One last PNS essay and one CNS essay (weakest topics).",
-            "kind": "theory",
-            "ref": "NEURO-46",
-            "id": "neuro-46-2",
-            "sourceRefs": [
-              "neuro-source-day-46"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "One last PNS essay and one CNS essay (weakest topics)."
-              }
-            ]
-          },
-          {
-            "title": "Stop early and sleep.",
-            "guide": "Theory: Stop early and sleep.",
-            "kind": "theory",
-            "ref": "NEURO-46",
-            "id": "neuro-46-3",
-            "sourceRefs": [
-              "neuro-source-day-46"
-            ],
-            "members": [
-              {
-                "ref": "1",
-                "title": "Stop early and sleep."
-              }
-            ]
-          },
-          {
-            "title": "Revision drill — topic recall, pins, slides and viva practice.",
+            "title": "Weak points and final mini-mock",
             "kind": "drill",
             "ref": "NEURO-46",
-            "guide": "Revision drill — topic recall, pins, slides and viva practice.",
-            "id": "neuro-46-4",
-            "sourceRefs": [
-              "NEURO-46"
-            ],
+            "guide": "Weak points and final mini-mock",
+            "id": "neuro-46-1",
             "members": [
               {
                 "ref": "NEURO-46",
-                "title": "Revision drill — topic recall, pins, slides and viva practice."
+                "title": "Weak points and final mini-mock"
               }
+            ],
+            "sourceRefs": [
+              "NEURO-46"
+            ]
+          },
+          {
+            "title": "Red-list recall, timed pin and slide tests",
+            "kind": "drill",
+            "ref": "NEURO-46",
+            "guide": "Red-list recall, timed pin and slide tests",
+            "id": "neuro-46-2",
+            "members": [
+              {
+                "ref": "NEURO-46",
+                "title": "Red-list recall, timed pin and slide tests"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-46"
+            ]
+          },
+          {
+            "title": "One PNS and one CNS essay on weakest topics",
+            "kind": "drill",
+            "ref": "NEURO-46",
+            "guide": "One PNS and one CNS essay on weakest topics",
+            "id": "neuro-46-3",
+            "members": [
+              {
+                "ref": "NEURO-46",
+                "title": "One PNS and one CNS essay on weakest topics"
+              }
+            ],
+            "sourceRefs": [
+              "NEURO-46"
             ]
           }
         ],

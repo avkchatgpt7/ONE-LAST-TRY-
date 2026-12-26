@@ -28,8 +28,7 @@ for (const [sid,[first,last]] of Object.entries(windows)) {
 }
 
 const numericRefs=(s,first,last,kind='theory')=>s.days.slice(first-1,last).flatMap(d=>d.tasks.filter(t=>t.kind===kind).map(t=>String(t.ref)));
-const numericTopicRefs=(s,first,last)=>numericRefs(s,first,last).filter(ref=>/^\\d+$/.test(ref));
-const exactRange=(refs,start,end)=>Array.from({length:end-start+1},(_,i)=>String(start+i)).filter(x=>!refs.includes(x));
+const numericTopicRefs=(s,first,last)=>numericRefs(s,first,last).filter(ref=>/^\d+$/.test(ref));
 const anatomyExpected=[...Array.from({length:45},(_,i)=>String(i+1)),...Array.from({length:34},(_,i)=>String(i+88)),...Array.from({length:42},(_,i)=>String(i+196))];
 assert.deepEqual(anatomyExpected.filter(x=>!numericTopicRefs(byId.get('anat'),1,30).includes(x)),[],'Anatomy learning phase must cover all 121 syllabus topics.');
 assert.equal(new Set(numericTopicRefs(byId.get('anat'),1,30)).size,121,'Anatomy must contain 121 unique first-pass topics.');

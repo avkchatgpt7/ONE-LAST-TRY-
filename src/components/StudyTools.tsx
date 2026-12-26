@@ -44,7 +44,7 @@ export function RevisionQueue({ save, subject, dispatch, onGrade }: { save: Save
       const m = TASK_INDEX.get(id);
       if (m && mask !== 7) entries.push(`Neuroanatomy | Day ${m.day} | ${gateColour(mask)}\n${m.task.ref}. ${m.task.title}`);
     }
-    const url = URL.createObjectURL(new Blob([`JARVIS // OPERATION KURUKSHETRA\n46-day campaign revision handoff | 25 Dec 2026 - 8 Feb 2027\n\n${entries.join("\n\n") || "No entries recorded."}`], { type: "text/plain;charset=utf-8" }));
+    const url = URL.createObjectURL(new Blob([`JARVIS // OPERATION KURUKSHETRA\n45-day campaign revision handoff | 26 Dec 2026 - 8 Feb 2027\n\n${entries.join("\n\n") || "No entries recorded."}`], { type: "text/plain;charset=utf-8" }));
     const a = document.createElement("a"); a.href = url; a.download = "jarvis-kurukshetra-revision-handoff.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   return <div className="study-sheet rise-in">

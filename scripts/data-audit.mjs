@@ -29,7 +29,8 @@ for (const [sid,[first,last]] of Object.entries(windows)) {
 
 const numericRefs=(s,first,last,kind='theory')=>s.days.slice(first-1,last).flatMap(d=>d.tasks.filter(t=>t.kind===kind).map(t=>String(t.ref)));
 const exactRange=(refs,start,end)=>Array.from({length:end-start+1},(_,i)=>String(start+i)).filter(x=>!refs.includes(x));
-assert.deepEqual(exactRange(numericRefs(byId.get('anat'),1,30),1,237),[],'Anatomy learning phase must cover all 121 numbered topics (non-contiguous 1–237 syllabus numbers).');
+const anatomyExpected=[...Array.from({length:45},(_,i)=>String(i+1)),...Array.from({length:34},(_,i)=>String(i+88)),...Array.from({length:42},(_,i)=>String(i+196))];
+assert.deepEqual(anatomyExpected.filter(x=>!numericRefs(byId.get('anat'),1,30).includes(x)),[],'Anatomy learning phase must cover all 121 syllabus topics.');
 assert.equal(new Set(numericRefs(byId.get('anat'),1,30)).size,121,'Anatomy must contain 121 unique first-pass topics.');
 assert.equal(new Set(numericRefs(byId.get('organs'),1,30)).size,42,'Internal organs must contain topics 46–87 exactly once in the learning phase.');
 assert.equal(new Set(numericRefs(byId.get('neuro'),1,30)).size,74,'Neuroanatomy must contain 74 unique topics in the learning phase.');

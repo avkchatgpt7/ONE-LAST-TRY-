@@ -21049,114 +21049,98 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Readi",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "UNIT-1",
+            "title": "Bulgarian alphabet and reading method",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "BG-1-1",
             "id": "bg-1-1",
             "sourceRefs": [
               "bg-source-day-1"
             ],
             "members": [
               {
-                "ref": "UNIT-1",
-                "title": "Readi"
+                "ref": "BG-1-1",
+                "title": "Bulgarian alphabet and reading method"
               }
             ]
           },
           {
-            "title": "Х is kh), and brand new (the other 18). Read each group aloud",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Personal pronouns and the verb съм",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-1-1",
+            "ref": "BG-1-2",
             "id": "bg-1-2",
             "sourceRefs": [
               "bg-source-day-1"
             ],
             "members": [
               {
-                "ref": "BG-1-1",
-                "title": "Х is kh), and brand new (the other 18). Read each group aloud"
+                "ref": "BG-1-2",
+                "title": "Personal pronouns and the verb съм"
               }
             ]
           },
           {
-            "title": "never read letter by letter",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Question words and self-introduction",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-1-2",
+            "ref": "BG-1-3",
             "id": "bg-1-3",
             "sourceRefs": [
               "bg-source-day-1"
             ],
             "members": [
               {
-                "ref": "BG-1-2",
-                "title": "never read letter by letter"
+                "ref": "BG-1-3",
+                "title": "Question words and self-introduction"
               }
             ]
           },
           {
-            "title": "the positive, negative (не съм), question (ли) and polite (Вие сте) form",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "имам / нямам and demonstratives",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-1-3",
+            "ref": "BG-1-4",
             "id": "bg-1-4",
             "sourceRefs": [
               "bg-source-day-1"
             ],
             "members": [
               {
-                "ref": "BG-1-3",
-                "title": "the positive, negative (не съм), question (ли) and polite (Вие сте) form"
+                "ref": "BG-1-4",
+                "title": "имам / нямам and demonstratives"
               }
             ]
           },
           {
-            "title": "6. First-year vocabulary file, pages 1–2",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-1-4",
+            "title": "First-year vocabulary, pages 1–2",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "BG-1-5",
             "id": "bg-1-5",
             "sourceRefs": [
               "bg-source-day-1"
             ],
             "members": [
               {
-                "ref": "BG-1-4",
-                "title": "6. First-year vocabulary file, pages 1–2"
+                "ref": "BG-1-5",
+                "title": "First-year vocabulary, pages 1–2"
               }
             ]
           },
           {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
-            "ref": "SPEAK-1",
+            "ref": "RECALL-1",
             "id": "bg-1-6",
             "sourceRefs": [
               "bg-source-day-1"
             ],
             "members": [
               {
-                "ref": "SPEAK-1",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
-              }
-            ]
-          },
-          {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-1",
-            "id": "bg-1-7",
-            "sourceRefs": [
-              "bg-source-day-1"
-            ],
-            "members": [
-              {
                 "ref": "RECALL-1",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -21174,114 +21158,98 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Bulgarian grammar and medical language — Day 2",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Noun gender and plural formation",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-2",
+            "ref": "BG-2-1",
             "id": "bg-2-1",
             "sourceRefs": [
               "bg-source-day-2"
             ],
             "members": [
               {
-                "ref": "UNIT-2",
-                "title": "Bulgarian grammar and medical language — Day 2"
+                "ref": "BG-2-1",
+                "title": "Noun gender and plural formation"
               }
             ]
           },
           {
-            "title": "-е. Sort 20 nouns by gender",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Definite articles and adjective agreement",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-2-1",
+            "ref": "BG-2-2",
             "id": "bg-2-2",
             "sourceRefs": [
               "bg-source-day-2"
             ],
             "members": [
               {
-                "ref": "BG-2-1",
-                "title": "-е. Sort 20 nouns by gender"
+                "ref": "BG-2-2",
+                "title": "Definite articles and adjective agreement"
               }
             ]
           },
           {
-            "title": "hang endings on the back of words, and the article works the same way",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Numbers and special masculine plural forms",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-2-2",
+            "ref": "BG-2-3",
             "id": "bg-2-3",
             "sourceRefs": [
               "bg-source-day-2"
             ],
             "members": [
               {
-                "ref": "BG-2-2",
-                "title": "hang endings on the back of words, and the article works the same way"
+                "ref": "BG-2-3",
+                "title": "Numbers and special masculine plural forms"
               }
             ]
           },
           {
-            "title": "новият, новата, новото, новите",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-2-3",
+            "title": "Body-part vocabulary",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "BG-2-4",
             "id": "bg-2-4",
             "sourceRefs": [
               "bg-source-day-2"
             ],
             "members": [
               {
-                "ref": "BG-2-3",
-                "title": "новият, новата, новото, новите"
+                "ref": "BG-2-4",
+                "title": "Body-part vocabulary"
               }
             ]
           },
           {
-            "title": "7. First-year vocabulary file, pages 3–4",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-2-4",
+            "title": "First-year vocabulary, pages 3–4",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "BG-2-5",
             "id": "bg-2-5",
             "sourceRefs": [
               "bg-source-day-2"
             ],
             "members": [
               {
-                "ref": "BG-2-4",
-                "title": "7. First-year vocabulary file, pages 3–4"
+                "ref": "BG-2-5",
+                "title": "First-year vocabulary, pages 3–4"
               }
             ]
           },
           {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
-            "ref": "SPEAK-2",
+            "ref": "RECALL-2",
             "id": "bg-2-6",
             "sourceRefs": [
               "bg-source-day-2"
             ],
             "members": [
               {
-                "ref": "SPEAK-2",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
-              }
-            ]
-          },
-          {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-2",
-            "id": "bg-2-7",
-            "sourceRefs": [
-              "bg-source-day-2"
-            ],
-            "members": [
-              {
                 "ref": "RECALL-2",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -21299,130 +21267,98 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Prese",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Present-tense conjugation: чета, говоря, питам",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-3",
+            "ref": "BG-3-1",
             "id": "bg-3-1",
             "sourceRefs": [
               "bg-source-day-3"
             ],
             "members": [
               {
-                "ref": "UNIT-3",
-                "title": "Prese"
+                "ref": "BG-3-1",
+                "title": "Present-tense conjugation: чета, говоря, питам"
               }
             ]
           },
           {
-            "title": "drill the endings",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Reflexive verbs: се and си",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-3-1",
+            "ref": "BG-3-2",
             "id": "bg-3-2",
             "sourceRefs": [
               "bg-source-day-3"
             ],
             "members": [
               {
-                "ref": "BG-3-1",
-                "title": "drill the endings"
+                "ref": "BG-3-2",
+                "title": "Reflexive verbs: се and си"
               }
             ]
           },
           {
-            "title": "myself\" or \"my own\" (Мия си ръцете)",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Modal verbs: искам, трябва, мога + да",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-3-2",
+            "ref": "BG-3-3",
             "id": "bg-3-3",
             "sourceRefs": [
               "bg-source-day-3"
             ],
             "members": [
               {
-                "ref": "BG-3-2",
-                "title": "myself\" or \"my own\" (Мия си ръцете)"
+                "ref": "BG-3-3",
+                "title": "Modal verbs: искам, трябва, мога + да"
               }
             ]
           },
           {
-            "title": "4. Short possessives after the noun: ръката ми, името ти, мама му",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Short possessives after the noun",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-3-3",
+            "ref": "BG-3-4",
             "id": "bg-3-4",
             "sourceRefs": [
               "bg-source-day-3"
             ],
             "members": [
               {
-                "ref": "BG-3-3",
-                "title": "4. Short possessives after the noun: ръката ми, името ти, мама му"
+                "ref": "BG-3-4",
+                "title": "Short possessives after the noun"
               }
             ]
           },
           {
-            "title": "5. Say your morning routine in 8 sentences",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Describe your morning routine",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-3-4",
+            "ref": "BG-3-5",
             "id": "bg-3-5",
             "sourceRefs": [
               "bg-source-day-3"
             ],
             "members": [
               {
-                "ref": "BG-3-4",
-                "title": "5. Say your morning routine in 8 sentences"
+                "ref": "BG-3-5",
+                "title": "Describe your morning routine"
               }
             ]
           },
           {
-            "title": "6. First-year vocabulary file, pages 5–6",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-3-5",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "RECALL-3",
             "id": "bg-3-6",
             "sourceRefs": [
               "bg-source-day-3"
             ],
             "members": [
               {
-                "ref": "BG-3-5",
-                "title": "6. First-year vocabulary file, pages 5–6"
-              }
-            ]
-          },
-          {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "SPEAK-3",
-            "id": "bg-3-7",
-            "sourceRefs": [
-              "bg-source-day-3"
-            ],
-            "members": [
-              {
-                "ref": "SPEAK-3",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
-              }
-            ]
-          },
-          {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-3",
-            "id": "bg-3-8",
-            "sourceRefs": [
-              "bg-source-day-3"
-            ],
-            "members": [
-              {
                 "ref": "RECALL-3",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -21440,72 +21376,72 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Pro",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Short object pronouns: accusative and dative",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-4",
+            "ref": "BG-4-1",
             "id": "bg-4-1",
             "sourceRefs": [
               "bg-source-day-4"
             ],
             "members": [
               {
-                "ref": "UNIT-4",
-                "title": "Pro"
+                "ref": "BG-4-1",
+                "title": "Short object pronouns: accusative and dative"
               }
             ]
           },
           {
-            "title": "4. Mini dialogue: «Какво ви боли?» Answer with 5 different pains",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Pain and feeling expressions: Боли ме… / Лошо ми е",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-4-1",
+            "ref": "BG-4-2",
             "id": "bg-4-2",
             "sourceRefs": [
               "bg-source-day-4"
             ],
             "members": [
               {
-                "ref": "BG-4-1",
-                "title": "4. Mini dialogue: «Какво ви боли?» Answer with 5 different pains"
+                "ref": "BG-4-2",
+                "title": "Pain and feeling expressions: Боли ме… / Лошо ми е"
               }
             ]
           },
           {
-            "title": "5. First-year vocabulary file, pages 7–8",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-4-2",
+            "title": "Medical organ and body-system vocabulary",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "BG-4-3",
             "id": "bg-4-3",
             "sourceRefs": [
               "bg-source-day-4"
             ],
             "members": [
               {
-                "ref": "BG-4-2",
-                "title": "5. First-year vocabulary file, pages 7–8"
+                "ref": "BG-4-3",
+                "title": "Medical organ and body-system vocabulary"
               }
             ]
           },
           {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Doctor–patient mini-dialogue: Какво ви боли?",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
-            "ref": "SPEAK-4",
+            "ref": "BG-4-4",
             "id": "bg-4-4",
             "sourceRefs": [
               "bg-source-day-4"
             ],
             "members": [
               {
-                "ref": "SPEAK-4",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
+                "ref": "BG-4-4",
+                "title": "Doctor–patient mini-dialogue: Какво ви боли?"
               }
             ]
           },
           {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-4",
             "id": "bg-4-5",
@@ -21515,7 +21451,7 @@
             "members": [
               {
                 "ref": "RECALL-4",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -21533,66 +21469,82 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Aspect, future te",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Verbal aspect: imperfective and perfective",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-5",
+            "ref": "BG-5-1",
             "id": "bg-5-1",
             "sourceRefs": [
               "bg-source-day-5"
             ],
             "members": [
               {
-                "ref": "UNIT-5",
-                "title": "Aspect, future te"
+                "ref": "BG-5-1",
+                "title": "Verbal aspect: imperfective and perfective"
               }
             ]
           },
           {
-            "title": "and преди да take perfective",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Future tense: ще + present",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-5-1",
+            "ref": "BG-5-2",
             "id": "bg-5-2",
             "sourceRefs": [
               "bg-source-day-5"
             ],
             "members": [
               {
-                "ref": "BG-5-1",
-                "title": "and преди да take perfective"
+                "ref": "BG-5-2",
+                "title": "Future tense: ще + present"
               }
             ]
           },
           {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "SPEAK-5",
+            "title": "Simple clauses with защото, когато, щом, след като",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "BG-5-3",
             "id": "bg-5-3",
             "sourceRefs": [
               "bg-source-day-5"
             ],
             "members": [
               {
-                "ref": "SPEAK-5",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
+                "ref": "BG-5-3",
+                "title": "Simple clauses with защото, когато, щом, след като"
               }
             ]
           },
           {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-5",
+            "title": "Verbs of motion and prepositions",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "BG-5-4",
             "id": "bg-5-4",
             "sourceRefs": [
               "bg-source-day-5"
             ],
             "members": [
               {
+                "ref": "BG-5-4",
+                "title": "Verbs of motion and prepositions"
+              }
+            ]
+          },
+          {
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "RECALL-5",
+            "id": "bg-5-5",
+            "sourceRefs": [
+              "bg-source-day-5"
+            ],
+            "members": [
+              {
                 "ref": "RECALL-5",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -21610,114 +21562,82 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Past simple te",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Past simple tense: endings and conjugation",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-6",
+            "ref": "BG-6-1",
             "id": "bg-6-1",
             "sourceRefs": [
               "bg-source-day-6"
             ],
             "members": [
               {
-                "ref": "UNIT-6",
-                "title": "Past simple te"
+                "ref": "BG-6-1",
+                "title": "Past simple tense: endings and conjugation"
               }
             ]
           },
           {
-            "title": "and third person singular are the same",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Negative past forms and past of съм",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-6-1",
+            "ref": "BG-6-2",
             "id": "bg-6-2",
             "sourceRefs": [
               "bg-source-day-6"
             ],
             "members": [
               {
-                "ref": "BG-6-1",
-                "title": "and third person singular are the same"
+                "ref": "BG-6-2",
+                "title": "Negative past forms and past of съм"
               }
             ]
           },
           {
-            "title": "4. Aspect in the past: четох (I was reading) versus прочетох (I finished it)",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Aspect in the past: четох vs прочетох",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-6-2",
+            "ref": "BG-6-3",
             "id": "bg-6-3",
             "sourceRefs": [
               "bg-source-day-6"
             ],
             "members": [
               {
-                "ref": "BG-6-2",
-                "title": "4. Aspect in the past: четох (I was reading) versus прочетох (I finished it)"
+                "ref": "BG-6-3",
+                "title": "Aspect in the past: четох vs прочетох"
               }
             ]
           },
           {
-            "title": "5. Transform a short present text into the past, as in Semester 4, Week 1",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Transform a present-tense text into the past",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-6-3",
+            "ref": "BG-6-4",
             "id": "bg-6-4",
             "sourceRefs": [
               "bg-source-day-6"
             ],
             "members": [
               {
-                "ref": "BG-6-3",
-                "title": "5. Transform a short present text into the past, as in Semester 4, Week 1"
+                "ref": "BG-6-4",
+                "title": "Transform a present-tense text into the past"
               }
             ]
           },
           {
-            "title": "6. First-year vocabulary file, pages 9–10",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-6-4",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "RECALL-6",
             "id": "bg-6-5",
             "sourceRefs": [
               "bg-source-day-6"
             ],
             "members": [
               {
-                "ref": "BG-6-4",
-                "title": "6. First-year vocabulary file, pages 9–10"
-              }
-            ]
-          },
-          {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "SPEAK-6",
-            "id": "bg-6-6",
-            "sourceRefs": [
-              "bg-source-day-6"
-            ],
-            "members": [
-              {
-                "ref": "SPEAK-6",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
-              }
-            ]
-          },
-          {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-6",
-            "id": "bg-6-7",
-            "sourceRefs": [
-              "bg-source-day-6"
-            ],
-            "members": [
-              {
                 "ref": "RECALL-6",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -21735,72 +21655,72 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Imperative, reported speech, compou",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Imperative forms and compound imperative",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-7",
+            "ref": "BG-7-1",
             "id": "bg-7-1",
             "sourceRefs": [
               "bg-source-day-7"
             ],
             "members": [
               {
-                "ref": "UNIT-7",
-                "title": "Imperative, reported speech, compou"
+                "ref": "BG-7-1",
+                "title": "Imperative forms and compound imperative"
               }
             ]
           },
           {
-            "title": "present verb, недей да plus the imperfective verb",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Reported speech and compound predicate",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-7-1",
+            "ref": "BG-7-2",
             "id": "bg-7-2",
             "sourceRefs": [
               "bg-source-day-7"
             ],
             "members": [
               {
-                "ref": "BG-7-1",
-                "title": "present verb, недей да plus the imperfective verb"
+                "ref": "BG-7-2",
+                "title": "Reported speech and compound predicate"
               }
             ]
           },
           {
-            "title": "then role-play the doctor giving 6 commands to a patient",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-7-2",
+            "title": "Doctor's office dialogues and anamnesis",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "BG-7-3",
             "id": "bg-7-3",
             "sourceRefs": [
               "bg-source-day-7"
             ],
             "members": [
               {
-                "ref": "BG-7-2",
-                "title": "then role-play the doctor giving 6 commands to a patient"
+                "ref": "BG-7-3",
+                "title": "Doctor's office dialogues and anamnesis"
               }
             ]
           },
           {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Practise all 30 medical history-taking questions",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
-            "ref": "SPEAK-7",
+            "ref": "BG-7-4",
             "id": "bg-7-4",
             "sourceRefs": [
               "bg-source-day-7"
             ],
             "members": [
               {
-                "ref": "SPEAK-7",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
+                "ref": "BG-7-4",
+                "title": "Practise all 30 medical history-taking questions"
               }
             ]
           },
           {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-7",
             "id": "bg-7-5",
@@ -21810,7 +21730,7 @@
             "members": [
               {
                 "ref": "RECALL-7",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -21828,72 +21748,72 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Passive voice, reflexive verbs, verbal ",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Passive participle and passive voice",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-8",
+            "ref": "BG-8-1",
             "id": "bg-8-1",
             "sourceRefs": [
               "bg-source-day-8"
             ],
             "members": [
               {
-                "ref": "UNIT-8",
-                "title": "Passive voice, reflexive verbs, verbal "
+                "ref": "BG-8-1",
+                "title": "Passive participle and passive voice"
               }
             ]
           },
           {
-            "title": "differs in meaning from the participle form",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Reflexive passive: се + verb",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-8-1",
+            "ref": "BG-8-2",
             "id": "bg-8-2",
             "sourceRefs": [
               "bg-source-day-8"
             ],
             "members": [
               {
-                "ref": "BG-8-1",
-                "title": "differs in meaning from the participle form"
+                "ref": "BG-8-2",
+                "title": "Reflexive passive: се + verb"
               }
             ]
           },
           {
-            "title": "5. Compound predicate and adverb clauses in all three tenses (Week 6)",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Verbal nouns and reflexive forms",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-8-2",
+            "ref": "BG-8-3",
             "id": "bg-8-3",
             "sourceRefs": [
               "bg-source-day-8"
             ],
             "members": [
               {
-                "ref": "BG-8-2",
-                "title": "5. Compound predicate and adverb clauses in all three tenses (Week 6)"
+                "ref": "BG-8-3",
+                "title": "Verbal nouns and reflexive forms"
               }
             ]
           },
           {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Bronchitis and appendicitis reading; Week 8 grammar test",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
-            "ref": "SPEAK-8",
+            "ref": "BG-8-4",
             "id": "bg-8-4",
             "sourceRefs": [
               "bg-source-day-8"
             ],
             "members": [
               {
-                "ref": "SPEAK-8",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
+                "ref": "BG-8-4",
+                "title": "Bronchitis and appendicitis reading; Week 8 grammar test"
               }
             ]
           },
           {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-8",
             "id": "bg-8-5",
@@ -21903,7 +21823,7 @@
             "members": [
               {
                 "ref": "RECALL-8",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -21921,72 +21841,72 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Prese",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Past active participle (-л form)",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-9",
+            "ref": "BG-9-1",
             "id": "bg-9-1",
             "sourceRefs": [
               "bg-source-day-9"
             ],
             "members": [
               {
-                "ref": "UNIT-9",
-                "title": "Prese"
+                "ref": "BG-9-1",
+                "title": "Past active participle (-л form)"
               }
             ]
           },
           {
-            "title": "6. Reported speech with the present perfect: Каза, че е бил на изпит",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Present perfect: съм + participle",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-9-1",
+            "ref": "BG-9-2",
             "id": "bg-9-2",
             "sourceRefs": [
               "bg-source-day-9"
             ],
             "members": [
               {
-                "ref": "BG-9-1",
-                "title": "6. Reported speech with the present perfect: Каза, че е бил на изпит"
+                "ref": "BG-9-2",
+                "title": "Present perfect: съм + participle"
               }
             ]
           },
           {
-            "title": "7. Read the Week 13 text aloud",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Past perfect: бях + participle",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-9-2",
+            "ref": "BG-9-3",
             "id": "bg-9-3",
             "sourceRefs": [
               "bg-source-day-9"
             ],
             "members": [
               {
-                "ref": "BG-9-2",
-                "title": "7. Read the Week 13 text aloud"
+                "ref": "BG-9-3",
+                "title": "Past perfect: бях + participle"
               }
             ]
           },
           {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "SPEAK-9",
+            "title": "Full possessives and reported speech",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "BG-9-4",
             "id": "bg-9-4",
             "sourceRefs": [
               "bg-source-day-9"
             ],
             "members": [
               {
-                "ref": "SPEAK-9",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
+                "ref": "BG-9-4",
+                "title": "Full possessives and reported speech"
               }
             ]
           },
           {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-9",
             "id": "bg-9-5",
@@ -21996,7 +21916,7 @@
             "members": [
               {
                 "ref": "RECALL-9",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -22014,88 +21934,88 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Last topics, the",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Present active participle (-ащ, -ещ, -ящ)",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "UNIT-10",
+            "ref": "BG-10-1",
             "id": "bg-10-1",
             "sourceRefs": [
               "bg-source-day-10"
             ],
             "members": [
               {
-                "ref": "UNIT-10",
-                "title": "Last topics, the"
+                "ref": "BG-10-1",
+                "title": "Present active participle (-ащ, -ещ, -ящ)"
               }
             ]
           },
           {
-            "title": "examination topics. Mark errors by topic and fix your five worst",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Relative clauses with който / която / което / които",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-10-1",
+            "ref": "BG-10-2",
             "id": "bg-10-2",
             "sourceRefs": [
               "bg-source-day-10"
             ],
             "members": [
               {
-                "ref": "BG-10-1",
-                "title": "examination topics. Mark errors by topic and fix your five worst"
+                "ref": "BG-10-2",
+                "title": "Relative clauses with който / която / което / които"
               }
             ]
           },
           {
-            "title": "the patient, then tell one story in the past and one plan in the future",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "title": "Word formation: nouns, verbs and adjective endings",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "BG-10-2",
+            "ref": "BG-10-3",
             "id": "bg-10-3",
             "sourceRefs": [
               "bg-source-day-10"
             ],
             "members": [
               {
-                "ref": "BG-10-2",
-                "title": "the patient, then tell one story in the past and one plan in the future"
+                "ref": "BG-10-3",
+                "title": "Word formation: nouns, verbs and adjective endings"
               }
             ]
           },
           {
-            "title": "into the exam",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-10-3",
+            "title": "Full written mock: 20 mixed sentences",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "BG-10-4",
             "id": "bg-10-4",
             "sourceRefs": [
               "bg-source-day-10"
             ],
             "members": [
               {
-                "ref": "BG-10-3",
-                "title": "into the exam"
+                "ref": "BG-10-4",
+                "title": "Full written mock: 20 mixed sentences"
               }
             ]
           },
           {
-            "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Full oral mock: all 30 medical questions",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
-            "ref": "SPEAK-10",
+            "ref": "BG-10-5",
             "id": "bg-10-5",
             "sourceRefs": [
               "bg-source-day-10"
             ],
             "members": [
               {
-                "ref": "SPEAK-10",
-                "title": "Medical speaking: practise the assigned anamnesis questions and doctor–patient dialogue aloud."
+                "ref": "BG-10-5",
+                "title": "Full oral mock: all 30 medical questions"
               }
             ]
           },
           {
-            "title": "Recall today's grammar, vocabulary and example sentences without notes.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-10",
             "id": "bg-10-6",
@@ -22105,7 +22025,7 @@
             "members": [
               {
                 "ref": "RECALL-10",
-                "title": "Recall today's grammar, vocabulary and example sentences without notes."
+                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
               }
             ]
           }
@@ -22320,8 +22240,8 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "1. Social medicine as a science: subject matter, related disciplines, descriptive and prescriptive parts, and methods",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "1. Social medicine as a science",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "1",
             "id": "social-1-1",
@@ -22331,13 +22251,13 @@
             "members": [
               {
                 "ref": "1",
-                "title": "1. Social medicine as a science: subject matter, related disciplines, descriptive and prescriptive parts, and methods"
+                "title": "1. Social medicine as a science"
               }
             ]
           },
           {
-            "title": "2. The concept of health and disease: dimensions of health, positive health, and social determinants of health and disease",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "2. The concept of health and disease",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "2",
             "id": "social-1-2",
@@ -22347,13 +22267,13 @@
             "members": [
               {
                 "ref": "2",
-                "title": "2. The concept of health and disease: dimensions of health, positive health, and social determinants of health and disease"
+                "title": "2. The concept of health and disease"
               }
             ]
           },
           {
-            "title": "3. Sociological approaches in social medicine: sources and methods of collecting sociological data, questionnaire design and self-administered questionnaire",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "3. Sociological approaches in social medicine",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "3",
             "id": "social-1-3",
@@ -22363,13 +22283,13 @@
             "members": [
               {
                 "ref": "3",
-                "title": "3. Sociological approaches in social medicine: sources and methods of collecting sociological data, questionnaire design and self-administered questionnaire"
+                "title": "3. Sociological approaches in social medicine"
               }
             ]
           },
           {
-            "title": "4. Interview and sociological observation: types, methods, process, advantages, disadvantages and observer roles",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "4. Interview and sociological observation",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "4",
             "id": "social-1-4",
@@ -22379,13 +22299,13 @@
             "members": [
               {
                 "ref": "4",
-                "title": "4. Interview and sociological observation: types, methods, process, advantages, disadvantages and observer roles"
+                "title": "4. Interview and sociological observation"
               }
             ]
           },
           {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "MCQ-1",
             "id": "social-1-5",
@@ -22395,13 +22315,13 @@
             "members": [
               {
                 "ref": "MCQ-1",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-1",
             "id": "social-1-6",
@@ -22430,7 +22350,7 @@
         "tasks": [
           {
             "title": "5. Epidemiology: definition, scope, achievements, uses and basic concepts",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "5",
             "id": "social-2-1",
@@ -22445,8 +22365,8 @@
             ]
           },
           {
-            "title": "6. Measuring health and disease: prevalence, incidence rate, cumulative incidence and their relationships",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "6. Measuring health and disease: prevalence and incidence",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "6",
             "id": "social-2-2",
@@ -22456,32 +22376,48 @@
             "members": [
               {
                 "ref": "6",
-                "title": "6. Measuring health and disease: prevalence, incidence rate, cumulative incidence and their relationships"
+                "title": "6. Measuring health and disease: prevalence and incidence"
               }
             ]
           },
           {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "MCQ-2",
+            "title": "7. Comparing disease occurrence: risk difference, attributable fraction, relative risk and odds ratio",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "7",
             "id": "social-2-3",
             "sourceRefs": [
               "social-source-day-2"
             ],
             "members": [
               {
+                "ref": "7",
+                "title": "7. Comparing disease occurrence: risk difference, attributable fraction, relative risk and odds ratio"
+              }
+            ]
+          },
+          {
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "MCQ-2",
+            "id": "social-2-4",
+            "sourceRefs": [
+              "social-source-day-2"
+            ],
+            "members": [
+              {
                 "ref": "MCQ-2",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-2",
-            "id": "social-2-4",
+            "id": "social-2-5",
             "sourceRefs": [
               "social-source-day-2"
             ],
@@ -22506,59 +22442,91 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "7. Comparing disease occurrence: risk difference, attributable fraction, population attributable risk, relative risk and odds ratio",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "8. Types of epidemiological studies",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "7",
+            "ref": "8",
             "id": "social-3-1",
             "sourceRefs": [
               "social-source-day-3"
             ],
             "members": [
               {
-                "ref": "7",
-                "title": "7. Comparing disease occurrence: risk difference, attributable fraction, population attributable risk, relative risk and odds ratio"
+                "ref": "8",
+                "title": "8. Types of epidemiological studies"
               }
             ]
           },
           {
-            "title": "8. Types of epidemiological studies: classification, descriptive studies, ecological studies and cross-sectional studies",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "9. Cohort studies",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "8",
+            "ref": "9",
             "id": "social-3-2",
             "sourceRefs": [
               "social-source-day-3"
             ],
             "members": [
               {
-                "ref": "8",
-                "title": "8. Types of epidemiological studies: classification, descriptive studies, ecological studies and cross-sectional studies"
+                "ref": "9",
+                "title": "9. Cohort studies"
               }
             ]
           },
           {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "MCQ-3",
+            "title": "10. Case-control studies",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "10",
             "id": "social-3-3",
             "sourceRefs": [
               "social-source-day-3"
             ],
             "members": [
               {
+                "ref": "10",
+                "title": "10. Case-control studies"
+              }
+            ]
+          },
+          {
+            "title": "11. Experimental epidemiological studies",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "11",
+            "id": "social-3-4",
+            "sourceRefs": [
+              "social-source-day-3"
+            ],
+            "members": [
+              {
+                "ref": "11",
+                "title": "11. Experimental epidemiological studies"
+              }
+            ]
+          },
+          {
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "MCQ-3",
+            "id": "social-3-5",
+            "sourceRefs": [
+              "social-source-day-3"
+            ],
+            "members": [
+              {
                 "ref": "MCQ-3",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-3",
-            "id": "social-3-4",
+            "id": "social-3-6",
             "sourceRefs": [
               "social-source-day-3"
             ],
@@ -22583,75 +22551,91 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "9. Cohort studies: types, design, conducting, advantages, disadvantages and potential errors",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "12. Causation in epidemiology",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "9",
+            "ref": "12",
             "id": "social-4-1",
             "sourceRefs": [
               "social-source-day-4"
             ],
             "members": [
               {
-                "ref": "9",
-                "title": "9. Cohort studies: types, design, conducting, advantages, disadvantages and potential errors"
+                "ref": "12",
+                "title": "12. Causation in epidemiology"
               }
             ]
           },
           {
-            "title": "10. Case-control studies: types, design, conducting, advantages, disadvantages and potential errors",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "13. Demographic approach to health assessment",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "10",
+            "ref": "13",
             "id": "social-4-2",
             "sourceRefs": [
               "social-source-day-4"
             ],
             "members": [
               {
-                "ref": "10",
-                "title": "10. Case-control studies: types, design, conducting, advantages, disadvantages and potential errors"
+                "ref": "13",
+                "title": "13. Demographic approach to health assessment"
               }
             ]
           },
           {
-            "title": "11. Experimental (interventional) epidemiological studies: randomized controlled studies, field trials and community trials",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "14. Fertility-related indicators",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "11",
+            "ref": "14",
             "id": "social-4-3",
             "sourceRefs": [
               "social-source-day-4"
             ],
             "members": [
               {
-                "ref": "11",
-                "title": "11. Experimental (interventional) epidemiological studies: randomized controlled studies, field trials and community trials"
+                "ref": "14",
+                "title": "14. Fertility-related indicators"
               }
             ]
           },
           {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "MCQ-4",
+            "title": "15. Population reproduction rates",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "15",
             "id": "social-4-4",
             "sourceRefs": [
               "social-source-day-4"
             ],
             "members": [
               {
+                "ref": "15",
+                "title": "15. Population reproduction rates"
+              }
+            ]
+          },
+          {
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "MCQ-4",
+            "id": "social-4-5",
+            "sourceRefs": [
+              "social-source-day-4"
+            ],
+            "members": [
+              {
                 "ref": "MCQ-4",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-4",
-            "id": "social-4-5",
+            "id": "social-4-6",
             "sourceRefs": [
               "social-source-day-4"
             ],
@@ -22676,91 +22660,75 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "12. Causation in epidemiology: the concept of cause and establishing the cause of disease",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "16. Mortality-related indicators",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "12",
+            "ref": "16",
             "id": "social-5-1",
             "sourceRefs": [
               "social-source-day-5"
             ],
             "members": [
               {
-                "ref": "12",
-                "title": "12. Causation in epidemiology: the concept of cause and establishing the cause of disease"
+                "ref": "16",
+                "title": "16. Mortality-related indicators"
               }
             ]
           },
           {
-            "title": "13. Demographic approach to health assessment: population size, composition, age structure, dependency ratios and population aging",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "17. Infant and under-5 mortality indicators",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "13",
+            "ref": "17",
             "id": "social-5-2",
             "sourceRefs": [
               "social-source-day-5"
             ],
             "members": [
               {
-                "ref": "13",
-                "title": "13. Demographic approach to health assessment: population size, composition, age structure, dependency ratios and population aging"
+                "ref": "17",
+                "title": "17. Infant and under-5 mortality indicators"
               }
             ]
           },
           {
-            "title": "14. Fertility-related indicators: definitions, assessment scales and worldwide trends",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "18. Life expectancy and life tables",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "14",
+            "ref": "18",
             "id": "social-5-3",
             "sourceRefs": [
               "social-source-day-5"
             ],
             "members": [
               {
-                "ref": "14",
-                "title": "14. Fertility-related indicators: definitions, assessment scales and worldwide trends"
+                "ref": "18",
+                "title": "18. Life expectancy and life tables"
               }
             ]
           },
           {
-            "title": "15. Population reproduction rates: total fertility rate, gross reproduction rate, net reproduction rate, worldwide trends and problems",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "15",
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "MCQ-5",
             "id": "social-5-4",
             "sourceRefs": [
               "social-source-day-5"
             ],
             "members": [
               {
-                "ref": "15",
-                "title": "15. Population reproduction rates: total fertility rate, gross reproduction rate, net reproduction rate, worldwide trends and problems"
-              }
-            ]
-          },
-          {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "MCQ-5",
-            "id": "social-5-5",
-            "sourceRefs": [
-              "social-source-day-5"
-            ],
-            "members": [
-              {
                 "ref": "MCQ-5",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-5",
-            "id": "social-5-6",
+            "id": "social-5-5",
             "sourceRefs": [
               "social-source-day-5"
             ],
@@ -22785,56 +22753,56 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "16. Mortality-related indicators: definitions, scales, trends, leading causes of death and standardization",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "19. Morbidity-related indicators",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "16",
+            "ref": "19",
             "id": "social-6-1",
             "sourceRefs": [
               "social-source-day-6"
             ],
             "members": [
               {
-                "ref": "16",
-                "title": "16. Mortality-related indicators: definitions, scales, trends, leading causes of death and standardization"
+                "ref": "19",
+                "title": "19. Morbidity-related indicators"
               }
             ]
           },
           {
-            "title": "17. Infant mortality-related indicators and under-5 mortality rate: definitions, scales, trends and leading causes",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "20. Morbidity: sources, methods and ICD",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "17",
+            "ref": "20",
             "id": "social-6-2",
             "sourceRefs": [
               "social-source-day-6"
             ],
             "members": [
               {
-                "ref": "17",
-                "title": "17. Infant mortality-related indicators and under-5 mortality rate: definitions, scales, trends and leading causes"
+                "ref": "20",
+                "title": "20. Morbidity: sources, methods and ICD"
               }
             ]
           },
           {
-            "title": "18. Life expectancy: definition, life tables and worldwide trends",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "21. Communicable diseases",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "18",
+            "ref": "21",
             "id": "social-6-3",
             "sourceRefs": [
               "social-source-day-6"
             ],
             "members": [
               {
-                "ref": "18",
-                "title": "18. Life expectancy: definition, life tables and worldwide trends"
+                "ref": "21",
+                "title": "21. Communicable diseases"
               }
             ]
           },
           {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "MCQ-6",
             "id": "social-6-4",
@@ -22844,13 +22812,13 @@
             "members": [
               {
                 "ref": "MCQ-6",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-6",
             "id": "social-6-5",
@@ -22878,59 +22846,75 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "19. Morbidity-related indicators: incidence, point and period prevalence, iceberg of morbidity and influencing factors",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "22. Major non-communicable diseases",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "19",
+            "ref": "22",
             "id": "social-7-1",
             "sourceRefs": [
               "social-source-day-7"
             ],
             "members": [
               {
-                "ref": "19",
-                "title": "19. Morbidity-related indicators: incidence, point and period prevalence, iceberg of morbidity and influencing factors"
+                "ref": "22",
+                "title": "22. Major non-communicable diseases"
               }
             ]
           },
           {
-            "title": "20. Morbidity: sources and methods of study, and International Classification of Diseases",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "23. Determinants of non-communicable diseases and Dahlgren–Whitehead model",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "20",
+            "ref": "23",
             "id": "social-7-2",
             "sourceRefs": [
               "social-source-day-7"
             ],
             "members": [
               {
-                "ref": "20",
-                "title": "20. Morbidity: sources and methods of study, and International Classification of Diseases"
+                "ref": "23",
+                "title": "23. Determinants of non-communicable diseases and Dahlgren–Whitehead model"
               }
             ]
           },
           {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "MCQ-7",
+            "title": "38. Prevention: scope and levels",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "38",
             "id": "social-7-3",
             "sourceRefs": [
               "social-source-day-7"
             ],
             "members": [
               {
+                "ref": "38",
+                "title": "38. Prevention: scope and levels"
+              }
+            ]
+          },
+          {
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "MCQ-7",
+            "id": "social-7-4",
+            "sourceRefs": [
+              "social-source-day-7"
+            ],
+            "members": [
+              {
                 "ref": "MCQ-7",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-7",
-            "id": "social-7-4",
+            "id": "social-7-5",
             "sourceRefs": [
               "social-source-day-7"
             ],
@@ -22955,72 +22939,72 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "21. Communicable diseases: worldwide trends, leading causes, global burden and principles of control",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "39. Secondary prevention and screening",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "21",
+            "ref": "39",
             "id": "social-8-1",
             "sourceRefs": [
               "social-source-day-8"
             ],
             "members": [
               {
-                "ref": "21",
-                "title": "21. Communicable diseases: worldwide trends, leading causes, global burden and principles of control"
+                "ref": "39",
+                "title": "39. Secondary prevention and screening"
               }
             ]
           },
           {
-            "title": "22. Major non-communicable diseases: significance, worldwide trends and burden (DALYs)",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "40. Health promotion",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "22",
+            "ref": "40",
             "id": "social-8-2",
             "sourceRefs": [
               "social-source-day-8"
             ],
             "members": [
               {
-                "ref": "22",
-                "title": "22. Major non-communicable diseases: significance, worldwide trends and burden (DALYs)"
+                "ref": "40",
+                "title": "40. Health promotion"
               }
             ]
           },
           {
-            "title": "23. Major determinants of non-communicable diseases: lifestyle, environmental, biological, genetic and health care factors, and Dahlgren and Whitehead's model",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "41. Health education",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "23",
+            "ref": "41",
             "id": "social-8-3",
             "sourceRefs": [
               "social-source-day-8"
             ],
             "members": [
               {
-                "ref": "23",
-                "title": "23. Major determinants of non-communicable diseases: lifestyle, environmental, biological, genetic and health care factors, and Dahlgren and Whitehead's model"
+                "ref": "41",
+                "title": "41. Health education"
               }
             ]
           },
           {
-            "title": "38. Prevention: scope and levels, primordial prevention, primary prevention, population and high-risk strategies",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "37. Needs assessment and health inequalities",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "38",
+            "ref": "37",
             "id": "social-8-4",
             "sourceRefs": [
               "social-source-day-8"
             ],
             "members": [
               {
-                "ref": "38",
-                "title": "38. Prevention: scope and levels, primordial prevention, primary prevention, population and high-risk strategies"
+                "ref": "37",
+                "title": "37. Needs assessment and health inequalities"
               }
             ]
           },
           {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "MCQ-8",
             "id": "social-8-5",
@@ -23030,13 +23014,13 @@
             "members": [
               {
                 "ref": "MCQ-8",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-8",
             "id": "social-8-6",
@@ -23064,91 +23048,75 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "39. Secondary prevention: screening criteria, sensitivity, specificity, predictive values and screening programmes",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "24. Health care system as a social system",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "39",
+            "ref": "24",
             "id": "social-9-1",
             "sourceRefs": [
               "social-source-day-9"
             ],
             "members": [
               {
-                "ref": "39",
-                "title": "39. Secondary prevention: screening criteria, sensitivity, specificity, predictive values and screening programmes"
+                "ref": "24",
+                "title": "24. Health care system as a social system"
               }
             ]
           },
           {
-            "title": "40. Health promotion: definition, development of the concept and practice, and basic principles",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "25. Concept of health care and levels",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "40",
+            "ref": "25",
             "id": "social-9-2",
             "sourceRefs": [
               "social-source-day-9"
             ],
             "members": [
               {
-                "ref": "40",
-                "title": "40. Health promotion: definition, development of the concept and practice, and basic principles"
+                "ref": "25",
+                "title": "25. Concept of health care and levels"
               }
             ]
           },
           {
-            "title": "41. Health education: definition, objectives, content, principles, communication and practice",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "26. Typology of health systems",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "41",
+            "ref": "26",
             "id": "social-9-3",
             "sourceRefs": [
               "social-source-day-9"
             ],
             "members": [
               {
-                "ref": "41",
-                "title": "41. Health education: definition, objectives, content, principles, communication and practice"
+                "ref": "26",
+                "title": "26. Typology of health systems"
               }
             ]
           },
           {
-            "title": "37. Needs assessment and health inequalities: sex and gender, socio-economic inequalities and reducing inequalities",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "37",
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "MCQ-9",
             "id": "social-9-4",
             "sourceRefs": [
               "social-source-day-9"
             ],
             "members": [
               {
-                "ref": "37",
-                "title": "37. Needs assessment and health inequalities: sex and gender, socio-economic inequalities and reducing inequalities"
-              }
-            ]
-          },
-          {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "MCQ-9",
-            "id": "social-9-5",
-            "sourceRefs": [
-              "social-source-day-9"
-            ],
-            "members": [
-              {
                 "ref": "MCQ-9",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-9",
-            "id": "social-9-6",
+            "id": "social-9-5",
             "sourceRefs": [
               "social-source-day-9"
             ],
@@ -23173,91 +23141,107 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "24. Health care system as a social system: definitions, objectives, evolution, reforms and WHO approach to assessment",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "27. Health policy priorities",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "24",
+            "ref": "27",
             "id": "social-10-1",
             "sourceRefs": [
               "social-source-day-10"
             ],
             "members": [
               {
-                "ref": "24",
-                "title": "24. Health care system as a social system: definitions, objectives, evolution, reforms and WHO approach to assessment"
+                "ref": "27",
+                "title": "27. Health policy priorities"
               }
             ]
           },
           {
-            "title": "25. The concept of health care: main characteristics and levels",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "28. International health collaboration and WHO",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "25",
+            "ref": "28",
             "id": "social-10-2",
             "sourceRefs": [
               "social-source-day-10"
             ],
             "members": [
               {
-                "ref": "25",
-                "title": "25. The concept of health care: main characteristics and levels"
+                "ref": "28",
+                "title": "28. International health collaboration and WHO"
               }
             ]
           },
           {
-            "title": "26. Typology of health systems in developed countries: state monopoly, health insurance and liberal pluralism systems, and UK and USA reforms",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "29. WHO global strategy: Health for All in the 21st century",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "26",
+            "ref": "29",
             "id": "social-10-3",
             "sourceRefs": [
               "social-source-day-10"
             ],
             "members": [
               {
-                "ref": "26",
-                "title": "26. Typology of health systems in developed countries: state monopoly, health insurance and liberal pluralism systems, and UK and USA reforms"
+                "ref": "29",
+                "title": "29. WHO global strategy: Health for All in the 21st century"
               }
             ]
           },
           {
-            "title": "27. Health policy: priorities in developed countries",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "30. Primary health care and Alma-Ata",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "27",
+            "ref": "30",
             "id": "social-10-4",
             "sourceRefs": [
               "social-source-day-10"
             ],
             "members": [
               {
-                "ref": "27",
-                "title": "27. Health policy: priorities in developed countries"
+                "ref": "30",
+                "title": "30. Primary health care and Alma-Ata"
               }
             ]
           },
           {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "MCQ-10",
+            "title": "31. Hospital care",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "31",
             "id": "social-10-5",
             "sourceRefs": [
               "social-source-day-10"
             ],
             "members": [
               {
+                "ref": "31",
+                "title": "31. Hospital care"
+              }
+            ]
+          },
+          {
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "MCQ-10",
+            "id": "social-10-6",
+            "sourceRefs": [
+              "social-source-day-10"
+            ],
+            "members": [
+              {
                 "ref": "MCQ-10",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-10",
-            "id": "social-10-6",
+            "id": "social-10-7",
             "sourceRefs": [
               "social-source-day-10"
             ],
@@ -23282,171 +23266,107 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "28. International health collaboration: World Health Organization, other UN agencies and Millennium goals",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "32. Public health needs of mothers",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "28",
+            "ref": "32",
             "id": "social-11-1",
             "sourceRefs": [
               "social-source-day-11"
             ],
             "members": [
               {
-                "ref": "28",
-                "title": "28. International health collaboration: World Health Organization, other UN agencies and Millennium goals"
+                "ref": "32",
+                "title": "32. Public health needs of mothers"
               }
             ]
           },
           {
-            "title": "29. WHO global strategy \"Health for All in the 21st century\": development, main goal and basic targets",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "33. Public health needs of children and adolescents",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "29",
+            "ref": "33",
             "id": "social-11-2",
             "sourceRefs": [
               "social-source-day-11"
             ],
             "members": [
               {
-                "ref": "29",
-                "title": "29. WHO global strategy \"Health for All in the 21st century\": development, main goal and basic targets"
+                "ref": "33",
+                "title": "33. Public health needs of children and adolescents"
               }
             ]
           },
           {
-            "title": "30. Primary health care: definition, elements, WHO strategy and Declaration of Alma-Ata",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "34. Public health needs of people with disabilities",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "30",
+            "ref": "34",
             "id": "social-11-3",
             "sourceRefs": [
               "social-source-day-11"
             ],
             "members": [
               {
-                "ref": "30",
-                "title": "30. Primary health care: definition, elements, WHO strategy and Declaration of Alma-Ata"
+                "ref": "34",
+                "title": "34. Public health needs of people with disabilities"
               }
             ]
           },
           {
-            "title": "31. Hospital care: mission, structure, goals, bed utilization and quality of care",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "35. Public health needs of older people",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "31",
+            "ref": "35",
             "id": "social-11-4",
             "sourceRefs": [
               "social-source-day-11"
             ],
             "members": [
               {
-                "ref": "31",
-                "title": "31. Hospital care: mission, structure, goals, bed utilization and quality of care"
+                "ref": "35",
+                "title": "35. Public health needs of older people"
               }
             ]
           },
           {
-            "title": "32. Public health needs of mothers: maternal mortality, family planning, maternal health services and risk approach",
-            "guide": "Learn the topic, then explain it aloud from memory.",
+            "title": "36. Public health needs related to family health",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
-            "ref": "32",
+            "ref": "36",
             "id": "social-11-5",
             "sourceRefs": [
               "social-source-day-11"
             ],
             "members": [
               {
-                "ref": "32",
-                "title": "32. Public health needs of mothers: maternal mortality, family planning, maternal health services and risk approach"
+                "ref": "36",
+                "title": "36. Public health needs related to family health"
               }
             ]
           },
           {
-            "title": "33. Public health needs of children and adolescents: health problems, health services, community health and policies",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "33",
+            "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "MCQ-11",
             "id": "social-11-6",
             "sourceRefs": [
               "social-source-day-11"
             ],
             "members": [
               {
-                "ref": "33",
-                "title": "33. Public health needs of children and adolescents: health problems, health services, community health and policies"
-              }
-            ]
-          },
-          {
-            "title": "34. Public health needs of people with disabilities: assessment, measures of health and disability, services and interventions",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "34",
-            "id": "social-11-7",
-            "sourceRefs": [
-              "social-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "34",
-                "title": "34. Public health needs of people with disabilities: assessment, measures of health and disability, services and interventions"
-              }
-            ]
-          },
-          {
-            "title": "35. Public health needs of older people: health problems, needs, health promotion, prevention and implications of ageing",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "35",
-            "id": "social-11-8",
-            "sourceRefs": [
-              "social-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "35",
-                "title": "35. Public health needs of older people: health problems, needs, health promotion, prevention and implications of ageing"
-              }
-            ]
-          },
-          {
-            "title": "36. Public health needs related to family health: family processes, health effects, macro-level factors and future challenges",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "36",
-            "id": "social-11-9",
-            "sourceRefs": [
-              "social-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "36",
-                "title": "36. Public health needs related to family health: family processes, health effects, macro-level factors and future challenges"
-              }
-            ]
-          },
-          {
-            "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "MCQ-11",
-            "id": "social-11-10",
-            "sourceRefs": [
-              "social-source-day-11"
-            ],
-            "members": [
-              {
                 "ref": "MCQ-11",
-                "title": "Topic MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
+                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
               }
             ]
           },
           {
             "title": "Recall definitions, classifications, indicators and calculations without notes.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-11",
-            "id": "social-11-11",
+            "id": "social-11-7",
             "sourceRefs": [
               "social-source-day-11"
             ],
@@ -25812,27 +25732,11 @@
         "load": "—",
         "tasks": [
           {
-            "title": "Fou",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BLOCK-1",
-            "id": "ethics-21-1",
-            "sourceRefs": [
-              "ethics-source-day-21"
-            ],
-            "members": [
-              {
-                "ref": "BLOCK-1",
-                "title": "Fou"
-              }
-            ]
-          },
-          {
             "title": "Topic 1: Introduction to ethics",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-1",
-            "id": "ethics-21-2",
+            "id": "ethics-21-1",
             "sourceRefs": [
               "ethics-source-day-21"
             ],
@@ -25845,10 +25749,10 @@
           },
           {
             "title": "Topic 2: Four principles",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-2",
-            "id": "ethics-21-3",
+            "id": "ethics-21-2",
             "sourceRefs": [
               "ethics-source-day-21"
             ],
@@ -25861,10 +25765,10 @@
           },
           {
             "title": "Topic 3: Codes of ethics",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-3",
-            "id": "ethics-21-4",
+            "id": "ethics-21-3",
             "sourceRefs": [
               "ethics-source-day-21"
             ],
@@ -25876,34 +25780,18 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-1",
-            "id": "ethics-21-5",
-            "sourceRefs": [
-              "ethics-source-day-21"
-            ],
-            "members": [
-              {
-                "ref": "CASE-1",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-21",
-            "id": "ethics-21-6",
+            "id": "ethics-21-4",
             "sourceRefs": [
               "ethics-source-day-21"
             ],
             "members": [
               {
                 "ref": "RECALL-21",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
               }
             ]
           }
@@ -25914,27 +25802,11 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Patie",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BLOCK-2",
-            "id": "ethics-22-1",
-            "sourceRefs": [
-              "ethics-source-day-22"
-            ],
-            "members": [
-              {
-                "ref": "BLOCK-2",
-                "title": "Patie"
-              }
-            ]
-          },
-          {
             "title": "Topic 4: Confidentiality",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-4",
-            "id": "ethics-22-2",
+            "id": "ethics-22-1",
             "sourceRefs": [
               "ethics-source-day-22"
             ],
@@ -25947,10 +25819,10 @@
           },
           {
             "title": "Topic 5: Models of the physician-patient relationship",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-5",
-            "id": "ethics-22-3",
+            "id": "ethics-22-2",
             "sourceRefs": [
               "ethics-source-day-22"
             ],
@@ -25962,24 +25834,40 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-2",
+            "title": "Topic 6: Decision-making in practice",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "TOPIC-6",
+            "id": "ethics-22-3",
+            "sourceRefs": [
+              "ethics-source-day-22"
+            ],
+            "members": [
+              {
+                "ref": "TOPIC-6",
+                "title": "Topic 6: Decision-making in practice"
+              }
+            ]
+          },
+          {
+            "title": "Topic 7: Informed consent",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "kind": "theory",
+            "ref": "TOPIC-7",
             "id": "ethics-22-4",
             "sourceRefs": [
               "ethics-source-day-22"
             ],
             "members": [
               {
-                "ref": "CASE-2",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
+                "ref": "TOPIC-7",
+                "title": "Topic 7: Informed consent"
               }
             ]
           },
           {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-22",
             "id": "ethics-22-5",
@@ -25989,7 +25877,7 @@
             "members": [
               {
                 "ref": "RECALL-22",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
               }
             ]
           }
@@ -26007,27 +25895,11 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Huma",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BLOCK-3",
-            "id": "ethics-23-1",
-            "sourceRefs": [
-              "ethics-source-day-23"
-            ],
-            "members": [
-              {
-                "ref": "BLOCK-3",
-                "title": "Huma"
-              }
-            ]
-          },
-          {
             "title": "Topic 8: Human rights in patient care",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-8",
-            "id": "ethics-23-2",
+            "id": "ethics-23-1",
             "sourceRefs": [
               "ethics-source-day-23"
             ],
@@ -26040,10 +25912,10 @@
           },
           {
             "title": "Topic 9: Reproductive ethics, right to reproduce",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-9",
-            "id": "ethics-23-3",
+            "id": "ethics-23-2",
             "sourceRefs": [
               "ethics-source-day-23"
             ],
@@ -26056,10 +25928,10 @@
           },
           {
             "title": "Topic 10: Contraception and sterilization",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-10",
-            "id": "ethics-23-4",
+            "id": "ethics-23-3",
             "sourceRefs": [
               "ethics-source-day-23"
             ],
@@ -26071,34 +25943,18 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-3",
-            "id": "ethics-23-5",
-            "sourceRefs": [
-              "ethics-source-day-23"
-            ],
-            "members": [
-              {
-                "ref": "CASE-3",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-23",
-            "id": "ethics-23-6",
+            "id": "ethics-23-4",
             "sourceRefs": [
               "ethics-source-day-23"
             ],
             "members": [
               {
                 "ref": "RECALL-23",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
               }
             ]
           }
@@ -26116,27 +25972,11 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Reproductive ethics co",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BLOCK-4",
-            "id": "ethics-24-1",
-            "sourceRefs": [
-              "ethics-source-day-24"
-            ],
-            "members": [
-              {
-                "ref": "BLOCK-4",
-                "title": "Reproductive ethics co"
-              }
-            ]
-          },
-          {
             "title": "Topic 11: Abortion and sex pre-selection",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-11",
-            "id": "ethics-24-2",
+            "id": "ethics-24-1",
             "sourceRefs": [
               "ethics-source-day-24"
             ],
@@ -26149,10 +25989,10 @@
           },
           {
             "title": "Topic 12: Assisted reproductive technologies",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-12",
-            "id": "ethics-24-3",
+            "id": "ethics-24-2",
             "sourceRefs": [
               "ethics-source-day-24"
             ],
@@ -26165,10 +26005,10 @@
           },
           {
             "title": "Topic 13: Social egg freezing",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-13",
-            "id": "ethics-24-4",
+            "id": "ethics-24-3",
             "sourceRefs": [
               "ethics-source-day-24"
             ],
@@ -26180,34 +26020,18 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-4",
-            "id": "ethics-24-5",
-            "sourceRefs": [
-              "ethics-source-day-24"
-            ],
-            "members": [
-              {
-                "ref": "CASE-4",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-24",
-            "id": "ethics-24-6",
+            "id": "ethics-24-4",
             "sourceRefs": [
               "ethics-source-day-24"
             ],
             "members": [
               {
                 "ref": "RECALL-24",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
               }
             ]
           }
@@ -26225,27 +26049,11 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Ge",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BLOCK-5",
-            "id": "ethics-25-1",
-            "sourceRefs": [
-              "ethics-source-day-25"
-            ],
-            "members": [
-              {
-                "ref": "BLOCK-5",
-                "title": "Ge"
-              }
-            ]
-          },
-          {
             "title": "Topic 14: Ethics and genetics",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-14",
-            "id": "ethics-25-2",
+            "id": "ethics-25-1",
             "sourceRefs": [
               "ethics-source-day-25"
             ],
@@ -26258,10 +26066,10 @@
           },
           {
             "title": "Topic 15: Elderly care",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-15",
-            "id": "ethics-25-3",
+            "id": "ethics-25-2",
             "sourceRefs": [
               "ethics-source-day-25"
             ],
@@ -26274,10 +26082,10 @@
           },
           {
             "title": "Topic 16: End of life, part 1",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-16",
-            "id": "ethics-25-4",
+            "id": "ethics-25-3",
             "sourceRefs": [
               "ethics-source-day-25"
             ],
@@ -26289,34 +26097,18 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-5",
-            "id": "ethics-25-5",
-            "sourceRefs": [
-              "ethics-source-day-25"
-            ],
-            "members": [
-              {
-                "ref": "CASE-5",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-25",
-            "id": "ethics-25-6",
+            "id": "ethics-25-4",
             "sourceRefs": [
               "ethics-source-day-25"
             ],
             "members": [
               {
                 "ref": "RECALL-25",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
               }
             ]
           }
@@ -26334,27 +26126,11 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "E",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BLOCK-6",
-            "id": "ethics-26-1",
-            "sourceRefs": [
-              "ethics-source-day-26"
-            ],
-            "members": [
-              {
-                "ref": "BLOCK-6",
-                "title": "E"
-              }
-            ]
-          },
-          {
             "title": "Topic 17: End of life, part 2",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-17",
-            "id": "ethics-26-2",
+            "id": "ethics-26-1",
             "sourceRefs": [
               "ethics-source-day-26"
             ],
@@ -26367,10 +26143,10 @@
           },
           {
             "title": "Topic 18: Euthanasia",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-18",
-            "id": "ethics-26-3",
+            "id": "ethics-26-2",
             "sourceRefs": [
               "ethics-source-day-26"
             ],
@@ -26383,10 +26159,10 @@
           },
           {
             "title": "Topic 19: Research ethics, part 1",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-19",
-            "id": "ethics-26-4",
+            "id": "ethics-26-3",
             "sourceRefs": [
               "ethics-source-day-26"
             ],
@@ -26398,34 +26174,18 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-6",
-            "id": "ethics-26-5",
-            "sourceRefs": [
-              "ethics-source-day-26"
-            ],
-            "members": [
-              {
-                "ref": "CASE-6",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-26",
-            "id": "ethics-26-6",
+            "id": "ethics-26-4",
             "sourceRefs": [
               "ethics-source-day-26"
             ],
             "members": [
               {
                 "ref": "RECALL-26",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
               }
             ]
           }
@@ -26443,27 +26203,11 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Research part 2 a",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BLOCK-7",
-            "id": "ethics-27-1",
-            "sourceRefs": [
-              "ethics-source-day-27"
-            ],
-            "members": [
-              {
-                "ref": "BLOCK-7",
-                "title": "Research part 2 a"
-              }
-            ]
-          },
-          {
             "title": "Topic 20: Research ethics, part 2",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-20",
-            "id": "ethics-27-2",
+            "id": "ethics-27-1",
             "sourceRefs": [
               "ethics-source-day-27"
             ],
@@ -26476,10 +26220,10 @@
           },
           {
             "title": "Topic 21: Transplantation ethics, part 1",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-21",
-            "id": "ethics-27-3",
+            "id": "ethics-27-2",
             "sourceRefs": [
               "ethics-source-day-27"
             ],
@@ -26492,10 +26236,10 @@
           },
           {
             "title": "Topic 22: Transplantation ethics, part 2",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-22",
-            "id": "ethics-27-4",
+            "id": "ethics-27-3",
             "sourceRefs": [
               "ethics-source-day-27"
             ],
@@ -26507,34 +26251,18 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-7",
-            "id": "ethics-27-5",
-            "sourceRefs": [
-              "ethics-source-day-27"
-            ],
-            "members": [
-              {
-                "ref": "CASE-7",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-27",
-            "id": "ethics-27-6",
+            "id": "ethics-27-4",
             "sourceRefs": [
               "ethics-source-day-27"
             ],
             "members": [
               {
                 "ref": "RECALL-27",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
               }
             ]
           }
@@ -26552,27 +26280,11 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Systems, public health, co",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BLOCK-8",
-            "id": "ethics-28-1",
-            "sourceRefs": [
-              "ethics-source-day-28"
-            ],
-            "members": [
-              {
-                "ref": "BLOCK-8",
-                "title": "Systems, public health, co"
-              }
-            ]
-          },
-          {
             "title": "Topic 23: Resource allocation",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-23",
-            "id": "ethics-28-2",
+            "id": "ethics-28-1",
             "sourceRefs": [
               "ethics-source-day-28"
             ],
@@ -26585,10 +26297,10 @@
           },
           {
             "title": "Topic 24: Public health ethics",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-24",
-            "id": "ethics-28-3",
+            "id": "ethics-28-2",
             "sourceRefs": [
               "ethics-source-day-28"
             ],
@@ -26601,10 +26313,10 @@
           },
           {
             "title": "Topic 25: Clinical ethics consultation",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-25",
-            "id": "ethics-28-4",
+            "id": "ethics-28-3",
             "sourceRefs": [
               "ethics-source-day-28"
             ],
@@ -26617,10 +26329,10 @@
           },
           {
             "title": "Topic 26: Methodology for ethical case analysis",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
+            "guide": "Learn this exact topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "TOPIC-26",
-            "id": "ethics-28-5",
+            "id": "ethics-28-4",
             "sourceRefs": [
               "ethics-source-day-28"
             ],
@@ -26632,34 +26344,18 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-8",
-            "id": "ethics-28-6",
-            "sourceRefs": [
-              "ethics-source-day-28"
-            ],
-            "members": [
-              {
-                "ref": "CASE-8",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-28",
-            "id": "ethics-28-7",
+            "id": "ethics-28-5",
             "sourceRefs": [
               "ethics-source-day-28"
             ],
             "members": [
               {
                 "ref": "RECALL-28",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
               }
             ]
           }
@@ -26677,9 +26373,9 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topic 1: Introduction to ethics",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
+            "title": "Revision — Topic 1: Introduction to ethics",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
             "ref": "TOPIC-1-REV",
             "id": "ethics-29-1",
             "sourceRefs": [
@@ -26688,119 +26384,55 @@
             "members": [
               {
                 "ref": "TOPIC-1-REV",
-                "title": "Topic 1: Introduction to ethics"
+                "title": "Revision — Topic 1: Introduction to ethics"
               }
             ]
           },
           {
-            "title": "Topic 2: Four principles",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-2-REV",
+            "title": "Revision — Topic 8: Human rights in patient care",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "TOPIC-8-REV",
             "id": "ethics-29-2",
             "sourceRefs": [
               "ethics-source-day-29"
             ],
             "members": [
               {
-                "ref": "TOPIC-2-REV",
-                "title": "Topic 2: Four principles"
+                "ref": "TOPIC-8-REV",
+                "title": "Revision — Topic 8: Human rights in patient care"
               }
             ]
           },
           {
-            "title": "Topic 3: Codes of ethics",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-3-REV",
+            "title": "Ethical case practice: apply the four principles and justify a decision.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "CASE-29",
             "id": "ethics-29-3",
             "sourceRefs": [
               "ethics-source-day-29"
             ],
             "members": [
               {
-                "ref": "TOPIC-3-REV",
-                "title": "Topic 3: Codes of ethics"
+                "ref": "CASE-29",
+                "title": "Ethical case practice: apply the four principles and justify a decision."
               }
             ]
           },
           {
-            "title": "Topic 4: Confidentiality",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-4-REV",
+            "title": "Blank-page recall; check definitions, documents, arguments and weak points.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "RECALL-29",
             "id": "ethics-29-4",
             "sourceRefs": [
               "ethics-source-day-29"
             ],
             "members": [
               {
-                "ref": "TOPIC-4-REV",
-                "title": "Topic 4: Confidentiality"
-              }
-            ]
-          },
-          {
-            "title": "Topic 5: Models of the physician-patient relationship",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-5-REV",
-            "id": "ethics-29-5",
-            "sourceRefs": [
-              "ethics-source-day-29"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-5-REV",
-                "title": "Topic 5: Models of the physician-patient relationship"
-              }
-            ]
-          },
-          {
-            "title": "Topic 8: Human rights in patient care",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-8-REV",
-            "id": "ethics-29-6",
-            "sourceRefs": [
-              "ethics-source-day-29"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-8-REV",
-                "title": "Topic 8: Human rights in patient care"
-              }
-            ]
-          },
-          {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-9",
-            "id": "ethics-29-7",
-            "sourceRefs": [
-              "ethics-source-day-29"
-            ],
-            "members": [
-              {
-                "ref": "CASE-9",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-29",
-            "id": "ethics-29-8",
-            "sourceRefs": [
-              "ethics-source-day-29"
-            ],
-            "members": [
-              {
                 "ref": "RECALL-29",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall; check definitions, documents, arguments and weak points."
               }
             ]
           }
@@ -26818,9 +26450,9 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topic 9: Reproductive ethics, right to reproduce",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
+            "title": "Revision — Topic 9: Reproductive ethics, right to reproduce",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
             "ref": "TOPIC-9-REV",
             "id": "ethics-30-1",
             "sourceRefs": [
@@ -26829,119 +26461,55 @@
             "members": [
               {
                 "ref": "TOPIC-9-REV",
-                "title": "Topic 9: Reproductive ethics, right to reproduce"
+                "title": "Revision — Topic 9: Reproductive ethics, right to reproduce"
               }
             ]
           },
           {
-            "title": "Topic 10: Contraception and sterilization",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-10-REV",
+            "title": "Revision — Topic 14: Ethics and genetics",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "TOPIC-14-REV",
             "id": "ethics-30-2",
             "sourceRefs": [
               "ethics-source-day-30"
             ],
             "members": [
               {
-                "ref": "TOPIC-10-REV",
-                "title": "Topic 10: Contraception and sterilization"
+                "ref": "TOPIC-14-REV",
+                "title": "Revision — Topic 14: Ethics and genetics"
               }
             ]
           },
           {
-            "title": "Topic 11: Abortion and sex pre-selection",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-11-REV",
+            "title": "Ethical case practice: apply the four principles and justify a decision.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "CASE-30",
             "id": "ethics-30-3",
             "sourceRefs": [
               "ethics-source-day-30"
             ],
             "members": [
               {
-                "ref": "TOPIC-11-REV",
-                "title": "Topic 11: Abortion and sex pre-selection"
+                "ref": "CASE-30",
+                "title": "Ethical case practice: apply the four principles and justify a decision."
               }
             ]
           },
           {
-            "title": "Topic 12: Assisted reproductive technologies",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-12-REV",
+            "title": "Blank-page recall; check definitions, documents, arguments and weak points.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "RECALL-30",
             "id": "ethics-30-4",
             "sourceRefs": [
               "ethics-source-day-30"
             ],
             "members": [
               {
-                "ref": "TOPIC-12-REV",
-                "title": "Topic 12: Assisted reproductive technologies"
-              }
-            ]
-          },
-          {
-            "title": "Topic 13: Social egg freezing",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-13-REV",
-            "id": "ethics-30-5",
-            "sourceRefs": [
-              "ethics-source-day-30"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-13-REV",
-                "title": "Topic 13: Social egg freezing"
-              }
-            ]
-          },
-          {
-            "title": "Topic 14: Ethics and genetics",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-14-REV",
-            "id": "ethics-30-6",
-            "sourceRefs": [
-              "ethics-source-day-30"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-14-REV",
-                "title": "Topic 14: Ethics and genetics"
-              }
-            ]
-          },
-          {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-10",
-            "id": "ethics-30-7",
-            "sourceRefs": [
-              "ethics-source-day-30"
-            ],
-            "members": [
-              {
-                "ref": "CASE-10",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-30",
-            "id": "ethics-30-8",
-            "sourceRefs": [
-              "ethics-source-day-30"
-            ],
-            "members": [
-              {
                 "ref": "RECALL-30",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall; check definitions, documents, arguments and weak points."
               }
             ]
           }
@@ -26959,9 +26527,9 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topic 15: Elderly care",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
+            "title": "Revision — Topic 15: Elderly care",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
             "ref": "TOPIC-15-REV",
             "id": "ethics-31-1",
             "sourceRefs": [
@@ -26970,151 +26538,55 @@
             "members": [
               {
                 "ref": "TOPIC-15-REV",
-                "title": "Topic 15: Elderly care"
+                "title": "Revision — Topic 15: Elderly care"
               }
             ]
           },
           {
-            "title": "Topic 16: End of life, part 1",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-16-REV",
+            "title": "Revision — Topic 22: Transplantation ethics, part 2",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "TOPIC-22-REV",
             "id": "ethics-31-2",
             "sourceRefs": [
               "ethics-source-day-31"
             ],
             "members": [
               {
-                "ref": "TOPIC-16-REV",
-                "title": "Topic 16: End of life, part 1"
+                "ref": "TOPIC-22-REV",
+                "title": "Revision — Topic 22: Transplantation ethics, part 2"
               }
             ]
           },
           {
-            "title": "Topic 17: End of life, part 2",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-17-REV",
+            "title": "Ethical case practice: apply the four principles and justify a decision.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "CASE-31",
             "id": "ethics-31-3",
             "sourceRefs": [
               "ethics-source-day-31"
             ],
             "members": [
               {
-                "ref": "TOPIC-17-REV",
-                "title": "Topic 17: End of life, part 2"
+                "ref": "CASE-31",
+                "title": "Ethical case practice: apply the four principles and justify a decision."
               }
             ]
           },
           {
-            "title": "Topic 18: Euthanasia",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-18-REV",
+            "title": "Blank-page recall; check definitions, documents, arguments and weak points.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "RECALL-31",
             "id": "ethics-31-4",
             "sourceRefs": [
               "ethics-source-day-31"
             ],
             "members": [
               {
-                "ref": "TOPIC-18-REV",
-                "title": "Topic 18: Euthanasia"
-              }
-            ]
-          },
-          {
-            "title": "Topic 19: Research ethics, part 1",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-19-REV",
-            "id": "ethics-31-5",
-            "sourceRefs": [
-              "ethics-source-day-31"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-19-REV",
-                "title": "Topic 19: Research ethics, part 1"
-              }
-            ]
-          },
-          {
-            "title": "Topic 20: Research ethics, part 2",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-20-REV",
-            "id": "ethics-31-6",
-            "sourceRefs": [
-              "ethics-source-day-31"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-20-REV",
-                "title": "Topic 20: Research ethics, part 2"
-              }
-            ]
-          },
-          {
-            "title": "Topic 21: Transplantation ethics, part 1",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-21-REV",
-            "id": "ethics-31-7",
-            "sourceRefs": [
-              "ethics-source-day-31"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-21-REV",
-                "title": "Topic 21: Transplantation ethics, part 1"
-              }
-            ]
-          },
-          {
-            "title": "Topic 22: Transplantation ethics, part 2",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-22-REV",
-            "id": "ethics-31-8",
-            "sourceRefs": [
-              "ethics-source-day-31"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-22-REV",
-                "title": "Topic 22: Transplantation ethics, part 2"
-              }
-            ]
-          },
-          {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-11",
-            "id": "ethics-31-9",
-            "sourceRefs": [
-              "ethics-source-day-31"
-            ],
-            "members": [
-              {
-                "ref": "CASE-11",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-31",
-            "id": "ethics-31-10",
-            "sourceRefs": [
-              "ethics-source-day-31"
-            ],
-            "members": [
-              {
                 "ref": "RECALL-31",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall; check definitions, documents, arguments and weak points."
               }
             ]
           }
@@ -27132,9 +26604,9 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Topic 23: Resource allocation",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
+            "title": "Revision — Topic 23: Resource allocation",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
             "ref": "TOPIC-23-REV",
             "id": "ethics-32-1",
             "sourceRefs": [
@@ -27143,87 +26615,55 @@
             "members": [
               {
                 "ref": "TOPIC-23-REV",
-                "title": "Topic 23: Resource allocation"
+                "title": "Revision — Topic 23: Resource allocation"
               }
             ]
           },
           {
-            "title": "Topic 24: Public health ethics",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-24-REV",
+            "title": "Revision — Topic 26: Methodology for ethical case analysis",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "TOPIC-26-REV",
             "id": "ethics-32-2",
             "sourceRefs": [
               "ethics-source-day-32"
             ],
             "members": [
               {
-                "ref": "TOPIC-24-REV",
-                "title": "Topic 24: Public health ethics"
+                "ref": "TOPIC-26-REV",
+                "title": "Revision — Topic 26: Methodology for ethical case analysis"
               }
             ]
           },
           {
-            "title": "Topic 25: Clinical ethics consultation",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-25-REV",
+            "title": "Ethical case practice: apply the four principles and justify a decision.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "CASE-32",
             "id": "ethics-32-3",
             "sourceRefs": [
               "ethics-source-day-32"
             ],
             "members": [
               {
-                "ref": "TOPIC-25-REV",
-                "title": "Topic 25: Clinical ethics consultation"
+                "ref": "CASE-32",
+                "title": "Ethical case practice: apply the four principles and justify a decision."
               }
             ]
           },
           {
-            "title": "Topic 26: Methodology for ethical case analysis",
-            "guide": "Learn the syllabus topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-26-REV",
+            "title": "Blank-page recall; check definitions, documents, arguments and weak points.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "drill",
+            "ref": "RECALL-32",
             "id": "ethics-32-4",
             "sourceRefs": [
               "ethics-source-day-32"
             ],
             "members": [
               {
-                "ref": "TOPIC-26-REV",
-                "title": "Topic 26: Methodology for ethical case analysis"
-              }
-            ]
-          },
-          {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-12",
-            "id": "ethics-32-5",
-            "sourceRefs": [
-              "ethics-source-day-32"
-            ],
-            "members": [
-              {
-                "ref": "CASE-12",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "RECALL-32",
-            "id": "ethics-32-6",
-            "sourceRefs": [
-              "ethics-source-day-32"
-            ],
-            "members": [
-              {
                 "ref": "RECALL-32",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Blank-page recall; check definitions, documents, arguments and weak points."
               }
             ]
           }
@@ -27242,8 +26682,8 @@
         "tasks": [
           {
             "title": "Final consolidation: review the weak-point list and mixed ethical cases.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "exam",
             "ref": "FINAL",
             "id": "ethics-33-1",
             "sourceRefs": [
@@ -27257,24 +26697,24 @@
             ]
           },
           {
-            "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
-            "kind": "drill",
-            "ref": "CASE-13",
+            "title": "Mixed case mock: identify ethical conflicts, apply principles and defend the decision.",
+            "guide": "Practise from memory, check the source, and record errors.",
+            "kind": "exam",
+            "ref": "MOCK",
             "id": "ethics-33-2",
             "sourceRefs": [
               "ethics-source-day-33"
             ],
             "members": [
               {
-                "ref": "CASE-13",
-                "title": "Ethical case practice: apply the four principles, identify the conflict and justify a decision."
+                "ref": "MOCK",
+                "title": "Mixed case mock: identify ethical conflicts, apply principles and defend the decision."
               }
             ]
           },
           {
-            "title": "Blank-page recall: definitions, ethical documents, arguments and weak points.",
-            "guide": "Closed-book recall; check errors and update the weak-point list.",
+            "title": "Final blank-page recall; stop after correcting the remaining errors.",
+            "guide": "Practise from memory, check the source, and record errors.",
             "kind": "drill",
             "ref": "RECALL-33",
             "id": "ethics-33-3",
@@ -27284,7 +26724,7 @@
             "members": [
               {
                 "ref": "RECALL-33",
-                "title": "Blank-page recall: definitions, ethical documents, arguments and weak points."
+                "title": "Final blank-page recall; stop after correcting the remaining errors."
               }
             ]
           }

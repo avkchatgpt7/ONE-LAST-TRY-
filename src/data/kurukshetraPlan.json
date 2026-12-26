@@ -10323,18 +10323,194 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: All red topics from 46–56 and 60",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "RED-LIST 46. Oral cavity. Hard and soft palate",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
             "kind": "drill",
-            "ref": "REV-41",
+            "ref": "RED-46",
             "id": "organs-41-1",
             "sourceRefs": [
               "organs-source-day-41"
             ],
             "members": [
               {
-                "ref": "REV-41",
-                "title": "Theory revision: All red topics from 46–56 and 60"
+                "ref": "46",
+                "title": "46. Oral cavity. Hard and soft palate"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 47. Tongue",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-47",
+            "id": "organs-41-2",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "47",
+                "title": "47. Tongue"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 48. Isthmus faucium. Tonsils",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-48",
+            "id": "organs-41-3",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "48",
+                "title": "48. Isthmus faucium. Tonsils"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 49. Principal salivary glands",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-49",
+            "id": "organs-41-4",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "49",
+                "title": "49. Principal salivary glands"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 50. Pharynx",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-50",
+            "id": "organs-41-5",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "50",
+                "title": "50. Pharynx"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 51. Oesophagus",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-51",
+            "id": "organs-41-6",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "51",
+                "title": "51. Oesophagus"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 52. Stomach",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-52",
+            "id": "organs-41-7",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "52",
+                "title": "52. Stomach"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 53. Duodenum",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-53",
+            "id": "organs-41-8",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "53",
+                "title": "53. Duodenum"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 54. Small intestine",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-54",
+            "id": "organs-41-9",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "54",
+                "title": "54. Small intestine"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 55. Large intestine – coecum, appendix, colon",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-55",
+            "id": "organs-41-10",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "55",
+                "title": "55. Large intestine – coecum, appendix, colon"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 56. Large intestine – rectum",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-56",
+            "id": "organs-41-11",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "56",
+                "title": "56. Large intestine – rectum"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 60. Peritoneum",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-60",
+            "id": "organs-41-12",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "60",
+                "title": "60. Peritoneum"
               }
             ]
           },
@@ -10343,7 +10519,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-41",
-            "id": "organs-41-2",
+            "id": "organs-41-13",
             "sourceRefs": [
               "organs-source-day-41"
             ],
@@ -10359,7 +10535,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-41",
-            "id": "organs-41-3",
+            "id": "organs-41-14",
             "sourceRefs": [
               "organs-source-day-41"
             ],
@@ -10371,18 +10547,18 @@
             ]
           },
           {
-            "title": "Recall: One random essay and 3 viva topics",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: one essay outline and three viva answers from today's red-list topics.",
+            "guide": "Retrieve first, then correct only the gaps.",
             "kind": "drill",
             "ref": "RECALL-41",
-            "id": "organs-41-4",
+            "id": "organs-41-15",
             "sourceRefs": [
               "organs-source-day-41"
             ],
             "members": [
               {
                 "ref": "RECALL-41",
-                "title": "Recall: One random essay and 3 viva topics"
+                "title": "Recall"
               }
             ]
           }
@@ -10399,18 +10575,162 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: All red topics from 57–59 and 61–67",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "RED-LIST 57. Liver",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
             "kind": "drill",
-            "ref": "REV-42",
+            "ref": "RED-57",
             "id": "organs-42-1",
             "sourceRefs": [
               "organs-source-day-42"
             ],
             "members": [
               {
-                "ref": "REV-42",
-                "title": "Theory revision: All red topics from 57–59 and 61–67"
+                "ref": "57",
+                "title": "57. Liver"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 58. Intra-and extrahepatal biliary ducts. Gall bladder",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-58",
+            "id": "organs-42-2",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "58",
+                "title": "58. Intra-and extrahepatal biliary ducts. Gall bladder"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 59. Exocrine pancreas",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-59",
+            "id": "organs-42-3",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "59",
+                "title": "59. Exocrine pancreas"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 61. Respiratory system – general review and growth",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-61",
+            "id": "organs-42-4",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "61",
+                "title": "61. Respiratory system – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 62. External nose. Nasal cavity. Paranasal sinuses",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-62",
+            "id": "organs-42-5",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "62",
+                "title": "62. External nose. Nasal cavity. Paranasal sinuses"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 63. Larynx – cartilaginous skeleton. Principal structure",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-63",
+            "id": "organs-42-6",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "63",
+                "title": "63. Larynx – cartilaginous skeleton. Principal structure"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 64. Larynx – skeletal and proper muscles. Laryngeal cavity",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-64",
+            "id": "organs-42-7",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "64",
+                "title": "64. Larynx – skeletal and proper muscles. Laryngeal cavity"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 65. Trachea. Bronchi",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-65",
+            "id": "organs-42-8",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "65",
+                "title": "65. Trachea. Bronchi"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 66. Lungs",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-66",
+            "id": "organs-42-9",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "66",
+                "title": "66. Lungs"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 67. Pleura. Pleural cavity",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-67",
+            "id": "organs-42-10",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "67",
+                "title": "67. Pleura. Pleural cavity"
               }
             ]
           },
@@ -10419,7 +10739,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-42",
-            "id": "organs-42-2",
+            "id": "organs-42-11",
             "sourceRefs": [
               "organs-source-day-42"
             ],
@@ -10435,7 +10755,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-42",
-            "id": "organs-42-3",
+            "id": "organs-42-12",
             "sourceRefs": [
               "organs-source-day-42"
             ],
@@ -10447,18 +10767,18 @@
             ]
           },
           {
-            "title": "Recall: One random essay and 3 viva topics",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: one essay outline and three viva answers from today's red-list topics.",
+            "guide": "Retrieve first, then correct only the gaps.",
             "kind": "drill",
             "ref": "RECALL-42",
-            "id": "organs-42-4",
+            "id": "organs-42-13",
             "sourceRefs": [
               "organs-source-day-42"
             ],
             "members": [
               {
                 "ref": "RECALL-42",
-                "title": "Recall: One random essay and 3 viva topics"
+                "title": "Recall"
               }
             ]
           }
@@ -10475,18 +10795,146 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: All red topics from 68–76",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "RED-LIST 68. Urinary system – general review and growth",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
             "kind": "drill",
-            "ref": "REV-43",
+            "ref": "RED-68",
             "id": "organs-43-1",
             "sourceRefs": [
               "organs-source-day-43"
             ],
             "members": [
               {
-                "ref": "REV-43",
-                "title": "Theory revision: All red topics from 68–76"
+                "ref": "68",
+                "title": "68. Urinary system – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 69. Kidney",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-69",
+            "id": "organs-43-2",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "69",
+                "title": "69. Kidney"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 70. Renal pelvis. Ureter. Urinary bladder",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-70",
+            "id": "organs-43-3",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "70",
+                "title": "70. Renal pelvis. Ureter. Urinary bladder"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 71. Urethra in males and females",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-71",
+            "id": "organs-43-4",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "71",
+                "title": "71. Urethra in males and females"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 72. Genitals – general review and growth",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-72",
+            "id": "organs-43-5",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "72",
+                "title": "72. Genitals – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 73. Testis",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-73",
+            "id": "organs-43-6",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "73",
+                "title": "73. Testis"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 74. Epididymis. Seminal duct. Spermatic cord",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-74",
+            "id": "organs-43-7",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "74",
+                "title": "74. Epididymis. Seminal duct. Spermatic cord"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 75. Seminal vesicles. Prostate. Bulbo-urethral gland",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-75",
+            "id": "organs-43-8",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "75",
+                "title": "75. Seminal vesicles. Prostate. Bulbo-urethral gland"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 76. Penis. Scrotum",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-76",
+            "id": "organs-43-9",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "76",
+                "title": "76. Penis. Scrotum"
               }
             ]
           },
@@ -10495,7 +10943,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-43",
-            "id": "organs-43-2",
+            "id": "organs-43-10",
             "sourceRefs": [
               "organs-source-day-43"
             ],
@@ -10511,7 +10959,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-43",
-            "id": "organs-43-3",
+            "id": "organs-43-11",
             "sourceRefs": [
               "organs-source-day-43"
             ],
@@ -10523,18 +10971,18 @@
             ]
           },
           {
-            "title": "Recall: One random essay and 3 viva topics",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: one essay outline and three viva answers from today's red-list topics.",
+            "guide": "Retrieve first, then correct only the gaps.",
             "kind": "drill",
             "ref": "RECALL-43",
-            "id": "organs-43-4",
+            "id": "organs-43-12",
             "sourceRefs": [
               "organs-source-day-43"
             ],
             "members": [
               {
                 "ref": "RECALL-43",
-                "title": "Recall: One random essay and 3 viva topics"
+                "title": "Recall"
               }
             ]
           }
@@ -10551,18 +10999,178 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: All red topics from 77–87",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "RED-LIST 77. Ovary",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
             "kind": "drill",
-            "ref": "REV-44",
+            "ref": "RED-77",
             "id": "organs-44-1",
             "sourceRefs": [
               "organs-source-day-44"
             ],
             "members": [
               {
-                "ref": "REV-44",
-                "title": "Theory revision: All red topics from 77–87"
+                "ref": "77",
+                "title": "77. Ovary"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 78. Uterine tube",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-78",
+            "id": "organs-44-2",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "78",
+                "title": "78. Uterine tube"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 79. Uterus",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-79",
+            "id": "organs-44-3",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "79",
+                "title": "79. Uterus"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 80. Vagina. External female genitals",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-80",
+            "id": "organs-44-4",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "80",
+                "title": "80. Vagina. External female genitals"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 81. Perineum. Muscles and fascias",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-81",
+            "id": "organs-44-5",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "81",
+                "title": "81. Perineum. Muscles and fascias"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 82. Mammary gland",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-82",
+            "id": "organs-44-6",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "82",
+                "title": "82. Mammary gland"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 83. Pituitary gland",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-83",
+            "id": "organs-44-7",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "83",
+                "title": "83. Pituitary gland"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 84. Epiphysis",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-84",
+            "id": "organs-44-8",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "84",
+                "title": "84. Epiphysis"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 85. Thyroid gland, parathyroid glands",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-85",
+            "id": "organs-44-9",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "85",
+                "title": "85. Thyroid gland, parathyroid glands"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 86. Suprarenal gland. Paraganglia",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-86",
+            "id": "organs-44-10",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "86",
+                "title": "86. Suprarenal gland. Paraganglia"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 87. Endocrine pancreas. Gastro-entero-pancreatic system",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-87",
+            "id": "organs-44-11",
+            "sourceRefs": [
+              "organs-source-day-44"
+            ],
+            "members": [
+              {
+                "ref": "87",
+                "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system"
               }
             ]
           },
@@ -10571,7 +11179,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-44",
-            "id": "organs-44-2",
+            "id": "organs-44-12",
             "sourceRefs": [
               "organs-source-day-44"
             ],
@@ -10587,7 +11195,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-44",
-            "id": "organs-44-3",
+            "id": "organs-44-13",
             "sourceRefs": [
               "organs-source-day-44"
             ],
@@ -10599,18 +11207,18 @@
             ]
           },
           {
-            "title": "Recall: One random essay and 3 viva topics",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: one essay outline and three viva answers from today's red-list topics.",
+            "guide": "Retrieve first, then correct only the gaps.",
             "kind": "drill",
             "ref": "RECALL-44",
-            "id": "organs-44-4",
+            "id": "organs-44-14",
             "sourceRefs": [
               "organs-source-day-44"
             ],
             "members": [
               {
                 "ref": "RECALL-44",
-                "title": "Recall: One random essay and 3 viva topics"
+                "title": "Recall"
               }
             ]
           }
@@ -16704,7 +17312,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "1 THEORY: draw one random CNS and one random PNS topic,",
+            "title": "Full mock: draw and explain one random CNS topic and one random PNS topic.",
             "guide": "Closed-book recall; check errors and add weak points to the list.",
             "kind": "drill",
             "ref": "REV-44-0",
@@ -16780,7 +17388,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "1 THEORY: RED list; then 2 essay outlines (1 CNS, 1 PNS)",
+            "title": "Final consolidation: red-list topics and two essay outlines (one CNS, one PNS).",
             "guide": "Closed-book recall; check errors and add weak points to the list.",
             "kind": "drill",
             "ref": "REV-45-0",

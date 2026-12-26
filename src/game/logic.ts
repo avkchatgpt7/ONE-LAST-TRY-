@@ -21,7 +21,7 @@ export interface Save {
   records: { best: number; nights: NightRecord[]; campaigns: number };
 }
 
-export const SAVE_KEY = "jarvis-operation-kurukshetra-20261225-46d-v1";
+export const SAVE_KEY = "jarvis-operation-kurukshetra-20261226-45d-v1";
 export function freshSave(campaigns = 1): Save {
   return { v: 8, done: {}, muted: false, day: 1, seen: [], vigil: 0, notes: [], gates: {}, records: { best: 0, nights: [], campaigns } };
 }

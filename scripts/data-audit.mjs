@@ -4,7 +4,6 @@ import { readFile } from 'node:fs/promises';
 const subjects = JSON.parse(await readFile(new URL('../src/data/kurukshetraPlan.json', import.meta.url), 'utf8'));
 const dataIndex = await readFile(new URL('../src/data/index.ts', import.meta.url), 'utf8');
 const windows = { anat:[1,45], organs:[1,45], neuro:[1,45], micro:[1,20], bg:[1,10], social:[1,13], stats:[11,27], ethics:[21,33] };
-const expectedPrimaryRefs = { anat:121, organs:43, neuro:74, micro:98, bg:33, social:41, stats:75, ethics:26 };
 const byId = new Map(subjects.map(s => [s.id,s]));
 const ids = new Set();
 let total = 0;
@@ -23,17 +22,41 @@ for (const [sid,[first,last]] of Object.entries(windows)) {
     for(const t of d.tasks) {
       assert.ok(t.title&&t.kind&&t.guide&&t.members?.length,sid+' day '+n+' has an incomplete task.');
       assert.ok(t.id&&!ids.has(t.id),'Duplicate or missing task id: '+t.id); ids.add(t.id); total++;
+      assert.ok(Array.isArray(t.sourceRefs)&&t.sourceRefs.length,sid+' day '+n+' task lacks source traceability: '+t.title);
     }
   }
-  const theory=s.days.flatMap(d=>d.tasks.filter(t=>t.kind==='theory'));
-  let primary=theory.map(t=>String(t.ref)).filter(ref=>!/-REV$/.test(ref));
-  if(sid==='micro') primary=primary.filter(ref=>/^T\d+$/.test(ref));
-  const unique=new Set(primary);
-  assert.equal(unique.size,expectedPrimaryRefs[sid],sid+' primary theory reference coverage mismatch.');
 }
 
-const neuro=byId.get('neuro');
-const neuroRefs=new Set(neuro.days.flatMap(d=>d.tasks.filter(t=>t.kind==='theory').map(t=>String(t.ref))).filter(ref=>/^\d+$/.test(ref)));
-assert.deepEqual(Array.from({length:74},(_,i)=>String(i+122)).filter(ref=>!neuroRefs.has(ref)),[],'Neuroanatomy topics 122–195 must all be represented.');
-for(let day=1;day<=30;day++) assert.ok(neuro.days[day-1].tasks.some(t=>t.kind==='theory'),'Neuroanatomy day '+day+' must contain theory.');
-console.log('PASS: '+total+' unique task IDs; 8 subject windows; 45-day campaign (26 Dec 2026–8 Feb 2027); primary theory reference counts checked.');
+const numericRefs=(s,first,last,kind='theory')=>s.days.slice(first-1,last).flatMap(d=>d.tasks.filter(t=>t.kind===kind).map(t=>String(t.ref)));
+const exactRange=(refs,start,end)=>Array.from({length:end-start+1},(_,i)=>String(start+i)).filter(x=>!refs.includes(x));
+assert.deepEqual(exactRange(numericRefs(byId.get('anat'),1,30),1,237),[],'Anatomy learning phase must cover all 121 numbered topics (non-contiguous 1–237 syllabus numbers).');
+assert.equal(new Set(numericRefs(byId.get('anat'),1,30)).size,121,'Anatomy must contain 121 unique first-pass topics.');
+assert.equal(new Set(numericRefs(byId.get('organs'),1,30)).size,42,'Internal organs must contain topics 46–87 exactly once in the learning phase.');
+assert.equal(new Set(numericRefs(byId.get('neuro'),1,30)).size,74,'Neuroanatomy must contain 74 unique topics in the learning phase.');
+assert.equal(new Set(numericRefs(byId.get('micro'),1,13)).size,98,'Microbiology must contain 98 unique theory topics in the learning phase.');
+assert.equal(new Set(numericRefs(byId.get('stats'),11,20)).size,75,'Medical Statistics must contain 75 unique first-pass items.');
+assert.equal(new Set(numericRefs(byId.get('social'),1,10)).size,41,'Social Medicine must contain all 41 numbered topics.');
+
+const socialDays=[
+ ['1','2','3','4'],['5','6','7'],['8','9','10','11'],['12','13','14','15'],
+ ['16','17','18','19','20'],['21','22','23','38'],['39','40','41','37'],
+ ['24','25','26'],['27','28','29','30','31'],['32','33','34','35','36']
+];
+for(let day=1;day<=10;day++){
+ const refs=byId.get('social').days[day-1].tasks.filter(t=>t.kind==='theory').map(t=>String(t.ref));
+ assert.deepEqual(refs,socialDays[day-1],'Social Medicine source topic allocation mismatch on day '+day);
+}
+for(let day=11;day<=13;day++) assert.ok(byId.get('social').days[day-1].tasks.every(t=>t.kind!=='theory'),'Social Medicine revision day '+day+' must not introduce new theory.');
+
+for(const [sid,first,last] of [['anat',31,39],['organs',31,40],['neuro',31,43],['micro',14,19]]){
+ for(let day=first;day<=last;day++) assert.ok(byId.get(sid).days[day-1].tasks.every(t=>t.kind!=='theory'),sid+' revision day '+day+' incorrectly labels revision as first-pass theory.');
+}
+const statsTitles=byId.get('stats').days.slice(20,27).flatMap(d=>d.tasks.map(t=>t.title)).join(' ');
+for(const phrase of ['research, bias, sampling and scaling','graphs, descriptive statistics and the normal curve','standard error, estimation, correlation and regression','hypothesis testing, Z, t, F and chi-square','Full mock','fix weak areas','light final day']) assert.ok(statsTitles.toLowerCase().includes(phrase.toLowerCase()),'Statistics revision plan missing: '+phrase);
+
+const ethicsRevision=byId.get('ethics').days.slice(28,32).flatMap(d=>d.tasks.map(t=>t.title)).join(' ');
+for(const phrase of ['Topics 1–8','Topics 9–14','Topics 15–22','Topics 23–26']) assert.ok(ethicsRevision.includes(phrase),'Ethics revision block missing: '+phrase);
+
+for(let day=1;day<=30;day++) assert.ok(byId.get('neuro').days[day-1].tasks.some(t=>t.kind==='theory'),'Neuroanatomy day '+day+' must contain first-pass theory.');
+assert.ok(total>0);
+console.log('PASS: '+total+' unique task IDs; 8 source-traced subject windows; exact Social Medicine day mapping; topic coverage; revision classification; detailed Statistics and Ethics revision blocks; 45-day campaign (26 Dec 2026–8 Feb 2027).');

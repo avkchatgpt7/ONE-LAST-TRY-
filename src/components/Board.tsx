@@ -181,7 +181,7 @@ export function TaskBoard({ save, d, subject, onToggle, dispatch, onGrade }: {
       {tab === "notes" && <RevisionQueue key={subject.id} save={save} subject={subject} dispatch={dispatch} onGrade={onGrade} />}
       {tab === "quests" && <>{due.length > 0 && <button className="recall-alert" onClick={() => setTab("notes")}>{due.length} flagged {due.length === 1 ? "topic" : "topics"} due for recall. Review before new material.</button>}
       <div className="space-y-2" key={`${subject.id}-${day}`}>
-        {plan.tasks.length === 0 && <div className="hud-card border border-dashed border-line p-5 text-sm text-dim"><p className="font-tech text-[10px] tracking-[0.2em] text-amberx">SUBJECT WINDOW NOT ACTIVE</p><p className="mt-2">{subject.name} is scheduled for a different part of the 50-day campaign. Its quests will appear on the assigned start day.</p></div>}
+        {plan.tasks.length === 0 && <div className="hud-card border border-dashed border-line p-5 text-sm text-dim"><p className="font-tech text-[10px] tracking-[0.2em] text-amberx">SUBJECT WINDOW NOT ACTIVE</p><p className="mt-2">{subject.name} is scheduled for a different part of the 46-day campaign. Its quests will appear on the assigned start day.</p></div>}
         {plan.tasks.map((t, i) => (
           <TaskRow key={i} task={t} hue={subject.hue} idx={i} mask={save.gates[taskId(subject.id, day, i)]} done={save.done[taskId(subject.id, day, i)]} onToggle={onToggle} />
         ))}

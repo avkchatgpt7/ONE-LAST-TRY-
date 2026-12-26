@@ -6533,7 +6533,7 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Foundations (epithelia, glands, connective tissue, muscle, HE, Azan, Van",
+            "title": "Foundations: epithelia, glands, connective tissue, muscle, HE, Azan and Van Gieson stains",
             "guide": "Learn the syllabus topic, then explain it aloud from memory.",
             "kind": "theory",
             "ref": "FOUNDATIONS",
@@ -6544,7 +6544,7 @@
             "members": [
               {
                 "ref": "FOUNDATIONS",
-                "title": "Foundations (epithelia, glands, connective tissue, muscle, HE, Azan, Van"
+                "title": "Foundations: epithelia, glands, connective tissue, muscle, HE, Azan and Van Gieson stains"
               }
             ]
           },

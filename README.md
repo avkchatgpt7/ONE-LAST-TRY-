@@ -1,9 +1,9 @@
 # JARVIS // OPERATION KURUKSHETRA
 
-A 46-day, eight-subject medical exam campaign with a Stark Industries × Kurukshetra command-centre identity.
+A 45-day, eight-subject medical exam campaign with a Stark Industries × Kurukshetra command-centre identity.
 
 ## Campaign calendar
-- Day 1: 25 December 2026. Day 46: 8 February 2027.
+- Day 1: 26 December 2026. Day 45: 8 February 2027.
 - Anatomy, Internal Organs & Histology, Neuroanatomy: Days 1–46.
 - Microbiology: Days 1–21. Bulgarian: Days 1–11. Social Medicine: Days 1–13.
 - Medical Statistics: Days 12–28. Medical Ethics: Days 22–34.

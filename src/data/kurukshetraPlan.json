@@ -9050,18 +9050,82 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 46–50",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-31",
+            "title": "46. Oral cavity. Hard and soft palate",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "46",
             "id": "organs-31-1",
             "sourceRefs": [
               "organs-source-day-31"
             ],
             "members": [
               {
-                "ref": "REV-31",
-                "title": "Theory revision: 46–50"
+                "ref": "46",
+                "title": "46. Oral cavity. Hard and soft palate"
+              }
+            ]
+          },
+          {
+            "title": "47. Tongue",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "47",
+            "id": "organs-31-2",
+            "sourceRefs": [
+              "organs-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "47",
+                "title": "47. Tongue"
+              }
+            ]
+          },
+          {
+            "title": "48. Isthmus faucium. Tonsils",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "48",
+            "id": "organs-31-3",
+            "sourceRefs": [
+              "organs-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "48",
+                "title": "48. Isthmus faucium. Tonsils"
+              }
+            ]
+          },
+          {
+            "title": "49. Principal salivary glands",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "49",
+            "id": "organs-31-4",
+            "sourceRefs": [
+              "organs-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "49",
+                "title": "49. Principal salivary glands"
+              }
+            ]
+          },
+          {
+            "title": "50. Pharynx",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "50",
+            "id": "organs-31-5",
+            "sourceRefs": [
+              "organs-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "50",
+                "title": "50. Pharynx"
               }
             ]
           },
@@ -9070,7 +9134,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-31",
-            "id": "organs-31-2",
+            "id": "organs-31-6",
             "sourceRefs": [
               "organs-source-day-31"
             ],
@@ -9086,7 +9150,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-31",
-            "id": "organs-31-3",
+            "id": "organs-31-7",
             "sourceRefs": [
               "organs-source-day-31"
             ],
@@ -9098,18 +9162,18 @@
             ]
           },
           {
-            "title": "Recall: Essay on 47",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-31",
-            "id": "organs-31-4",
+            "id": "organs-31-8",
             "sourceRefs": [
               "organs-source-day-31"
             ],
             "members": [
               {
                 "ref": "RECALL-31",
-                "title": "Recall: Essay on 47"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9127,18 +9191,66 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 51, 52, 53, 60",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-32",
+            "title": "51. Oesophagus",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "51",
             "id": "organs-32-1",
             "sourceRefs": [
               "organs-source-day-32"
             ],
             "members": [
               {
-                "ref": "REV-32",
-                "title": "Theory revision: 51, 52, 53, 60"
+                "ref": "51",
+                "title": "51. Oesophagus"
+              }
+            ]
+          },
+          {
+            "title": "52. Stomach",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "52",
+            "id": "organs-32-2",
+            "sourceRefs": [
+              "organs-source-day-32"
+            ],
+            "members": [
+              {
+                "ref": "52",
+                "title": "52. Stomach"
+              }
+            ]
+          },
+          {
+            "title": "53. Duodenum",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "53",
+            "id": "organs-32-3",
+            "sourceRefs": [
+              "organs-source-day-32"
+            ],
+            "members": [
+              {
+                "ref": "53",
+                "title": "53. Duodenum"
+              }
+            ]
+          },
+          {
+            "title": "60. Peritoneum",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "60",
+            "id": "organs-32-4",
+            "sourceRefs": [
+              "organs-source-day-32"
+            ],
+            "members": [
+              {
+                "ref": "60",
+                "title": "60. Peritoneum"
               }
             ]
           },
@@ -9147,7 +9259,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-32",
-            "id": "organs-32-2",
+            "id": "organs-32-5",
             "sourceRefs": [
               "organs-source-day-32"
             ],
@@ -9163,7 +9275,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-32",
-            "id": "organs-32-3",
+            "id": "organs-32-6",
             "sourceRefs": [
               "organs-source-day-32"
             ],
@@ -9175,18 +9287,18 @@
             ]
           },
           {
-            "title": "Recall: Essay on 52",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-32",
-            "id": "organs-32-4",
+            "id": "organs-32-7",
             "sourceRefs": [
               "organs-source-day-32"
             ],
             "members": [
               {
                 "ref": "RECALL-32",
-                "title": "Recall: Essay on 52"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9203,18 +9315,50 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 54–56",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-33",
+            "title": "54. Small intestine",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "54",
             "id": "organs-33-1",
             "sourceRefs": [
               "organs-source-day-33"
             ],
             "members": [
               {
-                "ref": "REV-33",
-                "title": "Theory revision: 54–56"
+                "ref": "54",
+                "title": "54. Small intestine"
+              }
+            ]
+          },
+          {
+            "title": "55. Large intestine – coecum, appendix, colon",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "55",
+            "id": "organs-33-2",
+            "sourceRefs": [
+              "organs-source-day-33"
+            ],
+            "members": [
+              {
+                "ref": "55",
+                "title": "55. Large intestine – coecum, appendix, colon"
+              }
+            ]
+          },
+          {
+            "title": "56. Large intestine – rectum",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "56",
+            "id": "organs-33-3",
+            "sourceRefs": [
+              "organs-source-day-33"
+            ],
+            "members": [
+              {
+                "ref": "56",
+                "title": "56. Large intestine – rectum"
               }
             ]
           },
@@ -9223,7 +9367,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-33",
-            "id": "organs-33-2",
+            "id": "organs-33-4",
             "sourceRefs": [
               "organs-source-day-33"
             ],
@@ -9239,7 +9383,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-33",
-            "id": "organs-33-3",
+            "id": "organs-33-5",
             "sourceRefs": [
               "organs-source-day-33"
             ],
@@ -9251,18 +9395,18 @@
             ]
           },
           {
-            "title": "Recall: Viva on small vs large intestine",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-33",
-            "id": "organs-33-4",
+            "id": "organs-33-6",
             "sourceRefs": [
               "organs-source-day-33"
             ],
             "members": [
               {
                 "ref": "RECALL-33",
-                "title": "Recall: Viva on small vs large intestine"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9279,18 +9423,66 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 57–59, 87",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-34",
+            "title": "57. Liver",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "57",
             "id": "organs-34-1",
             "sourceRefs": [
               "organs-source-day-34"
             ],
             "members": [
               {
-                "ref": "REV-34",
-                "title": "Theory revision: 57–59, 87"
+                "ref": "57",
+                "title": "57. Liver"
+              }
+            ]
+          },
+          {
+            "title": "58. Intra-and extrahepatal biliary ducts. Gall bladder",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "58",
+            "id": "organs-34-2",
+            "sourceRefs": [
+              "organs-source-day-34"
+            ],
+            "members": [
+              {
+                "ref": "58",
+                "title": "58. Intra-and extrahepatal biliary ducts. Gall bladder"
+              }
+            ]
+          },
+          {
+            "title": "59. Exocrine pancreas",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "59",
+            "id": "organs-34-3",
+            "sourceRefs": [
+              "organs-source-day-34"
+            ],
+            "members": [
+              {
+                "ref": "59",
+                "title": "59. Exocrine pancreas"
+              }
+            ]
+          },
+          {
+            "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "87",
+            "id": "organs-34-4",
+            "sourceRefs": [
+              "organs-source-day-34"
+            ],
+            "members": [
+              {
+                "ref": "87",
+                "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system"
               }
             ]
           },
@@ -9299,7 +9491,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-34",
-            "id": "organs-34-2",
+            "id": "organs-34-5",
             "sourceRefs": [
               "organs-source-day-34"
             ],
@@ -9315,7 +9507,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-34",
-            "id": "organs-34-3",
+            "id": "organs-34-6",
             "sourceRefs": [
               "organs-source-day-34"
             ],
@@ -9327,18 +9519,18 @@
             ]
           },
           {
-            "title": "Recall: Essay on 57",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-34",
-            "id": "organs-34-4",
+            "id": "organs-34-7",
             "sourceRefs": [
               "organs-source-day-34"
             ],
             "members": [
               {
                 "ref": "RECALL-34",
-                "title": "Recall: Essay on 57"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9355,18 +9547,66 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 61–64",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-35",
+            "title": "61. Respiratory system – general review and growth",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "61",
             "id": "organs-35-1",
             "sourceRefs": [
               "organs-source-day-35"
             ],
             "members": [
               {
-                "ref": "REV-35",
-                "title": "Theory revision: 61–64"
+                "ref": "61",
+                "title": "61. Respiratory system – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "62. External nose. Nasal cavity. Paranasal sinuses",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "62",
+            "id": "organs-35-2",
+            "sourceRefs": [
+              "organs-source-day-35"
+            ],
+            "members": [
+              {
+                "ref": "62",
+                "title": "62. External nose. Nasal cavity. Paranasal sinuses"
+              }
+            ]
+          },
+          {
+            "title": "63. Larynx – cartilaginous skeleton. Principal structure",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "63",
+            "id": "organs-35-3",
+            "sourceRefs": [
+              "organs-source-day-35"
+            ],
+            "members": [
+              {
+                "ref": "63",
+                "title": "63. Larynx – cartilaginous skeleton. Principal structure"
+              }
+            ]
+          },
+          {
+            "title": "64. Larynx – skeletal and proper muscles. Laryngeal cavity",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "64",
+            "id": "organs-35-4",
+            "sourceRefs": [
+              "organs-source-day-35"
+            ],
+            "members": [
+              {
+                "ref": "64",
+                "title": "64. Larynx – skeletal and proper muscles. Laryngeal cavity"
               }
             ]
           },
@@ -9375,7 +9615,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-35",
-            "id": "organs-35-2",
+            "id": "organs-35-5",
             "sourceRefs": [
               "organs-source-day-35"
             ],
@@ -9391,7 +9631,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-35",
-            "id": "organs-35-3",
+            "id": "organs-35-6",
             "sourceRefs": [
               "organs-source-day-35"
             ],
@@ -9403,18 +9643,18 @@
             ]
           },
           {
-            "title": "Recall: Viva on 64",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-35",
-            "id": "organs-35-4",
+            "id": "organs-35-7",
             "sourceRefs": [
               "organs-source-day-35"
             ],
             "members": [
               {
                 "ref": "RECALL-35",
-                "title": "Recall: Viva on 64"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9431,18 +9671,50 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 65–67",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-36",
+            "title": "65. Trachea. Bronchi",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "65",
             "id": "organs-36-1",
             "sourceRefs": [
               "organs-source-day-36"
             ],
             "members": [
               {
-                "ref": "REV-36",
-                "title": "Theory revision: 65–67"
+                "ref": "65",
+                "title": "65. Trachea. Bronchi"
+              }
+            ]
+          },
+          {
+            "title": "66. Lungs",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "66",
+            "id": "organs-36-2",
+            "sourceRefs": [
+              "organs-source-day-36"
+            ],
+            "members": [
+              {
+                "ref": "66",
+                "title": "66. Lungs"
+              }
+            ]
+          },
+          {
+            "title": "67. Pleura. Pleural cavity",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "67",
+            "id": "organs-36-3",
+            "sourceRefs": [
+              "organs-source-day-36"
+            ],
+            "members": [
+              {
+                "ref": "67",
+                "title": "67. Pleura. Pleural cavity"
               }
             ]
           },
@@ -9451,7 +9723,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-36",
-            "id": "organs-36-2",
+            "id": "organs-36-4",
             "sourceRefs": [
               "organs-source-day-36"
             ],
@@ -9467,7 +9739,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-36",
-            "id": "organs-36-3",
+            "id": "organs-36-5",
             "sourceRefs": [
               "organs-source-day-36"
             ],
@@ -9479,18 +9751,18 @@
             ]
           },
           {
-            "title": "Recall: Essay on 66",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-36",
-            "id": "organs-36-4",
+            "id": "organs-36-6",
             "sourceRefs": [
               "organs-source-day-36"
             ],
             "members": [
               {
                 "ref": "RECALL-36",
-                "title": "Recall: Essay on 66"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9507,18 +9779,66 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 68–71",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-37",
+            "title": "68. Urinary system – general review and growth",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "68",
             "id": "organs-37-1",
             "sourceRefs": [
               "organs-source-day-37"
             ],
             "members": [
               {
-                "ref": "REV-37",
-                "title": "Theory revision: 68–71"
+                "ref": "68",
+                "title": "68. Urinary system – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "69. Kidney",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "69",
+            "id": "organs-37-2",
+            "sourceRefs": [
+              "organs-source-day-37"
+            ],
+            "members": [
+              {
+                "ref": "69",
+                "title": "69. Kidney"
+              }
+            ]
+          },
+          {
+            "title": "70. Renal pelvis. Ureter. Urinary bladder",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "70",
+            "id": "organs-37-3",
+            "sourceRefs": [
+              "organs-source-day-37"
+            ],
+            "members": [
+              {
+                "ref": "70",
+                "title": "70. Renal pelvis. Ureter. Urinary bladder"
+              }
+            ]
+          },
+          {
+            "title": "71. Urethra in males and females",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "71",
+            "id": "organs-37-4",
+            "sourceRefs": [
+              "organs-source-day-37"
+            ],
+            "members": [
+              {
+                "ref": "71",
+                "title": "71. Urethra in males and females"
               }
             ]
           },
@@ -9527,7 +9847,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-37",
-            "id": "organs-37-2",
+            "id": "organs-37-5",
             "sourceRefs": [
               "organs-source-day-37"
             ],
@@ -9543,7 +9863,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-37",
-            "id": "organs-37-3",
+            "id": "organs-37-6",
             "sourceRefs": [
               "organs-source-day-37"
             ],
@@ -9555,18 +9875,18 @@
             ]
           },
           {
-            "title": "Recall: Essay on 69",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-37",
-            "id": "organs-37-4",
+            "id": "organs-37-7",
             "sourceRefs": [
               "organs-source-day-37"
             ],
             "members": [
               {
                 "ref": "RECALL-37",
-                "title": "Recall: Essay on 69"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9583,18 +9903,66 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 83–86",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-38",
+            "title": "83. Pituitary gland",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "83",
             "id": "organs-38-1",
             "sourceRefs": [
               "organs-source-day-38"
             ],
             "members": [
               {
-                "ref": "REV-38",
-                "title": "Theory revision: 83–86"
+                "ref": "83",
+                "title": "83. Pituitary gland"
+              }
+            ]
+          },
+          {
+            "title": "84. Epiphysis",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "84",
+            "id": "organs-38-2",
+            "sourceRefs": [
+              "organs-source-day-38"
+            ],
+            "members": [
+              {
+                "ref": "84",
+                "title": "84. Epiphysis"
+              }
+            ]
+          },
+          {
+            "title": "85. Thyroid gland, parathyroid glands",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "85",
+            "id": "organs-38-3",
+            "sourceRefs": [
+              "organs-source-day-38"
+            ],
+            "members": [
+              {
+                "ref": "85",
+                "title": "85. Thyroid gland, parathyroid glands"
+              }
+            ]
+          },
+          {
+            "title": "86. Suprarenal gland. Paraganglia",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "86",
+            "id": "organs-38-4",
+            "sourceRefs": [
+              "organs-source-day-38"
+            ],
+            "members": [
+              {
+                "ref": "86",
+                "title": "86. Suprarenal gland. Paraganglia"
               }
             ]
           },
@@ -9603,7 +9971,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-38",
-            "id": "organs-38-2",
+            "id": "organs-38-5",
             "sourceRefs": [
               "organs-source-day-38"
             ],
@@ -9619,7 +9987,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-38",
-            "id": "organs-38-3",
+            "id": "organs-38-6",
             "sourceRefs": [
               "organs-source-day-38"
             ],
@@ -9631,18 +9999,18 @@
             ]
           },
           {
-            "title": "Recall: Viva on 83 and 86",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-38",
-            "id": "organs-38-4",
+            "id": "organs-38-7",
             "sourceRefs": [
               "organs-source-day-38"
             ],
             "members": [
               {
                 "ref": "RECALL-38",
-                "title": "Recall: Viva on 83 and 86"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9659,18 +10027,82 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 72–76",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-39",
+            "title": "72. Genitals – general review and growth",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "72",
             "id": "organs-39-1",
             "sourceRefs": [
               "organs-source-day-39"
             ],
             "members": [
               {
-                "ref": "REV-39",
-                "title": "Theory revision: 72–76"
+                "ref": "72",
+                "title": "72. Genitals – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "73. Testis",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "73",
+            "id": "organs-39-2",
+            "sourceRefs": [
+              "organs-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "73",
+                "title": "73. Testis"
+              }
+            ]
+          },
+          {
+            "title": "74. Epididymis. Seminal duct. Spermatic cord",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "74",
+            "id": "organs-39-3",
+            "sourceRefs": [
+              "organs-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "74",
+                "title": "74. Epididymis. Seminal duct. Spermatic cord"
+              }
+            ]
+          },
+          {
+            "title": "75. Seminal vesicles. Prostate. Bulbo-urethral gland",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "75",
+            "id": "organs-39-4",
+            "sourceRefs": [
+              "organs-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "75",
+                "title": "75. Seminal vesicles. Prostate. Bulbo-urethral gland"
+              }
+            ]
+          },
+          {
+            "title": "76. Penis. Scrotum",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "76",
+            "id": "organs-39-5",
+            "sourceRefs": [
+              "organs-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "76",
+                "title": "76. Penis. Scrotum"
               }
             ]
           },
@@ -9679,7 +10111,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-39",
-            "id": "organs-39-2",
+            "id": "organs-39-6",
             "sourceRefs": [
               "organs-source-day-39"
             ],
@@ -9695,7 +10127,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-39",
-            "id": "organs-39-3",
+            "id": "organs-39-7",
             "sourceRefs": [
               "organs-source-day-39"
             ],
@@ -9707,18 +10139,18 @@
             ]
           },
           {
-            "title": "Recall: Essay on 73",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-39",
-            "id": "organs-39-4",
+            "id": "organs-39-8",
             "sourceRefs": [
               "organs-source-day-39"
             ],
             "members": [
               {
                 "ref": "RECALL-39",
-                "title": "Recall: Essay on 73"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -9735,18 +10167,98 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "Theory revision: 77–82",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-40",
+            "title": "77. Ovary",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "77",
             "id": "organs-40-1",
             "sourceRefs": [
               "organs-source-day-40"
             ],
             "members": [
               {
-                "ref": "REV-40",
-                "title": "Theory revision: 77–82"
+                "ref": "77",
+                "title": "77. Ovary"
+              }
+            ]
+          },
+          {
+            "title": "78. Uterine tube",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "78",
+            "id": "organs-40-2",
+            "sourceRefs": [
+              "organs-source-day-40"
+            ],
+            "members": [
+              {
+                "ref": "78",
+                "title": "78. Uterine tube"
+              }
+            ]
+          },
+          {
+            "title": "79. Uterus",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "79",
+            "id": "organs-40-3",
+            "sourceRefs": [
+              "organs-source-day-40"
+            ],
+            "members": [
+              {
+                "ref": "79",
+                "title": "79. Uterus"
+              }
+            ]
+          },
+          {
+            "title": "80. Vagina. External female genitals",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "80",
+            "id": "organs-40-4",
+            "sourceRefs": [
+              "organs-source-day-40"
+            ],
+            "members": [
+              {
+                "ref": "80",
+                "title": "80. Vagina. External female genitals"
+              }
+            ]
+          },
+          {
+            "title": "81. Perineum. Muscles and fascias",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "81",
+            "id": "organs-40-5",
+            "sourceRefs": [
+              "organs-source-day-40"
+            ],
+            "members": [
+              {
+                "ref": "81",
+                "title": "81. Perineum. Muscles and fascias"
+              }
+            ]
+          },
+          {
+            "title": "82. Mammary gland",
+            "guide": "Recall the organ's location, parts, relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "theory",
+            "ref": "82",
+            "id": "organs-40-6",
+            "sourceRefs": [
+              "organs-source-day-40"
+            ],
+            "members": [
+              {
+                "ref": "82",
+                "title": "82. Mammary gland"
               }
             ]
           },
@@ -9755,7 +10267,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "slide",
             "ref": "SLIDE-40",
-            "id": "organs-40-2",
+            "id": "organs-40-7",
             "sourceRefs": [
               "organs-source-day-40"
             ],
@@ -9771,7 +10283,7 @@
             "guide": "Complete the named practical or identification task.",
             "kind": "practical",
             "ref": "DIS-40",
-            "id": "organs-40-3",
+            "id": "organs-40-8",
             "sourceRefs": [
               "organs-source-day-40"
             ],
@@ -9783,18 +10295,18 @@
             ]
           },
           {
-            "title": "Recall: Essay on 79",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "title": "Closed-book recall: outline each organ topic and identify the assigned slides.",
+            "guide": "Recall first, then check the source and mark weak points.",
             "kind": "drill",
             "ref": "RECALL-40",
-            "id": "organs-40-4",
+            "id": "organs-40-9",
             "sourceRefs": [
               "organs-source-day-40"
             ],
             "members": [
               {
                 "ref": "RECALL-40",
-                "title": "Recall: Essay on 79"
+                "title": "Closed-book recall"
               }
             ]
           }
@@ -13220,18 +13732,146 @@
         "load": "Standard",
         "tasks": [
           {
-            "title": "1 THEORY: 122, 123, 124, 125, 149, 150, 152, 153, 154",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-31-0",
+            "title": "122. General review, phylogenesis and ontogenesis. Principal structure of the nervous system",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "122",
             "id": "neuro-31-1",
             "sourceRefs": [
               "neuro-source-day-31"
             ],
             "members": [
               {
-                "ref": "REV-31-0",
-                "title": "1 THEORY: 122, 123, 124, 125, 149, 150, 152, 153, 154"
+                "ref": "122",
+                "title": "122. General review, phylogenesis and ontogenesis. Principal structure of the nervous system"
+              }
+            ]
+          },
+          {
+            "title": "123. Spinal cord - form, position, envelopes and blood supply",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "123",
+            "id": "neuro-31-2",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "123",
+                "title": "123. Spinal cord - form, position, envelopes and blood supply"
+              }
+            ]
+          },
+          {
+            "title": "124. Grey matter of the spinal cord",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "124",
+            "id": "neuro-31-3",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "124",
+                "title": "124. Grey matter of the spinal cord"
+              }
+            ]
+          },
+          {
+            "title": "125. Funicules of the white matter of the spinal cord",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "125",
+            "id": "neuro-31-4",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "125",
+                "title": "125. Funicules of the white matter of the spinal cord"
+              }
+            ]
+          },
+          {
+            "title": "149. Meninges",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "149",
+            "id": "neuro-31-5",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "149",
+                "title": "149. Meninges"
+              }
+            ]
+          },
+          {
+            "title": "150. Circulation of the cerebro-spinal fluid. Cerebral cisternae",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "150",
+            "id": "neuro-31-6",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "150",
+                "title": "150. Circulation of the cerebro-spinal fluid. Cerebral cisternae"
+              }
+            ]
+          },
+          {
+            "title": "152. Venous sinuses of the dura mater, cerebral veins",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "152",
+            "id": "neuro-31-7",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "152",
+                "title": "152. Venous sinuses of the dura mater, cerebral veins"
+              }
+            ]
+          },
+          {
+            "title": "153. Spinal nerves - formation. Spinal ganglia",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "153",
+            "id": "neuro-31-8",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "153",
+                "title": "153. Spinal nerves - formation. Spinal ganglia"
+              }
+            ]
+          },
+          {
+            "title": "154. Dorsal rami of the spinal nerves",
+            "guide": "Recall the topic from memory, then check gaps.",
+            "kind": "theory",
+            "ref": "154",
+            "id": "neuro-31-9",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ],
+            "members": [
+              {
+                "ref": "154",
+                "title": "154. Dorsal rami of the spinal nerves"
               }
             ]
           },
@@ -13240,7 +13880,7 @@
             "guide": "Closed-book recall; check errors and add weak points to the list.",
             "kind": "drill",
             "ref": "REV-31-1",
-            "id": "neuro-31-2",
+            "id": "neuro-31-10",
             "sourceRefs": [
               "neuro-source-day-31"
             ],
@@ -13256,7 +13896,7 @@
             "guide": "Closed-book recall; check errors and add weak points to the list.",
             "kind": "drill",
             "ref": "REV-31-2",
-            "id": "neuro-31-3",
+            "id": "neuro-31-11",
             "sourceRefs": [
               "neuro-source-day-31"
             ],
@@ -13272,7 +13912,7 @@
             "guide": "Closed-book recall; check errors and add weak points to the list.",
             "kind": "drill",
             "ref": "REV-31-3",
-            "id": "neuro-31-4",
+            "id": "neuro-31-12",
             "sourceRefs": [
               "neuro-source-day-31"
             ],
@@ -13288,7 +13928,7 @@
             "guide": "Closed-book recall; check errors and add weak points to the list.",
             "kind": "drill",
             "ref": "RECALL-31",
-            "id": "neuro-31-5",
+            "id": "neuro-31-13",
             "sourceRefs": [
               "neuro-source-day-31"
             ],

@@ -53,8 +53,8 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
           <div className="hero-content home-width">
             <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> STARK INDUSTRIES / JARVIS COMMAND <span className="kicker-slash">/</span> OPERATION KURUKSHETRA</div>
             <h1 className="entrance enter-2"><span>JARVIS</span><strong>OPERATION KURUKSHETRA</strong></h1>
-            <p className="hero-copy entrance enter-3">Fifty days. Eight disciplines. One campaign.</p>
-            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-21">21 DEC 2026</time><span className="date-rule" /><time dateTime="2027-02-08">08 FEB 2027</time></div>
+            <p className="hero-copy entrance enter-3">Forty-five days. Eight disciplines. One campaign.</p>
+            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-26">26 DEC 2026</time><span className="date-rule" /><time dateTime="2027-02-08">08 FEB 2027</time></div>
             <div className="hero-actions entrance enter-4">
               <button className="deploy-button" onClick={() => onStart()}><Icon name="play" size={14} /><span>{resume ? "Resume" : "Initiate"} level {number(save.day)}</span><Icon className="deploy-arrow" name="arrow" size={17} /></button>
               <button className="brief-button" onClick={() => onPanel("briefing")}><Icon name="file" size={16} />Mission briefing</button>
@@ -65,7 +65,7 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
 
         <section className="dossier-area home-width" id="dossiers" aria-labelledby="dossiers-title">
           <div className="section-heading">
-            <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />50 days. Eight subjects. Every main learning objective has its own quest.</p></div>
+            <div><p className="eyebrow"><span className="mini-rule" />CAMPAIGN INTELLIGENCE</p><h2 id="dossiers-title">Subject dossiers</h2><p className="dossier-grouping-intro"><Icon name="layers" size={12} />45 days. Eight subjects. Every main learning objective has its own quest.</p></div>
             <span className="section-meta"><Icon name="layers" size={15} />{number(visibleSubjects.length)} ACTIVE SUBJECTS</span>
           </div>
           <div className="dossier-grid">

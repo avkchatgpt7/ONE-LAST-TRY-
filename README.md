@@ -4,9 +4,9 @@ A 45-day, eight-subject medical exam campaign with a Stark Industries × Kuruksh
 
 ## Campaign calendar
 - Day 1: 26 December 2026. Day 45: 8 February 2027.
-- Anatomy, Internal Organs & Histology, Neuroanatomy: Days 1–46.
-- Microbiology: Days 1–21. Bulgarian: Days 1–11. Social Medicine: Days 1–13.
-- Medical Statistics: Days 12–28. Medical Ethics: Days 22–34.
+- Anatomy, Internal Organs & Histology, Neuroanatomy: Days 1–45.
+- Microbiology: Days 1–20. Bulgarian: Days 1–10. Social Medicine: Days 1–13.
+- Medical Statistics: Days 11–27. Medical Ethics: Days 21–33.
 
 ## Stack and free-tier deployment
 - React + Vite; GitHub for source control; Cloudflare Pages for hosting; Supabase for authenticated cross-device saves.

@@ -18089,1050 +18089,1545 @@
     "name": "Bulgarian",
     "code": "BULGARIAN",
     "hue": "#e1b35b",
-    "tag": "Speak clearly. Build the language from its rules.",
+    "tag": "Seven-day Bulgarian campaign · global Days 2–8 · exam on Day 8.",
     "days": [
       {
-        "title": "DAY 1",
-        "load": "Standard",
+        "title": "NOT ACTIVE — Bulgarian begins on Day 2",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": ""
+      },
+      {
+        "title": "DAY 2 · BULGARIAN 1/7 — FOUNDATION TOOLS · SEMESTERS ONE AND TWO",
+        "load": "Heavy",
         "tasks": [
           {
-            "title": "Bulgarian alphabet and reading method",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-1-1",
-            "id": "bg-1-1",
-            "sourceRefs": [
-              "bg-source-day-1"
-            ],
-            "members": [
-              {
-                "ref": "BG-1-1",
-                "title": "Bulgarian alphabet and reading method"
-              }
-            ]
-          },
-          {
-            "title": "Personal pronouns and the verb съм",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d2-1",
             "kind": "theory",
-            "ref": "BG-1-2",
-            "id": "bg-1-2",
-            "sourceRefs": [
-              "bg-source-day-1"
-            ],
+            "title": "Semester One · Week 1 — «Как се казвате? / Аз съм студент»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-1-2",
-                "title": "Personal pronouns and the verb съм"
+                "ref": "BG2.1.1",
+                "title": "Alphabet and reading rules"
+              },
+              {
+                "ref": "BG2.1.2",
+                "title": "Personal pronouns"
+              },
+              {
+                "ref": "BG2.1.3",
+                "title": "Present tense of СЪМ: съм, си, е, сме, сте, са"
+              },
+              {
+                "ref": "BG2.1.4",
+                "title": "First-year examination topics 1, 7 and 15"
               }
-            ]
+            ],
+            "ref": "BG-D2-01"
           },
           {
-            "title": "Question words and self-introduction",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d2-2",
             "kind": "theory",
-            "ref": "BG-1-3",
-            "id": "bg-1-3",
-            "sourceRefs": [
-              "bg-source-day-1"
-            ],
+            "title": "Semester One · Week 3 — «В стаята / Имаш ли тетрадка?»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-1-3",
-                "title": "Question words and self-introduction"
+                "ref": "BG2.2.1",
+                "title": "ИМАМ and НЯМАМ"
+              },
+              {
+                "ref": "BG2.2.2",
+                "title": "Questions with ЛИ"
+              },
+              {
+                "ref": "BG2.2.3",
+                "title": "Gender of nouns"
+              },
+              {
+                "ref": "BG2.2.4",
+                "title": "First-year examination topic 2"
               }
-            ]
+            ],
+            "ref": "BG-D2-02"
           },
           {
-            "title": "имам / нямам and demonstratives",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d2-3",
             "kind": "theory",
-            "ref": "BG-1-4",
-            "id": "bg-1-4",
-            "sourceRefs": [
-              "bg-source-day-1"
-            ],
+            "title": "Semester One · Week 4 — «Къде е чантата? / Дай молива!»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-1-4",
-                "title": "имам / нямам and demonstratives"
+                "ref": "BG2.3.1",
+                "title": "Definite article in the singular"
+              },
+              {
+                "ref": "BG2.3.2",
+                "title": "Prepositions of place"
+              },
+              {
+                "ref": "BG2.3.3",
+                "title": "First-year examination topic 5"
               }
-            ]
+            ],
+            "ref": "BG-D2-03"
           },
           {
-            "title": "First-year vocabulary, pages 1–2",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-1-5",
-            "id": "bg-1-5",
-            "sourceRefs": [
-              "bg-source-day-1"
-            ],
+            "id": "bg-seven-day-d2-4",
+            "kind": "theory",
+            "title": "Semester One · Week 5 — «Колко е часът? / Какво е времето днес?»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-1-5",
-                "title": "First-year vocabulary, pages 1–2"
+                "ref": "BG2.4.1",
+                "title": "Third-conjugation verbs"
+              },
+              {
+                "ref": "BG2.4.2",
+                "title": "Numbers 10 to 100 ☆"
               }
-            ]
+            ],
+            "ref": "BG-D2-04"
           },
           {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "RECALL-1",
-            "id": "bg-1-6",
-            "sourceRefs": [
-              "bg-source-day-1"
-            ],
+            "id": "bg-seven-day-d2-5",
+            "kind": "theory",
+            "title": "Semester One · Week 7 — «Яна търси студентското общежитие / Къде живееш? Какъв е адресът ти?»",
+            "guide": "",
             "members": [
               {
-                "ref": "RECALL-1",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
+                "ref": "BG2.5.1",
+                "title": "Short possessive pronouns"
+              },
+              {
+                "ref": "BG2.5.2",
+                "title": "First-year examination topic 10"
               }
-            ]
+            ],
+            "ref": "BG-D2-05"
+          },
+          {
+            "id": "bg-seven-day-d2-6",
+            "kind": "theory",
+            "title": "Semester One · Week 8 — «Стаята на Калина / Какво правиш?»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.6.1",
+                "title": "Plural of masculine nouns"
+              },
+              {
+                "ref": "BG2.6.2",
+                "title": "Agreement of adjectives"
+              },
+              {
+                "ref": "BG2.6.3",
+                "title": "First-year examination topics 4 and 6"
+              }
+            ],
+            "ref": "BG-D2-06"
+          },
+          {
+            "id": "bg-seven-day-d2-7",
+            "kind": "theory",
+            "title": "Semester One · Week 10 — «Стаята на Калина и Росица / Познаваш ли го?»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.7.1",
+                "title": "Short accusative pronouns"
+              },
+              {
+                "ref": "BG2.7.2",
+                "title": "First-year examination topic 8"
+              }
+            ],
+            "ref": "BG-D2-07"
+          },
+          {
+            "id": "bg-seven-day-d2-8",
+            "kind": "theory",
+            "title": "Semester One · Week 12 — «На закуска / Търся преподавателката»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.8.1",
+                "title": "Present tense of the first, second and third conjugation"
+              },
+              {
+                "ref": "BG2.8.2",
+                "title": "First-year examination topics 16, 18 and 19"
+              }
+            ],
+            "ref": "BG-D2-08"
+          },
+          {
+            "id": "bg-seven-day-d2-9",
+            "kind": "theory",
+            "title": "Semester One · Week 14 — «Какво мога / искам / трябва да правя? / Гладен съм. Започвам да ям»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.9.1",
+                "title": "Modal verbs: МОГА, ИСКАМ and ТРЯБВА"
+              },
+              {
+                "ref": "BG2.9.2",
+                "title": "First-year examination topic 21"
+              }
+            ],
+            "ref": "BG-D2-09"
+          },
+          {
+            "id": "bg-seven-day-d2-10",
+            "kind": "theory",
+            "title": "Semester Two · Week 4 — «Боян е болен / Части на човешкото тяло»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.10.1",
+                "title": "Body parts in singular and plural"
+              }
+            ],
+            "ref": "BG-D2-10"
+          },
+          {
+            "id": "bg-seven-day-d2-11",
+            "kind": "theory",
+            "title": "Semester Two · Week 5 — «Боли ме... / Не мога да спя»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.11.1",
+                "title": "Pain sentences with short pronouns"
+              },
+              {
+                "ref": "BG2.11.2",
+                "title": "Malayalam bridge: ми ≈ എനിക്ക് (enikku)"
+              }
+            ],
+            "ref": "BG-D2-11"
+          },
+          {
+            "id": "bg-seven-day-d2-12",
+            "kind": "theory",
+            "title": "Semester Two · Week 6 — «Явор и Румяна / Мия си ръцете»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.12.1",
+                "title": "Reflexive verbs with СЕ and СИ"
+              },
+              {
+                "ref": "BG2.12.2",
+                "title": "First-year examination topic 20"
+              }
+            ],
+            "ref": "BG-D2-12"
+          },
+          {
+            "id": "bg-seven-day-d2-13",
+            "kind": "drill",
+            "title": "Oral practice · Anamnesis questions 1–6",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.13.1",
+                "title": "Personal details"
+              },
+              {
+                "ref": "BG2.13.2",
+                "title": "Read each question aloud, then answer without reading"
+              }
+            ],
+            "ref": "BG-D2-13"
+          },
+          {
+            "id": "bg-seven-day-d2-14",
+            "kind": "drill",
+            "title": "Pattern sheet · Foundation tools",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.14.1",
+                "title": "Write the five most important forms from today on one page"
+              },
+              {
+                "ref": "BG2.14.2",
+                "title": "Core if tired: definite article, plural, short pronouns and present-tense endings"
+              }
+            ],
+            "ref": "BG-D2-14"
+          },
+          {
+            "id": "bg-seven-day-d2-15",
+            "kind": "drill",
+            "title": "Night close · Five-question self-test",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG2.15.1",
+                "title": "Test today's forms without notes"
+              },
+              {
+                "ref": "BG2.15.2",
+                "title": "Correct errors; no new material after this test"
+              }
+            ],
+            "ref": "BG-D2-15"
           }
         ],
         "brief": [
           [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+            "RECALL",
+            "First Bulgarian study day: spend five minutes writing any Bulgarian forms you already know, without looking. Then begin the foundation lessons."
+          ],
+          [
+            "LEARN",
+            "For every lesson: learn the rule, then say five example sentences aloud."
+          ],
+          [
+            "ORAL",
+            "Anamnesis questions 1–6: personal details."
+          ],
+          [
+            "PATTERN SHEET",
+            "Write one page containing the five most important forms of the day."
+          ],
+          [
+            "NIGHT",
+            "Answer five self-test questions, then stop. Protect sleep."
+          ],
+          [
+            "MALAYALAM BRIDGE",
+            "ЛИ works like Malayalam -ഓ: «Имаш ли?» ≈ «ഉണ്ടോ?» The definite article attaches to the end of the noun, like a Malayalam ending: стол → столът."
           ]
         ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "recall": "First Bulgarian study day. Make a short baseline attempt before learning; there is no previous Bulgarian pattern sheet to retrieve."
       },
       {
-        "title": "DAY 2",
-        "load": "Standard",
+        "title": "DAY 3 · BULGARIAN 2/7 — ASPECT, FUTURE TENSE AND SIMPLE IMPERATIVE",
+        "load": "Heavy",
         "tasks": [
           {
-            "title": "Noun gender and plural formation",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d3-1",
             "kind": "theory",
-            "ref": "BG-2-1",
-            "id": "bg-2-1",
-            "sourceRefs": [
-              "bg-source-day-2"
-            ],
+            "title": "Semester Two · Week 10 — «Среща / Ще бъдеш ли там?»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-2-1",
-                "title": "Noun gender and plural formation"
+                "ref": "BG3.1.1",
+                "title": "Future of СЪМ"
+              },
+              {
+                "ref": "BG3.1.2",
+                "title": "Questions with ЛИ"
               }
-            ]
+            ],
+            "ref": "BG-D3-01"
           },
           {
-            "title": "Definite articles and adjective agreement",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d3-2",
             "kind": "theory",
-            "ref": "BG-2-2",
-            "id": "bg-2-2",
-            "sourceRefs": [
-              "bg-source-day-2"
-            ],
+            "title": "Semester Two · Week 2 — «На покупки / Трябва да купя»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-2-2",
-                "title": "Definite articles and adjective agreement"
+                "ref": "BG3.2.1",
+                "title": "ТРЯБВА with perfective verbs"
               }
-            ]
+            ],
+            "ref": "BG-D3-02"
           },
           {
-            "title": "Numbers and special masculine plural forms",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d3-3",
             "kind": "theory",
-            "ref": "BG-2-3",
-            "id": "bg-2-3",
-            "sourceRefs": [
-              "bg-source-day-2"
-            ],
+            "title": "Semester Two · Week 8 — «В куриерския офис / Колко листа искаш?»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-2-3",
-                "title": "Numbers and special masculine plural forms"
+                "ref": "BG3.3.1",
+                "title": "Perfective and imperfective aspect"
               }
-            ]
+            ],
+            "ref": "BG-D3-03"
           },
           {
-            "title": "Body-part vocabulary",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-2-4",
-            "id": "bg-2-4",
-            "sourceRefs": [
-              "bg-source-day-2"
-            ],
+            "id": "bg-seven-day-d3-4",
+            "kind": "theory",
+            "title": "Semester Three · Week 1 — «Граматичен преговор / Иди в магазина»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-2-4",
-                "title": "Body-part vocabulary"
+                "ref": "BG3.4.1",
+                "title": "First conjugation"
+              },
+              {
+                "ref": "BG3.4.2",
+                "title": "Modal verbs"
+              },
+              {
+                "ref": "BG3.4.3",
+                "title": "Future tense"
               }
-            ]
+            ],
+            "ref": "BG-D3-04"
           },
           {
-            "title": "First-year vocabulary, pages 3–4",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-2-5",
-            "id": "bg-2-5",
-            "sourceRefs": [
-              "bg-source-day-2"
-            ],
+            "id": "bg-seven-day-d3-5",
+            "kind": "theory",
+            "title": "Semester Three · Week 2 — «Яна излиза / Не мога да дойда»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-2-5",
-                "title": "First-year vocabulary, pages 3–4"
+                "ref": "BG3.5.1",
+                "title": "Second conjugation"
+              },
+              {
+                "ref": "BG3.5.2",
+                "title": "Aspect with modal verbs"
+              },
+              {
+                "ref": "BG3.5.3",
+                "title": "Negative future"
               }
-            ]
+            ],
+            "ref": "BG-D3-05"
           },
           {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "RECALL-2",
-            "id": "bg-2-6",
-            "sourceRefs": [
-              "bg-source-day-2"
-            ],
+            "id": "bg-seven-day-d3-6",
+            "kind": "theory",
+            "title": "Semester Three · Week 3 — «Първо работата – после удоволствията / Щом стана, започвам да уча»",
+            "guide": "",
             "members": [
               {
-                "ref": "RECALL-2",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
+                "ref": "BG3.6.1",
+                "title": "Aspect with adverbs and conjunctions"
+              },
+              {
+                "ref": "BG3.6.2",
+                "title": "Indirect questions with ДАЛИ"
               }
-            ]
+            ],
+            "ref": "BG-D3-06"
+          },
+          {
+            "id": "bg-seven-day-d3-7",
+            "kind": "theory",
+            "title": "Semester Three · Week 4 — «Искаш ли да отидем на кино? / Не идвай сега! Ела утре!»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG3.7.1",
+                "title": "Simple imperative: positive and negative forms"
+              }
+            ],
+            "ref": "BG-D3-07"
+          },
+          {
+            "id": "bg-seven-day-d3-8",
+            "kind": "theory",
+            "title": "Semester Three · Week 5 — «Режимът на Яна / Не говорете, а пишете!»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG3.8.1",
+                "title": "Aspect summary"
+              },
+              {
+                "ref": "BG3.8.2",
+                "title": "Imperative exercise"
+              }
+            ],
+            "ref": "BG-D3-08"
+          },
+          {
+            "id": "bg-seven-day-d3-9",
+            "kind": "theory",
+            "title": "Semester Four examination topics 3, 4, 9 and 11",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG3.9.1",
+                "title": "Topic 3: perfective and imperfective aspect"
+              },
+              {
+                "ref": "BG3.9.2",
+                "title": "Topic 4: future tense — formation and use"
+              },
+              {
+                "ref": "BG3.9.3",
+                "title": "Topic 9: imperative mood — simple forms"
+              },
+              {
+                "ref": "BG3.9.4",
+                "title": "Topic 11: compound predicate — future"
+              }
+            ],
+            "ref": "BG-D3-09"
+          },
+          {
+            "id": "bg-seven-day-d3-10",
+            "kind": "drill",
+            "title": "Oral practice · Anamnesis questions 7–12",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG3.10.1",
+                "title": "Read aloud, then answer without reading"
+              }
+            ],
+            "ref": "BG-D3-10"
+          },
+          {
+            "id": "bg-seven-day-d3-11",
+            "kind": "drill",
+            "title": "Pattern sheet · Aspect, future and imperative",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG3.11.1",
+                "title": "Write five key forms and contrast pairs"
+              }
+            ],
+            "ref": "BG-D3-11"
+          },
+          {
+            "id": "bg-seven-day-d3-12",
+            "kind": "drill",
+            "title": "Night close · Five-question self-test",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG3.12.1",
+                "title": "No new material after the test"
+              }
+            ],
+            "ref": "BG-D3-12"
           }
         ],
         "brief": [
           [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+            "RECALL",
+            "Write yesterday's pattern sheet from memory, closed book, before new input."
+          ],
+          [
+            "LEARN",
+            "For each lesson: rule first, then five example sentences said aloud."
+          ],
+          [
+            "ORAL",
+            "Anamnesis questions 7–12."
+          ],
+          [
+            "PATTERN SHEET",
+            "One page: five important forms of aspect, future and imperative."
+          ],
+          [
+            "NIGHT",
+            "Five self-test questions, then sleep."
+          ],
+          [
+            "SCOPE",
+            "Semester One and Two are now finished as foundation tools. From this point onward, study the examination content."
           ]
         ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "recall": "Retrieve the Day 2 pattern sheet from memory before rereading."
       },
       {
-        "title": "DAY 3",
-        "load": "Standard",
+        "title": "DAY 4 · BULGARIAN 3/7 — PAST SIMPLE, COMPOUND IMPERATIVE AND FIRST CLAUSES",
+        "load": "Heavy",
         "tasks": [
           {
-            "title": "Present-tense conjugation: чета, говоря, питам",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d4-1",
             "kind": "theory",
-            "ref": "BG-3-1",
-            "id": "bg-3-1",
-            "sourceRefs": [
-              "bg-source-day-3"
-            ],
+            "title": "Semester Three · Week 6 — «Пред киното / Не ти казах, защо не исках»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-3-1",
-                "title": "Present-tense conjugation: чета, говоря, питам"
+                "ref": "BG4.1.1",
+                "title": "Past simple groups: -ах, -их, -ях, -ех, -ох and -ух"
+              },
+              {
+                "ref": "BG4.1.2",
+                "title": "ХАЙДЕ ДА"
               }
-            ]
+            ],
+            "ref": "BG-D4-01"
           },
           {
-            "title": "Reflexive verbs: се and си",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d4-2",
             "kind": "theory",
-            "ref": "BG-3-2",
-            "id": "bg-3-2",
-            "sourceRefs": [
-              "bg-source-day-3"
-            ],
+            "title": "Semester Three · Week 7 — «Какво прави вчера? Какво ще правиш утре?»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-3-2",
-                "title": "Reflexive verbs: се and си"
+                "ref": "BG4.2.1",
+                "title": "Past simple exercise"
+              },
+              {
+                "ref": "BG4.2.2",
+                "title": "Skip the test half"
               }
-            ]
+            ],
+            "ref": "BG-D4-02"
           },
           {
-            "title": "Modal verbs: искам, трябва, мога + да",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d4-3",
             "kind": "theory",
-            "ref": "BG-3-3",
-            "id": "bg-3-3",
-            "sourceRefs": [
-              "bg-source-day-3"
-            ],
+            "title": "Semester Three · Week 8 — «Яна закъснява / Четох 4 часа, прочетох 40 страници»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-3-3",
-                "title": "Modal verbs: искам, трябва, мога + да"
+                "ref": "BG4.3.1",
+                "title": "Negative past"
+              },
+              {
+                "ref": "BG4.3.2",
+                "title": "Perfective and imperfective past"
               }
-            ]
+            ],
+            "ref": "BG-D4-03"
           },
           {
-            "title": "Short possessives after the noun",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d4-4",
             "kind": "theory",
-            "ref": "BG-3-4",
-            "id": "bg-3-4",
-            "sourceRefs": [
-              "bg-source-day-3"
-            ],
+            "title": "Semester Three · Week 9 — «След филма / Всеки ден идвам, но вчера не дойдох»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-3-4",
-                "title": "Short possessives after the noun"
+                "ref": "BG4.4.1",
+                "title": "Present compared with past"
               }
-            ]
+            ],
+            "ref": "BG-D4-04"
           },
           {
-            "title": "Describe your morning routine",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d4-5",
             "kind": "theory",
-            "ref": "BG-3-5",
-            "id": "bg-3-5",
-            "sourceRefs": [
-              "bg-source-day-3"
-            ],
+            "title": "Semester Three · Week 10 — «Човек трябва да бъде искрен / Не можах да говоря с Асен»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-3-5",
-                "title": "Describe your morning routine"
+                "ref": "BG4.5.1",
+                "title": "Compound predicate in the past"
+              },
+              {
+                "ref": "BG4.5.2",
+                "title": "Object clause"
               }
-            ]
+            ],
+            "ref": "BG-D4-05"
           },
           {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
+            "id": "bg-seven-day-d4-6",
+            "kind": "theory",
+            "title": "Semester Three · Week 11 — «Всички дойдоха, само тя не дойде / Нека да влезе!»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG4.6.1",
+                "title": "Story in the past"
+              },
+              {
+                "ref": "BG4.6.2",
+                "title": "НЕКА ДА"
+              }
+            ],
+            "ref": "BG-D4-06"
+          },
+          {
+            "id": "bg-seven-day-d4-7",
+            "kind": "theory",
+            "title": "Semester Two · Week 11 — «Отивам в университета, защото… / Чета в библиотеката, когато нямам лекции»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG4.7.1",
+                "title": "Clauses of purpose, reason and time"
+              }
+            ],
+            "ref": "BG-D4-07"
+          },
+          {
+            "id": "bg-seven-day-d4-8",
+            "kind": "theory",
+            "title": "Semester Two · Week 12 — «Какво ѝ каза? / Аз я попитах как е»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG4.8.1",
+                "title": "Direct speech into reported speech"
+              }
+            ],
+            "ref": "BG-D4-08"
+          },
+          {
+            "id": "bg-seven-day-d4-9",
+            "kind": "theory",
+            "title": "Semester Four examination topics 5, 9, 11, 15, 19 and 20",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG4.9.1",
+                "title": "Topic 5: past simple tense"
+              },
+              {
+                "ref": "BG4.9.2",
+                "title": "Topic 9: compound imperative"
+              },
+              {
+                "ref": "BG4.9.3",
+                "title": "Topic 11: compound predicate — past"
+              },
+              {
+                "ref": "BG4.9.4",
+                "title": "Topic 15: reported speech — first stage"
+              },
+              {
+                "ref": "BG4.9.5",
+                "title": "Topic 19: object clause — first look"
+              },
+              {
+                "ref": "BG4.9.6",
+                "title": "Topic 20: adverb clauses — first look"
+              }
+            ],
+            "ref": "BG-D4-09"
+          },
+          {
+            "id": "bg-seven-day-d4-10",
             "kind": "drill",
-            "ref": "RECALL-3",
-            "id": "bg-3-6",
-            "sourceRefs": [
-              "bg-source-day-3"
-            ],
+            "title": "Oral practice · Anamnesis questions 13–18",
+            "guide": "",
             "members": [
               {
-                "ref": "RECALL-3",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
+                "ref": "BG4.10.1",
+                "title": "Read aloud, then answer without reading"
               }
-            ]
+            ],
+            "ref": "BG-D4-10"
+          },
+          {
+            "id": "bg-seven-day-d4-11",
+            "kind": "drill",
+            "title": "Pattern sheet · Past simple and clauses",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG4.11.1",
+                "title": "Write five key past forms and clause patterns"
+              }
+            ],
+            "ref": "BG-D4-11"
+          },
+          {
+            "id": "bg-seven-day-d4-12",
+            "kind": "drill",
+            "title": "Night close · Five-question self-test",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG4.12.1",
+                "title": "No new material after the test"
+              }
+            ],
+            "ref": "BG-D4-12"
           }
         ],
         "brief": [
           [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+            "RECALL",
+            "Write yesterday's pattern sheet from memory, closed book, before new input."
+          ],
+          [
+            "LEARN",
+            "For each lesson: rule first, then five example sentences said aloud."
+          ],
+          [
+            "ORAL",
+            "Anamnesis questions 13–18."
+          ],
+          [
+            "PATTERN SHEET",
+            "One page: five important past-simple and clause patterns."
+          ],
+          [
+            "NIGHT",
+            "Five self-test questions, then sleep."
           ]
         ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "recall": "Retrieve the Day 3 pattern sheet from memory before rereading."
       },
       {
-        "title": "DAY 4",
-        "load": "Standard",
+        "title": "DAY 5 · BULGARIAN 4/7 — IMPERSONAL SENTENCES, MEDICAL LANGUAGE AND REFLEXIVE VERBS",
+        "load": "Heavy",
         "tasks": [
           {
-            "title": "Short object pronouns: accusative and dative",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d5-1",
             "kind": "theory",
-            "ref": "BG-4-1",
-            "id": "bg-4-1",
-            "sourceRefs": [
-              "bg-source-day-4"
-            ],
+            "title": "Semester Three · Week 12 — «При лекаря / Лошо ми е»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-4-1",
-                "title": "Short object pronouns: accusative and dative"
+                "ref": "BG5.1.1",
+                "title": "Impersonal sentences with short dative pronouns"
+              },
+              {
+                "ref": "BG5.1.2",
+                "title": "НЕДЕЙ ДА"
+              },
+              {
+                "ref": "BG5.1.3",
+                "title": "«Спи ми се»"
+              },
+              {
+                "ref": "BG5.1.4",
+                "title": "Malayalam bridge: ми ≈ എനിക്ക് (enikku)"
               }
-            ]
+            ],
+            "ref": "BG-D5-01"
           },
           {
-            "title": "Pain and feeling expressions: Боли ме… / Лошо ми е",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d5-2",
             "kind": "theory",
-            "ref": "BG-4-2",
-            "id": "bg-4-2",
-            "sourceRefs": [
-              "bg-source-day-4"
-            ],
+            "title": "Semester Three · Week 13 — «На легло / Вземайте лекарствата редовно!»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-4-2",
-                "title": "Pain and feeling expressions: Боли ме… / Лошо ми е"
+                "ref": "BG5.2.1",
+                "title": "Imperative of both aspects"
+              },
+              {
+                "ref": "BG5.2.2",
+                "title": "Commands into reported speech"
               }
-            ]
+            ],
+            "ref": "BG-D5-02"
           },
           {
-            "title": "Medical organ and body-system vocabulary",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-4-3",
-            "id": "bg-4-3",
-            "sourceRefs": [
-              "bg-source-day-4"
-            ],
+            "id": "bg-seven-day-d5-3",
+            "kind": "theory",
+            "title": "Semester Three · Week 14 — «Бърза помощ / Мене ме боли стомахът»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-4-3",
-                "title": "Medical organ and body-system vocabulary"
+                "ref": "BG5.3.1",
+                "title": "Pronoun doubling"
+              },
+              {
+                "ref": "BG5.3.2",
+                "title": "Medical vocabulary"
+              },
+              {
+                "ref": "BG5.3.3",
+                "title": "Telling an incident"
               }
-            ]
+            ],
+            "ref": "BG-D5-03"
           },
           {
-            "title": "Doctor–patient mini-dialogue: Какво ви боли?",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-4-4",
-            "id": "bg-4-4",
-            "sourceRefs": [
-              "bg-source-day-4"
-            ],
+            "id": "bg-seven-day-d5-4",
+            "kind": "theory",
+            "title": "Semester Four · Week 1 — «Минало свършено време – преговор / Органи и системи на човешкото тяло»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-4-4",
-                "title": "Doctor–patient mini-dialogue: Какво ви боли?"
+                "ref": "BG5.4.1",
+                "title": "Exceptions"
+              },
+              {
+                "ref": "BG5.4.2",
+                "title": "Impersonal sentences with accusative and dative pronouns"
               }
-            ]
+            ],
+            "ref": "BG-D5-04"
           },
           {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "RECALL-4",
-            "id": "bg-4-5",
-            "sourceRefs": [
-              "bg-source-day-4"
-            ],
+            "id": "bg-seven-day-d5-5",
+            "kind": "theory",
+            "title": "Semester Four · Week 2 — «В кабинета на лекаря по вътрешни болести / Въпроси за снемане на анамнеза»",
+            "guide": "",
             "members": [
               {
-                "ref": "RECALL-4",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
+                "ref": "BG5.5.1",
+                "title": "Flu symptoms"
+              },
+              {
+                "ref": "BG5.5.2",
+                "title": "Commands and advice to the patient"
               }
-            ]
+            ],
+            "ref": "BG-D5-05"
+          },
+          {
+            "id": "bg-seven-day-d5-6",
+            "kind": "theory",
+            "title": "Semester Four · Week 3 — «Боян отива на изпит / Боян беше на изпит»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG5.6.1",
+                "title": "Reflexive verbs in present, future and past"
+              },
+              {
+                "ref": "BG5.6.2",
+                "title": "Reflexive imperative"
+              }
+            ],
+            "ref": "BG-D5-06"
+          },
+          {
+            "id": "bg-seven-day-d5-7",
+            "kind": "theory",
+            "title": "Semester Four examination topics 1, 8, 9, 15, 16 and 17",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG5.7.1",
+                "title": "Topic 1: medical vocabulary"
+              },
+              {
+                "ref": "BG5.7.2",
+                "title": "Topic 8: reflexive verbs in present, future and past simple"
+              },
+              {
+                "ref": "BG5.7.3",
+                "title": "Topic 9: imperative mood"
+              },
+              {
+                "ref": "BG5.7.4",
+                "title": "Topic 15: reported speech"
+              },
+              {
+                "ref": "BG5.7.5",
+                "title": "Topic 16: impersonal sentences with short dative and accusative pronouns"
+              },
+              {
+                "ref": "BG5.7.6",
+                "title": "Topic 17: impersonal sentences with reflexive forms of verbs"
+              }
+            ],
+            "ref": "BG-D5-07"
+          },
+          {
+            "id": "bg-seven-day-d5-8",
+            "kind": "drill",
+            "title": "Oral practice · Anamnesis questions 19–24",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG5.8.1",
+                "title": "Read aloud, then answer without reading"
+              }
+            ],
+            "ref": "BG-D5-08"
+          },
+          {
+            "id": "bg-seven-day-d5-9",
+            "kind": "drill",
+            "title": "Pattern sheet · Impersonal and reflexive forms",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG5.9.1",
+                "title": "Write five key pronoun and verb patterns"
+              }
+            ],
+            "ref": "BG-D5-09"
+          },
+          {
+            "id": "bg-seven-day-d5-10",
+            "kind": "drill",
+            "title": "Night close · Five-question self-test",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG5.10.1",
+                "title": "No new material after the test"
+              }
+            ],
+            "ref": "BG-D5-10"
           }
         ],
         "brief": [
           [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+            "RECALL",
+            "Write yesterday's pattern sheet from memory, closed book, before new input."
+          ],
+          [
+            "LEARN",
+            "For each lesson: rule first, then five example sentences said aloud."
+          ],
+          [
+            "ORAL",
+            "Anamnesis questions 19–24."
+          ],
+          [
+            "PATTERN SHEET",
+            "One page: five important impersonal, medical and reflexive patterns."
+          ],
+          [
+            "NIGHT",
+            "Five self-test questions, then sleep."
+          ],
+          [
+            "MALAYALAM BRIDGE",
+            "«Лошо ми е» ≈ «എനിക്ക് സുഖമില്ല»; «Студено ми е» ≈ «എനിക്ക് തണുക്കുന്നു». This pattern unlocks impersonal sentences."
           ]
         ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "recall": "Retrieve the Day 4 pattern sheet from memory before rereading."
       },
       {
-        "title": "DAY 5",
-        "load": "Standard",
+        "title": "DAY 6 · BULGARIAN 5/7 — PASSIVE VOICE, COMPOUND PREDICATE AND MEDICAL NOUNS",
+        "load": "Heavy",
         "tasks": [
           {
-            "title": "Verbal aspect: imperfective and perfective",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d6-1",
             "kind": "theory",
-            "ref": "BG-5-1",
-            "id": "bg-5-1",
-            "sourceRefs": [
-              "bg-source-day-5"
-            ],
+            "title": "Semester Four · Week 4 — «Всичко е направено / Пациентът ще бъде приет»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-5-1",
-                "title": "Verbal aspect: imperfective and perfective"
+                "ref": "BG6.1.1",
+                "title": "Past passive participles"
+              },
+              {
+                "ref": "BG6.1.2",
+                "title": "Passive with participle forms"
               }
-            ]
+            ],
+            "ref": "BG-D6-01"
           },
           {
-            "title": "Future tense: ще + present",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d6-2",
             "kind": "theory",
-            "ref": "BG-5-2",
-            "id": "bg-5-2",
-            "sourceRefs": [
-              "bg-source-day-5"
-            ],
+            "title": "Semester Four · Week 5 — «Кой знае повече? / Страдателен залог с възвратни форми»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-5-2",
-                "title": "Future tense: ще + present"
+                "ref": "BG6.2.1",
+                "title": "Difference between the two passive forms"
               }
-            ]
+            ],
+            "ref": "BG-D6-02"
           },
           {
-            "title": "Simple clauses with защото, когато, щом, след като",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d6-3",
             "kind": "theory",
-            "ref": "BG-5-3",
-            "id": "bg-5-3",
-            "sourceRefs": [
-              "bg-source-day-5"
-            ],
+            "title": "Semester Four · Week 6 — «Покана за конференция / Защо няма да можеш да дойдеш?»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-5-3",
-                "title": "Simple clauses with защото, когато, щом, след като"
+                "ref": "BG6.3.1",
+                "title": "Compound predicate in present, past and future"
+              },
+              {
+                "ref": "BG6.3.2",
+                "title": "Adverb clauses"
               }
-            ]
+            ],
+            "ref": "BG-D6-03"
           },
           {
-            "title": "Verbs of motion and prepositions",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d6-4",
             "kind": "theory",
-            "ref": "BG-5-4",
-            "id": "bg-5-4",
-            "sourceRefs": [
-              "bg-source-day-5"
-            ],
+            "title": "Semester Four · Week 7 — «Бронхит / Апендицит»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-5-4",
-                "title": "Verbs of motion and prepositions"
+                "ref": "BG6.4.1",
+                "title": "Medical vocabulary"
+              },
+              {
+                "ref": "BG6.4.2",
+                "title": "Verbal nouns ending in -не and -ние"
               }
-            ]
+            ],
+            "ref": "BG-D6-04"
           },
           {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
+            "id": "bg-seven-day-d6-5",
+            "kind": "theory",
+            "title": "Semester Four · Week 9 — «Отиваме на екскурзия / Минало неопределено време»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG6.5.1",
+                "title": "Past active participle"
+              },
+              {
+                "ref": "BG6.5.2",
+                "title": "Present Perfect Tense: formation and use"
+              }
+            ],
+            "ref": "BG-D6-05"
+          },
+          {
+            "id": "bg-seven-day-d6-6",
+            "kind": "theory",
+            "title": "Semester Four examination topics 10, 11, 14, 20, 6 and 13",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG6.6.1",
+                "title": "Topic 10: passive voice"
+              },
+              {
+                "ref": "BG6.6.2",
+                "title": "Topic 11: compound predicate"
+              },
+              {
+                "ref": "BG6.6.3",
+                "title": "Topic 14: gerund in medical vocabulary"
+              },
+              {
+                "ref": "BG6.6.4",
+                "title": "Topic 20: adverb clauses"
+              },
+              {
+                "ref": "BG6.6.5",
+                "title": "Topics 6 and 13: first introduction"
+              }
+            ],
+            "ref": "BG-D6-06"
+          },
+          {
+            "id": "bg-seven-day-d6-7",
             "kind": "drill",
-            "ref": "RECALL-5",
-            "id": "bg-5-5",
-            "sourceRefs": [
-              "bg-source-day-5"
-            ],
+            "title": "Oral practice · Anamnesis questions 25–30 and the Week 7 dialogue",
+            "guide": "",
             "members": [
               {
-                "ref": "RECALL-5",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
+                "ref": "BG6.7.1",
+                "title": "Say all six questions aloud"
+              },
+              {
+                "ref": "BG6.7.2",
+                "title": "Practise the bronchitis and appendicitis dialogue"
               }
-            ]
+            ],
+            "ref": "BG-D6-07"
+          },
+          {
+            "id": "bg-seven-day-d6-8",
+            "kind": "exam",
+            "title": "Mini-test · Ten transformation sentences",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG6.8.1",
+                "title": "Cover aspect, future, past simple and passive voice"
+              },
+              {
+                "ref": "BG6.8.2",
+                "title": "Correct every error before moving on"
+              }
+            ],
+            "ref": "BG-D6-08"
+          },
+          {
+            "id": "bg-seven-day-d6-9",
+            "kind": "drill",
+            "title": "Pattern sheet · Passive, predicate and medical nouns",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG6.9.1",
+                "title": "Write five important forms"
+              }
+            ],
+            "ref": "BG-D6-09"
+          },
+          {
+            "id": "bg-seven-day-d6-10",
+            "kind": "drill",
+            "title": "Night close · Five-question self-test",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG6.10.1",
+                "title": "No new material after the test"
+              }
+            ],
+            "ref": "BG-D6-10"
           }
         ],
         "brief": [
           [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+            "RECALL",
+            "Write yesterday's pattern sheet from memory, closed book, before new input."
+          ],
+          [
+            "LEARN",
+            "For each lesson: rule first, then five example sentences said aloud."
+          ],
+          [
+            "ORAL",
+            "Anamnesis questions 25–30, plus the Week 7 dialogue."
+          ],
+          [
+            "PATTERN SHEET",
+            "One page: five important passive, predicate and medical-noun forms."
+          ],
+          [
+            "NIGHT",
+            "Five self-test questions, then sleep."
+          ],
+          [
+            "MINI-TEST",
+            "Ten sentences covering aspect, future, past simple and passive."
           ]
         ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "recall": "Retrieve the Day 5 pattern sheet from memory before rereading."
       },
       {
-        "title": "DAY 6",
-        "load": "Standard",
+        "title": "DAY 7 · BULGARIAN 6/7 — PRESENT PERFECT FAMILY, PAST PERFECT AND WORD FORMATION",
+        "load": "Heavy",
         "tasks": [
           {
-            "title": "Past simple tense: endings and conjugation",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d7-1",
             "kind": "theory",
-            "ref": "BG-6-1",
-            "id": "bg-6-1",
-            "sourceRefs": [
-              "bg-source-day-6"
-            ],
+            "title": "Semester Four · Week 8 — «Граматичен преговор / Тест»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-6-1",
-                "title": "Past simple tense: endings and conjugation"
+                "ref": "BG7.1.1",
+                "title": "Recall reflexive verbs"
+              },
+              {
+                "ref": "BG7.1.2",
+                "title": "Recall impersonal sentences"
+              },
+              {
+                "ref": "BG7.1.3",
+                "title": "Recall passive voice"
+              },
+              {
+                "ref": "BG7.1.4",
+                "title": "Recall compound predicate"
               }
-            ]
+            ],
+            "ref": "BG-D7-01"
           },
           {
-            "title": "Negative past forms and past of съм",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d7-2",
             "kind": "theory",
-            "ref": "BG-6-2",
-            "id": "bg-6-2",
-            "sourceRefs": [
-              "bg-source-day-6"
-            ],
+            "title": "Semester Four · Week 10 — «На Рила / Моята студентска група»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-6-2",
-                "title": "Negative past forms and past of съм"
+                "ref": "BG7.2.1",
+                "title": "Present perfect of reflexive verbs"
+              },
+              {
+                "ref": "BG7.2.2",
+                "title": "Full possessive pronouns"
+              },
+              {
+                "ref": "BG7.2.3",
+                "title": "Possession questions"
+              },
+              {
+                "ref": "BG7.2.4",
+                "title": "Examination topics 6, 8 and 2"
               }
-            ]
+            ],
+            "ref": "BG-D7-02"
           },
           {
-            "title": "Aspect in the past: четох vs прочетох",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d7-3",
             "kind": "theory",
-            "ref": "BG-6-3",
-            "id": "bg-6-3",
-            "sourceRefs": [
-              "bg-source-day-6"
-            ],
+            "title": "Semester Four · Week 11 — «Днес Боян има рожден ден / Минало неопределено време за заключение и догадка»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-6-3",
-                "title": "Aspect in the past: четох vs прочетох"
+                "ref": "BG7.3.1",
+                "title": "Both aspects"
+              },
+              {
+                "ref": "BG7.3.2",
+                "title": "Compare present perfect with past simple"
+              },
+              {
+                "ref": "BG7.3.3",
+                "title": "Examination topics 6 and 3"
               }
-            ]
+            ],
+            "ref": "BG-D7-03"
           },
           {
-            "title": "Transform a present-tense text into the past",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
+            "id": "bg-seven-day-d7-4",
             "kind": "theory",
-            "ref": "BG-6-4",
-            "id": "bg-6-4",
-            "sourceRefs": [
-              "bg-source-day-6"
-            ],
+            "title": "Semester Four · Week 12 — «Честит рожден ден, Бояне! / Непряка реч с минало неопределено време»",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-6-4",
-                "title": "Transform a present-tense text into the past"
+                "ref": "BG7.4.1",
+                "title": "Complex sentences"
+              },
+              {
+                "ref": "BG7.4.2",
+                "title": "Wishes"
+              },
+              {
+                "ref": "BG7.4.3",
+                "title": "Reported speech with present perfect"
+              },
+              {
+                "ref": "BG7.4.4",
+                "title": "Examination topics 15 and 19"
               }
-            ]
+            ],
+            "ref": "BG-D7-04"
           },
           {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
+            "id": "bg-seven-day-d7-5",
+            "kind": "theory",
+            "title": "Semester Four · Week 13 — «Трудно е да си лекар / Гостоприемна България»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG7.5.1",
+                "title": "Past Perfect Tense"
+              },
+              {
+                "ref": "BG7.5.2",
+                "title": "Compare past perfect with present perfect"
+              },
+              {
+                "ref": "BG7.5.3",
+                "title": "Examination topics 7 and 8"
+              }
+            ],
+            "ref": "BG-D7-05"
+          },
+          {
+            "id": "bg-seven-day-d7-6",
+            "kind": "theory",
+            "title": "Semester Four · Week 14 — «Разходка из България / Словообразуване»",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG7.6.1",
+                "title": "Present Participle"
+              },
+              {
+                "ref": "BG7.6.2",
+                "title": "Word formation"
+              },
+              {
+                "ref": "BG7.6.3",
+                "title": "Complex sentence with subordinate adjective clause"
+              },
+              {
+                "ref": "BG7.6.4",
+                "title": "Examination topics 12, 1 and 18"
+              }
+            ],
+            "ref": "BG-D7-06"
+          },
+          {
+            "id": "bg-seven-day-d7-7",
             "kind": "drill",
-            "ref": "RECALL-6",
-            "id": "bg-6-5",
-            "sourceRefs": [
-              "bg-source-day-6"
-            ],
+            "title": "Oral mock · All 30 anamnesis questions",
+            "guide": "",
             "members": [
               {
-                "ref": "RECALL-6",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
+                "ref": "BG7.7.1",
+                "title": "Perform the full chain once as doctor and once as patient"
               }
-            ]
+            ],
+            "ref": "BG-D7-07"
+          },
+          {
+            "id": "bg-seven-day-d7-8",
+            "kind": "exam",
+            "title": "Written mock · Examination topics 1–20",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG7.8.1",
+                "title": "One transformation sentence per examination topic"
+              },
+              {
+                "ref": "BG7.8.2",
+                "title": "Mark errors and repair the red list"
+              }
+            ],
+            "ref": "BG-D7-08"
+          },
+          {
+            "id": "bg-seven-day-d7-9",
+            "kind": "drill",
+            "title": "Pattern sheet · Final six-day set",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG7.9.1",
+                "title": "Review the six pattern sheets and add today's five most important forms"
+              }
+            ],
+            "ref": "BG-D7-09"
+          },
+          {
+            "id": "bg-seven-day-d7-10",
+            "kind": "drill",
+            "title": "Night close · Five-question self-test",
+            "guide": "",
+            "members": [
+              {
+                "ref": "BG7.10.1",
+                "title": "No new material after the test"
+              }
+            ],
+            "ref": "BG-D7-10"
           }
         ],
         "brief": [
           [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+            "RECALL",
+            "Start by recalling Semester Four, Week 8 «Граматичен преговор / Тест»: reflexive verbs, impersonal sentences, passive voice and compound predicate."
+          ],
+          [
+            "LEARN",
+            "For each lesson: rule first, then five example sentences said aloud."
+          ],
+          [
+            "ORAL",
+            "All 30 anamnesis questions, once as doctor and once as patient."
+          ],
+          [
+            "WRITTEN",
+            "Mock test: one transformation sentence for each examination topic, 1–20."
+          ],
+          [
+            "PATTERN SHEET",
+            "One page: five most important forms. Review the previous five sheets too."
+          ],
+          [
+            "NIGHT",
+            "Five self-test questions, then sleep."
+          ],
+          [
+            "PRIORITY ORDER",
+            "Present Perfect, aspect, past simple, future, passive, imperative, reported speech."
+          ],
+          [
+            "LOWEST-WEIGHT IF CUTTING",
+            "Word formation, Present Participle and the adjective clause are lowest priority, but each still gets a glance today."
           ]
         ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "recall": "Begin with the Semester Four Week 8 grammar revision/test, then retrieve the Day 6 pattern sheet."
       },
       {
-        "title": "DAY 7",
-        "load": "Standard",
+        "title": "DAY 8 · BULGARIAN 7/7 — EXAM DAY",
+        "load": "Final",
         "tasks": [
           {
-            "title": "Imperative forms and compound imperative",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-7-1",
-            "id": "bg-7-1",
-            "sourceRefs": [
-              "bg-source-day-7"
-            ],
-            "members": [
-              {
-                "ref": "BG-7-1",
-                "title": "Imperative forms and compound imperative"
-              }
-            ]
-          },
-          {
-            "title": "Reported speech and compound predicate",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-7-2",
-            "id": "bg-7-2",
-            "sourceRefs": [
-              "bg-source-day-7"
-            ],
-            "members": [
-              {
-                "ref": "BG-7-2",
-                "title": "Reported speech and compound predicate"
-              }
-            ]
-          },
-          {
-            "title": "Doctor's office dialogues and anamnesis",
-            "guide": "Practise from memory, check the source, and record errors.",
+            "id": "bg-seven-day-d8-1",
             "kind": "drill",
-            "ref": "BG-7-3",
-            "id": "bg-7-3",
-            "sourceRefs": [
-              "bg-source-day-7"
-            ],
+            "title": "Read the six pattern sheets once",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-7-3",
-                "title": "Doctor's office dialogues and anamnesis"
+                "ref": "BG8.1.1",
+                "title": "No new material"
+              },
+              {
+                "ref": "BG8.1.2",
+                "title": "Do not start new grammar"
               }
-            ]
+            ],
+            "ref": "BG-D8-01"
           },
           {
-            "title": "Practise all 30 medical history-taking questions",
-            "guide": "Practise from memory, check the source, and record errors.",
+            "id": "bg-seven-day-d8-2",
             "kind": "drill",
-            "ref": "BG-7-4",
-            "id": "bg-7-4",
-            "sourceRefs": [
-              "bg-source-day-7"
-            ],
+            "title": "Say the anamnesis chain once",
+            "guide": "",
             "members": [
               {
-                "ref": "BG-7-4",
-                "title": "Practise all 30 medical history-taking questions"
+                "ref": "BG8.2.1",
+                "title": "One calm complete run-through"
               }
-            ]
+            ],
+            "ref": "BG-D8-02"
           },
           {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "RECALL-7",
-            "id": "bg-7-5",
-            "sourceRefs": [
-              "bg-source-day-7"
-            ],
+            "id": "bg-seven-day-d8-3",
+            "kind": "exam",
+            "title": "Bulgarian examination",
+            "guide": "",
             "members": [
               {
-                "ref": "RECALL-7",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
+                "ref": "BG8.3.1",
+                "title": "Exam day — no new learning"
+              },
+              {
+                "ref": "BG8.3.2",
+                "title": "Trust the preparation and keep the pace steady"
               }
-            ]
+            ],
+            "ref": "BG-D8-03"
           }
         ],
         "brief": [
           [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
-      },
-      {
-        "title": "DAY 8",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Passive participle and passive voice",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-8-1",
-            "id": "bg-8-1",
-            "sourceRefs": [
-              "bg-source-day-8"
-            ],
-            "members": [
-              {
-                "ref": "BG-8-1",
-                "title": "Passive participle and passive voice"
-              }
-            ]
-          },
-          {
-            "title": "Reflexive passive: се + verb",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-8-2",
-            "id": "bg-8-2",
-            "sourceRefs": [
-              "bg-source-day-8"
-            ],
-            "members": [
-              {
-                "ref": "BG-8-2",
-                "title": "Reflexive passive: се + verb"
-              }
-            ]
-          },
-          {
-            "title": "Verbal nouns and reflexive forms",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-8-3",
-            "id": "bg-8-3",
-            "sourceRefs": [
-              "bg-source-day-8"
-            ],
-            "members": [
-              {
-                "ref": "BG-8-3",
-                "title": "Verbal nouns and reflexive forms"
-              }
-            ]
-          },
-          {
-            "title": "Bronchitis and appendicitis reading; Week 8 grammar test",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-8-4",
-            "id": "bg-8-4",
-            "sourceRefs": [
-              "bg-source-day-8"
-            ],
-            "members": [
-              {
-                "ref": "BG-8-4",
-                "title": "Bronchitis and appendicitis reading; Week 8 grammar test"
-              }
-            ]
-          },
-          {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "RECALL-8",
-            "id": "bg-8-5",
-            "sourceRefs": [
-              "bg-source-day-8"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-8",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
-              }
-            ]
-          }
-        ],
-        "brief": [
+            "EXAM DAY",
+            "No new material. Read your six pattern sheets once."
+          ],
           [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+            "ORAL",
+            "Say the anamnesis chain once."
+          ],
+          [
+            "RECOVERY",
+            "Sleep well the night before and walk in calm."
           ]
         ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
+        "recall": "Exam day. No new material; one calm review only."
       }
     ],
     "protocol": [
       [
-        "Campaign window",
-        "Days 1–15."
+        "Seven-day structure",
+        "Bulgarian runs only on global Days 2–8. Local Bulgarian Day 1 is global Day 2; local Day 7 is the exam on global Day 8. Global Day 1 is intentionally inactive."
+      ],
+      [
+        "Semester boundary",
+        "Semester One and Semester Two are foundation tools only: all of local Day 1 and the first part of local Day 2. Every later study day is examination content."
+      ],
+      [
+        "Five daily parts",
+        "Recall the previous pattern sheet closed-book; learn each rule with five spoken examples; complete the assigned oral anamnesis questions; write one page of five key forms; finish with five self-test questions and sleep."
+      ],
+      [
+        "Malayalam bridge — ЛИ",
+        "Bulgarian ЛИ works like Malayalam -ഓ. «Имаш ли?» is like «ഉണ്ടോ?»."
+      ],
+      [
+        "Malayalam bridge — short pronoun ми",
+        "ми is like Malayalam എനിക്ക് (enikku). «Лошо ми е» ≈ «എനിക്ക് സുഖമില്ല» and «Студено ми е» ≈ «എനിക്ക് തണുക്കുന്നു»."
+      ],
+      [
+        "Malayalam bridge — definite article",
+        "The Bulgarian definite article attaches to the end of the noun, like Malayalam endings: стол → столът."
+      ],
+      [
+        "If a day goes badly",
+        "Protect Recall, the core of Learn and the Night test. Move ☆ numbers 10–100 to the Day 6 mock. Keep the priority order: Present Perfect, aspect, past simple, future, passive, imperative, reported speech."
+      ],
+      [
+        "Lowest-weight topics",
+        "If something must be cut, word formation, Present Participle and the adjective clause are lowest priority; each still receives a glance on local Day 6."
+      ]
+    ],
+    "handoff": [
+      [
+        "Exam boundary",
+        "The Bulgarian exam is on global Day 8. No Bulgarian tasks are scheduled after that day."
       ]
     ]
   },

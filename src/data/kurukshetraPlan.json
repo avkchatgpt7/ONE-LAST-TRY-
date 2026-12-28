@@ -6424,94 +6424,6 @@
             "Complete the individually listed theory, practical, slide and recall tasks for this day."
           ]
         ]
-      },
-      {
-        "title": "DAY 44: CROSS-SYSTEM INTEGRATION",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "1) Draw 6 random topics from all 121",
-            "guide": "Complete the named practical or identification task.",
-            "kind": "exam",
-            "ref": "MOCK-44",
-            "id": "anat-44-1",
-            "sourceRefs": [
-              "anat-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "MOCK-44",
-                "title": "1) Draw 6 random topics from all 121"
-              }
-            ]
-          },
-          {
-            "title": "Recall red-list topics, missed pins and today's essay/viva errors.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "RECALL-44",
-            "id": "anat-44-2",
-            "sourceRefs": [
-              "anat-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-44",
-                "title": "Recall red-list topics, missed pins and today's essay/viva errors."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
-      },
-      {
-        "title": "DAY 45: MOCK 1",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "1) RED LIST topics only",
-            "guide": "Complete the named practical or identification task.",
-            "kind": "exam",
-            "ref": "MOCK-45",
-            "id": "anat-45-1",
-            "sourceRefs": [
-              "anat-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "MOCK-45",
-                "title": "1) RED LIST topics only"
-              }
-            ]
-          },
-          {
-            "title": "Recall red-list topics, missed pins and today's essay/viva errors.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "RECALL-45",
-            "id": "anat-45-2",
-            "sourceRefs": [
-              "anat-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-45",
-                "title": "Recall red-list topics, missed pins and today's essay/viva errors."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
       }
     ],
     "protocol": [
@@ -10983,318 +10895,6 @@
               {
                 "ref": "RECALL-43",
                 "title": "Recall"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
-      },
-      {
-        "title": "DAY 44. Mock 1 (full practical plus oral)",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "RED-LIST 77. Ovary",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-77",
-            "id": "organs-44-1",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "77",
-                "title": "77. Ovary"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 78. Uterine tube",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-78",
-            "id": "organs-44-2",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "78",
-                "title": "78. Uterine tube"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 79. Uterus",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-79",
-            "id": "organs-44-3",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "79",
-                "title": "79. Uterus"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 80. Vagina. External female genitals",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-80",
-            "id": "organs-44-4",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "80",
-                "title": "80. Vagina. External female genitals"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 81. Perineum. Muscles and fascias",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-81",
-            "id": "organs-44-5",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "81",
-                "title": "81. Perineum. Muscles and fascias"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 82. Mammary gland",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-82",
-            "id": "organs-44-6",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "82",
-                "title": "82. Mammary gland"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 83. Pituitary gland",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-83",
-            "id": "organs-44-7",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "83",
-                "title": "83. Pituitary gland"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 84. Epiphysis",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-84",
-            "id": "organs-44-8",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "84",
-                "title": "84. Epiphysis"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 85. Thyroid gland, parathyroid glands",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-85",
-            "id": "organs-44-9",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "85",
-                "title": "85. Thyroid gland, parathyroid glands"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 86. Suprarenal gland. Paraganglia",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-86",
-            "id": "organs-44-10",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "86",
-                "title": "86. Suprarenal gland. Paraganglia"
-              }
-            ]
-          },
-          {
-            "title": "RED-LIST 87. Endocrine pancreas. Gastro-entero-pancreatic system",
-            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
-            "kind": "drill",
-            "ref": "RED-87",
-            "id": "organs-44-11",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "87",
-                "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system"
-              }
-            ]
-          },
-          {
-            "title": "Histology slides: S02, S12, S15, S21, S24, S28, S32, S39, S43, S48, S49, S54, S55",
-            "guide": "Complete the named practical or identification task.",
-            "kind": "slide",
-            "ref": "SLIDE-44",
-            "id": "organs-44-12",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "SLIDE-44",
-                "title": "Histology slides: S02, S12, S15, S21, S24, S28, S32, S39, S43, S48, S49, S54, S55"
-              }
-            ]
-          },
-          {
-            "title": "Dissection: Name 20 female and endocrine landmarks",
-            "guide": "Complete the named practical or identification task.",
-            "kind": "practical",
-            "ref": "DIS-44",
-            "id": "organs-44-13",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "DIS-44",
-                "title": "Dissection: Name 20 female and endocrine landmarks"
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall: one essay outline and three viva answers from today's red-list topics.",
-            "guide": "Retrieve first, then correct only the gaps.",
-            "kind": "drill",
-            "ref": "RECALL-44",
-            "id": "organs-44-14",
-            "sourceRefs": [
-              "organs-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-44",
-                "title": "Recall"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
-      },
-      {
-        "title": "DAY 45. Mock 2 (weak points first)",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Theory revision: Draw 3 random topics for a full mock oral",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-45",
-            "id": "organs-45-1",
-            "sourceRefs": [
-              "organs-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "REV-45",
-                "title": "Theory revision: Draw 3 random topics for a full mock oral"
-              }
-            ]
-          },
-          {
-            "title": "Histology slides: S06, S16, S26, S35, S45, S50, S56, plus your 5 weakest",
-            "guide": "Complete the named practical or identification task.",
-            "kind": "slide",
-            "ref": "SLIDE-45",
-            "id": "organs-45-2",
-            "sourceRefs": [
-              "organs-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "SLIDE-45",
-                "title": "Histology slides: S06, S16, S26, S35, S45, S50, S56, plus your 5 weakest"
-              }
-            ]
-          },
-          {
-            "title": "Dissection: Only your weakest landmarks",
-            "guide": "Complete the named practical or identification task.",
-            "kind": "practical",
-            "ref": "DIS-45",
-            "id": "organs-45-3",
-            "sourceRefs": [
-              "organs-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "DIS-45",
-                "title": "Dissection: Only your weakest landmarks"
-              }
-            ]
-          },
-          {
-            "title": "Recall: Review the error list, then stop early and sleep",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "RECALL-45",
-            "id": "organs-45-4",
-            "sourceRefs": [
-              "organs-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-45",
-                "title": "Recall: Review the error list, then stop early and sleep"
               }
             ]
           }
@@ -17306,158 +16906,6 @@
             "Complete the individually listed theory, practical, slide and recall tasks for this day."
           ]
         ]
-      },
-      {
-        "title": "DAY 44 - ESSAY DAY",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Full mock: draw and explain one random CNS topic and one random PNS topic.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-44-0",
-            "id": "neuro-44-1",
-            "sourceRefs": [
-              "neuro-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "REV-44-0",
-                "title": "1 THEORY: draw one random CNS and one random PNS topic,"
-              }
-            ]
-          },
-          {
-            "title": "2 SLIDES: identify all 13; describe 2 in writing",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-44-1",
-            "id": "neuro-44-2",
-            "sourceRefs": [
-              "neuro-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "REV-44-1",
-                "title": "2 SLIDES: identify all 13; describe 2 in writing"
-              }
-            ]
-          },
-          {
-            "title": "3 PIN: 30 pins across skull, meninges, sulci/gyri, brain",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-44-2",
-            "id": "neuro-44-3",
-            "sourceRefs": [
-              "neuro-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "REV-44-2",
-                "title": "3 PIN: 30 pins across skull, meninges, sulci/gyri, brain"
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "RECALL-44",
-            "id": "neuro-44-4",
-            "sourceRefs": [
-              "neuro-source-day-44"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-44",
-                "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
-      },
-      {
-        "title": "DAY 45 - VIVA DAY",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Final consolidation: red-list topics and two essay outlines (one CNS, one PNS).",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-45-0",
-            "id": "neuro-45-1",
-            "sourceRefs": [
-              "neuro-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "REV-45-0",
-                "title": "1 THEORY: RED list; then 2 essay outlines (1 CNS, 1 PNS)"
-              }
-            ]
-          },
-          {
-            "title": "2 SLIDES: one quick pass of S1-S13",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-45-1",
-            "id": "neuro-45-2",
-            "sourceRefs": [
-              "neuro-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "REV-45-1",
-                "title": "2 SLIDES: one quick pass of S1-S13"
-              }
-            ]
-          },
-          {
-            "title": "3 PIN: one pass of skull, meninges, sulci and gyri",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "REV-45-2",
-            "id": "neuro-45-3",
-            "sourceRefs": [
-              "neuro-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "REV-45-2",
-                "title": "3 PIN: one pass of skull, meninges, sulci and gyri"
-              }
-            ]
-          },
-          {
-            "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "RECALL-45",
-            "id": "neuro-45-4",
-            "sourceRefs": [
-              "neuro-source-day-45"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-45",
-                "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
       }
     ],
     "protocol": [
@@ -21755,527 +21203,179 @@
         ]
       },
       {
-        "title": "DAY 19: FOUNDATIONS (T1-T14)",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Review T72: General properties of viruses",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T72-REV",
-            "id": "micro-19-1",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T72-REV",
-                "title": "Review T72: General properties of viruses"
-              }
-            ]
-          },
-          {
-            "title": "Review T73: Hepatitis A, E",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T73-REV",
-            "id": "micro-19-2",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T73-REV",
-                "title": "Review T73: Hepatitis A, E"
-              }
-            ]
-          },
-          {
-            "title": "Review T74: Hepatitis B, C, D",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T74-REV",
-            "id": "micro-19-3",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T74-REV",
-                "title": "Review T74: Hepatitis B, C, D"
-              }
-            ]
-          },
-          {
-            "title": "Review T75: Adenovirus",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T75-REV",
-            "id": "micro-19-4",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T75-REV",
-                "title": "Review T75: Adenovirus"
-              }
-            ]
-          },
-          {
-            "title": "Review T76: Herpes simplex 1, 2",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T76-REV",
-            "id": "micro-19-5",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T76-REV",
-                "title": "Review T76: Herpes simplex 1, 2"
-              }
-            ]
-          },
-          {
-            "title": "Review T77: Varicella-zoster",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T77-REV",
-            "id": "micro-19-6",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T77-REV",
-                "title": "Review T77: Varicella-zoster"
-              }
-            ]
-          },
-          {
-            "title": "Review T78: Cytomegalovirus",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T78-REV",
-            "id": "micro-19-7",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T78-REV",
-                "title": "Review T78: Cytomegalovirus"
-              }
-            ]
-          },
-          {
-            "title": "Review T79: Epstein-Barr",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T79-REV",
-            "id": "micro-19-8",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T79-REV",
-                "title": "Review T79: Epstein-Barr"
-              }
-            ]
-          },
-          {
-            "title": "Review T80: HPV",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T80-REV",
-            "id": "micro-19-9",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T80-REV",
-                "title": "Review T80: HPV"
-              }
-            ]
-          },
-          {
-            "title": "Review T81: Poliovirus",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T81-REV",
-            "id": "micro-19-10",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T81-REV",
-                "title": "Review T81: Poliovirus"
-              }
-            ]
-          },
-          {
-            "title": "Review T82: Coxsackievirus",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T82-REV",
-            "id": "micro-19-11",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T82-REV",
-                "title": "Review T82: Coxsackievirus"
-              }
-            ]
-          },
-          {
-            "title": "Review T83: Echovirus",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T83-REV",
-            "id": "micro-19-12",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T83-REV",
-                "title": "Review T83: Echovirus"
-              }
-            ]
-          },
-          {
-            "title": "Review T84: Influenza",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T84-REV",
-            "id": "micro-19-13",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T84-REV",
-                "title": "Review T84: Influenza"
-              }
-            ]
-          },
-          {
-            "title": "Review T85: Mumps",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T85-REV",
-            "id": "micro-19-14",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T85-REV",
-                "title": "Review T85: Mumps"
-              }
-            ]
-          },
-          {
-            "title": "Review T86: Measles",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T86-REV",
-            "id": "micro-19-15",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T86-REV",
-                "title": "Review T86: Measles"
-              }
-            ]
-          },
-          {
-            "title": "Review T87: Rubella",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T87-REV",
-            "id": "micro-19-16",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T87-REV",
-                "title": "Review T87: Rubella"
-              }
-            ]
-          },
-          {
-            "title": "Review T88: Rotavirus",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T88-REV",
-            "id": "micro-19-17",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T88-REV",
-                "title": "Review T88: Rotavirus"
-              }
-            ]
-          },
-          {
-            "title": "Review T89: Rabies",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T89-REV",
-            "id": "micro-19-18",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T89-REV",
-                "title": "Review T89: Rabies"
-              }
-            ]
-          },
-          {
-            "title": "Review T90: HIV-1, HIV-2",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T90-REV",
-            "id": "micro-19-19",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T90-REV",
-                "title": "Review T90: HIV-1, HIV-2"
-              }
-            ]
-          },
-          {
-            "title": "Review T91: Laboratory diagnosis of viruses",
-            "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
-            "kind": "drill",
-            "ref": "T91-REV",
-            "id": "micro-19-20",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "T91-REV",
-                "title": "Review T91: Laboratory diagnosis of viruses"
-              }
-            ]
-          },
-          {
-            "title": "Mixed recall: theory and practical topics; update the weak-topic list.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "RECALL-19",
-            "id": "micro-19-21",
-            "sourceRefs": [
-              "micro-source-day-19"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-19",
-                "title": "Mixed recall: theory and practical topics; update the weak-topic list."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
-      },
-      {
-        "title": "DAY 20: SYNTHESIS TOPICS, TIMED",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Full microbiology mock: theory, practical identification and correction of errors.",
-            "guide": "Complete the named practical or identification task.",
-            "kind": "exam",
-            "ref": "MOCK",
-            "id": "micro-20-1",
-            "sourceRefs": [
-              "micro-source-day-20"
-            ],
-            "members": [
-              {
-                "ref": "MOCK",
-                "title": "Full microbiology mock: theory, practical identification and correction of errors."
-              }
-            ]
-          },
-          {
-            "title": "Mixed recall: theory and practical topics; update the weak-topic list.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "RECALL-20",
-            "id": "micro-20-2",
-            "sourceRefs": [
-              "micro-source-day-20"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-20",
-                "title": "Mixed recall: theory and practical topics; update the weak-topic list."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
-      },
-      {
-        "title": "DAY 21: WRITTEN SIMULATION AND",
-        "load": "Standard",
+        "title": "NOT ACTIVE",
+        "load": "—",
         "tasks": [],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ]
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       }
     ],
     "protocol": [
@@ -23085,388 +22185,249 @@
         "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
       },
       {
-        "title": "Day 9",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Past active participle (-л form)",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-9-1",
-            "id": "bg-9-1",
-            "sourceRefs": [
-              "bg-source-day-9"
-            ],
-            "members": [
-              {
-                "ref": "BG-9-1",
-                "title": "Past active participle (-л form)"
-              }
-            ]
-          },
-          {
-            "title": "Present perfect: съм + participle",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-9-2",
-            "id": "bg-9-2",
-            "sourceRefs": [
-              "bg-source-day-9"
-            ],
-            "members": [
-              {
-                "ref": "BG-9-2",
-                "title": "Present perfect: съм + participle"
-              }
-            ]
-          },
-          {
-            "title": "Past perfect: бях + participle",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-9-3",
-            "id": "bg-9-3",
-            "sourceRefs": [
-              "bg-source-day-9"
-            ],
-            "members": [
-              {
-                "ref": "BG-9-3",
-                "title": "Past perfect: бях + participle"
-              }
-            ]
-          },
-          {
-            "title": "Full possessives and reported speech",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-9-4",
-            "id": "bg-9-4",
-            "sourceRefs": [
-              "bg-source-day-9"
-            ],
-            "members": [
-              {
-                "ref": "BG-9-4",
-                "title": "Full possessives and reported speech"
-              }
-            ]
-          },
-          {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "RECALL-9",
-            "id": "bg-9-5",
-            "sourceRefs": [
-              "bg-source-day-9"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-9",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
-      },
-      {
-        "title": "Day 10: Mock examination",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Present active participle (-ащ, -ещ, -ящ)",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-10-1",
-            "id": "bg-10-1",
-            "sourceRefs": [
-              "bg-source-day-10"
-            ],
-            "members": [
-              {
-                "ref": "BG-10-1",
-                "title": "Present active participle (-ащ, -ещ, -ящ)"
-              }
-            ]
-          },
-          {
-            "title": "Relative clauses with който / която / което / които",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-10-2",
-            "id": "bg-10-2",
-            "sourceRefs": [
-              "bg-source-day-10"
-            ],
-            "members": [
-              {
-                "ref": "BG-10-2",
-                "title": "Relative clauses with който / която / което / които"
-              }
-            ]
-          },
-          {
-            "title": "Word formation: nouns, verbs and adjective endings",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "BG-10-3",
-            "id": "bg-10-3",
-            "sourceRefs": [
-              "bg-source-day-10"
-            ],
-            "members": [
-              {
-                "ref": "BG-10-3",
-                "title": "Word formation: nouns, verbs and adjective endings"
-              }
-            ]
-          },
-          {
-            "title": "Full written mock: 20 mixed sentences",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-10-4",
-            "id": "bg-10-4",
-            "sourceRefs": [
-              "bg-source-day-10"
-            ],
-            "members": [
-              {
-                "ref": "BG-10-4",
-                "title": "Full written mock: 20 mixed sentences"
-              }
-            ]
-          },
-          {
-            "title": "Full oral mock: all 30 medical questions",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "BG-10-5",
-            "id": "bg-10-5",
-            "sourceRefs": [
-              "bg-source-day-10"
-            ],
-            "members": [
-              {
-                "ref": "BG-10-5",
-                "title": "Full oral mock: all 30 medical questions"
-              }
-            ]
-          },
-          {
-            "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences.",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "RECALL-10",
-            "id": "bg-10-6",
-            "sourceRefs": [
-              "bg-source-day-10"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-10",
-                "title": "Recall grammar forms and vocabulary without notes; write and correct example sentences."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
-      },
-      {
-        "title": "Day 11: Exam day",
-        "load": "Standard",
+        "title": "NOT ACTIVE",
+        "load": "—",
         "tasks": [],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       }
     ],
     "protocol": [
@@ -24590,299 +23551,235 @@
         "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
       },
       {
-        "title": "DAY 11: REVISION AND MIXED MOCK",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Revision and mock — Part 1 formulas/PYQs, then Part 2 PYQs and a 30-MCQ + 2-theory mock",
-            "guide": "First revise formulas and solve Part 1 PYQs; then solve Part 2 PYQs. Finish with 30 mixed MCQs and 2 theory questions, mark errors and identify weak topics.",
-            "kind": "exam",
-            "ref": "MOCK-11",
-            "id": "social-12-1",
-            "sourceRefs": [
-              "social-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "MOCK-12",
-                "title": "Mixed PYQ revision: all topics 1–41; practise recurring MCQ patterns and calculations."
-              }
-            ]
-          },
-          {
-            "title": "Correct the mock: review wrong and guessed MCQs; outline weak theory answers from memory.",
-            "guide": "Use the error log. Do not reread everything; repair only the gaps revealed by the questions.",
-            "kind": "drill",
-            "ref": "MCQ-11",
-            "id": "social-11-6",
-            "sourceRefs": [
-              "social-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "MCQ-11",
-                "title": "Topic-based MCQs / PYQs: answer, mark wrong or guessed items, and update the mistake log."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
-      },
-      {
-        "title": "DAY 12: FINAL ERROR REVIEW AND MOCK",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Final mock — marked MCQ mistakes and weak theory answers",
-            "guide": "Start with marked MCQ mistakes, outline weak theory answers from memory, then sit one last mixed mock. Check errors only.",
-            "kind": "exam",
-            "ref": "MOCK-12",
-            "id": "social-13-1",
-            "sourceRefs": [
-              "social-source-day-12"
-            ],
-            "members": [
-              {
-                "ref": "MOCK-13",
-                "title": "Final mock: 30 mixed MCQs and 2 theory questions; correct errors and review weak topics."
-              }
-            ]
-          },
-          {
-            "title": "Final error correction — revisit only wrong answers and weak theory points.",
-            "guide": "Keep this targeted: correct the last errors and stop. No new reading.",
-            "kind": "drill",
-            "ref": "RECALL-12",
-            "id": "social-12-2",
-            "sourceRefs": [
-              "social-source-day-12"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-12",
-                "title": "Review wrong and guessed MCQs; outline weak theory topics from memory."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
-      },
-      {
-        "title": "DAY 13: LIGHT CONSOLIDATION",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "Final light consolidation — no new topics; review the last weak areas.",
-            "guide": "Rapidly recall the 41 topic headings, key definitions and classifications. Stop early rather than starting new material.",
-            "kind": "drill",
-            "ref": "FINAL-LIGHT",
-            "id": "social-final-light-13",
-            "sourceRefs": [
-              "social-source-day-13"
-            ],
-            "members": [
-              {
-                "ref": "FINAL-LIGHT",
-                "title": "Final light consolidation — no new topics; review the last weak areas."
-              }
-            ]
-          },
-          {
-            "title": "Light consolidation — rapid recall of all 41 topic headings and the final weak-point list.",
-            "guide": "No new material. Review only the weak MCQ patterns, definitions and classifications; finish early.",
-            "kind": "drill",
-            "ref": "RECALL-13",
-            "id": "social-13-2",
-            "sourceRefs": [
-              "social-source-day-13"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-13",
-                "title": "Review wrong and guessed MCQs; outline weak theory topics from memory."
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "title": "NOT ACTIVE",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       }
     ],
     "protocol": [
@@ -24902,186 +23799,72 @@
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [
-          {
-            "title": "Introduction to statistics: definition, descriptive vs inferential, uses in medicine",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "S1-1",
-            "id": "stats-11-1",
-            "sourceRefs": [
-              "stats-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "S1-1",
-                "title": "Introduction to statistics: definition, descriptive vs inferential, uses in medicine"
-              }
-            ]
-          },
-          {
-            "title": "Research methodology vs research methods",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "S1-2",
-            "id": "stats-11-2",
-            "sourceRefs": [
-              "stats-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "S1-2",
-                "title": "Research methodology vs research methods"
-              }
-            ]
-          },
-          {
-            "title": "Meaning and objectives of research, types of research (basic/applied,",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "S1-3",
-            "id": "stats-11-3",
-            "sourceRefs": [
-              "stats-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "S1-3",
-                "title": "Meaning and objectives of research, types of research (basic/applied,"
-              }
-            ]
-          },
-          {
-            "title": "The research process: problem identification, literature review, objectives and",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "S1-4",
-            "id": "stats-11-4",
-            "sourceRefs": [
-              "stats-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "S1-4",
-                "title": "The research process: problem identification, literature review, objectives and"
-              }
-            ]
-          },
-          {
-            "title": "Planning a study: variables, study design, sample size idea, ethics",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "S1-5",
-            "id": "stats-11-5",
-            "sourceRefs": [
-              "stats-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "S1-5",
-                "title": "Planning a study: variables, study design, sample size idea, ethics"
-              }
-            ]
-          },
-          {
-            "title": "Sources of bias: selection, information, recall, observer, interviewer, confounding,",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "S1-6",
-            "id": "stats-11-6",
-            "sourceRefs": [
-              "stats-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "S1-6",
-                "title": "Sources of bias: selection, information, recall, observer, interviewer, confounding,"
-              }
-            ]
-          },
-          {
-            "title": "Ways to reduce bias: randomisation, blinding, standardisation, matching,",
-            "guide": "Learn the topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "S1-7",
-            "id": "stats-11-7",
-            "sourceRefs": [
-              "stats-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "S1-7",
-                "title": "Ways to reduce bias: randomisation, blinding, standardisation, matching,"
-              }
-            ]
-          },
-          {
-            "title": "Recall definitions, formulas, method selection and one worked example.",
-            "guide": "Closed-book recall; check errors and add weak points to the list.",
-            "kind": "drill",
-            "ref": "RECALL-11",
-            "id": "stats-11-8",
-            "sourceRefs": [
-              "stats-source-day-11"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-11",
-                "title": "Recall definitions, formulas, method selection and one worked example."
-              }
-            ]
-          }
-        ]
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 1 - FOUNDATIONS OF RESEARCH",
@@ -26778,87 +25561,114 @@
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       }
     ],
     "protocol": [
@@ -26878,172 +25688,121 @@
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": []
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": []
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": []
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [
-          {
-            "title": "Topic 1: Introduction to ethics",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-1",
-            "id": "ethics-21-1",
-            "sourceRefs": [
-              "ethics-source-day-21"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-1",
-                "title": "Topic 1: Introduction to ethics"
-              }
-            ]
-          },
-          {
-            "title": "Topic 2: Four principles",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-2",
-            "id": "ethics-21-2",
-            "sourceRefs": [
-              "ethics-source-day-21"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-2",
-                "title": "Topic 2: Four principles"
-              }
-            ]
-          },
-          {
-            "title": "Topic 3: Codes of ethics",
-            "guide": "Learn this exact topic, then explain it aloud from memory.",
-            "kind": "theory",
-            "ref": "TOPIC-3",
-            "id": "ethics-21-3",
-            "sourceRefs": [
-              "ethics-source-day-21"
-            ],
-            "members": [
-              {
-                "ref": "TOPIC-3",
-                "title": "Topic 3: Codes of ethics"
-              }
-            ]
-          },
-          {
-            "title": "Blank-page recall of today's ethics topics; update the weak-point list.",
-            "guide": "Practise from memory, check the source, and record errors.",
-            "kind": "drill",
-            "ref": "RECALL-21",
-            "id": "ethics-21-4",
-            "sourceRefs": [
-              "ethics-source-day-21"
-            ],
-            "members": [
-              {
-                "ref": "RECALL-21",
-                "title": "Blank-page recall of today's ethics topics; update the weak-point list."
-              }
-            ]
-          }
-        ]
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 1: Foundations",
@@ -28000,57 +26759,93 @@
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": []
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
+      },
+      {
+        "title": "NOT ACTIVE",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
+      },
+      {
+        "title": "NOT ACTIVE",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       }
     ],
     "protocol": [

@@ -73,6 +73,12 @@
                 "title": "93. Structure of the blood vessel wall. Arteries, veins, capillaries"
               }
             ]
+          },
+          {
+            "id": "anat-1-dissection-1",
+            "title": "Dissection / specimen practical — Day 1",
+            "guide": "Bone practical: identify long-bone parts and landmarks; compare compact and spongy bone. Joint models: classify fibrous, cartilaginous and synovial joints; identify capsule and accessory structures.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -166,6 +172,12 @@
                 "title": "214. Regio dorsi. Spinal canal and its content"
               }
             ]
+          },
+          {
+            "id": "anat-2-dissection-1",
+            "title": "Dissection / specimen practical — Day 2",
+            "guide": "Vertebral column and back: identify vertebrae, intervertebral discs, vertebral ligaments, superficial/deep back muscles and spinal canal contents on model/specimen.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -243,6 +255,12 @@
                 "title": "36. Proper muscles of the shoulder girdle"
               }
             ]
+          },
+          {
+            "id": "anat-3-dissection-1",
+            "title": "Dissection / specimen practical — Day 3",
+            "guide": "Shoulder girdle: identify clavicle, scapula, shoulder-girdle joints, deltoid and rotator-cuff muscles; trace suprascapular and axillary nerve territories.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -320,6 +338,12 @@
                 "title": "100. Axillary and brachial arteries"
               }
             ]
+          },
+          {
+            "id": "anat-4-dissection-1",
+            "title": "Dissection / specimen practical — Day 4",
+            "guide": "Deltoid, infraclavicular and axillary regions: identify boundaries, walls, contents, brachial plexus cords and axillary artery branches.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -397,6 +421,12 @@
                 "title": "15. Elbow joint. Connections of the bones of the forearm"
               }
             ]
+          },
+          {
+            "id": "anat-5-dissection-1",
+            "title": "Dissection / specimen practical — Day 5",
+            "guide": "Arm: expose anterior/posterior compartments, identify biceps, brachialis, triceps, fascia and septa; trace musculocutaneous, median, ulnar and radial nerves.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -474,6 +504,12 @@
                 "title": "227. Regio antebrachii anterior"
               }
             ]
+          },
+          {
+            "id": "anat-6-dissection-1",
+            "title": "Dissection / specimen practical — Day 6",
+            "guide": "Cubital fossa and anterior forearm: identify boundaries and contents; trace brachial artery division, radial/ulnar arteries and anterior forearm muscles.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -551,6 +587,12 @@
                 "title": "40. Muscles of the hand"
               }
             ]
+          },
+          {
+            "id": "anat-7-dissection-1",
+            "title": "Dissection / specimen practical — Day 7",
+            "guide": "Posterior forearm and wrist: identify extensor compartments, posterior interosseous nerve/vessels, wrist joint and tendon retinacula.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -644,6 +686,12 @@
                 "title": "119. Lymphatic vessels and lymphatic nodes of the upper extremity"
               }
             ]
+          },
+          {
+            "id": "anat-8-dissection-1",
+            "title": "Dissection / specimen practical — Day 8",
+            "guide": "Hand: identify palmar aponeurosis, carpal tunnel contents, thenar/hypothenar muscles, palmar arches, digital nerves/vessels and lymphatic drainage.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -721,6 +769,12 @@
                 "title": "216. Anterior abdominal wall, inguinal canal"
               }
             ]
+          },
+          {
+            "id": "anat-9-dissection-1",
+            "title": "Dissection / specimen practical — Day 9",
+            "guide": "Abdominal wall: identify muscle layers, rectus sheath, linea alba, inguinal ligament, inguinal canal, deep/superficial rings and spermatic cord/round ligament relations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -798,6 +852,12 @@
                 "title": "116. Spleen"
               }
             ]
+          },
+          {
+            "id": "anat-10-dissection-1",
+            "title": "Dissection / specimen practical — Day 10",
+            "guide": "Abdominal cavity: identify peritoneal folds, greater/lesser sac, omental bursa, mesenteries, spleen and topographic abdominal regions.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -875,6 +935,12 @@
                 "title": "112. System of portal vein. Porto-caval anastomoses, cava-caval anastomoses"
               }
             ]
+          },
+          {
+            "id": "anat-11-dissection-1",
+            "title": "Dissection / specimen practical — Day 11",
+            "guide": "Aorta and abdominal branches: trace celiac trunk, superior/inferior mesenteric arteries, portal vein formation and portocaval anastomoses.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -968,6 +1034,12 @@
                 "title": "117. Bone marrow"
               }
             ]
+          },
+          {
+            "id": "anat-12-dissection-1",
+            "title": "Dissection / specimen practical — Day 12",
+            "guide": "Retroperitoneum: identify IVC and tributaries, kidneys/ureters, lumbar region, abdominal-pelvic lymph nodes, thymus and bone marrow locations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1061,6 +1133,12 @@
                 "title": "222. Regio anoperinealis and subperitoneal space in the female"
               }
             ]
+          },
+          {
+            "id": "anat-13-dissection-1",
+            "title": "Dissection / specimen practical — Day 13",
+            "guide": "Pelvis and perineum: identify pelvic inlet/outlet, internal iliac branches, pelvic fascia/spaces and male/female perineal compartments.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1138,6 +1216,12 @@
                 "title": "105. Common iliac artery. External iliac artery. Femoral artery"
               }
             ]
+          },
+          {
+            "id": "anat-14-dissection-1",
+            "title": "Dissection / specimen practical — Day 14",
+            "guide": "Hip and gluteal region: identify hip joint, gluteal muscles, greater/lesser sciatic foramina, piriformis, sciatic nerve and gluteal vessels.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1231,6 +1315,12 @@
                 "title": "234. Regio genus"
               }
             ]
+          },
+          {
+            "id": "anat-15-dissection-1",
+            "title": "Dissection / specimen practical — Day 15",
+            "guide": "Thigh: identify fascia lata/iliotibial tract, femoral triangle, adductor canal, anterior/posterior compartments, femoral vessels and sciatic nerve.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1308,6 +1398,12 @@
                 "title": "107. Popliteal artery. Arteries of the leg and foot"
               }
             ]
+          },
+          {
+            "id": "anat-16-dissection-1",
+            "title": "Dissection / specimen practical — Day 16",
+            "guide": "Leg and knee: identify knee ligaments/menisci, popliteal fossa, leg compartments, anterior tibial and fibular vessels/nerves.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1385,6 +1481,12 @@
                 "title": "45. Muscles and fascias of the foot"
               }
             ]
+          },
+          {
+            "id": "anat-17-dissection-1",
+            "title": "Dissection / specimen practical — Day 17",
+            "guide": "Posterior leg and foot: identify superficial/deep posterior compartments, tarsal tunnel, plantar layers, arches, tendons and plantar neurovascular bundles.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1462,6 +1564,12 @@
                 "title": "111. Superficial and deep veins of the extremities"
               }
             ]
+          },
+          {
+            "id": "anat-18-dissection-1",
+            "title": "Dissection / specimen practical — Day 18",
+            "guide": "Foot and lymphatics: identify dorsalis pedis, plantar arches, superficial/deep veins and lymph nodes of lower limb; run a mixed lower-limb pin set.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1539,6 +1647,12 @@
                 "title": "211. Thoracic wall"
               }
             ]
+          },
+          {
+            "id": "anat-19-dissection-1",
+            "title": "Dissection / specimen practical — Day 19",
+            "guide": "Thoracic wall: identify ribs/intercostal spaces, intercostal muscles, diaphragm, thoracic apertures and thoracic wall veins.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1616,6 +1730,12 @@
                 "title": "91. Pericardium. Pericardial cavity"
               }
             ]
+          },
+          {
+            "id": "anat-20-dissection-1",
+            "title": "Dissection / specimen practical — Day 20",
+            "guide": "Heart: identify heart in situ, chambers, surfaces, borders, valves, pericardium, transverse/oblique sinuses and great vessels.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1709,6 +1829,12 @@
                 "title": "108. System of the superior vena cava"
               }
             ]
+          },
+          {
+            "id": "anat-21-dissection-1",
+            "title": "Dissection / specimen practical — Day 21",
+            "guide": "Heart vessels: trace coronary arteries/veins, pulmonary trunk/arteries/veins, aortic arch and fetal circulation remnants.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1786,6 +1912,12 @@
                 "title": "30. Deep muscles of the neck"
               }
             ]
+          },
+          {
+            "id": "anat-22-dissection-1",
+            "title": "Dissection / specimen practical — Day 22",
+            "guide": "Mediastinum and neck: identify mediastinal divisions, trachea/oesophagus, neck fascia, superficial/deep neck muscles and cervical compartments.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1879,6 +2011,12 @@
                 "title": "208. Regio colli lateralis"
               }
             ]
+          },
+          {
+            "id": "anat-23-dissection-1",
+            "title": "Dissection / specimen practical — Day 23",
+            "guide": "Neck triangles: identify carotid sheath, subclavian artery, carotid branches, thyroid region, SCM and boundaries/contents of neck triangles.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -1956,6 +2094,12 @@
                 "title": "8. Lateral surface of the skull"
               }
             ]
+          },
+          {
+            "id": "anat-24-dissection-1",
+            "title": "Dissection / specimen practical — Day 24",
+            "guide": "Skull: identify calvaria, sutures, cranial fossae, foramina and structures passing through each; orient the skull in norma views.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2049,6 +2193,12 @@
                 "title": "201. Orbit – middle and lower floor"
               }
             ]
+          },
+          {
+            "id": "anat-25-dissection-1",
+            "title": "Dissection / specimen practical — Day 25",
+            "guide": "Orbit and nasal cavity: identify orbital walls/fissures/canals, nasal conchae/meatuses, paranasal sinus openings and cranial base fossae.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2142,6 +2292,12 @@
                 "title": "198. Regio fronto-parieto-occipitalis"
               }
             ]
+          },
+          {
+            "id": "anat-26-dissection-1",
+            "title": "Dissection / specimen practical — Day 26",
+            "guide": "Skull joints and face: identify atlanto-occipital/atlanto-axial and TM joints, facial-expression and mastication muscles, temporal region.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2235,6 +2391,12 @@
                 "title": "204. Regio buccalis, regio parotideomasseterica"
               }
             ]
+          },
+          {
+            "id": "anat-27-dissection-1",
+            "title": "Dissection / specimen practical — Day 27",
+            "guide": "Face and arteries: identify facial/parotid-masseteric/buccal regions, external carotid branches, maxillary artery and internal carotid course.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2312,6 +2474,12 @@
                 "title": "118. Lymphatic vessels and lymphatic nodes of the head and neck"
               }
             ]
+          },
+          {
+            "id": "anat-28-dissection-1",
+            "title": "Dissection / specimen practical — Day 28",
+            "guide": "Head and neck completion: identify nasal/oral regions, internal carotid, head/neck lymph nodes and drainage pathways; mixed head-neck pin round.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2501,6 +2669,12 @@
                 "title": "201. Orbit – middle and lower floor"
               }
             ]
+          },
+          {
+            "id": "anat-29-dissection-1",
+            "title": "Practical pin revision — Day 29",
+            "guide": "Pin drill: back, vertebral column, spinal canal and shoulder girdle; 20 timed pins.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2706,6 +2880,12 @@
                 "title": "204. Regio buccalis, regio parotideomasseterica"
               }
             ]
+          },
+          {
+            "id": "anat-30-dissection-1",
+            "title": "Practical pin revision — Day 30",
+            "guide": "Pin drill: axilla, arm, cubital fossa and forearm; trace nerves and arteries on specimen.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2895,6 +3075,12 @@
                 "title": "211. Thoracic wall"
               }
             ]
+          },
+          {
+            "id": "anat-31-dissection-1",
+            "title": "Practical pin revision — Day 31",
+            "guide": "Pin drill: forearm, hand, carpal tunnel, palmar arches and lymphatics.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3084,6 +3270,12 @@
                 "title": "213. Posterior mediastinum"
               }
             ]
+          },
+          {
+            "id": "anat-32-dissection-1",
+            "title": "Practical pin revision — Day 32",
+            "guide": "Pin drill: abdominal wall, inguinal canal, peritoneal spaces, spleen and retroperitoneum.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3304,6 +3496,12 @@
                 "title": "36. Proper muscles of the shoulder girdle"
               }
             ]
+          },
+          {
+            "id": "anat-33-dissection-1",
+            "title": "Practical pin revision — Day 33",
+            "guide": "Pin drill: pelvis, gluteal region, hip, thigh and femoral triangle.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3508,6 +3706,12 @@
                 "title": "227. Regio antebrachii anterior"
               }
             ]
+          },
+          {
+            "id": "anat-34-dissection-1",
+            "title": "Practical pin revision — Day 34",
+            "guide": "Pin drill: knee, leg compartments, ankle, foot and plantar layers.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3696,6 +3900,12 @@
                 "title": "117. Bone marrow"
               }
             ]
+          },
+          {
+            "id": "anat-35-dissection-1",
+            "title": "Practical pin revision — Day 35",
+            "guide": "Pin drill: thoracic wall, heart, pericardium, mediastinum and great vessels.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3948,6 +4158,12 @@
                 "title": "121. Lymphatic vessels and lymphatic nodes in the abdominal cavity and pelvis"
               }
             ]
+          },
+          {
+            "id": "anat-36-dissection-1",
+            "title": "Practical pin revision — Day 36",
+            "guide": "Pin drill: skull, orbit, face, neck triangles and cranial foramina.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4184,6 +4400,12 @@
                 "title": "234. Regio genus"
               }
             ]
+          },
+          {
+            "id": "anat-37-dissection-1",
+            "title": "Practical pin revision — Day 37",
+            "guide": "45-pin mock: back and upper limb; label structures, give relations and correct every miss.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4388,6 +4610,12 @@
                 "title": "120. Lymphatic vessels and lymphatic nodes of the lower extremity"
               }
             ]
+          },
+          {
+            "id": "anat-38-dissection-1",
+            "title": "Practical pin revision — Day 38",
+            "guide": "45-pin mock: pelvis and lower limb; include vessels, nerves, joints and compartments.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4656,6 +4884,12 @@
                 "title": "Recall red-list topics, missed pins and today's essay/viva errors."
               }
             ]
+          },
+          {
+            "id": "anat-39-dissection-1",
+            "title": "Practical pin revision — Day 39",
+            "guide": "45-pin mock: thorax and abdomen; include organs, peritoneum, vessels and lymphatics.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4700,6 +4934,12 @@
                 "title": "Recall red-list topics, missed pins and today's essay/viva errors."
               }
             ]
+          },
+          {
+            "id": "anat-40-dissection-1",
+            "title": "Practical pin revision — Day 40",
+            "guide": "45-pin mock: head and neck; include skull, orbit, brain and neck regions.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4744,6 +4984,12 @@
                 "title": "Recall red-list topics, missed pins and today's essay/viva errors."
               }
             ]
+          },
+          {
+            "id": "anat-41-dissection-1",
+            "title": "Practical pin revision — Day 41",
+            "guide": "Final mixed 45-pin mock; target 40+, review remaining red landmarks.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4875,6 +5121,18 @@
                 "title": "46. Oral cavity. Hard and soft palate"
               }
             ]
+          },
+          {
+            "id": "organs-1-slide-1",
+            "title": "Histology slides — Day 1",
+            "guide": "Identify: Lip HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-1-dissection-1",
+            "title": "Dissection / organ specimen — Day 1",
+            "guide": "Identify oral vestibule, oral cavity proper, hard/soft palate, palate muscles, vessels and nerves.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4919,6 +5177,18 @@
                 "title": "48. Isthmus faucium. Tonsils"
               }
             ]
+          },
+          {
+            "id": "organs-2-slide-1",
+            "title": "Histology slides — Day 2",
+            "guide": "Identify: Tongue HE; Palatine tonsil HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-2-dissection-1",
+            "title": "Dissection / organ specimen — Day 2",
+            "guide": "Identify tongue muscles and innervation, palatine arches, tonsillar crypts and tonsillar bed.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4948,6 +5218,18 @@
                 "title": "49. Principal salivary glands"
               }
             ]
+          },
+          {
+            "id": "organs-3-slide-1",
+            "title": "Histology slides — Day 3",
+            "guide": "Identify: Parotid HE; Submandibular HE; Sublingual HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-3-dissection-1",
+            "title": "Dissection / organ specimen — Day 3",
+            "guide": "Compare parotid, submandibular and sublingual glands; locate ducts and neurovascular relations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4993,6 +5275,18 @@
                 "title": "51. Oesophagus"
               }
             ]
+          },
+          {
+            "id": "organs-4-slide-1",
+            "title": "Histology slides — Day 4",
+            "guide": "Identify: Oesophagus HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-4-dissection-1",
+            "title": "Dissection / organ specimen — Day 4",
+            "guide": "Trace pharyngeal constrictors and oesophagus; identify its cervical, thoracic and abdominal course and constrictions.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5022,6 +5316,18 @@
                 "title": "52. Stomach"
               }
             ]
+          },
+          {
+            "id": "organs-5-slide-1",
+            "title": "Histology slides — Day 5",
+            "guide": "Identify: Stomach fundus HE; Stomach pylorus HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-5-dissection-1",
+            "title": "Dissection / organ specimen — Day 5",
+            "guide": "Open/inspect stomach regions; identify curvatures, surfaces, omenta, pylorus and vagal/neurovascular relations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5051,6 +5357,18 @@
                 "title": "53. Duodenum"
               }
             ]
+          },
+          {
+            "id": "organs-6-slide-1",
+            "title": "Histology slides — Day 6",
+            "guide": "Identify: Duodenum HE; Lymph node HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-6-dissection-1",
+            "title": "Dissection / organ specimen — Day 6",
+            "guide": "Identify duodenum parts, pancreatic relations, major/minor papillae and nearby lymph nodes.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5080,6 +5398,18 @@
                 "title": "54. Small intestine"
               }
             ]
+          },
+          {
+            "id": "organs-7-slide-1",
+            "title": "Histology slides — Day 7",
+            "guide": "Identify: Small intestine HE; Small intestine Mucicarmine. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-7-dissection-1",
+            "title": "Dissection / organ specimen — Day 7",
+            "guide": "Identify jejunum/ileum, mesentery, arterial arcades and intestinal wall landmarks.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5125,6 +5455,18 @@
                 "title": "56. Large intestine – rectum"
               }
             ]
+          },
+          {
+            "id": "organs-8-slide-1",
+            "title": "Histology slides — Day 8",
+            "guide": "Identify: Large intestine HE; Appendix HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-8-dissection-1",
+            "title": "Dissection / organ specimen — Day 8",
+            "guide": "Identify caecum, appendix, taeniae, haustra, colon segments and rectum transition.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5154,6 +5496,18 @@
                 "title": "57. Liver"
               }
             ]
+          },
+          {
+            "id": "organs-9-slide-1",
+            "title": "Histology slides — Day 9",
+            "guide": "Identify: Liver HE; Artery and vein HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-9-dissection-1",
+            "title": "Dissection / organ specimen — Day 9",
+            "guide": "Identify liver surfaces, porta hepatis, lobes, hepatic vessels and portal triad.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5183,6 +5537,18 @@
                 "title": "58. Intra-and extrahepatal biliary ducts. Gall bladder"
               }
             ]
+          },
+          {
+            "id": "organs-10-slide-1",
+            "title": "Histology slides — Day 10",
+            "guide": "Identify: Liver Azan; Liver Van Gieson; Gall bladder HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-10-dissection-1",
+            "title": "Dissection / organ specimen — Day 10",
+            "guide": "Trace hepatic ducts, common bile duct, gallbladder, cystic duct and biliary tree.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5228,6 +5594,18 @@
                 "title": "60. Peritoneum"
               }
             ]
+          },
+          {
+            "id": "organs-11-slide-1",
+            "title": "Histology slides — Day 11",
+            "guide": "Identify: Pancreas HE; Spleen HE; Spleen Azan. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-11-dissection-1",
+            "title": "Dissection / organ specimen — Day 11",
+            "guide": "Identify pancreas parts/ducts, spleen surfaces/ligaments and peritoneal relations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5273,6 +5651,18 @@
                 "title": "62. External nose. Nasal cavity. Paranasal sinuses"
               }
             ]
+          },
+          {
+            "id": "organs-12-slide-1",
+            "title": "Histology slides — Day 12",
+            "guide": "Identify: Lateral wall of nasal cavity HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-12-dissection-1",
+            "title": "Dissection / organ specimen — Day 12",
+            "guide": "Identify nasal cavity boundaries, conchae, meatuses, paranasal sinus openings and nasopharynx.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5318,6 +5708,18 @@
                 "title": "64. Larynx – skeletal and proper muscles. Laryngeal cavity"
               }
             ]
+          },
+          {
+            "id": "organs-13-slide-1",
+            "title": "Histology slides — Day 13",
+            "guide": "Identify: Epiglottis HE; Larynx HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-13-dissection-1",
+            "title": "Dissection / organ specimen — Day 13",
+            "guide": "Identify laryngeal cartilages, intrinsic/extrinsic muscles, cavity and epiglottis.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5347,6 +5749,18 @@
                 "title": "65. Trachea. Bronchi"
               }
             ]
+          },
+          {
+            "id": "organs-14-slide-1",
+            "title": "Histology slides — Day 14",
+            "guide": "Identify: Trachea HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-14-dissection-1",
+            "title": "Dissection / organ specimen — Day 14",
+            "guide": "Identify tracheal rings, wall layers, bifurcation, main bronchi and relations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5376,6 +5790,18 @@
                 "title": "66. Lungs"
               }
             ]
+          },
+          {
+            "id": "organs-15-slide-1",
+            "title": "Histology slides — Day 15",
+            "guide": "Identify: Lung HE; Lung Azan. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-15-dissection-1",
+            "title": "Dissection / organ specimen — Day 15",
+            "guide": "Identify lung lobes, fissures, hilum/root, bronchopulmonary segments and pleural reflections.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5405,6 +5831,18 @@
                 "title": "67. Pleura. Pleural cavity"
               }
             ]
+          },
+          {
+            "id": "organs-16-slide-1",
+            "title": "Histology slides — Day 16",
+            "guide": "Identify: Fetal lung HE; Fetal lung Azan; Thymus HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-16-dissection-1",
+            "title": "Dissection / organ specimen — Day 16",
+            "guide": "Identify pleura, pleural recesses, thymus and fetal lung gross landmarks.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5466,6 +5904,18 @@
                 "title": "67. Pleura. Pleural cavity"
               }
             ]
+          },
+          {
+            "id": "organs-17-slide-1",
+            "title": "Histology slides — Day 17",
+            "guide": "Identify: Heart HE; Impulse conducting tissue HE; Aorta HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-17-dissection-1",
+            "title": "Dissection / organ specimen — Day 17",
+            "guide": "Identify heart chambers, valves, coronary vessels, conducting system landmarks and aorta.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5511,6 +5961,18 @@
                 "title": "69. Kidney"
               }
             ]
+          },
+          {
+            "id": "organs-18-slide-1",
+            "title": "Histology slides — Day 18",
+            "guide": "Identify: Kidney HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-18-dissection-1",
+            "title": "Dissection / organ specimen — Day 18",
+            "guide": "Identify kidney coverings, hilum, cortex/medulla, pyramids, calyces and renal pelvis.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5540,6 +6002,18 @@
                 "title": "70. Renal pelvis. Ureter. Urinary bladder"
               }
             ]
+          },
+          {
+            "id": "organs-19-slide-1",
+            "title": "Histology slides — Day 19",
+            "guide": "Identify: Ureter HE; Urinary bladder HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-19-dissection-1",
+            "title": "Dissection / organ specimen — Day 19",
+            "guide": "Trace ureter course and constrictions; identify bladder surfaces, trigone and relations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5585,6 +6059,18 @@
                 "title": "76. Penis. Scrotum"
               }
             ]
+          },
+          {
+            "id": "organs-20-slide-1",
+            "title": "Histology slides — Day 20",
+            "guide": "Identify: Penis HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-20-dissection-1",
+            "title": "Dissection / organ specimen — Day 20",
+            "guide": "Identify male urethra sections, penis erectile bodies, coverings and scrotal contents.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5630,6 +6116,18 @@
                 "title": "73. Testis"
               }
             ]
+          },
+          {
+            "id": "organs-21-slide-1",
+            "title": "Histology slides — Day 21",
+            "guide": "Identify: Testis HE; Testis Azan. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-21-dissection-1",
+            "title": "Dissection / organ specimen — Day 21",
+            "guide": "Identify testis coverings, lobules, epididymis and spermatic cord components.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5675,6 +6173,18 @@
                 "title": "75. Seminal vesicles. Prostate. Bulbo-urethral gland"
               }
             ]
+          },
+          {
+            "id": "organs-22-slide-1",
+            "title": "Histology slides — Day 22",
+            "guide": "Identify: Ductus deferens HE; Prostate HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-22-dissection-1",
+            "title": "Dissection / organ specimen — Day 22",
+            "guide": "Trace ductus deferens, seminal vesicles, prostate zones and ejaculatory ducts.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5720,6 +6230,18 @@
                 "title": "78. Uterine tube"
               }
             ]
+          },
+          {
+            "id": "organs-23-slide-1",
+            "title": "Histology slides — Day 23",
+            "guide": "Identify: Ovary HE; Ovary Azan; Uterine tube HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-23-dissection-1",
+            "title": "Dissection / organ specimen — Day 23",
+            "guide": "Identify ovary, ovarian ligaments, uterine tube parts and broad ligament.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5765,6 +6287,18 @@
                 "title": "80. Vagina. External female genitals"
               }
             ]
+          },
+          {
+            "id": "organs-24-slide-1",
+            "title": "Histology slides — Day 24",
+            "guide": "Identify: Uterus HE; Vagina HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-24-dissection-1",
+            "title": "Dissection / organ specimen — Day 24",
+            "guide": "Identify uterus parts/positions, supports, uterine vessels, vagina and pelvic relations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5810,6 +6344,18 @@
                 "title": "82. Mammary gland"
               }
             ]
+          },
+          {
+            "id": "organs-25-slide-1",
+            "title": "Histology slides — Day 25",
+            "guide": "Identify: Mammary gland HE; Mammary gland lactating and non-lactating HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-25-dissection-1",
+            "title": "Dissection / organ specimen — Day 25",
+            "guide": "Identify perineal compartments, pelvic floor, breast lobes, ducts and axillary tail.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5855,6 +6401,18 @@
                 "title": "84. Epiphysis"
               }
             ]
+          },
+          {
+            "id": "organs-26-slide-1",
+            "title": "Histology slides — Day 26",
+            "guide": "Identify: Hypophysis HE; Pineal gland HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-26-dissection-1",
+            "title": "Dissection / organ specimen — Day 26",
+            "guide": "Identify pituitary location/relations, hypophyseal stalk and pineal gland position.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5884,6 +6442,18 @@
                 "title": "85. Thyroid gland, parathyroid glands"
               }
             ]
+          },
+          {
+            "id": "organs-27-slide-1",
+            "title": "Histology slides — Day 27",
+            "guide": "Identify: Thyroid gland HE. For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-27-dissection-1",
+            "title": "Dissection / organ specimen — Day 27",
+            "guide": "Identify thyroid/parathyroid location, capsules, vessels and recurrent laryngeal nerve relation.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -5929,6 +6499,18 @@
                 "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system"
               }
             ]
+          },
+          {
+            "id": "organs-28-slide-1",
+            "title": "Histology slides — Day 28",
+            "guide": "Identify: Suprarenal HE; Suprarenal Azan; Pancreas PAF (alpha and beta cells). For each: stain, low-power pattern, high-power landmarks, key differential clue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-28-dissection-1",
+            "title": "Dissection / organ specimen — Day 28",
+            "guide": "Identify suprarenal gland position, pancreas endocrine region and major endocrine organ relations.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6038,6 +6620,18 @@
                 "title": "51. Oesophagus"
               }
             ]
+          },
+          {
+            "id": "organs-29-slide-1",
+            "title": "Histology slide revision — Day 29",
+            "guide": "Slides: Lip, Tongue, Palatine tonsil, Parotid, Submandibular, Sublingual, Oesophagus.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-29-dissection-1",
+            "title": "Organ specimen / pin revision — Day 29",
+            "guide": "Pin/organ drill: oral cavity, palate, tongue and salivary gland landmarks.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6131,6 +6725,18 @@
                 "title": "56. Large intestine – rectum"
               }
             ]
+          },
+          {
+            "id": "organs-30-slide-1",
+            "title": "Histology slide revision — Day 30",
+            "guide": "Slides: Fundus, Pylorus, Duodenum, Lymph node, Small intestine HE/Mucicarmine, Large intestine, Appendix.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-30-dissection-1",
+            "title": "Organ specimen / pin revision — Day 30",
+            "guide": "Pin/organ drill: oesophagus, stomach, duodenum, intestines and mesenteric vessels.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6208,6 +6814,18 @@
                 "title": "60. Peritoneum"
               }
             ]
+          },
+          {
+            "id": "organs-31-slide-1",
+            "title": "Histology slide revision — Day 31",
+            "guide": "Slides: Liver HE/Azan/Van Gieson, Gall bladder, Pancreas HE, Spleen HE/Azan, Artery and vein.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-31-dissection-1",
+            "title": "Organ specimen / pin revision — Day 31",
+            "guide": "Pin/organ drill: liver, biliary tree, pancreas, spleen and portal structures.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6333,6 +6951,18 @@
                 "title": "67. Pleura. Pleural cavity"
               }
             ]
+          },
+          {
+            "id": "organs-32-slide-1",
+            "title": "Histology slide revision — Day 32",
+            "guide": "Slides: Nasal wall, Epiglottis, Larynx, Trachea, Lung HE/Azan, Fetal lung HE/Azan, Thymus.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-32-dissection-1",
+            "title": "Organ specimen / pin revision — Day 32",
+            "guide": "Pin/organ drill: nose, larynx, trachea, lungs, pleura and thymus.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6457,6 +7087,18 @@
                 "title": "74. Epididymis. Seminal duct. Spermatic cord"
               }
             ]
+          },
+          {
+            "id": "organs-33-slide-1",
+            "title": "Histology slide revision — Day 33",
+            "guide": "Slides: Heart, Conducting tissue, Aorta, Kidney, Ureter, Bladder, Penis, Testis HE/Azan, Ductus deferens.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-33-dissection-1",
+            "title": "Organ specimen / pin revision — Day 33",
+            "guide": "Pin/organ drill: heart, conducting tissue, aorta, kidney and urinary tract.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6597,6 +7239,18 @@
                 "title": "82. Mammary gland"
               }
             ]
+          },
+          {
+            "id": "organs-34-slide-1",
+            "title": "Histology slide revision — Day 34",
+            "guide": "Slides: Prostate, Ovary HE/Azan, Uterine tube, Uterus, Vagina, Mammary gland and lactating/non-lactating mammary.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-34-dissection-1",
+            "title": "Organ specimen / pin revision — Day 34",
+            "guide": "Pin/organ drill: male/female reproductive organs, perineum and breast.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6689,6 +7343,18 @@
                 "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system"
               }
             ]
+          },
+          {
+            "id": "organs-35-slide-1",
+            "title": "Histology slide revision — Day 35",
+            "guide": "Slides: Hypophysis, Pineal, Thyroid, Suprarenal HE/Azan, Pancreas PAF.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-35-dissection-1",
+            "title": "Organ specimen / pin revision — Day 35",
+            "guide": "Pin/organ drill: pituitary, pineal, thyroid, parathyroid, suprarenal and endocrine pancreas.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6829,6 +7495,18 @@
                 "title": "87. Endocrine pancreas. Gastro-entero-pancreatic system"
               }
             ]
+          },
+          {
+            "id": "organs-36-slide-1",
+            "title": "Histology slide revision — Day 36",
+            "guide": "Mixed slides: Parotid, submandibular, sublingual, fundus, pylorus, pancreas, nasal wall, mammary, thyroid, thymus.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-36-dissection-1",
+            "title": "Organ specimen / pin revision — Day 36",
+            "guide": "Mixed organ landmarks: digestive, respiratory, urinary, reproductive and endocrine systems.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -6985,6 +7663,18 @@
                 "title": "81. Perineum. Muscles and fascias"
               }
             ]
+          },
+          {
+            "id": "organs-37-slide-1",
+            "title": "Histology slide revision — Day 37",
+            "guide": "Mixed slides: Lip, tongue, oesophagus, epiglottis, larynx, trachea, vagina, aorta, artery and vein.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-37-dissection-1",
+            "title": "Organ specimen / pin revision — Day 37",
+            "guide": "Mock: 4 random slides with stain/identification/features; 20 organ landmarks.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -7125,6 +7815,18 @@
                 "title": "79. Uterus"
               }
             ]
+          },
+          {
+            "id": "organs-38-slide-1",
+            "title": "Histology slide revision — Day 38",
+            "guide": "Mixed slides: Duodenum, small intestine, mucicarmine, large intestine, appendix, ureter, bladder, uterine tube, uterus, heart, conducting tissue.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-38-dissection-1",
+            "title": "Organ specimen / pin revision — Day 38",
+            "guide": "Mock: 4 different random slides; 20 organ landmarks; repair errors.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -7265,6 +7967,18 @@
                 "title": "69. Kidney"
               }
             ]
+          },
+          {
+            "id": "organs-39-slide-1",
+            "title": "Histology slide revision — Day 39",
+            "guide": "Mixed slides: Tonsil, lymph node, liver stains, gall bladder, spleen, lung, fetal lung and kidney.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-39-dissection-1",
+            "title": "Organ specimen / pin revision — Day 39",
+            "guide": "Final consolidation: rapid identification of all 56 slides and weakest organ landmarks.",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -7421,6 +8135,17 @@
                 "title": "86. Suprarenal gland. Paraganglia"
               }
             ]
+          },
+          {
+            "id": "organs-40-slide-1",
+            "title": "Histology slide revision — Day 40",
+            "guide": "Mixed slides: Testis, ductus deferens, prostate, penis, ovary, hypophysis, pineal and suprarenal.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-40-dissection-1",
+            "title": "Organ specimen / pin revision — Day 40",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -7673,6 +8398,17 @@
                 "title": "Recall"
               }
             ]
+          },
+          {
+            "id": "organs-41-slide-2",
+            "title": "Histology slide revision — Day 41",
+            "guide": "Final consolidation: identify all 56 slides, stain, organ, diagnostic landmarks and common look-alikes.",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-41-dissection-1",
+            "title": "Organ specimen / pin revision — Day 41",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -7893,6 +8629,16 @@
                 "title": "Recall"
               }
             ]
+          },
+          {
+            "id": "organs-42-slide-2",
+            "title": "Histology slide revision — Day 42",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-42-dissection-1",
+            "title": "Organ specimen / pin revision — Day 42",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -8097,6 +8843,16 @@
                 "title": "Recall"
               }
             ]
+          },
+          {
+            "id": "organs-43-slide-2",
+            "title": "Histology slide revision — Day 43",
+            "kind": "slide"
+          },
+          {
+            "id": "organs-43-dissection-1",
+            "title": "Organ specimen / pin revision — Day 43",
+            "kind": "dissection"
           }
         ],
         "brief": [
@@ -8156,6 +8912,12 @@
                 "title": "123. Spinal cord - form, position, envelopes and blood supply"
               }
             ]
+          },
+          {
+            "id": "neuro-1-practical-1",
+            "title": "Neuroanatomy practical — Day 1",
+            "guide": "Orient whole brain and spinal cord; identify spinal cord specimen, superior/inferior ends, enlargements, conus, cauda equina and meninges.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8217,6 +8979,12 @@
                 "title": "150. Circulation of the cerebro-spinal fluid. Cerebral cisternae"
               }
             ]
+          },
+          {
+            "id": "neuro-2-practical-1",
+            "title": "Neuroanatomy practical — Day 2",
+            "guide": "Skull fossae and foramina; dural folds, venous sinuses and meninges specimen; trace CSF pathway and cisterns.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8262,6 +9030,12 @@
                 "title": "151. Blood supply of the brain - cerebral and cerebellar arteries"
               }
             ]
+          },
+          {
+            "id": "neuro-3-practical-1",
+            "title": "Neuroanatomy practical — Day 3",
+            "guide": "Identify cerebral hemispheres, lobes, sulci/gyri, insula, circle of Willis and cranial nerve attachments on cerebrum specimen.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8323,6 +9097,12 @@
                 "title": "153. Spinal nerves - formation. Spinal ganglia"
               }
             ]
+          },
+          {
+            "id": "neuro-4-practical-1",
+            "title": "Neuroanatomy practical — Day 4",
+            "guide": "Spinal cord cross-section: grey horns, white funiculi, roots and spinal ganglion; slides: spinal cord HE/AgNO3, spinal ganglion HE/AgNO3.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8384,6 +9164,12 @@
                 "title": "194. Skin - structure. Hairs and nails"
               }
             ]
+          },
+          {
+            "id": "neuro-5-practical-1",
+            "title": "Neuroanatomy practical — Day 5",
+            "guide": "Trace dorsal rami and cutaneous territories; identify skin receptors, hair/nails; slides: peripheral nerve OsO4/Azan and skin with Vater-Pacini corpuscle HE.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8445,6 +9231,12 @@
                 "title": "146. System for deep sensation (proprioreception)"
               }
             ]
+          },
+          {
+            "id": "neuro-6-practical-1",
+            "title": "Neuroanatomy practical — Day 6",
+            "guide": "Draw touch/pressure, pain/temperature and proprioception pathways on spinal cord cross-sections; mark decussations.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8506,6 +9298,12 @@
                 "title": "160. Axillary nerve. Musculocutaneous nerve"
               }
             ]
+          },
+          {
+            "id": "neuro-7-practical-1",
+            "title": "Neuroanatomy practical — Day 7",
+            "guide": "Draw cervical and brachial plexuses; trace axillary and musculocutaneous nerves to supplied muscles/skin.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8583,6 +9381,12 @@
                 "title": "161. Review of the skin and muscles innervation of the upper extremity"
               }
             ]
+          },
+          {
+            "id": "neuro-8-practical-1",
+            "title": "Neuroanatomy practical — Day 8",
+            "guide": "Map upper-limb dermatomes and peripheral nerve territories; identify ulnar, median and radial nerve courses and lesions.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8628,6 +9432,12 @@
                 "title": "127. Pons"
               }
             ]
+          },
+          {
+            "id": "neuro-9-practical-1",
+            "title": "Neuroanatomy practical — Day 9",
+            "guide": "Identify medulla and pons external landmarks, cranial nerve exits and representative cross-sections.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8673,6 +9483,12 @@
                 "title": "131. Midbrain"
               }
             ]
+          },
+          {
+            "id": "neuro-10-practical-1",
+            "title": "Neuroanatomy practical — Day 10",
+            "guide": "Identify fourth ventricle floor, midbrain sections and CN III/IV exits.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8734,6 +9550,12 @@
                 "title": "169. Ophthalmic nerve"
               }
             ]
+          },
+          {
+            "id": "neuro-11-practical-1",
+            "title": "Neuroanatomy practical — Day 11",
+            "guide": "Identify cranial nerve brainstem exits, superior orbital fissure and trigeminal ganglion/cavum trigeminale.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8811,6 +9633,12 @@
                 "title": "172. Facial nerve"
               }
             ]
+          },
+          {
+            "id": "neuro-12-practical-1",
+            "title": "Neuroanatomy practical — Day 12",
+            "guide": "Identify foramina rotundum/ovale, internal acoustic meatus and stylomastoid foramen; trace V2, V3 and VII.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8856,6 +9684,12 @@
                 "title": "129. Cerebellum - fiber system and nuclei"
               }
             ]
+          },
+          {
+            "id": "neuro-13-practical-1",
+            "title": "Neuroanatomy practical — Day 13",
+            "guide": "Cerebellum surface, vermis, hemispheres, peduncles and sections; slides: cerebellum HE and AgNO3.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8917,6 +9751,12 @@
                 "title": "134. Third ventricle"
               }
             ]
+          },
+          {
+            "id": "neuro-14-practical-1",
+            "title": "Neuroanatomy practical — Day 14",
+            "guide": "Median brain section: thalamus, hypothalamus, epithalamus, subthalamus and walls of third ventricle.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -8978,6 +9818,12 @@
                 "title": "138. Systems of fibres in the white matter of the telencephalon. Internal capsule"
               }
             ]
+          },
+          {
+            "id": "neuro-15-practical-1",
+            "title": "Neuroanatomy practical — Day 15",
+            "guide": "Lateral ventricle horns, choroid plexus, basal nuclei and internal capsule on horizontal sections; demonstrate fibre dissection.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9039,6 +9885,12 @@
                 "title": "137. Telencephalon. Localization of the functions. Cerebral asymmetry"
               }
             ]
+          },
+          {
+            "id": "neuro-16-practical-1",
+            "title": "Neuroanatomy practical — Day 16",
+            "guide": "Identify corpus callosum, commissures, fornix and functional cortical areas; slides: cerebrum HE, AgNO3 and gold sublimate.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9084,6 +9936,12 @@
                 "title": "148. Efferent motor systems. Extrapyramidal system"
               }
             ]
+          },
+          {
+            "id": "neuro-17-practical-1",
+            "title": "Neuroanatomy practical — Day 17",
+            "guide": "Trace pyramidal and extrapyramidal motor pathways through brain and spinal cord sections.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9129,6 +9987,12 @@
                 "title": "140. Rhinencephalon. Limbic system"
               }
             ]
+          },
+          {
+            "id": "neuro-18-practical-1",
+            "title": "Neuroanatomy practical — Day 18",
+            "guide": "Identify olfactory structures, hippocampus, parahippocampal gyrus, limbic lobe and Papez circuit.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9190,6 +10054,12 @@
                 "title": "164. Sacral plexus. Sciatic nerve. Tibial nerve"
               }
             ]
+          },
+          {
+            "id": "neuro-19-practical-1",
+            "title": "Neuroanatomy practical — Day 19",
+            "guide": "Draw intercostal nerves, lumbar plexus and sacral plexus; trace sciatic and tibial nerves.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9251,6 +10121,12 @@
                 "title": "191. External ear. Middle ear"
               }
             ]
+          },
+          {
+            "id": "neuro-20-practical-1",
+            "title": "Neuroanatomy practical — Day 20",
+            "guide": "Map lower-limb dermatomes/peripheral nerves; identify external/middle ear and temporal bone model.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9296,6 +10172,12 @@
                 "title": "193. Internal ear - membranaceous labyrinth"
               }
             ]
+          },
+          {
+            "id": "neuro-21-practical-1",
+            "title": "Neuroanatomy practical — Day 21",
+            "guide": "Identify osseous labyrinth and semicircular canals on model/diagram.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9341,6 +10223,12 @@
                 "title": "174. Vestibular portion of the VIII nerve. Vestibular pathway"
               }
             ]
+          },
+          {
+            "id": "neuro-22-practical-1",
+            "title": "Neuroanatomy practical — Day 22",
+            "guide": "Draw auditory and vestibular pathways; identify internal acoustic meatus and brainstem relay sites.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9402,6 +10290,12 @@
                 "title": "187. Middle tunic of the eyeball"
               }
             ]
+          },
+          {
+            "id": "neuro-23-practical-1",
+            "title": "Neuroanatomy practical — Day 23",
+            "guide": "Eye model/dissection: tunics, chambers, optic nerve and orbit; slide: eye HE.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9463,6 +10357,12 @@
                 "title": "190. Subsidiary organs of the eye. Blood supply of the eye"
               }
             ]
+          },
+          {
+            "id": "neuro-24-practical-1",
+            "title": "Neuroanatomy practical — Day 24",
+            "guide": "Eye slide: retina layers; trace optic pathway and identify orbit contents.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9508,6 +10408,12 @@
                 "title": "175. Glossopharyngeal nerve"
               }
             ]
+          },
+          {
+            "id": "neuro-25-practical-1",
+            "title": "Neuroanatomy practical — Day 25",
+            "guide": "Map tongue taste/sensation and CN IX; identify jugular foramen and its contents.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9553,6 +10459,12 @@
                 "title": "177. Accessory nerve. Hypoglossal nerve"
               }
             ]
+          },
+          {
+            "id": "neuro-26-practical-1",
+            "title": "Neuroanatomy practical — Day 26",
+            "guide": "Identify vagus, accessory and hypoglossal nerve exits; jugular foramen and hypoglossal canal.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9614,6 +10526,12 @@
                 "title": "180. Parasympathetic part of the autonomic nervous system"
               }
             ]
+          },
+          {
+            "id": "neuro-27-practical-1",
+            "title": "Neuroanatomy practical — Day 27",
+            "guide": "Draw sympathetic and parasympathetic outflows, ganglia and target pathways.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9659,6 +10577,12 @@
                 "title": "182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities"
               }
             ]
+          },
+          {
+            "id": "neuro-28-practical-1",
+            "title": "Neuroanatomy practical — Day 28",
+            "guide": "Map autonomic plexuses and ganglia in head/neck, thorax and abdomen.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9800,6 +10724,12 @@
                 "title": "153. Spinal nerves - formation. Spinal ganglia"
               }
             ]
+          },
+          {
+            "id": "neuro-29-practical-1",
+            "title": "Neuro practical revision — Day 29",
+            "guide": "Pin test: skull, meninges, cord and ganglion; slides: spinal cord and ganglion.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -9941,6 +10871,12 @@
                 "title": "129. Cerebellum - fiber system and nuclei"
               }
             ]
+          },
+          {
+            "id": "neuro-30-practical-1",
+            "title": "Neuro practical revision — Day 30",
+            "guide": "Pin test: gyri, cerebral arteries, brainstem and cerebellum; slide: cerebellum.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -10114,6 +11050,12 @@
                 "title": "142. Lateral ventricle"
               }
             ]
+          },
+          {
+            "id": "neuro-31-practical-1",
+            "title": "Neuro practical revision — Day 31",
+            "guide": "Pin test: ventricles, brain sections and limbic lobe; slide: cerebrum.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -10254,6 +11196,12 @@
                 "title": "195. Skin receptors of the common sensation"
               }
             ]
+          },
+          {
+            "id": "neuro-32-practical-1",
+            "title": "Neuro practical revision — Day 32",
+            "guide": "Draw all sensory and motor pathways; slides: skin and peripheral nerve.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -10394,6 +11342,12 @@
                 "title": "161. Review of the skin and muscles innervation of the upper extremity"
               }
             ]
+          },
+          {
+            "id": "neuro-33-practical-1",
+            "title": "Neuro practical revision — Day 33",
+            "guide": "Draw brachial plexus and identify all upper-limb nerve courses.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -10566,6 +11520,12 @@
                 "title": "182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities"
               }
             ]
+          },
+          {
+            "id": "neuro-34-practical-1",
+            "title": "Neuro practical revision — Day 34",
+            "guide": "Draw lumbosacral plexus and autonomic outflows; map lower-limb nerves.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -10754,6 +11714,12 @@
                 "title": "177. Accessory nerve. Hypoglossal nerve"
               }
             ]
+          },
+          {
+            "id": "neuro-35-practical-1",
+            "title": "Neuro practical revision — Day 35",
+            "guide": "Pin test: cranial nerve exits and skull foramina.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -10942,6 +11908,12 @@
                 "title": "193. Internal ear - membranaceous labyrinth"
               }
             ]
+          },
+          {
+            "id": "neuro-36-practical-1",
+            "title": "Neuro practical revision — Day 36",
+            "guide": "Pin test: eye and ear models; slide: eye.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -11210,6 +12182,12 @@
                 "title": "161. Review of the skin and muscles innervation of the upper extremity"
               }
             ]
+          },
+          {
+            "id": "neuro-37-practical-1",
+            "title": "Neuro practical revision — Day 37",
+            "guide": "Mixed neuro pin mock: cord, brainstem, cerebellum, forebrain and cranial nerves.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -11430,6 +12408,12 @@
                 "title": "172. Facial nerve"
               }
             ]
+          },
+          {
+            "id": "neuro-38-practical-1",
+            "title": "Neuro practical revision — Day 38",
+            "guide": "Mixed neuro practical mock: pathways, plexuses, special senses and autonomics.",
+            "kind": "practical"
           }
         ],
         "brief": [
@@ -11650,6 +12634,12 @@
                 "title": "183. Organ of olfaction. Olfactory pathway"
               }
             ]
+          },
+          {
+            "id": "neuro-39-practical-1",
+            "title": "Neuro practical revision — Day 39",
+            "guide": "Final practical consolidation: weakest landmarks, slides and pathway diagrams.",
+            "kind": "practical"
           }
         ],
         "brief": [

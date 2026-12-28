@@ -4398,9 +4398,266 @@
         ]
       },
       {
-        "title": "DAY 39",
+        "title": "DAY 39: UPPER LIMB, DISTAL",
         "load": "Standard",
-        "tasks": [],
+        "tasks": [
+          {
+            "title": "25. Muscles of facial expression",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "25",
+            "id": "anat-39-1",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "25",
+                "title": "25. Muscles of facial expression"
+              }
+            ]
+          },
+          {
+            "title": "199. Face – topographo-anatomical specificities",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "199",
+            "id": "anat-39-2",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "199",
+                "title": "199. Face – topographo-anatomical specificities"
+              }
+            ]
+          },
+          {
+            "title": "202. Regio infraorbitalis, regio zygomatica",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "202",
+            "id": "anat-39-3",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "202",
+                "title": "202. Regio infraorbitalis, regio zygomatica"
+              }
+            ]
+          },
+          {
+            "title": "203. Regio nasalis, regio oralis",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "203",
+            "id": "anat-39-4",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "203",
+                "title": "203. Regio nasalis, regio oralis"
+              }
+            ]
+          },
+          {
+            "title": "29. Superficialis muscles of the neck. Neck fascia",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "29",
+            "id": "anat-39-5",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "29",
+                "title": "29. Superficialis muscles of the neck. Neck fascia"
+              }
+            ]
+          },
+          {
+            "title": "205. Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "205",
+            "id": "anat-39-6",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "205",
+                "title": "205. Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare"
+              }
+            ]
+          },
+          {
+            "title": "206. Regio sternocleidomastoidea",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "206",
+            "id": "anat-39-7",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "206",
+                "title": "206. Regio sternocleidomastoidea"
+              }
+            ]
+          },
+          {
+            "title": "96. External carotid artery",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "96",
+            "id": "anat-39-8",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "96",
+                "title": "96. External carotid artery"
+              }
+            ]
+          },
+          {
+            "title": "207. Trigonum caroticum",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "207",
+            "id": "anat-39-9",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "207",
+                "title": "207. Trigonum caroticum"
+              }
+            ]
+          },
+          {
+            "title": "118. Lymphatic vessels and lymphatic nodes of the head and neck",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "118",
+            "id": "anat-39-10",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "118",
+                "title": "118. Lymphatic vessels and lymphatic nodes of the head and neck"
+              }
+            ]
+          },
+          {
+            "title": "30. Deep muscles of the neck",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "30",
+            "id": "anat-39-11",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "30",
+                "title": "30. Deep muscles of the neck"
+              }
+            ]
+          },
+          {
+            "title": "99. Subclavian artery",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "99",
+            "id": "anat-39-12",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "99",
+                "title": "99. Subclavian artery"
+              }
+            ]
+          },
+          {
+            "title": "208. Regio colli lateralis",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "208",
+            "id": "anat-39-13",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "208",
+                "title": "208. Regio colli lateralis"
+              }
+            ]
+          },
+          {
+            "title": "Essay recall: topic 208",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "exam",
+            "ref": "ESSAY-39",
+            "id": "anat-39-14",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "ESSAY-39",
+                "title": "Essay recall: topic 208"
+              }
+            ]
+          },
+          {
+            "title": "Practical pin recall: face, neck",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "practical",
+            "ref": "PINS-39",
+            "id": "anat-39-15",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "PINS-39",
+                "title": "Practical pin recall: face, neck"
+              }
+            ]
+          },
+          {
+            "title": "Recall red-list topics, missed pins and today's essay/viva errors.",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "RECALL-39",
+            "id": "anat-39-16",
+            "sourceRefs": [
+              "anat-source-day-39"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-39",
+                "title": "Recall red-list topics, missed pins and today's essay/viva errors."
+              }
+            ]
+          }
+        ],
         "brief": [
           [
             "Source plan",
@@ -4409,9 +4666,42 @@
         ]
       },
       {
-        "title": "DAY 40",
+        "title": "DAY 40: HEART AND THORAX",
         "load": "Standard",
-        "tasks": [],
+        "tasks": [
+          {
+            "title": "1) Theory: red topics from Days 31-33",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "exam",
+            "ref": "MOCK-40",
+            "id": "anat-40-1",
+            "sourceRefs": [
+              "anat-source-day-40"
+            ],
+            "members": [
+              {
+                "ref": "MOCK-40",
+                "title": "1) Theory: red topics from Days 31-33"
+              }
+            ]
+          },
+          {
+            "title": "Recall red-list topics, missed pins and today's essay/viva errors.",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "RECALL-40",
+            "id": "anat-40-2",
+            "sourceRefs": [
+              "anat-source-day-40"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-40",
+                "title": "Recall red-list topics, missed pins and today's essay/viva errors."
+              }
+            ]
+          }
+        ],
         "brief": [
           [
             "Source plan",
@@ -4420,9 +4710,42 @@
         ]
       },
       {
-        "title": "DAY 41",
+        "title": "DAY 41: ABDOMEN AND PELVIS",
         "load": "Standard",
-        "tasks": [],
+        "tasks": [
+          {
+            "title": "1) Draw 6 random limb topics and answer aloud",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "exam",
+            "ref": "MOCK-41",
+            "id": "anat-41-1",
+            "sourceRefs": [
+              "anat-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "MOCK-41",
+                "title": "1) Draw 6 random limb topics and answer aloud"
+              }
+            ]
+          },
+          {
+            "title": "Recall red-list topics, missed pins and today's essay/viva errors.",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "RECALL-41",
+            "id": "anat-41-2",
+            "sourceRefs": [
+              "anat-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-41",
+                "title": "Recall red-list topics, missed pins and today's essay/viva errors."
+              }
+            ]
+          }
+        ],
         "brief": [
           [
             "Source plan",
@@ -4431,9 +4754,42 @@
         ]
       },
       {
-        "title": "DAY 42",
+        "title": "DAY 42: HIP, THIGH, KNEE, plus MINI",
         "load": "Standard",
-        "tasks": [],
+        "tasks": [
+          {
+            "title": "1) Theory: red topics from Days 34-36",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "exam",
+            "ref": "MOCK-42",
+            "id": "anat-42-1",
+            "sourceRefs": [
+              "anat-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "MOCK-42",
+                "title": "1) Theory: red topics from Days 34-36"
+              }
+            ]
+          },
+          {
+            "title": "Recall red-list topics, missed pins and today's essay/viva errors.",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "RECALL-42",
+            "id": "anat-42-2",
+            "sourceRefs": [
+              "anat-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-42",
+                "title": "Recall red-list topics, missed pins and today's essay/viva errors."
+              }
+            ]
+          }
+        ],
         "brief": [
           [
             "Source plan",
@@ -4442,9 +4798,42 @@
         ]
       },
       {
-        "title": "DAY 43",
+        "title": "DAY 43: LEG AND FOOT",
         "load": "Standard",
-        "tasks": [],
+        "tasks": [
+          {
+            "title": "1) Draw 6 random head and neck topics, plus red topics from Days 37-39",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "exam",
+            "ref": "MOCK-43",
+            "id": "anat-43-1",
+            "sourceRefs": [
+              "anat-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "MOCK-43",
+                "title": "1) Draw 6 random head and neck topics, plus red topics from Days 37-39"
+              }
+            ]
+          },
+          {
+            "title": "Recall red-list topics, missed pins and today's essay/viva errors.",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "RECALL-43",
+            "id": "anat-43-2",
+            "sourceRefs": [
+              "anat-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-43",
+                "title": "Recall red-list topics, missed pins and today's essay/viva errors."
+              }
+            ]
+          }
+        ],
         "brief": [
           [
             "Source plan",
@@ -7042,25 +7431,680 @@
         ]
       },
       {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
+        "title": "DAY 41. Digestive system full consolidation",
+        "load": "Standard",
+        "tasks": [
+          {
+            "title": "RED-LIST 46. Oral cavity. Hard and soft palate",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-46",
+            "id": "organs-41-1",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "46",
+                "title": "46. Oral cavity. Hard and soft palate"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 47. Tongue",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-47",
+            "id": "organs-41-2",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "47",
+                "title": "47. Tongue"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 48. Isthmus faucium. Tonsils",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-48",
+            "id": "organs-41-3",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "48",
+                "title": "48. Isthmus faucium. Tonsils"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 49. Principal salivary glands",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-49",
+            "id": "organs-41-4",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "49",
+                "title": "49. Principal salivary glands"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 50. Pharynx",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-50",
+            "id": "organs-41-5",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "50",
+                "title": "50. Pharynx"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 51. Oesophagus",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-51",
+            "id": "organs-41-6",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "51",
+                "title": "51. Oesophagus"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 52. Stomach",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-52",
+            "id": "organs-41-7",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "52",
+                "title": "52. Stomach"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 53. Duodenum",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-53",
+            "id": "organs-41-8",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "53",
+                "title": "53. Duodenum"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 54. Small intestine",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-54",
+            "id": "organs-41-9",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "54",
+                "title": "54. Small intestine"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 55. Large intestine – coecum, appendix, colon",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-55",
+            "id": "organs-41-10",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "55",
+                "title": "55. Large intestine – coecum, appendix, colon"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 56. Large intestine – rectum",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-56",
+            "id": "organs-41-11",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "56",
+                "title": "56. Large intestine – rectum"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 60. Peritoneum",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-60",
+            "id": "organs-41-12",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "60",
+                "title": "60. Peritoneum"
+              }
+            ]
+          },
+          {
+            "title": "Histology slides: S01, S03, S09, S13, S17, S22, S29, S31, S36, S40, S44, S51",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "slide",
+            "ref": "SLIDE-41",
+            "id": "organs-41-13",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "SLIDE-41",
+                "title": "Histology slides: S01, S03, S09, S13, S17, S22, S29, S31, S36, S40, S44, S51"
+              }
+            ]
+          },
+          {
+            "title": "Dissection: Name 20 digestive landmarks",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "practical",
+            "ref": "DIS-41",
+            "id": "organs-41-14",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "DIS-41",
+                "title": "Dissection: Name 20 digestive landmarks"
+              }
+            ]
+          },
+          {
+            "title": "Closed-book recall: one essay outline and three viva answers from today's red-list topics.",
+            "guide": "Retrieve first, then correct only the gaps.",
+            "kind": "drill",
+            "ref": "RECALL-41",
+            "id": "organs-41-15",
+            "sourceRefs": [
+              "organs-source-day-41"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-41",
+                "title": "Recall"
+              }
+            ]
+          }
+        ],
+        "brief": [
+          [
+            "Source plan",
+            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+          ]
+        ]
       },
       {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
+        "title": "DAY 42. Respiratory, cardiovascular and urinary consolidation",
+        "load": "Standard",
+        "tasks": [
+          {
+            "title": "RED-LIST 57. Liver",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-57",
+            "id": "organs-42-1",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "57",
+                "title": "57. Liver"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 58. Intra-and extrahepatal biliary ducts. Gall bladder",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-58",
+            "id": "organs-42-2",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "58",
+                "title": "58. Intra-and extrahepatal biliary ducts. Gall bladder"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 59. Exocrine pancreas",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-59",
+            "id": "organs-42-3",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "59",
+                "title": "59. Exocrine pancreas"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 61. Respiratory system – general review and growth",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-61",
+            "id": "organs-42-4",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "61",
+                "title": "61. Respiratory system – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 62. External nose. Nasal cavity. Paranasal sinuses",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-62",
+            "id": "organs-42-5",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "62",
+                "title": "62. External nose. Nasal cavity. Paranasal sinuses"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 63. Larynx – cartilaginous skeleton. Principal structure",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-63",
+            "id": "organs-42-6",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "63",
+                "title": "63. Larynx – cartilaginous skeleton. Principal structure"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 64. Larynx – skeletal and proper muscles. Laryngeal cavity",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-64",
+            "id": "organs-42-7",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "64",
+                "title": "64. Larynx – skeletal and proper muscles. Laryngeal cavity"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 65. Trachea. Bronchi",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-65",
+            "id": "organs-42-8",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "65",
+                "title": "65. Trachea. Bronchi"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 66. Lungs",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-66",
+            "id": "organs-42-9",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "66",
+                "title": "66. Lungs"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 67. Pleura. Pleural cavity",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-67",
+            "id": "organs-42-10",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "67",
+                "title": "67. Pleura. Pleural cavity"
+              }
+            ]
+          },
+          {
+            "title": "Histology slides: S04, S08, S11, S14, S20, S23, S27, S33, S37, S41, S46, S52",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "slide",
+            "ref": "SLIDE-42",
+            "id": "organs-42-11",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "SLIDE-42",
+                "title": "Histology slides: S04, S08, S11, S14, S20, S23, S27, S33, S37, S41, S46, S52"
+              }
+            ]
+          },
+          {
+            "title": "Dissection: Name 20 liver and thorax landmarks",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "practical",
+            "ref": "DIS-42",
+            "id": "organs-42-12",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "DIS-42",
+                "title": "Dissection: Name 20 liver and thorax landmarks"
+              }
+            ]
+          },
+          {
+            "title": "Closed-book recall: one essay outline and three viva answers from today's red-list topics.",
+            "guide": "Retrieve first, then correct only the gaps.",
+            "kind": "drill",
+            "ref": "RECALL-42",
+            "id": "organs-42-13",
+            "sourceRefs": [
+              "organs-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-42",
+                "title": "Recall"
+              }
+            ]
+          }
+        ],
+        "brief": [
+          [
+            "Source plan",
+            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+          ]
+        ]
       },
       {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
+        "title": "DAY 43. Reproductive and endocrine consolidation",
+        "load": "Standard",
+        "tasks": [
+          {
+            "title": "RED-LIST 68. Urinary system – general review and growth",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-68",
+            "id": "organs-43-1",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "68",
+                "title": "68. Urinary system – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 69. Kidney",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-69",
+            "id": "organs-43-2",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "69",
+                "title": "69. Kidney"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 70. Renal pelvis. Ureter. Urinary bladder",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-70",
+            "id": "organs-43-3",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "70",
+                "title": "70. Renal pelvis. Ureter. Urinary bladder"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 71. Urethra in males and females",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-71",
+            "id": "organs-43-4",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "71",
+                "title": "71. Urethra in males and females"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 72. Genitals – general review and growth",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-72",
+            "id": "organs-43-5",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "72",
+                "title": "72. Genitals – general review and growth"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 73. Testis",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-73",
+            "id": "organs-43-6",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "73",
+                "title": "73. Testis"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 74. Epididymis. Seminal duct. Spermatic cord",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-74",
+            "id": "organs-43-7",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "74",
+                "title": "74. Epididymis. Seminal duct. Spermatic cord"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 75. Seminal vesicles. Prostate. Bulbo-urethral gland",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-75",
+            "id": "organs-43-8",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "75",
+                "title": "75. Seminal vesicles. Prostate. Bulbo-urethral gland"
+              }
+            ]
+          },
+          {
+            "title": "RED-LIST 76. Penis. Scrotum",
+            "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
+            "kind": "drill",
+            "ref": "RED-76",
+            "id": "organs-43-9",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "76",
+                "title": "76. Penis. Scrotum"
+              }
+            ]
+          },
+          {
+            "title": "Histology slides: S05, S07, S10, S18, S19, S25, S30, S34, S38, S42, S47, S53",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "slide",
+            "ref": "SLIDE-43",
+            "id": "organs-43-10",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "SLIDE-43",
+                "title": "Histology slides: S05, S07, S10, S18, S19, S25, S30, S34, S38, S42, S47, S53"
+              }
+            ]
+          },
+          {
+            "title": "Dissection: Name 20 urinary and male landmarks",
+            "guide": "Complete the named practical or identification task.",
+            "kind": "practical",
+            "ref": "DIS-43",
+            "id": "organs-43-11",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "DIS-43",
+                "title": "Dissection: Name 20 urinary and male landmarks"
+              }
+            ]
+          },
+          {
+            "title": "Closed-book recall: one essay outline and three viva answers from today's red-list topics.",
+            "guide": "Retrieve first, then correct only the gaps.",
+            "kind": "drill",
+            "ref": "RECALL-43",
+            "id": "organs-43-12",
+            "sourceRefs": [
+              "organs-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-43",
+                "title": "Recall"
+              }
+            ]
+          }
+        ],
+        "brief": [
+          [
+            "Source plan",
+            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+          ]
+        ]
       }
     ],
     "protocol": [
@@ -10875,18 +11919,556 @@
         "recall": "none"
       },
       {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
+        "title": "DAY 42 - MOCK 1 (full exam simulation, timed)",
+        "load": "Standard",
+        "tasks": [
+          {
+            "title": "167. Cranial nerves: external ocular muscle nerves /III, IV, VI/",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "167",
+            "id": "neuro-42-1",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "167",
+                "title": "167. Cranial nerves: external ocular muscle nerves /III, IV, VI/"
+              }
+            ]
+          },
+          {
+            "title": "168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "168",
+            "id": "neuro-42-2",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "168",
+                "title": "168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches"
+              }
+            ]
+          },
+          {
+            "title": "169. Ophthalmic nerve",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "169",
+            "id": "neuro-42-3",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "169",
+                "title": "169. Ophthalmic nerve"
+              }
+            ]
+          },
+          {
+            "title": "170. Maxillary nerve",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "170",
+            "id": "neuro-42-4",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "170",
+                "title": "170. Maxillary nerve"
+              }
+            ]
+          },
+          {
+            "title": "171. Mandibular nerve",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "171",
+            "id": "neuro-42-5",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "171",
+                "title": "171. Mandibular nerve"
+              }
+            ]
+          },
+          {
+            "title": "172. Facial nerve",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "172",
+            "id": "neuro-42-6",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "172",
+                "title": "172. Facial nerve"
+              }
+            ]
+          },
+          {
+            "title": "173. Auditory portion of the VIII nerve. Auditory pathway",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "173",
+            "id": "neuro-42-7",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "173",
+                "title": "173. Auditory portion of the VIII nerve. Auditory pathway"
+              }
+            ]
+          },
+          {
+            "title": "174. Vestibular portion of the VIII nerve. Vestibular pathway",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "174",
+            "id": "neuro-42-8",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "174",
+                "title": "174. Vestibular portion of the VIII nerve. Vestibular pathway"
+              }
+            ]
+          },
+          {
+            "title": "175. Glossopharyngeal nerve",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "175",
+            "id": "neuro-42-9",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "175",
+                "title": "175. Glossopharyngeal nerve"
+              }
+            ]
+          },
+          {
+            "title": "176. Vagus nerve",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "176",
+            "id": "neuro-42-10",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "176",
+                "title": "176. Vagus nerve"
+              }
+            ]
+          },
+          {
+            "title": "177. Accessory nerve. Hypoglossal nerve",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "177",
+            "id": "neuro-42-11",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "177",
+                "title": "177. Accessory nerve. Hypoglossal nerve"
+              }
+            ]
+          },
+          {
+            "title": "178. Autonomic nervous system. General review",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "178",
+            "id": "neuro-42-12",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "178",
+                "title": "178. Autonomic nervous system. General review"
+              }
+            ]
+          },
+          {
+            "title": "179. Sympathetic part of the autonomic nervous system",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "179",
+            "id": "neuro-42-13",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "179",
+                "title": "179. Sympathetic part of the autonomic nervous system"
+              }
+            ]
+          },
+          {
+            "title": "180. Parasympathetic part of the autonomic nervous system",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "180",
+            "id": "neuro-42-14",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "180",
+                "title": "180. Parasympathetic part of the autonomic nervous system"
+              }
+            ]
+          },
+          {
+            "title": "181. Autonomic plexuses and ganglia in the region of the head and neck",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "181",
+            "id": "neuro-42-15",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "181",
+                "title": "181. Autonomic plexuses and ganglia in the region of the head and neck"
+              }
+            ]
+          },
+          {
+            "title": "182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "182",
+            "id": "neuro-42-16",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "182",
+                "title": "182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities"
+              }
+            ]
+          },
+          {
+            "title": "4 OUTPUT: essay 168; 10 viva questions",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "REV-42-3",
+            "id": "neuro-42-17",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "REV-42-3",
+                "title": "4 OUTPUT: essay 168; 10 viva questions"
+              }
+            ]
+          },
+          {
+            "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways.",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "RECALL-42",
+            "id": "neuro-42-18",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-42",
+                "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways."
+              }
+            ]
+          }
+        ],
+        "brief": [
+          [
+            "Source plan",
+            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+          ]
+        ]
       },
       {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
+        "title": "DAY 43 - MOCK 1 REPAIR",
+        "load": "Standard",
+        "tasks": [
+          {
+            "title": "183. Organ of olfaction. Olfactory pathway",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "183",
+            "id": "neuro-43-1",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "183",
+                "title": "183. Organ of olfaction. Olfactory pathway"
+              }
+            ]
+          },
+          {
+            "title": "184. Organ of the taste. Gustatory pathway",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "184",
+            "id": "neuro-43-2",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "184",
+                "title": "184. Organ of the taste. Gustatory pathway"
+              }
+            ]
+          },
+          {
+            "title": "185. Organ of the vision - general review",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "185",
+            "id": "neuro-43-3",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "185",
+                "title": "185. Organ of the vision - general review"
+              }
+            ]
+          },
+          {
+            "title": "186. External tunic of the eyeball",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "186",
+            "id": "neuro-43-4",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "186",
+                "title": "186. External tunic of the eyeball"
+              }
+            ]
+          },
+          {
+            "title": "187. Middle tunic of the eyeball",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "187",
+            "id": "neuro-43-5",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "187",
+                "title": "187. Middle tunic of the eyeball"
+              }
+            ]
+          },
+          {
+            "title": "188. Retina. Visual pathway",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "188",
+            "id": "neuro-43-6",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "188",
+                "title": "188. Retina. Visual pathway"
+              }
+            ]
+          },
+          {
+            "title": "189. Central part of the eyeball, ocular chambers",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "189",
+            "id": "neuro-43-7",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "189",
+                "title": "189. Central part of the eyeball, ocular chambers"
+              }
+            ]
+          },
+          {
+            "title": "190. Subsidiary organs of the eye. Blood supply of the eye",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "190",
+            "id": "neuro-43-8",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "190",
+                "title": "190. Subsidiary organs of the eye. Blood supply of the eye"
+              }
+            ]
+          },
+          {
+            "title": "191. External ear. Middle ear",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "191",
+            "id": "neuro-43-9",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "191",
+                "title": "191. External ear. Middle ear"
+              }
+            ]
+          },
+          {
+            "title": "192. Internal ear - osseous labyrinth",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "192",
+            "id": "neuro-43-10",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "192",
+                "title": "192. Internal ear - osseous labyrinth"
+              }
+            ]
+          },
+          {
+            "title": "193. Internal ear - membranaceous labyrinth",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "193",
+            "id": "neuro-43-11",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "193",
+                "title": "193. Internal ear - membranaceous labyrinth"
+              }
+            ]
+          },
+          {
+            "title": "194. Skin - structure. Hairs and nails",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "194",
+            "id": "neuro-43-12",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "194",
+                "title": "194. Skin - structure. Hairs and nails"
+              }
+            ]
+          },
+          {
+            "title": "195. Skin receptors of the common sensation",
+            "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
+            "kind": "drill",
+            "ref": "195",
+            "id": "neuro-43-13",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "195",
+                "title": "195. Skin receptors of the common sensation"
+              }
+            ]
+          },
+          {
+            "title": "4 OUTPUT: essay 193; 10 viva questions",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "REV-43-3",
+            "id": "neuro-43-14",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "REV-43-3",
+                "title": "4 OUTPUT: essay 193; 10 viva questions"
+              }
+            ]
+          },
+          {
+            "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways.",
+            "guide": "Closed-book recall; check errors and add weak points to the list.",
+            "kind": "drill",
+            "ref": "RECALL-43",
+            "id": "neuro-43-15",
+            "sourceRefs": [
+              "neuro-source-day-43"
+            ],
+            "members": [
+              {
+                "ref": "RECALL-43",
+                "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways."
+              }
+            ]
+          }
+        ],
+        "brief": [
+          [
+            "Source plan",
+            "Complete the individually listed theory, practical, slide and recall tasks for this day."
+          ]
+        ]
       }
     ],
     "protocol": [
@@ -17625,815 +19207,119 @@
         "recall": "none"
       },
       {
+        "title": "DAY 1 — FOUNDATIONS OF RESEARCH",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
+      },
+      {
+        "title": "DAY 2 — SAMPLES, POPULATIONS AND SAMPLING",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
+      },
+      {
+        "title": "DAY 3 — MEASUREMENT AND SCALING",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
+      },
+      {
+        "title": "DAY 4 — SUMMARISING DATA AND GRAPHS",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
+      },
+      {
+        "title": "DAY 5 — DESCRIPTIVE STATISTICS I",
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
+      },
+      {
         "title": "DAY 6 — DESCRIPTIVE STATISTICS II AND THE NORMAL CURVE",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "S6-1",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S6-1",
-            "id": "stats-6-1",
-            "members": [
-              {
-                "ref": "S6-1",
-                "title": "S6-1"
-              }
-            ]
-          },
-          {
-            "title": "S6-2",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S6-2",
-            "id": "stats-6-2",
-            "members": [
-              {
-                "ref": "S6-2",
-                "title": "S6-2"
-              }
-            ]
-          },
-          {
-            "title": "S6-3",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S6-3",
-            "id": "stats-6-3",
-            "members": [
-              {
-                "ref": "S6-3",
-                "title": "S6-3"
-              }
-            ]
-          },
-          {
-            "title": "S6-4",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S6-4",
-            "id": "stats-6-4",
-            "members": [
-              {
-                "ref": "S6-4",
-                "title": "S6-4"
-              }
-            ]
-          },
-          {
-            "title": "S6-5",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S6-5",
-            "id": "stats-6-5",
-            "members": [
-              {
-                "ref": "S6-5",
-                "title": "S6-5"
-              }
-            ]
-          },
-          {
-            "title": "S6-6",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S6-6",
-            "id": "stats-6-6",
-            "members": [
-              {
-                "ref": "S6-6",
-                "title": "S6-6"
-              }
-            ]
-          },
-          {
-            "title": "S6-7",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S6-7",
-            "id": "stats-6-7",
-            "members": [
-              {
-                "ref": "S6-7",
-                "title": "S6-7"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 7 — SAMPLING DISTRIBUTIONS AND ESTIMATION",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "S7-1",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S7-1",
-            "id": "stats-7-1",
-            "members": [
-              {
-                "ref": "S7-1",
-                "title": "S7-1"
-              }
-            ]
-          },
-          {
-            "title": "S7-2",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S7-2",
-            "id": "stats-7-2",
-            "members": [
-              {
-                "ref": "S7-2",
-                "title": "S7-2"
-              }
-            ]
-          },
-          {
-            "title": "S7-3",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S7-3",
-            "id": "stats-7-3",
-            "members": [
-              {
-                "ref": "S7-3",
-                "title": "S7-3"
-              }
-            ]
-          },
-          {
-            "title": "S7-4",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S7-4",
-            "id": "stats-7-4",
-            "members": [
-              {
-                "ref": "S7-4",
-                "title": "S7-4"
-              }
-            ]
-          },
-          {
-            "title": "S7-5",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S7-5",
-            "id": "stats-7-5",
-            "members": [
-              {
-                "ref": "S7-5",
-                "title": "S7-5"
-              }
-            ]
-          },
-          {
-            "title": "S7-6",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S7-6",
-            "id": "stats-7-6",
-            "members": [
-              {
-                "ref": "S7-6",
-                "title": "S7-6"
-              }
-            ]
-          },
-          {
-            "title": "S7-7",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S7-7",
-            "id": "stats-7-7",
-            "members": [
-              {
-                "ref": "S7-7",
-                "title": "S7-7"
-              }
-            ]
-          },
-          {
-            "title": "S7-8",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S7-8",
-            "id": "stats-7-8",
-            "members": [
-              {
-                "ref": "S7-8",
-                "title": "S7-8"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 8 — CORRELATION AND REGRESSION",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "S8-1",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-1",
-            "id": "stats-8-1",
-            "members": [
-              {
-                "ref": "S8-1",
-                "title": "S8-1"
-              }
-            ]
-          },
-          {
-            "title": "S8-2",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-2",
-            "id": "stats-8-2",
-            "members": [
-              {
-                "ref": "S8-2",
-                "title": "S8-2"
-              }
-            ]
-          },
-          {
-            "title": "S8-3",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-3",
-            "id": "stats-8-3",
-            "members": [
-              {
-                "ref": "S8-3",
-                "title": "S8-3"
-              }
-            ]
-          },
-          {
-            "title": "S8-4",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-4",
-            "id": "stats-8-4",
-            "members": [
-              {
-                "ref": "S8-4",
-                "title": "S8-4"
-              }
-            ]
-          },
-          {
-            "title": "S8-5",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-5",
-            "id": "stats-8-5",
-            "members": [
-              {
-                "ref": "S8-5",
-                "title": "S8-5"
-              }
-            ]
-          },
-          {
-            "title": "S8-6",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-6",
-            "id": "stats-8-6",
-            "members": [
-              {
-                "ref": "S8-6",
-                "title": "S8-6"
-              }
-            ]
-          },
-          {
-            "title": "S8-7",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-7",
-            "id": "stats-8-7",
-            "members": [
-              {
-                "ref": "S8-7",
-                "title": "S8-7"
-              }
-            ]
-          },
-          {
-            "title": "S8-8",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-8",
-            "id": "stats-8-8",
-            "members": [
-              {
-                "ref": "S8-8",
-                "title": "S8-8"
-              }
-            ]
-          },
-          {
-            "title": "S8-9",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S8-9",
-            "id": "stats-8-9",
-            "members": [
-              {
-                "ref": "S8-9",
-                "title": "S8-9"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 9 — HYPOTHESIS TESTING, Z-TEST AND T-TEST",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "S9-1",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-1",
-            "id": "stats-9-1",
-            "members": [
-              {
-                "ref": "S9-1",
-                "title": "S9-1"
-              }
-            ]
-          },
-          {
-            "title": "S9-2",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-2",
-            "id": "stats-9-2",
-            "members": [
-              {
-                "ref": "S9-2",
-                "title": "S9-2"
-              }
-            ]
-          },
-          {
-            "title": "S9-3",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-3",
-            "id": "stats-9-3",
-            "members": [
-              {
-                "ref": "S9-3",
-                "title": "S9-3"
-              }
-            ]
-          },
-          {
-            "title": "S9-4",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-4",
-            "id": "stats-9-4",
-            "members": [
-              {
-                "ref": "S9-4",
-                "title": "S9-4"
-              }
-            ]
-          },
-          {
-            "title": "S9-5",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-5",
-            "id": "stats-9-5",
-            "members": [
-              {
-                "ref": "S9-5",
-                "title": "S9-5"
-              }
-            ]
-          },
-          {
-            "title": "S9-6",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-6",
-            "id": "stats-9-6",
-            "members": [
-              {
-                "ref": "S9-6",
-                "title": "S9-6"
-              }
-            ]
-          },
-          {
-            "title": "S9-7",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-7",
-            "id": "stats-9-7",
-            "members": [
-              {
-                "ref": "S9-7",
-                "title": "S9-7"
-              }
-            ]
-          },
-          {
-            "title": "S9-8",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-8",
-            "id": "stats-9-8",
-            "members": [
-              {
-                "ref": "S9-8",
-                "title": "S9-8"
-              }
-            ]
-          },
-          {
-            "title": "S9-9",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-9",
-            "id": "stats-9-9",
-            "members": [
-              {
-                "ref": "S9-9",
-                "title": "S9-9"
-              }
-            ]
-          },
-          {
-            "title": "S9-10",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S9-10",
-            "id": "stats-9-10",
-            "members": [
-              {
-                "ref": "S9-10",
-                "title": "S9-10"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 10 — F-TEST, CHI-SQUARE AND PART 1 WRAP-UP",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "S10-1",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S10-1",
-            "id": "stats-10-1",
-            "members": [
-              {
-                "ref": "S10-1",
-                "title": "S10-1"
-              }
-            ]
-          },
-          {
-            "title": "S10-2",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S10-2",
-            "id": "stats-10-2",
-            "members": [
-              {
-                "ref": "S10-2",
-                "title": "S10-2"
-              }
-            ]
-          },
-          {
-            "title": "S10-3",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S10-3",
-            "id": "stats-10-3",
-            "members": [
-              {
-                "ref": "S10-3",
-                "title": "S10-3"
-              }
-            ]
-          },
-          {
-            "title": "S10-4",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S10-4",
-            "id": "stats-10-4",
-            "members": [
-              {
-                "ref": "S10-4",
-                "title": "S10-4"
-              }
-            ]
-          },
-          {
-            "title": "S10-5",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S10-5",
-            "id": "stats-10-5",
-            "members": [
-              {
-                "ref": "S10-5",
-                "title": "S10-5"
-              }
-            ]
-          },
-          {
-            "title": "S10-6",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S10-6",
-            "id": "stats-10-6",
-            "members": [
-              {
-                "ref": "S10-6",
-                "title": "S10-6"
-              }
-            ]
-          },
-          {
-            "title": "S10-7",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "S10-7",
-            "id": "stats-10-7",
-            "members": [
-              {
-                "ref": "S10-7",
-                "title": "S10-7"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 11 — REVISE DAYS 1-3",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "REV-11",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "REV-11",
-            "id": "stats-11-1",
-            "members": [
-              {
-                "ref": "REV-11",
-                "title": "REV-11"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 12 — REVISE DAYS 4-6",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "REV-12",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "REV-12",
-            "id": "stats-12-1",
-            "members": [
-              {
-                "ref": "REV-12",
-                "title": "REV-12"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 13 — REVISE DAYS 7-8",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "REV-13",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "REV-13",
-            "id": "stats-13-1",
-            "members": [
-              {
-                "ref": "REV-13",
-                "title": "REV-13"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 14 — REVISE DAYS 9-10",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "REV-14",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "REV-14",
-            "id": "stats-14-1",
-            "members": [
-              {
-                "ref": "REV-14",
-                "title": "REV-14"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 15 — FULL MOCK EXAM",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "REV-15",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "REV-15",
-            "id": "stats-15-1",
-            "members": [
-              {
-                "ref": "REV-15",
-                "title": "REV-15"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 16 — FIX WEAK AREAS / BUFFER",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "REV-16",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "REV-16",
-            "id": "stats-16-1",
-            "members": [
-              {
-                "ref": "REV-16",
-                "title": "REV-16"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
+        "load": "—",
+        "tasks": [],
+        "brief": [],
+        "recall": "none"
       },
       {
         "title": "DAY 17 — LIGHT FINAL DAY",
-        "load": "Standard",
-        "tasks": [
-          {
-            "title": "REV-17",
-            "guide": "Complete this source-plan revision task.",
-            "kind": "drill",
-            "ref": "REV-17",
-            "id": "stats-17-1",
-            "members": [
-              {
-                "ref": "REV-17",
-                "title": "REV-17"
-              }
-            ]
-          }
-        ],
-        "brief": [
-          [
-            "Source plan",
-            "Complete the individually listed theory, practical, slide and recall tasks for this day."
-          ]
-        ],
-        "recall": "Closed-book recall — yesterday’s topics and the topics from three days ago."
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
-        "load": "—",
-        "tasks": [],
-        "brief": [],
-        "recall": "none"
-      },
-      {
-        "title": "NOT ACTIVE",
         "load": "—",
         "tasks": [],
         "brief": [],

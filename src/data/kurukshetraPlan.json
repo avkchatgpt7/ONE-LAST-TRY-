@@ -76,9 +76,12 @@
           },
           {
             "id": "anat-1-dissection-1",
-            "title": "Dissection / specimen practical — Day 1",
-            "guide": "Bone practical: identify long-bone parts and landmarks; compare compact and spongy bone. Joint models: classify fibrous, cartilaginous and synovial joints; identify capsule and accessory structures.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 1",
+            "guide": "Palpate: acromion, coracoid process, medial/lateral humeral epicondyles and radial styloid. Outline deltoid, arm, cubital, forearm and hand regions. Mark the three specified skin incisions (acromion→lateral epicondyle→radial styloid; circular at deltoid; circular forearm 5 cm distal to cubital fossa). On a dry long bone identify diaphysis, metaphysis, epiphysis and landmark types.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-1"
+            ]
           }
         ],
         "brief": [
@@ -175,9 +178,12 @@
           },
           {
             "id": "anat-2-dissection-1",
-            "title": "Dissection / specimen practical — Day 2",
-            "guide": "Vertebral column and back: identify vertebrae, intervertebral discs, vertebral ligaments, superficial/deep back muscles and spinal canal contents on model/specimen.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 2",
+            "guide": "Make skin incisions and remove skin from deltoid and arm, preserving subcutaneous fat. Dissect cephalic, basilic and median cubital veins; trace cephalic to deltopectoral groove/axillary vein and basilic to hiatus basilicus; compare cubital venous patterns. Identify medial/lateral/posterior cutaneous nerves of arm and forearm. Clean trapezius, pectoralis major and deltoid borders. Identify clavicle and scapula landmarks.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-2"
+            ]
           }
         ],
         "brief": [
@@ -258,9 +264,12 @@
           },
           {
             "id": "anat-3-dissection-1",
-            "title": "Dissection / specimen practical — Day 3",
-            "guide": "Shoulder girdle: identify clavicle, scapula, shoulder-girdle joints, deltoid and rotator-cuff muscles; trace suprascapular and axillary nerve territories.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 3",
+            "guide": "Find deltoid fascia and axillary nerve branches; reflect deltoid. Dissect axillary nerve and anterior/posterior circumflex humeral arteries. Identify medial/lateral axillary spaces and contents. Show supraspinatus, suprascapular nerve/artery, infraspinatus, scapular anastomoses, rotator cuff and shoulder capsule.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-3"
+            ]
           }
         ],
         "brief": [
@@ -341,9 +350,12 @@
           },
           {
             "id": "anat-4-dissection-1",
-            "title": "Dissection / specimen practical — Day 4",
-            "guide": "Deltoid, infraclavicular and axillary regions: identify boundaries, walls, contents, brachial plexus cords and axillary artery branches.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 4",
+            "guide": "Open axilla; identify walls and neurovascular bundle. Trace brachial plexus trunks, lateral/medial/posterior cords and branches. Dissect superior thoracic, thoracoacromial, lateral thoracic, subscapular and circumflex humeral arteries; follow axillary into brachial artery and identify axillary vein. Identify subclavian artery on prosection using anterior scalene and first rib.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-4"
+            ]
           }
         ],
         "brief": [
@@ -424,9 +436,12 @@
           },
           {
             "id": "anat-5-dissection-1",
-            "title": "Dissection / specimen practical — Day 5",
-            "guide": "Arm: expose anterior/posterior compartments, identify biceps, brachialis, triceps, fascia and septa; trace musculocutaneous, median, ulnar and radial nerves.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 5",
+            "guide": "Clean pectoralis major and identify its parts; cut clavicular part and expose clavipectoral triangle, pectoral nerves and thoracoacromial artery. Remove arm/cubital subcutaneous fat while preserving veins/nerves. Show brachial fascia and intermuscular septa; identify anterior arm muscles. Checkpoint: 20 pins in 20 minutes.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-5"
+            ]
           }
         ],
         "brief": [
@@ -507,9 +522,12 @@
           },
           {
             "id": "anat-6-dissection-1",
-            "title": "Dissection / specimen practical — Day 6",
-            "guide": "Cubital fossa and anterior forearm: identify boundaries and contents; trace brachial artery division, radial/ulnar arteries and anterior forearm muscles.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 6",
+            "guide": "Dissect musculocutaneous, ulnar and median nerves in anterior arm. Identify brachial artery branches: profunda brachii and superior/inferior ulnar collateral arteries. Identify posterior arm muscles; open humeromuscular canal and show radial nerve and profunda brachii branches. Show ulnar nerve behind medial epicondyle. Identify humerus, ulna and radius at elbow.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-6"
+            ]
           }
         ],
         "brief": [
@@ -590,9 +608,12 @@
           },
           {
             "id": "anat-7-dissection-1",
-            "title": "Dissection / specimen practical — Day 7",
-            "guide": "Posterior forearm and wrist: identify extensor compartments, posterior interosseous nerve/vessels, wrist joint and tendon retinacula.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 7",
+            "guide": "Dissect cubital fossa muscles and contents: brachial, radial and ulnar arteries and median/radial nerve branches. Remove forearm skin anteriorly and posteriorly; preserve and identify superficial veins and cutaneous nerves. Open antebrachial fascia; dissect anterior forearm muscles, ulnar/median nerves, radial artery, anterior interosseous nerve and common interosseous artery.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-7"
+            ]
           }
         ],
         "brief": [
@@ -689,9 +710,12 @@
           },
           {
             "id": "anat-8-dissection-1",
-            "title": "Dissection / specimen practical — Day 8",
-            "guide": "Hand: identify palmar aponeurosis, carpal tunnel contents, thenar/hypothenar muscles, palmar arches, digital nerves/vessels and lymphatic drainage.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 8",
+            "guide": "Dissect lateral and posterior forearm muscle groups; identify superficial radial branch, deep radial branch, posterior interosseous nerve/artery and anterior interosseous artery. Open posterior wrist osteofibrous channels. Identify the eight carpal bones separately and articulated.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-8"
+            ]
           }
         ],
         "brief": [
@@ -772,9 +796,12 @@
           },
           {
             "id": "anat-9-dissection-1",
-            "title": "Dissection / specimen practical — Day 9",
-            "guide": "Abdominal wall: identify muscle layers, rectus sheath, linea alba, inguinal ligament, inguinal canal, deep/superficial rings and spermatic cord/round ligament relations.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 9",
+            "guide": "Remove palm skin and examine palmar aponeurosis. Identify common/proper palmar digital nerves and arteries. Reflect aponeurosis; show ulnar artery, superficial palmar arch, median/ulnar nerves, flexor retinaculum and carpal tunnel. Identify thenar/hypothenar muscles, flexor tendons, lumbricals, radial artery and deep palmar arch; preserve innervation and vessels.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-9"
+            ]
           }
         ],
         "brief": [
@@ -855,9 +882,12 @@
           },
           {
             "id": "anat-10-dissection-1",
-            "title": "Dissection / specimen practical — Day 10",
-            "guide": "Abdominal cavity: identify peritoneal folds, greater/lesser sac, omental bursa, mesenteries, spleen and topographic abdominal regions.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 10",
+            "guide": "Identify dorsal hand cutaneous nerve branches of radial and ulnar nerves, radial artery and anatomical snuffbox. Open dorsal hand fascia and extensor retinaculum channels; identify extensor tendons. Revisit Day 9 palm specimen: fascial spaces, tendon sheaths, digital nerves/vessels. Checkpoint: 20 pins in 20 minutes.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-10"
+            ]
           }
         ],
         "brief": [
@@ -938,9 +968,12 @@
           },
           {
             "id": "anat-11-dissection-1",
-            "title": "Dissection / specimen practical — Day 11",
-            "guide": "Aorta and abdominal branches: trace celiac trunk, superior/inferior mesenteric arteries, portal vein formation and portocaval anastomoses.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 11",
+            "guide": "Palpate ASIS, iliac crest, PSIS, ischial tuberosity, greater trochanter, pubic tubercle and symphysis. Outline gluteal, femoral, leg and foot regions. Remove skin around hip preserving subcutaneous tissue; identify listed cutaneous nerves and great saphenous vein. On dry pelvis identify landmarks, SI joint, greater/lesser sciatic foramina and true/false pelvis.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-11"
+            ]
           }
         ],
         "brief": [
@@ -1037,9 +1070,12 @@
           },
           {
             "id": "anat-12-dissection-1",
-            "title": "Dissection / specimen practical — Day 12",
-            "guide": "Retroperitoneum: identify IVC and tributaries, kidneys/ureters, lumbar region, abdominal-pelvic lymph nodes, thymus and bone marrow locations.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 12",
+            "guide": "Reflect gluteus maximus; separate hip muscles. Identify structures in infrapiriform foramen (posterior femoral cutaneous, inferior gluteal nerve/vessels, sciatic nerve) and suprapiriform foramen (superior gluteal nerve/vessels). Show gluteus medius and superior gluteal anastomosis. Dissect internal iliac artery and listed branches, using prosected hemipelvis if needed.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-12"
+            ]
           }
         ],
         "brief": [
@@ -1136,9 +1172,12 @@
           },
           {
             "id": "anat-13-dissection-1",
-            "title": "Dissection / specimen practical — Day 13",
-            "guide": "Pelvis and perineum: identify pelvic inlet/outlet, internal iliac branches, pelvic fascia/spaces and male/female perineal compartments.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 13",
+            "guide": "Dissect hip muscles and lumbar/sacral plexus branches. Show external iliac artery, inferior epigastric and deep circumflex iliac arteries, muscular/vascular lacunae. Remove thigh subcutaneous fat preserving nerves/veins; show fascia lata and iliotibial tract. Identify anterior and medial thigh muscles, femoral triangle, iliopsoas fossa, femoral canal, femoral neurovascular bundle and profunda femoris branches; show obturator canal contents.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-13"
+            ]
           }
         ],
         "brief": [
@@ -1219,9 +1258,12 @@
           },
           {
             "id": "anat-14-dissection-1",
-            "title": "Dissection / specimen practical — Day 14",
-            "guide": "Hip and gluteal region: identify hip joint, gluteal muscles, greater/lesser sciatic foramina, piriformis, sciatic nerve and gluteal vessels.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 14",
+            "guide": "Identify muscles around popliteal fossa; dissect popliteal artery/branches, tibial and common fibular nerves. Open adductor canal and identify its walls/contents. Trace sciatic nerve down posterior thigh to division. On knee model identify femur, tibia, patella, menisci and cruciate ligaments.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-14"
+            ]
           }
         ],
         "brief": [
@@ -1318,9 +1360,12 @@
           },
           {
             "id": "anat-15-dissection-1",
-            "title": "Dissection / specimen practical — Day 15",
-            "guide": "Thigh: identify fascia lata/iliotibial tract, femoral triangle, adductor canal, anterior/posterior compartments, femoral vessels and sciatic nerve.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 15",
+            "guide": "Remove skin of leg and dorsum of foot preserving superficial nerves/veins. Trace great/small saphenous veins, saphenous, superficial fibular, sural and cutaneous nerves. Open crural fascia; dissect anterior leg muscles, anterior tibial artery and deep fibular nerve; identify lateral compartment. Checkpoint: 20 pins in 20 minutes.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-15"
+            ]
           }
         ],
         "brief": [
@@ -1401,9 +1446,12 @@
           },
           {
             "id": "anat-16-dissection-1",
-            "title": "Dissection / specimen practical — Day 16",
-            "guide": "Leg and knee: identify knee ligaments/menisci, popliteal fossa, leg compartments, anterior tibial and fibular vessels/nerves.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 16",
+            "guide": "Remove crural fascia; identify superficial posterior leg muscles. Detach medial gastrocnemius head; show soleal tendinous arch. Reflect soleus, open deep fascia and trace neurovascular bundle to medial malleolus; identify tibial nerve, posterior tibial and fibular arteries and cruro-popliteal canal.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-16"
+            ]
           }
         ],
         "brief": [
@@ -1484,9 +1532,12 @@
           },
           {
             "id": "anat-17-dissection-1",
-            "title": "Dissection / specimen practical — Day 17",
-            "guide": "Posterior leg and foot: identify superficial/deep posterior compartments, tarsal tunnel, plantar layers, arches, tendons and plantar neurovascular bundles.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 17",
+            "guide": "Open dorsal foot fascia and extensor retinaculum; identify extensor digitorum brevis and toe tendons. Remove plantar skin and dissect plantar aponeurosis and plantar muscles layer by layer; open tendon sheaths; identify flexor tendons, quadratus plantae, plantar arch and interossei. On dry foot identify tarsals, Chopart/Lisfranc lines and arches.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-17"
+            ]
           }
         ],
         "brief": [
@@ -1567,9 +1618,12 @@
           },
           {
             "id": "anat-18-dissection-1",
-            "title": "Dissection / specimen practical — Day 18",
-            "guide": "Foot and lymphatics: identify dorsalis pedis, plantar arches, superficial/deep veins and lymph nodes of lower limb; run a mixed lower-limb pin set.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 18",
+            "guide": "Show dorsalis pedis artery and deep fibular nerve with arterial branches. Review dorsal cutaneous nerves. Identify lateral plantar nerve branches and plantar digital arteries; reflect plantar aponeurosis and adductor hallucis to show plantar arch, deep lateral plantar nerve and interossei. Trace great/small saphenous and cephalic/basilic veins on prepared specimens.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-18"
+            ]
           }
         ],
         "brief": [
@@ -1650,9 +1704,12 @@
           },
           {
             "id": "anat-19-dissection-1",
-            "title": "Dissection / specimen practical — Day 19",
-            "guide": "Thoracic wall: identify ribs/intercostal spaces, intercostal muscles, diaphragm, thoracic apertures and thoracic wall veins.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 19",
+            "guide": "Mark heart borders, apex, valve projections and auscultation sites on chest; palpate sternum, sternal angle, ribs/intercostal spaces. On opened thorax identify heart in situ, great vessels, coronary sulcus and auricles. Interleave 20-minute limb pin review.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-19"
+            ]
           }
         ],
         "brief": [
@@ -1733,9 +1790,12 @@
           },
           {
             "id": "anat-20-dissection-1",
-            "title": "Dissection / specimen practical — Day 20",
-            "guide": "Heart: identify heart in situ, chambers, surfaces, borders, valves, pericardium, transverse/oblique sinuses and great vessels.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 20",
+            "guide": "Prepare pericardium in situ; open it and identify pericardial cavity relations, transverse and oblique pericardial sinuses if visible. Checkpoint: 20 pins in 20 minutes.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-20"
+            ]
           }
         ],
         "brief": [
@@ -1832,9 +1892,12 @@
           },
           {
             "id": "anat-21-dissection-1",
-            "title": "Dissection / specimen practical — Day 21",
-            "guide": "Heart vessels: trace coronary arteries/veins, pulmonary trunk/arteries/veins, aortic arch and fetal circulation remnants.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 21",
+            "guide": "Identify right/left coronary arteries and main branches, coronary sinus and cardiac veins on heart in situ. Identify pulmonary trunk, pulmonary arteries/veins at lung roots and ligamentum arteriosum.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-21"
+            ]
           }
         ],
         "brief": [
@@ -1915,9 +1978,12 @@
           },
           {
             "id": "anat-22-dissection-1",
-            "title": "Dissection / specimen practical — Day 22",
-            "guide": "Mediastinum and neck: identify mediastinal divisions, trachea/oesophagus, neck fascia, superficial/deep neck muscles and cervical compartments.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 22",
+            "guide": "Compare artery and vein walls, lumen, valves and venae comitantes. Identify ascending aorta, arch, thoracic and abdominal aorta in situ and their main branches.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-22"
+            ]
           }
         ],
         "brief": [
@@ -2014,9 +2080,12 @@
           },
           {
             "id": "anat-23-dissection-1",
-            "title": "Dissection / specimen practical — Day 23",
-            "guide": "Neck triangles: identify carotid sheath, subclavian artery, carotid branches, thyroid region, SCM and boundaries/contents of neck triangles.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 23",
+            "guide": "Prepare brachiocephalic veins, SVC and aortic arch. Show brachiocephalic trunk, left common carotid and left subclavian arteries. Prepare vagus and phrenic nerves in superior mediastinum; trace subclavian, internal jugular and azygos veins into SVC.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-23"
+            ]
           }
         ],
         "brief": [
@@ -2097,9 +2166,12 @@
           },
           {
             "id": "anat-24-dissection-1",
-            "title": "Dissection / specimen practical — Day 24",
-            "guide": "Skull: identify calvaria, sutures, cranial fossae, foramina and structures passing through each; orient the skull in norma views.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 24",
+            "guide": "Dissect posterior thoracic wall: thoracic aorta, posterior intercostal arteries/veins, azygos/hemiazygos veins and thoracic duct. Finish intercostal vessels and spaces. Prepare IVC and tributaries; follow common, external and internal iliac veins into pelvis.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-24"
+            ]
           }
         ],
         "brief": [
@@ -2196,9 +2268,12 @@
           },
           {
             "id": "anat-25-dissection-1",
-            "title": "Dissection / specimen practical — Day 25",
-            "guide": "Orbit and nasal cavity: identify orbital walls/fissures/canals, nasal conchae/meatuses, paranasal sinus openings and cranial base fossae.",
-            "kind": "dissection"
+            "title": "Dissection practical — Day 25",
+            "guide": "Identify fetal remnants: round ligament of liver, ligamentum venosum, ligamentum arteriosum, medial umbilical ligaments and median umbilical ligament. Full mock: 45 pins in 45 minutes, then error log and repair.",
+            "kind": "dissection",
+            "sourceRefs": [
+              "department-dissection-day-25"
+            ]
           }
         ],
         "brief": [
@@ -2292,12 +2367,6 @@
                 "title": "198. Regio fronto-parieto-occipitalis"
               }
             ]
-          },
-          {
-            "id": "anat-26-dissection-1",
-            "title": "Dissection / specimen practical — Day 26",
-            "guide": "Skull joints and face: identify atlanto-occipital/atlanto-axial and TM joints, facial-expression and mastication muscles, temporal region.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2391,12 +2460,6 @@
                 "title": "204. Regio buccalis, regio parotideomasseterica"
               }
             ]
-          },
-          {
-            "id": "anat-27-dissection-1",
-            "title": "Dissection / specimen practical — Day 27",
-            "guide": "Face and arteries: identify facial/parotid-masseteric/buccal regions, external carotid branches, maxillary artery and internal carotid course.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2474,12 +2537,6 @@
                 "title": "118. Lymphatic vessels and lymphatic nodes of the head and neck"
               }
             ]
-          },
-          {
-            "id": "anat-28-dissection-1",
-            "title": "Dissection / specimen practical — Day 28",
-            "guide": "Head and neck completion: identify nasal/oral regions, internal carotid, head/neck lymph nodes and drainage pathways; mixed head-neck pin round.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2669,12 +2726,6 @@
                 "title": "201. Orbit – middle and lower floor"
               }
             ]
-          },
-          {
-            "id": "anat-29-dissection-1",
-            "title": "Practical pin revision — Day 29",
-            "guide": "Pin drill: back, vertebral column, spinal canal and shoulder girdle; 20 timed pins.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -2880,12 +2931,6 @@
                 "title": "204. Regio buccalis, regio parotideomasseterica"
               }
             ]
-          },
-          {
-            "id": "anat-30-dissection-1",
-            "title": "Practical pin revision — Day 30",
-            "guide": "Pin drill: axilla, arm, cubital fossa and forearm; trace nerves and arteries on specimen.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3075,12 +3120,6 @@
                 "title": "211. Thoracic wall"
               }
             ]
-          },
-          {
-            "id": "anat-31-dissection-1",
-            "title": "Practical pin revision — Day 31",
-            "guide": "Pin drill: forearm, hand, carpal tunnel, palmar arches and lymphatics.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3270,12 +3309,6 @@
                 "title": "213. Posterior mediastinum"
               }
             ]
-          },
-          {
-            "id": "anat-32-dissection-1",
-            "title": "Practical pin revision — Day 32",
-            "guide": "Pin drill: abdominal wall, inguinal canal, peritoneal spaces, spleen and retroperitoneum.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3496,12 +3529,6 @@
                 "title": "36. Proper muscles of the shoulder girdle"
               }
             ]
-          },
-          {
-            "id": "anat-33-dissection-1",
-            "title": "Practical pin revision — Day 33",
-            "guide": "Pin drill: pelvis, gluteal region, hip, thigh and femoral triangle.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3706,12 +3733,6 @@
                 "title": "227. Regio antebrachii anterior"
               }
             ]
-          },
-          {
-            "id": "anat-34-dissection-1",
-            "title": "Practical pin revision — Day 34",
-            "guide": "Pin drill: knee, leg compartments, ankle, foot and plantar layers.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -3900,12 +3921,6 @@
                 "title": "117. Bone marrow"
               }
             ]
-          },
-          {
-            "id": "anat-35-dissection-1",
-            "title": "Practical pin revision — Day 35",
-            "guide": "Pin drill: thoracic wall, heart, pericardium, mediastinum and great vessels.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4158,12 +4173,6 @@
                 "title": "121. Lymphatic vessels and lymphatic nodes in the abdominal cavity and pelvis"
               }
             ]
-          },
-          {
-            "id": "anat-36-dissection-1",
-            "title": "Practical pin revision — Day 36",
-            "guide": "Pin drill: skull, orbit, face, neck triangles and cranial foramina.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4400,12 +4409,6 @@
                 "title": "234. Regio genus"
               }
             ]
-          },
-          {
-            "id": "anat-37-dissection-1",
-            "title": "Practical pin revision — Day 37",
-            "guide": "45-pin mock: back and upper limb; label structures, give relations and correct every miss.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4610,12 +4613,6 @@
                 "title": "120. Lymphatic vessels and lymphatic nodes of the lower extremity"
               }
             ]
-          },
-          {
-            "id": "anat-38-dissection-1",
-            "title": "Practical pin revision — Day 38",
-            "guide": "45-pin mock: pelvis and lower limb; include vessels, nerves, joints and compartments.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4884,12 +4881,6 @@
                 "title": "Recall red-list topics, missed pins and today's essay/viva errors."
               }
             ]
-          },
-          {
-            "id": "anat-39-dissection-1",
-            "title": "Practical pin revision — Day 39",
-            "guide": "45-pin mock: thorax and abdomen; include organs, peritoneum, vessels and lymphatics.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4934,12 +4925,6 @@
                 "title": "Recall red-list topics, missed pins and today's essay/viva errors."
               }
             ]
-          },
-          {
-            "id": "anat-40-dissection-1",
-            "title": "Practical pin revision — Day 40",
-            "guide": "45-pin mock: head and neck; include skull, orbit, brain and neck regions.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -4984,12 +4969,6 @@
                 "title": "Recall red-list topics, missed pins and today's essay/viva errors."
               }
             ]
-          },
-          {
-            "id": "anat-41-dissection-1",
-            "title": "Practical pin revision — Day 41",
-            "guide": "Final mixed 45-pin mock; target 40+, review remaining red landmarks.",
-            "kind": "dissection"
           }
         ],
         "brief": [
@@ -9103,6 +9082,15 @@
             "title": "Neuroanatomy practical — Day 4",
             "guide": "Spinal cord cross-section: grey horns, white funiculi, roots and spinal ganglion; slides: spinal cord HE/AgNO3, spinal ganglion HE/AgNO3.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-4-slide-1",
+            "title": "Histology slide practical — Day 4",
+            "guide": "Spinal cord H&E; spinal cord AgNO₃; spinal ganglion H&E; spinal ganglion AgNO₃. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-4"
+            ]
           }
         ],
         "brief": [
@@ -9170,6 +9158,15 @@
             "title": "Neuroanatomy practical — Day 5",
             "guide": "Trace dorsal rami and cutaneous territories; identify skin receptors, hair/nails; slides: peripheral nerve OsO4/Azan and skin with Vater-Pacini corpuscle HE.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-5-slide-1",
+            "title": "Histology slide practical — Day 5",
+            "guide": "Peripheral nerve OsO₄; peripheral nerve Azan; skin H&E (Vater–Pacini corpuscle). For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-5"
+            ]
           }
         ],
         "brief": [
@@ -9690,6 +9687,15 @@
             "title": "Neuroanatomy practical — Day 13",
             "guide": "Cerebellum surface, vermis, hemispheres, peduncles and sections; slides: cerebellum HE and AgNO3.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-13-slide-1",
+            "title": "Histology slide practical — Day 13",
+            "guide": "Cerebellum H&E; cerebellum AgNO₃. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-13"
+            ]
           }
         ],
         "brief": [
@@ -9891,6 +9897,15 @@
             "title": "Neuroanatomy practical — Day 16",
             "guide": "Identify corpus callosum, commissures, fornix and functional cortical areas; slides: cerebrum HE, AgNO3 and gold sublimate.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-16-slide-1",
+            "title": "Histology slide practical — Day 16",
+            "guide": "Cerebrum H&E; cerebrum AgNO₃; cerebrum gold sublimate. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-16"
+            ]
           }
         ],
         "brief": [
@@ -10296,6 +10311,15 @@
             "title": "Neuroanatomy practical — Day 23",
             "guide": "Eye model/dissection: tunics, chambers, optic nerve and orbit; slide: eye HE.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-23-slide-1",
+            "title": "Histology slide practical — Day 23",
+            "guide": "Eye H&E. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-23"
+            ]
           }
         ],
         "brief": [
@@ -10730,6 +10754,15 @@
             "title": "Neuro practical revision — Day 29",
             "guide": "Pin test: skull, meninges, cord and ganglion; slides: spinal cord and ganglion.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-29-slide-1",
+            "title": "Histology slide practical — Day 29",
+            "guide": "Revision slides: spinal cord and spinal ganglion. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-29"
+            ]
           }
         ],
         "brief": [
@@ -10877,6 +10910,15 @@
             "title": "Neuro practical revision — Day 30",
             "guide": "Pin test: gyri, cerebral arteries, brainstem and cerebellum; slide: cerebellum.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-30-slide-1",
+            "title": "Histology slide practical — Day 30",
+            "guide": "Revision slides: cerebellum. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-30"
+            ]
           }
         ],
         "brief": [
@@ -11056,6 +11098,15 @@
             "title": "Neuro practical revision — Day 31",
             "guide": "Pin test: ventricles, brain sections and limbic lobe; slide: cerebrum.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-31-slide-1",
+            "title": "Histology slide practical — Day 31",
+            "guide": "Revision slides: cerebrum. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-31"
+            ]
           }
         ],
         "brief": [
@@ -11202,6 +11253,15 @@
             "title": "Neuro practical revision — Day 32",
             "guide": "Draw all sensory and motor pathways; slides: skin and peripheral nerve.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-32-slide-1",
+            "title": "Histology slide practical — Day 32",
+            "guide": "Revision slides: skin and peripheral nerve. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-32"
+            ]
           }
         ],
         "brief": [
@@ -11914,6 +11974,15 @@
             "title": "Neuro practical revision — Day 36",
             "guide": "Pin test: eye and ear models; slide: eye.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-36-slide-1",
+            "title": "Histology slide practical — Day 36",
+            "guide": "Revision slide: eye. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-36"
+            ]
           }
         ],
         "brief": [
@@ -12188,6 +12257,15 @@
             "title": "Neuro practical revision — Day 37",
             "guide": "Mixed neuro pin mock: cord, brainstem, cerebellum, forebrain and cranial nerves.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-37-slide-1",
+            "title": "Histology slide practical — Day 37",
+            "guide": "Revision slides: all spinal cord, ganglion and peripheral nerve slides (H&E/AgNO₃; OsO₄/Azan). For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-37"
+            ]
           }
         ],
         "brief": [
@@ -12640,6 +12718,15 @@
             "title": "Neuro practical revision — Day 39",
             "guide": "Final practical consolidation: weakest landmarks, slides and pathway diagrams.",
             "kind": "practical"
+          },
+          {
+            "id": "neuro-39-slide-1",
+            "title": "Histology slide practical — Day 39",
+            "guide": "Revision slides: cerebrum and cerebellum. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-39"
+            ]
           }
         ],
         "brief": [
@@ -12904,7 +12991,17 @@
       {
         "title": "NOT ACTIVE",
         "load": "—",
-        "tasks": [],
+        "tasks": [
+          {
+            "id": "neuro-41-slide-1",
+            "title": "Histology slide practical — Day 41",
+            "guide": "Revision slides: eye and skin. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-41"
+            ]
+          }
+        ],
         "brief": [],
         "recall": "none"
       },
@@ -13199,6 +13296,15 @@
                 "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways."
               }
             ]
+          },
+          {
+            "id": "neuro-42-slide-1",
+            "title": "Histology slide practical — Day 42",
+            "guide": "Full practical: all 13 neuroanatomy slides, unlabelled, with short descriptions. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-42"
+            ]
           }
         ],
         "brief": [
@@ -13450,6 +13556,15 @@
                 "ref": "RECALL-43",
                 "title": "Closed-book recall: today's neuroanatomy topics, diagrams and pathways."
               }
+            ]
+          },
+          {
+            "id": "neuro-43-slide-1",
+            "title": "Histology slide practical — Day 43",
+            "guide": "Rapid identification and recall of all neuroanatomy slides. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
+            "kind": "slide",
+            "sourceRefs": [
+              "neuro-source-day-43"
             ]
           }
         ],

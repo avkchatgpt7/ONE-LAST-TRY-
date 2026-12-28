@@ -95,6 +95,9 @@ function TaskRow({ task, hue, idx, done, mask, onToggle }: {
           <p className={`font-display font-semibold text-[15px] sm:text-base leading-snug tracking-wide ${done ? "text-dim line-through decoration-volt/50 decoration-1" : "text-steel"}`}>
             {task.title}
           </p>
+          {(task.kind === "practical" || task.kind === "slide" || task.kind === "lab") && task.guide && (
+            <p className="mt-2 text-xs sm:text-[13px] leading-relaxed text-steel/80 border-l-2 border-ice/35 pl-2.5 whitespace-pre-wrap">{task.guide}</p>
+          )}
           <div className="mt-1 flex flex-wrap items-center gap-1.5">
             <span className={`font-tech text-[9px] tracking-[0.12em] border px-1.5 py-0.5 ${KIND_CLS[task.kind]}`}>{KIND_LABEL[task.kind]} / {task.ref}</span>
             {hasDetails && <span className="quest-bundle-label" title="Open to see the linked subtopics and supporting details."><Icon name="layers" size={11} />MORE INFO · {detailCount}</span>}

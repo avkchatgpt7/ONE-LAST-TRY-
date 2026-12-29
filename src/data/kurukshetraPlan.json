@@ -24841,6 +24841,16 @@
             "sourceRefs": [
               "micro-schedule-update"
             ]
+          },
+          {
+            "id": "micro-11-practical-quest",
+            "ref": "MICRO-D11-LAB",
+            "title": "Practical laboratory quest: T75. Adenovirus; T84. Influenza; T85. Mumps; T86. Measles",
+            "guide": "Complete the corresponding practical procedures or specimen/diagnostic identification from the microbiology practical syllabus. State principle, materials or specimen, steps, result interpretation, controls and common errors; record the practical result.",
+            "kind": "practical",
+            "sourceRefs": [
+              "microbiology-practical-plan"
+            ]
           }
         ],
         "brief": [
@@ -25096,6 +25106,16 @@
             "kind": "drill",
             "sourceRefs": [
               "micro-schedule-update"
+            ]
+          },
+          {
+            "id": "micro-12-practical-quest",
+            "ref": "MICRO-D12-LAB",
+            "title": "Practical laboratory quest: T73. Hepatitis A, E; T74. Hepatitis B, C, D; T90. HIV-1, HIV-2; T89. Rabies",
+            "guide": "Complete the corresponding practical procedures or specimen/diagnostic identification from the microbiology practical syllabus. State principle, materials or specimen, steps, result interpretation, controls and common errors; record the practical result.",
+            "kind": "practical",
+            "sourceRefs": [
+              "microbiology-practical-plan"
             ]
           }
         ],

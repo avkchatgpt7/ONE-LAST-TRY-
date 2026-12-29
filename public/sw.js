@@ -1,5 +1,5 @@
-const CACHE = "jarvis-kurukshetra-50d-v1";
-const CORE = ["./", "./index.html", "./sw.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
+const CACHE = "jarvis-kurukshetra-42d-v2";
+const CORE = ["./", "./index.html", "./sw.js", "./manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

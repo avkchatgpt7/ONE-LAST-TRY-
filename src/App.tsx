@@ -303,7 +303,7 @@ export default function App() {
             <li>Choose one main quest. Give it twenty focused minutes.</li>
             <li>Close the book and retrieve what you know. Fix one gap, then continue.</li>
           </ol>
-          <p className="mt-3 text-[11px] italic text-amberx">“Bring the wandering mind back, again and again.” — {counselQuote.by}</p>
+          <p className="mt-3 text-[11px] italic text-amberx">— {counselQuote.by}</p>
         </div>}
         <button onClick={() => setCounselOpen(v => !v)} aria-expanded={counselOpen} className="btn-press flex items-center gap-2 rounded-full border border-amberx/60 bg-[#10141b]/95 px-4 py-3 text-amberx shadow-[0_0_24px_rgba(217,164,65,.2)] hover:bg-amberx/10">
           <span className="text-lg">✦</span><span className="font-tech text-[10px] tracking-[0.14em]">{counselOpen ? "CLOSE COUNSEL" : "KRISHNA'S COUNSEL"}</span>

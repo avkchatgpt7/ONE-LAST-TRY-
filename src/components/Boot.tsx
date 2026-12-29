@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { ArcReactor } from "./Art";
 import { Icon } from "./Icons";
-import { activeSubjects, dateOf, NIGHTS } from "../data";
+import { activeSubjects, dateOf, NIGHTS, QUOTES } from "../data";
 import type { Derived, Save } from "../game/logic";
 import watch from "../assets/kurukshetra-command.webp";
 import brain from "../assets/neuro.webp";
@@ -27,6 +27,7 @@ type Props = { save: Save; d: Derived; onStart: (day?: number, sid?: string) => 
 export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
   const number = (n: number) => String(n).padStart(2, "0");
   const resume = d.doneCount > 0 || save.vigil > 0;
+  const counsel = QUOTES[(save.day - 1) % QUOTES.length];
   const visibleSubjects = activeSubjects(save.day);
   return (
     <div className="command-home">
@@ -59,8 +60,9 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
               <button className="deploy-button" onClick={() => onStart()}><Icon name="play" size={14} /><span>{resume ? "Resume" : "Initiate"} level {number(save.day)}</span><Icon className="deploy-arrow" name="arrow" size={17} /></button>
               <button className="brief-button" onClick={() => onPanel("briefing")}><Icon name="file" size={16} />Mission briefing</button>
             </div>
+            <div className="mt-5 max-w-xl border-l-2 border-amberx/70 bg-black/35 px-4 py-3 entrance enter-4"><p className="font-tech text-[9px] tracking-[0.2em] text-amberx">A WORD FROM KRISHNA</p><p className="mt-1 text-sm leading-relaxed text-steel">“{counsel.q}”</p><p className="mt-1 font-tech text-[9px] tracking-widest text-amberx/80">{counsel.by}</p></div>
           </div>
-          <div className="hero-edge" aria-hidden><i /><i /><i /></div>
+          <div className="hero-edge"<i /><i /><i /></div>
         </section>
 
         <section className="dossier-area home-width" id="dossiers" aria-labelledby="dossiers-title">

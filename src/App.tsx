@@ -6,7 +6,7 @@ import { SectorRail, TaskBoard } from "./components/Board";
 import Side, { TIMER_KEY, type VigilApi } from "./components/Side";
 import FXCanvas from "./components/FX";
 import { MapOverlay, Modal, RecordsOverlay, ToastView, VictoryOverlay, type Toast } from "./components/Overlays";
-import { activeSubjects, SUBJECTS, NIGHTS, TASK_INDEX, TRIAGE_XP, VIGIL_BLOCK, VIGIL_XP, recallAssessment, taskId, triageId } from "./data";
+import { activeSubjects, SUBJECTS, NIGHTS, TASK_INDEX, TRIAGE_XP, VIGIL_BLOCK, VIGIL_XP, recallAssessment, taskId, triageId, QUOTES } from "./data";
 import { BADGES, comboXp, derive, loadSave, persist, prerequisite, reducer, unlockedBadges } from "./game/logic";
 import { GateReview, InstallGuide, MissionBriefing } from "./components/StudyTools";
 import { Icon } from "./components/Icons";
@@ -40,6 +40,7 @@ export default function App() {
   const [storageOK, setStorageOK] = useState(true);
   const [boardKey, setBoardKey] = useState(0);
   const [counselOpen, setCounselOpen] = useState(false);
+  const counselQuote = QUOTES[(save.day - 1) % QUOTES.length];
 
   useEffect(() => { setStorageOK(persist(save)); }, [save]);
   useEffect(() => { setMuted(save.muted); }, [save.muted]);
@@ -265,7 +266,7 @@ export default function App() {
           </main>
           <footer className="relative z-10 pb-10 pt-4 text-center px-4">
             <p className="font-tech text-[9px] tracking-[0.24em] text-dim/70 leading-relaxed">
-              ONE LAST TRY / 28 DEC 2026 - 08 FEB 2027 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
+              ONE LAST TRY / 30 DEC 2026 - 09 FEB 2027 / {storageOK ? "SAVED ON THIS DEVICE" : "STORAGE UNAVAILABLE: SESSION ONLY"}
             </p>
           </footer>
         </div>
@@ -296,13 +297,13 @@ export default function App() {
       <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2" style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)" }}>
         {counselOpen && <div className="w-[min(330px,calc(100vw-32px))] hud-card border border-amberx/50 bg-[#10141b]/95 p-4 shadow-2xl">
           <p className="font-tech text-[10px] tracking-[0.2em] text-amberx">KRISHNA'S COUNSEL / FIELD GUIDANCE</p>
-          <p className="mt-2 text-sm leading-relaxed text-steel">Arjuna, do not fight all forty-three days at once. Face the next duty with a steady mind.</p>
+          <p className="mt-2 text-sm leading-relaxed text-steel">“{counselQuote.q}”</p>
           <ol className="mt-3 space-y-2 text-xs leading-relaxed text-steel/90 list-decimal pl-4">
             <li>Pause and take five slow breaths.</li>
             <li>Choose one main quest. Give it twenty focused minutes.</li>
             <li>Close the book and retrieve what you know. Fix one gap, then continue.</li>
           </ol>
-          <p className="mt-3 text-[11px] italic text-amberx">“Bring the wandering mind back, again and again.” — Bhagavad Gita 6 (paraphrased)</p>
+          <p className="mt-3 text-[11px] italic text-amberx">“Bring the wandering mind back, again and again.” — {counselQuote.by}</p>
         </div>}
         <button onClick={() => setCounselOpen(v => !v)} aria-expanded={counselOpen} className="btn-press flex items-center gap-2 rounded-full border border-amberx/60 bg-[#10141b]/95 px-4 py-3 text-amberx shadow-[0_0_24px_rgba(217,164,65,.2)] hover:bg-amberx/10">
           <span className="text-lg">✦</span><span className="font-tech text-[10px] tracking-[0.14em]">{counselOpen ? "CLOSE COUNSEL" : "KRISHNA'S COUNSEL"}</span>

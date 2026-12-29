@@ -4376,6 +4376,16 @@
             "sourceRefs": [
               "anat-schedule-update"
             ]
+          },
+          {
+            "id": "anat-29-topic-recall-1",
+            "ref": "RECALL-ANAT-29-1",
+            "title": "Recall: 5. Calvaria. Cranial sutures; 6. Internal surface of the cranial base; 7. External surface of the cranial base; 8. Lateral surface of the skull; 9. Orbit; 10. Bony skeleton of the nasal cavity; 11. Atlanto-occipital joint. Atlanto-axial joint; 12. Temporo-mandibular joint; 196. Basis cranii – anterior, middle and posterior cerebral fossae; 200. Orbit – upper floor; 201. Orbit – middle and lower floor",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "anat-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -6113,6 +6123,16 @@
             "sourceRefs": [
               "anat-schedule-update"
             ]
+          },
+          {
+            "id": "anat-34-topic-recall-2",
+            "ref": "RECALL-ANAT-34-2",
+            "title": "Recall: 209. Regio infraclavicularis; 210. Regio axillaris; 223. Regio deltoidea; 100. Axillary and brachial arteries; 15. Elbow joint. Connections of the bones of the forearm; 37. Muscles of the arm. Arm fascia; 224. Regio brachii anterior; 225. Regio brachii posterior; 226. Regio cubiti; 38. Muscles of the forearm – anterior and lateral group; 101. Radial and ulnar arteries; 227. Regio antebrachii anterior",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "anat-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -6862,6 +6882,16 @@
             "kind": "drill",
             "sourceRefs": [
               "anat-schedule-update"
+            ]
+          },
+          {
+            "id": "anat-36-topic-recall-3",
+            "ref": "RECALL-ANAT-36-3",
+            "title": "Recall: 33. The diaphragm; 34. Abdominal wall muscle; 35. Inguinal canal; 215. Topographo-anatomical regions of the abdomen; 216. Anterior abdominal wall, inguinal canal; 217. Upper part of the peritoneal cavity; 218. Lower part of the peritoneal cavity; 116. Spleen; 219. Regio lumbalis, retroperitoneal space; 103. Abdominal aorta; 104. Celiac trunk. Superior and inferior mesenteric arteries; 110. System of the inferior vena cava; 112. System of portal vein. Porto-caval anastomoses, cava-caval anastomoses; 121. Lymphatic vessels and lymphatic nodes in the abdominal cavity and pelvis",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "anat-topic-recall-update"
             ]
           }
         ],
@@ -8115,6 +8145,16 @@
             "sourceRefs": [
               "anat-schedule-update"
             ]
+          },
+          {
+            "id": "anat-40-topic-recall-4",
+            "ref": "RECALL-ANAT-40-4",
+            "title": "Recall: DAY 40: HEART AND THORAX",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "anat-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -8188,6 +8228,16 @@
             "kind": "drill",
             "sourceRefs": [
               "anat-schedule-update"
+            ]
+          },
+          {
+            "id": "anat-41-topic-recall-5",
+            "ref": "RECALL-ANAT-41-5",
+            "title": "Recall: DAY 41: ABDOMEN AND PELVIS",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "anat-topic-recall-update"
             ]
           }
         ],
@@ -8294,6 +8344,16 @@
             "kind": "drill",
             "sourceRefs": [
               "anat-schedule-update"
+            ]
+          },
+          {
+            "id": "anat-42-topic-recall-6",
+            "ref": "RECALL-ANAT-42-6",
+            "title": "Recall: DAY 42 — FINAL MIXED MOCK AND CONSOLIDATION",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "anat-topic-recall-update"
             ]
           }
         ],
@@ -8476,6 +8536,16 @@
             "sourceRefs": [
               "organs-schedule-update"
             ]
+          },
+          {
+            "id": "organs-2-topic-recall-7",
+            "ref": "RECALL-ORGANS-2-7",
+            "title": "Recall: 47. Tongue; 48. Isthmus faucium. Tonsils",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -8643,6 +8713,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-4-topic-recall-8",
+            "ref": "RECALL-ORGANS-4-8",
+            "title": "Recall: 50. Pharynx; 51. Oesophagus",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -9193,6 +9273,16 @@
             "sourceRefs": [
               "organs-schedule-update"
             ]
+          },
+          {
+            "id": "organs-11-topic-recall-9",
+            "ref": "RECALL-ORGANS-11-9",
+            "title": "Recall: 59. Exocrine pancreas; 60. Peritoneum",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -9712,6 +9802,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-17-topic-recall-10",
+            "ref": "RECALL-ORGANS-17-10",
+            "title": "Recall: 65. Trachea. Bronchi; 66. Lungs; 67. Pleura. Pleural cavity",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -10249,6 +10349,16 @@
             "sourceRefs": [
               "organs-schedule-update"
             ]
+          },
+          {
+            "id": "organs-23-topic-recall-11",
+            "ref": "RECALL-ORGANS-23-11",
+            "title": "Recall: 77. Ovary; 78. Uterine tube",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -10345,6 +10455,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-24-topic-recall-12",
+            "ref": "RECALL-ORGANS-24-12",
+            "title": "Recall: 79. Uterus; 80. Vagina. External female genitals",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -10539,6 +10659,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-26-topic-recall-13",
+            "ref": "RECALL-ORGANS-26-13",
+            "title": "Recall: 83. Pituitary gland; 84. Epiphysis",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -11084,6 +11214,16 @@
             "sourceRefs": [
               "organs-schedule-update"
             ]
+          },
+          {
+            "id": "organs-30-topic-recall-14",
+            "ref": "RECALL-ORGANS-30-14",
+            "title": "Recall: 52. Stomach; 53. Duodenum; 54. Small intestine; 55. Large intestine – coecum, appendix, colon; 56. Large intestine – rectum",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -11232,6 +11372,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-31-topic-recall-15",
+            "ref": "RECALL-ORGANS-31-15",
+            "title": "Recall: 57. Liver; 58. Intra-and extrahepatal biliary ducts. Gall bladder; 59. Exocrine pancreas; 60. Peritoneum",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -11655,6 +11805,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-33-topic-recall-16",
+            "ref": "RECALL-ORGANS-33-16",
+            "title": "Recall: 69. Kidney; 70. Renal pelvis. Ureter. Urinary bladder; 71. Urethra in males and females; 73. Testis; 74. Epididymis. Seminal duct. Spermatic cord",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -12082,6 +12242,16 @@
             "sourceRefs": [
               "organs-schedule-update"
             ]
+          },
+          {
+            "id": "organs-35-topic-recall-17",
+            "ref": "RECALL-ORGANS-35-17",
+            "title": "Recall: 83. Pituitary gland; 84. Epiphysis; 85. Thyroid gland, parathyroid glands; 86. Suprarenal gland. Paraganglia; 87. Endocrine pancreas. Gastro-entero-pancreatic system",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -12323,6 +12493,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-36-topic-recall-18",
+            "ref": "RECALL-ORGANS-36-18",
+            "title": "Recall: 49. Principal salivary glands; 52. Stomach; 59. Exocrine pancreas; 62. External nose. Nasal cavity. Paranasal sinuses; 82. Mammary gland; 85. Thyroid gland, parathyroid glands; 87. Endocrine pancreas. Gastro-entero-pancreatic system",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -12854,6 +13034,16 @@
             "sourceRefs": [
               "organs-schedule-update"
             ]
+          },
+          {
+            "id": "organs-38-topic-recall-19",
+            "ref": "RECALL-ORGANS-38-19",
+            "title": "Recall: 53. Duodenum; 54. Small intestine; 55. Large intestine – coecum, appendix, colon; 56. Large intestine – rectum; 70. Renal pelvis. Ureter. Urinary bladder; 71. Urethra in males and females; 78. Uterine tube; 79. Uterus",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -13095,6 +13285,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-39-topic-recall-20",
+            "ref": "RECALL-ORGANS-39-20",
+            "title": "Recall: 48. Isthmus faucium. Tonsils; 57. Liver; 58. Intra-and extrahepatal biliary ducts. Gall bladder; 60. Peritoneum; 66. Lungs; 67. Pleura. Pleural cavity; 69. Kidney",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -13363,6 +13563,16 @@
             "kind": "drill",
             "sourceRefs": [
               "organs-schedule-update"
+            ]
+          },
+          {
+            "id": "organs-40-topic-recall-21",
+            "ref": "RECALL-ORGANS-40-21",
+            "title": "Recall: 73. Testis; 74. Epididymis. Seminal duct. Spermatic cord; 75. Seminal vesicles. Prostate. Bulbo-urethral gland; 76. Penis. Scrotum; 77. Ovary; 83. Pituitary gland; 84. Epiphysis; 86. Suprarenal gland. Paraganglia",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
             ]
           }
         ],
@@ -14107,6 +14317,16 @@
             "sourceRefs": [
               "organs-schedule-update"
             ]
+          },
+          {
+            "id": "organs-42-topic-recall-22",
+            "ref": "RECALL-ORGANS-42-22",
+            "title": "Recall: RED-LIST 57. Liver; RED-LIST 58. Intra-and extrahepatal biliary ducts. Gall bladder; RED-LIST 59. Exocrine pancreas; RED-LIST 62. External nose. Nasal cavity. Paranasal sinuses; RED-LIST 63. Larynx – cartilaginous skeleton. Principal structure; RED-LIST 64. Larynx – skeletal and proper muscles. Laryngeal cavity; RED-LIST 65. Trachea. Bronchi; RED-LIST 66. Lungs; RED-LIST 67. Pleura. Pleural cavity",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "organs-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -14338,6 +14558,16 @@
             "kind": "drill",
             "sourceRefs": [
               "neuro-schedule-update"
+            ]
+          },
+          {
+            "id": "neuro-2-topic-recall-23",
+            "ref": "RECALL-NEURO-2-23",
+            "title": "Recall: 149. Meninges; 152. Venous sinuses of the dura mater, cerebral veins; 150. Circulation of the cerebro-spinal fluid. Cerebral cisternae",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
             ]
           }
         ],
@@ -14946,6 +15176,16 @@
             "sourceRefs": [
               "neuro-schedule-update"
             ]
+          },
+          {
+            "id": "neuro-7-topic-recall-24",
+            "ref": "RECALL-NEURO-7-24",
+            "title": "Recall: 155. Cervical plexus; 156. Brachial plexus; 160. Axillary nerve. Musculocutaneous nerve",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -15089,6 +15329,16 @@
             "sourceRefs": [
               "neuro-schedule-update"
             ]
+          },
+          {
+            "id": "neuro-8-topic-recall-25",
+            "ref": "RECALL-NEURO-8-25",
+            "title": "Recall: 157. Ulnar nerve; 158. Median nerve; 159. Radial nerve",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -15190,6 +15440,16 @@
             "sourceRefs": [
               "neuro-schedule-update"
             ]
+          },
+          {
+            "id": "neuro-9-topic-recall-26",
+            "ref": "RECALL-NEURO-9-26",
+            "title": "Recall: 126. Medulla; 127. Pons",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -15290,6 +15550,16 @@
             "kind": "drill",
             "sourceRefs": [
               "neuro-schedule-update"
+            ]
+          },
+          {
+            "id": "neuro-10-topic-recall-27",
+            "ref": "RECALL-NEURO-10-27",
+            "title": "Recall: 130. Fourth ventricle; 131. Midbrain",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
             ]
           }
         ],
@@ -15570,6 +15840,16 @@
             "kind": "drill",
             "sourceRefs": [
               "neuro-schedule-update"
+            ]
+          },
+          {
+            "id": "neuro-12-topic-recall-28",
+            "ref": "RECALL-NEURO-12-28",
+            "title": "Recall: 170. Maxillary nerve; 171. Mandibular nerve; 145. System for touch and pressure connected with the trigeminal nerve. (First learn: sensory chain = 3 neurons, crossing, thalamus, cortex.); 172. Facial nerve",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
             ]
           }
         ],
@@ -15924,6 +16204,16 @@
             "kind": "drill",
             "sourceRefs": [
               "neuro-schedule-update"
+            ]
+          },
+          {
+            "id": "neuro-15-topic-recall-29",
+            "ref": "RECALL-NEURO-15-29",
+            "title": "Recall: 142. Lateral ventricle; 139. Basal nuclei of the telencephalon; 138. Systems of fibres in the white matter of the telencephalon. Internal capsule",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
             ]
           }
         ],
@@ -16380,6 +16670,16 @@
             "sourceRefs": [
               "neuro-schedule-update"
             ]
+          },
+          {
+            "id": "neuro-19-topic-recall-30",
+            "ref": "RECALL-NEURO-19-30",
+            "title": "Recall: 162. Intercostal nerves; 163. Lumbar plexus; 164. Sacral plexus. Sciatic nerve. Tibial nerve",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -16496,6 +16796,16 @@
             "kind": "drill",
             "sourceRefs": [
               "neuro-schedule-update"
+            ]
+          },
+          {
+            "id": "neuro-20-topic-recall-31",
+            "ref": "RECALL-NEURO-20-31",
+            "title": "Recall: 165. Peroneal nerve; 191. External ear. Middle ear",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
             ]
           }
         ],
@@ -16942,6 +17252,16 @@
             "sourceRefs": [
               "neuro-schedule-update"
             ]
+          },
+          {
+            "id": "neuro-24-topic-recall-32",
+            "ref": "RECALL-NEURO-24-32",
+            "title": "Recall: 188. Retina. Visual pathway; 189. Central part of the eyeball, ocular chambers; 190. Subsidiary organs of the eye. Blood supply of the eye",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -17143,6 +17463,16 @@
             "kind": "drill",
             "sourceRefs": [
               "neuro-schedule-update"
+            ]
+          },
+          {
+            "id": "neuro-26-topic-recall-33",
+            "ref": "RECALL-NEURO-26-33",
+            "title": "Recall: 176. Vagus nerve; 177. Accessory nerve. Hypoglossal nerve",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
             ]
           }
         ],
@@ -18961,6 +19291,16 @@
             "sourceRefs": [
               "neuro-schedule-update"
             ]
+          },
+          {
+            "id": "neuro-34-topic-recall-34",
+            "ref": "RECALL-NEURO-34-34",
+            "title": "Recall: 162. Intercostal nerves; 163. Lumbar plexus; 164. Sacral plexus. Sciatic nerve. Tibial nerve; 165. Peroneal nerve; 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system; 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -20447,6 +20787,16 @@
             "sourceRefs": [
               "neuro-schedule-update"
             ]
+          },
+          {
+            "id": "neuro-38-topic-recall-35",
+            "ref": "RECALL-NEURO-38-35",
+            "title": "Recall: 126. Medulla; 127. Pons; 130. Fourth ventricle; 131. Midbrain; 145. System for touch and pressure connected with the trigeminal nerve. (First learn: sensory chain = 3 neurons, crossing, thalamus, cortex.); 147. Efferent motor systems. Pyramidal system. Oculomotor system; 148. Efferent motor systems. Extrapyramidal system; 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve; 170. Maxillary nerve; 171. Mandibular nerve; 172. Facial nerve",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -21264,7 +21614,7 @@
         ]
       },
       {
-        "title": "NOT ACTIVE",
+        "title": "DAY 41 — Neuroanatomy consolidation",
         "load": "—",
         "tasks": [
           {
@@ -21304,6 +21654,16 @@
             "kind": "drill",
             "sourceRefs": [
               "neuro-schedule-update"
+            ]
+          },
+          {
+            "id": "neuro-41-topic-recall-36",
+            "ref": "RECALL-NEURO-41-36",
+            "title": "Recall: NOT ACTIVE",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "neuro-topic-recall-update"
             ]
           }
         ],
@@ -26247,6 +26607,16 @@
             "sourceRefs": [
               "micro-schedule-update"
             ]
+          },
+          {
+            "id": "micro-14-topic-recall-37",
+            "ref": "RECALL-MICRO-14-37",
+            "title": "Recall: Main theory review: Review T15: Barriers, complement, lysozyme, interferons; Review T16: Phagocytes, inflammation, phagocytosis; Review T18: Specific immunity, antigens, immune cells; Review T19: Antibodies; Review T20: Cell-mediated immunity, immune responses; Review T21: Hypersensitivity types I and II; Review T22: Hypersensitivity types III and IV; Review T23: Immunoprophylaxis and immunotherapy",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "micro-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -26806,6 +27176,16 @@
             "kind": "drill",
             "sourceRefs": [
               "micro-schedule-update"
+            ]
+          },
+          {
+            "id": "micro-15-topic-recall-38",
+            "ref": "RECALL-MICRO-15-38",
+            "title": "Recall: Main theory review: Review T52: Legionella; Review T53: Bordetella pertussis; Review T55: Corynebacterium diphtheriae; Review T68: Mycoplasma, Ureaplasma; Review T57: M. tuberculosis; Review T58: Atypical mycobacteria; Review T59: M. leprae; Review T94: Diagnosis of respiratory infections",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "micro-topic-recall-update"
             ]
           }
         ],
@@ -27785,6 +28165,126 @@
             "sourceRefs": [
               "bg-schedule-update"
             ]
+          },
+          {
+            "id": "bg-1-topic-recall-39",
+            "ref": "RECALL-BG-1-39",
+            "title": "Recall: Semester One · Week 1 — «Как се казвате? / Аз съм студент»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-40",
+            "ref": "RECALL-BG-1-40",
+            "title": "Recall: Semester One · Week 3 — «В стаята / Имаш ли тетрадка?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-41",
+            "ref": "RECALL-BG-1-41",
+            "title": "Recall: Semester One · Week 4 — «Къде е чантата? / Дай молива!»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-42",
+            "ref": "RECALL-BG-1-42",
+            "title": "Recall: Semester One · Week 5 — «Колко е часът? / Какво е времето днес?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-43",
+            "ref": "RECALL-BG-1-43",
+            "title": "Recall: Semester One · Week 7 — «Яна търси студентското общежитие / Къде живееш? Какъв е адресът ти?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-44",
+            "ref": "RECALL-BG-1-44",
+            "title": "Recall: Semester One · Week 8 — «Стаята на Калина / Какво правиш?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-45",
+            "ref": "RECALL-BG-1-45",
+            "title": "Recall: Semester One · Week 10 — «Стаята на Калина и Росица / Познаваш ли го?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-46",
+            "ref": "RECALL-BG-1-46",
+            "title": "Recall: Semester One · Week 12 — «На закуска / Търся преподавателката»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-47",
+            "ref": "RECALL-BG-1-47",
+            "title": "Recall: Semester One · Week 14 — «Какво мога / искам / трябва да правя? / Гладен съм. Започвам да ям»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-48",
+            "ref": "RECALL-BG-1-48",
+            "title": "Recall: Semester Two · Week 4 — «Боян е болен / Части на човешкото тяло»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-49",
+            "ref": "RECALL-BG-1-49",
+            "title": "Recall: Semester Two · Week 5 — «Боли ме... / Не мога да спя»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-1-topic-recall-50",
+            "ref": "RECALL-BG-1-50",
+            "title": "Recall: Semester Two · Week 6 — «Явор и Румяна / Мия си ръцете»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -28024,6 +28524,96 @@
             "sourceRefs": [
               "bg-schedule-update"
             ]
+          },
+          {
+            "id": "bg-2-topic-recall-51",
+            "ref": "RECALL-BG-2-51",
+            "title": "Recall: Semester Two · Week 10 — «Среща / Ще бъдеш ли там?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-2-topic-recall-52",
+            "ref": "RECALL-BG-2-52",
+            "title": "Recall: Semester Two · Week 2 — «На покупки / Трябва да купя»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-2-topic-recall-53",
+            "ref": "RECALL-BG-2-53",
+            "title": "Recall: Semester Two · Week 8 — «В куриерския офис / Колко листа искаш?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-2-topic-recall-54",
+            "ref": "RECALL-BG-2-54",
+            "title": "Recall: Semester Three · Week 1 — «Граматичен преговор / Иди в магазина»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-2-topic-recall-55",
+            "ref": "RECALL-BG-2-55",
+            "title": "Recall: Semester Three · Week 2 — «Яна излиза / Не мога да дойда»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-2-topic-recall-56",
+            "ref": "RECALL-BG-2-56",
+            "title": "Recall: Semester Three · Week 3 — «Първо работата – после удоволствията / Щом стана, започвам да уча»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-2-topic-recall-57",
+            "ref": "RECALL-BG-2-57",
+            "title": "Recall: Semester Three · Week 4 — «Искаш ли да отидем на кино? / Не идвай сега! Ела утре!»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-2-topic-recall-58",
+            "ref": "RECALL-BG-2-58",
+            "title": "Recall: Semester Three · Week 5 — «Режимът на Яна / Не говорете, а пишете!»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-2-topic-recall-59",
+            "ref": "RECALL-BG-2-59",
+            "title": "Recall: Semester Four examination topics 3, 4, 9 and 11",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -28262,6 +28852,96 @@
             "kind": "drill",
             "sourceRefs": [
               "bg-schedule-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-60",
+            "ref": "RECALL-BG-3-60",
+            "title": "Recall: Semester Three · Week 6 — «Пред киното / Не ти казах, защо не исках»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-61",
+            "ref": "RECALL-BG-3-61",
+            "title": "Recall: Semester Three · Week 7 — «Какво прави вчера? Какво ще правиш утре?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-62",
+            "ref": "RECALL-BG-3-62",
+            "title": "Recall: Semester Three · Week 8 — «Яна закъснява / Четох 4 часа, прочетох 40 страници»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-63",
+            "ref": "RECALL-BG-3-63",
+            "title": "Recall: Semester Three · Week 9 — «След филма / Всеки ден идвам, но вчера не дойдох»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-64",
+            "ref": "RECALL-BG-3-64",
+            "title": "Recall: Semester Three · Week 10 — «Човек трябва да бъде искрен / Не можах да говоря с Асен»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-65",
+            "ref": "RECALL-BG-3-65",
+            "title": "Recall: Semester Three · Week 11 — «Всички дойдоха, само тя не дойде / Нека да влезе!»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-66",
+            "ref": "RECALL-BG-3-66",
+            "title": "Recall: Semester Two · Week 11 — «Отивам в университета, защото… / Чета в библиотеката, когато нямам лекции»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-67",
+            "ref": "RECALL-BG-3-67",
+            "title": "Recall: Semester Two · Week 12 — «Какво ѝ каза? / Аз я попитах как е»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-3-topic-recall-68",
+            "ref": "RECALL-BG-3-68",
+            "title": "Recall: Semester Four examination topics 5, 9, 11, 15, 19 and 20",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
             ]
           }
         ],
@@ -28658,6 +29338,126 @@
             "sourceRefs": [
               "bg-schedule-update"
             ]
+          },
+          {
+            "id": "bg-4-topic-recall-69",
+            "ref": "RECALL-BG-4-69",
+            "title": "Recall: Semester Three · Week 12 — «При лекаря / Лошо ми е»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-70",
+            "ref": "RECALL-BG-4-70",
+            "title": "Recall: Semester Three · Week 13 — «На легло / Вземайте лекарствата редовно!»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-71",
+            "ref": "RECALL-BG-4-71",
+            "title": "Recall: Semester Three · Week 14 — «Бърза помощ / Мене ме боли стомахът»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-72",
+            "ref": "RECALL-BG-4-72",
+            "title": "Recall: Semester Four · Week 1 — «Минало свършено време – преговор / Органи и системи на човешкото тяло»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-73",
+            "ref": "RECALL-BG-4-73",
+            "title": "Recall: Semester Four · Week 2 — «В кабинета на лекаря по вътрешни болести / Въпроси за снемане на анамнеза»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-74",
+            "ref": "RECALL-BG-4-74",
+            "title": "Recall: Semester Four · Week 3 — «Боян отива на изпит / Боян беше на изпит»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-75",
+            "ref": "RECALL-BG-4-75",
+            "title": "Recall: Semester Four examination topics 1, 8, 9, 15, 16 and 17",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-76",
+            "ref": "RECALL-BG-4-76",
+            "title": "Recall: Semester Four · Week 4 — «Всичко е направено / Пациентът ще бъде приет»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-77",
+            "ref": "RECALL-BG-4-77",
+            "title": "Recall: Semester Four · Week 5 — «Кой знае повече? / Страдателен залог с възвратни форми»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-78",
+            "ref": "RECALL-BG-4-78",
+            "title": "Recall: Semester Four · Week 6 — «Покана за конференция / Защо няма да можеш да дойдеш?»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-79",
+            "ref": "RECALL-BG-4-79",
+            "title": "Recall: Semester Four · Week 7 — «Бронхит / Апендицит»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-4-topic-recall-80",
+            "ref": "RECALL-BG-4-80",
+            "title": "Recall: Semester Four · Week 9 — «Отиваме на екскурзия / Минало неопределено време»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
           }
         ],
         "brief": [
@@ -28969,6 +29769,66 @@
             "kind": "drill",
             "sourceRefs": [
               "bg-schedule-update"
+            ]
+          },
+          {
+            "id": "bg-5-topic-recall-81",
+            "ref": "RECALL-BG-5-81",
+            "title": "Recall: Semester Four · Week 8 — «Граматичен преговор / Тест»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-5-topic-recall-82",
+            "ref": "RECALL-BG-5-82",
+            "title": "Recall: Semester Four · Week 10 — «На Рила / Моята студентска група»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-5-topic-recall-83",
+            "ref": "RECALL-BG-5-83",
+            "title": "Recall: Semester Four · Week 11 — «Днес Боян има рожден ден / Минало неопределено време за заключение и догадка»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-5-topic-recall-84",
+            "ref": "RECALL-BG-5-84",
+            "title": "Recall: Semester Four · Week 12 — «Честит рожден ден, Бояне! / Непряка реч с минало неопределено време»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-5-topic-recall-85",
+            "ref": "RECALL-BG-5-85",
+            "title": "Recall: Semester Four · Week 13 — «Трудно е да си лекар / Гостоприемна България»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
+            ]
+          },
+          {
+            "id": "bg-5-topic-recall-86",
+            "ref": "RECALL-BG-5-86",
+            "title": "Recall: Semester Four · Week 14 — «Разходка из България / Словообразуване»",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "bg-topic-recall-update"
             ]
           }
         ],
@@ -30715,6 +31575,56 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-7-topic-recall-87",
+            "ref": "RECALL-STATS-7-87",
+            "title": "Recall: Main topic 1: Introduction to statistics: descriptive vs inferential and uses in medicine",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-7-topic-recall-88",
+            "ref": "RECALL-STATS-7-88",
+            "title": "Recall: Main topic 2: Research methodology vs research methods; meaning, objectives and types of research",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-7-topic-recall-89",
+            "ref": "RECALL-STATS-7-89",
+            "title": "Recall: Main topic 3: Research process: problem, literature, objectives, hypothesis, design, sampling, collection, analysis, interpretation and report",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-7-topic-recall-90",
+            "ref": "RECALL-STATS-7-90",
+            "title": "Recall: Main topic 4: Planning a study: variables, design, sample-size concept and ethics",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-7-topic-recall-91",
+            "ref": "RECALL-STATS-7-91",
+            "title": "Recall: Main topic 5: Sources of bias: selection, information, recall, observer, interviewer, confounding and non-response; ways to reduce bias",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -30813,6 +31723,56 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-8-topic-recall-92",
+            "ref": "RECALL-STATS-8-92",
+            "title": "Recall: Main topic 1: Population, sample, sampling frame and sampling unit",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-8-topic-recall-93",
+            "ref": "RECALL-STATS-8-93",
+            "title": "Recall: Main topic 2: Parameter vs statistic; why sampling is used",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-8-topic-recall-94",
+            "ref": "RECALL-STATS-8-94",
+            "title": "Recall: Main topic 3: Probability sampling: simple random, systematic, stratified, cluster and multistage",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-8-topic-recall-95",
+            "ref": "RECALL-STATS-8-95",
+            "title": "Recall: Main topic 4: Non-probability sampling: convenience, purposive, quota and snowball",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-8-topic-recall-96",
+            "ref": "RECALL-STATS-8-96",
+            "title": "Recall: Main topic 5: Sampling design, sampling error vs non-sampling error",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -30900,6 +31860,46 @@
             "kind": "drill",
             "sourceRefs": [
               "stats-schedule-update"
+            ]
+          },
+          {
+            "id": "stats-9-topic-recall-97",
+            "ref": "RECALL-STATS-9-97",
+            "title": "Recall: Main topic 1: Measurement and scaling; nominal, ordinal, interval and ratio levels",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-9-topic-recall-98",
+            "ref": "RECALL-STATS-9-98",
+            "title": "Recall: Main topic 2: Qualitative/quantitative and discrete/continuous variables",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-9-topic-recall-99",
+            "ref": "RECALL-STATS-9-99",
+            "title": "Recall: Main topic 3: Scale classification and techniques: Likert, semantic differential, Thurstone, Guttman, rating, ranking and paired comparison",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-9-topic-recall-100",
+            "ref": "RECALL-STATS-9-100",
+            "title": "Recall: Main topic 4: Measurement error, reliability and validity",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
             ]
           }
         ],
@@ -30989,6 +31989,46 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-10-topic-recall-101",
+            "ref": "RECALL-STATS-10-101",
+            "title": "Recall: Main topic 1: Frequency tables and categorical/quantitative summaries",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-10-topic-recall-102",
+            "ref": "RECALL-STATS-10-102",
+            "title": "Recall: Main topic 2: Grouped frequency tables, class intervals, width and midpoints",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-10-topic-recall-103",
+            "ref": "RECALL-STATS-10-103",
+            "title": "Recall: Main topic 3: Symmetric, skewed and bimodal distributions; mean, median and mode choice",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-10-topic-recall-104",
+            "ref": "RECALL-STATS-10-104",
+            "title": "Recall: Main topic 4: Bar, pie, histogram, frequency polygon, ogive, box, scatter and line graphs",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -31066,6 +32106,36 @@
             "kind": "drill",
             "sourceRefs": [
               "stats-schedule-update"
+            ]
+          },
+          {
+            "id": "stats-11-topic-recall-105",
+            "ref": "RECALL-STATS-11-105",
+            "title": "Recall: Main topic 1: Ratio, proportion, percentage and rates: incidence, prevalence, crude death and case-fatality rates",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-11-topic-recall-106",
+            "ref": "RECALL-STATS-11-106",
+            "title": "Recall: Main topic 2: Mean, median and mode for ungrouped and grouped data; formulas and properties",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-11-topic-recall-107",
+            "ref": "RECALL-STATS-11-107",
+            "title": "Recall: Main topic 3: Choosing central tendency by skewness and outliers",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
             ]
           }
         ],
@@ -31145,6 +32215,36 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-12-topic-recall-108",
+            "ref": "RECALL-STATS-12-108",
+            "title": "Recall: Main topic 1: Range, IQR, quartile deviation, variance, SD and coefficient of variation",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-12-topic-recall-109",
+            "ref": "RECALL-STATS-12-109",
+            "title": "Recall: Main topic 2: Sample SD (n−1) vs population SD (N); percentiles, quartiles and deciles",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-12-topic-recall-110",
+            "ref": "RECALL-STATS-12-110",
+            "title": "Recall: Main topic 3: Normal curve, 68–95–99.7 rule, z-score and standard-normal table",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -31222,6 +32322,36 @@
             "kind": "drill",
             "sourceRefs": [
               "stats-schedule-update"
+            ]
+          },
+          {
+            "id": "stats-13-topic-recall-111",
+            "ref": "RECALL-STATS-13-111",
+            "title": "Recall: Main topic 1: Sampling distributions of means and proportions; central limit theorem",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-13-topic-recall-112",
+            "ref": "RECALL-STATS-13-112",
+            "title": "Recall: Main topic 2: Standard error: mean and proportion; SD vs SE",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-13-topic-recall-113",
+            "ref": "RECALL-STATS-13-113",
+            "title": "Recall: Main topic 3: Point and interval estimates; confidence intervals for mean and proportion; 95% CI interpretation and width",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
             ]
           }
         ],
@@ -31311,6 +32441,46 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-14-topic-recall-114",
+            "ref": "RECALL-STATS-14-114",
+            "title": "Recall: Main topic 1: Scatter diagrams; linear/nonlinear and positive/negative/zero correlation",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-14-topic-recall-115",
+            "ref": "RECALL-STATS-14-115",
+            "title": "Recall: Main topic 2: Pearson r, assumptions, interpretation, correlation vs causation and r²",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-14-topic-recall-116",
+            "ref": "RECALL-STATS-14-116",
+            "title": "Recall: Main topic 3: Spearman rank correlation, ties and interpretation",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-14-topic-recall-117",
+            "ref": "RECALL-STATS-14-117",
+            "title": "Recall: Main topic 4: Simple linear regression y=a+bx, slope, intercept, least squares, prediction and extrapolation limits",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -31399,6 +32569,46 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-15-topic-recall-118",
+            "ref": "RECALL-STATS-15-118",
+            "title": "Recall: Main topic 1: Null/alternative hypotheses, Type I/II errors, alpha, power and p-value",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-15-topic-recall-119",
+            "ref": "RECALL-STATS-15-119",
+            "title": "Recall: Main topic 2: One/two-tailed tests, critical region/value, degrees of freedom and testing steps",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-15-topic-recall-120",
+            "ref": "RECALL-STATS-15-120",
+            "title": "Recall: Main topic 3: Parametric vs nonparametric tests; Z-tests for means/proportions",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-15-topic-recall-121",
+            "ref": "RECALL-STATS-15-121",
+            "title": "Recall: Main topic 4: One-sample, independent and paired t-tests; conditions for Z vs t",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -31476,6 +32686,36 @@
             "kind": "drill",
             "sourceRefs": [
               "stats-schedule-update"
+            ]
+          },
+          {
+            "id": "stats-16-topic-recall-122",
+            "ref": "RECALL-STATS-16-122",
+            "title": "Recall: Main topic 1: F-test for two variances, degrees of freedom and ANOVA connection",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-16-topic-recall-123",
+            "ref": "RECALL-STATS-16-123",
+            "title": "Recall: Main topic 2: Chi-square goodness-of-fit and independence; expected frequencies and degrees of freedom",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-16-topic-recall-124",
+            "ref": "RECALL-STATS-16-124",
+            "title": "Recall: Main topic 3: Yates correction, chi-square assumptions and parametric vs nonparametric choice",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
             ]
           }
         ],
@@ -31555,6 +32795,36 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-17-topic-recall-125",
+            "ref": "RECALL-STATS-17-125",
+            "title": "Recall: Main topic 1: Research process and bias",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-17-topic-recall-126",
+            "ref": "RECALL-STATS-17-126",
+            "title": "Recall: Main topic 2: Sampling methods and sampling design",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-17-topic-recall-127",
+            "ref": "RECALL-STATS-17-127",
+            "title": "Recall: Main topic 3: Measurement levels, scaling techniques, reliability and validity",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -31632,6 +32902,36 @@
             "kind": "drill",
             "sourceRefs": [
               "stats-schedule-update"
+            ]
+          },
+          {
+            "id": "stats-18-topic-recall-128",
+            "ref": "RECALL-STATS-18-128",
+            "title": "Recall: Main topic 1: Graphs and distributions",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-18-topic-recall-129",
+            "ref": "RECALL-STATS-18-129",
+            "title": "Recall: Main topic 2: Central tendency and rates",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-18-topic-recall-130",
+            "ref": "RECALL-STATS-18-130",
+            "title": "Recall: Main topic 3: Spread, percentiles, z-scores and normal curve",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
             ]
           }
         ],
@@ -31711,6 +33011,36 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-19-topic-recall-131",
+            "ref": "RECALL-STATS-19-131",
+            "title": "Recall: Main topic 1: CLT, SE and confidence intervals",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-19-topic-recall-132",
+            "ref": "RECALL-STATS-19-132",
+            "title": "Recall: Main topic 2: Pearson and Spearman correlation",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-19-topic-recall-133",
+            "ref": "RECALL-STATS-19-133",
+            "title": "Recall: Main topic 3: Regression and prediction",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -31789,6 +33119,36 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-20-topic-recall-134",
+            "ref": "RECALL-STATS-20-134",
+            "title": "Recall: Main topic 1: Hypothesis-testing concepts and steps",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-20-topic-recall-135",
+            "ref": "RECALL-STATS-20-135",
+            "title": "Recall: Main topic 2: Z-test and t-test",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
+          },
+          {
+            "id": "stats-20-topic-recall-136",
+            "ref": "RECALL-STATS-20-136",
+            "title": "Recall: Main topic 3: F-test, chi-square and nonparametric methods",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -31846,6 +33206,16 @@
             "kind": "drill",
             "sourceRefs": [
               "stats-schedule-update"
+            ]
+          },
+          {
+            "id": "stats-21-topic-recall-137",
+            "ref": "RECALL-STATS-21-137",
+            "title": "Recall: Main topic 1: Mixed theory, MCQs and numerical problems across all topics",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
             ]
           }
         ],
@@ -31905,6 +33275,16 @@
             "sourceRefs": [
               "stats-schedule-update"
             ]
+          },
+          {
+            "id": "stats-22-topic-recall-138",
+            "ref": "RECALL-STATS-22-138",
+            "title": "Recall: Main topic 1: Top 3–4 weak topics identified from the mock",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -31962,6 +33342,16 @@
             "kind": "drill",
             "sourceRefs": [
               "stats-schedule-update"
+            ]
+          },
+          {
+            "id": "stats-23-topic-recall-139",
+            "ref": "RECALL-STATS-23-139",
+            "title": "Recall: Main topic 1: Formula and definition sheet; test-selection chart; bias, sampling and scaling tables",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "stats-topic-recall-update"
             ]
           }
         ],
@@ -33056,6 +34446,16 @@
             "sourceRefs": [
               "ethics-schedule-update"
             ]
+          },
+          {
+            "id": "ethics-24-topic-recall-140",
+            "ref": "RECALL-ETHICS-24-140",
+            "title": "Recall: Topic 26: Methodology for ethical case analysis",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -33150,6 +34550,26 @@
             "sourceRefs": [
               "ethics-schedule-update"
             ]
+          },
+          {
+            "id": "ethics-26-topic-recall-141",
+            "ref": "RECALL-ETHICS-26-141",
+            "title": "Recall: BLOCK-30-A",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
+            ]
+          },
+          {
+            "id": "ethics-26-topic-recall-142",
+            "ref": "RECALL-ETHICS-26-142",
+            "title": "Recall: CASE-30",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -33193,6 +34613,26 @@
             "kind": "drill",
             "sourceRefs": [
               "ethics-schedule-update"
+            ]
+          },
+          {
+            "id": "ethics-27-topic-recall-143",
+            "ref": "RECALL-ETHICS-27-143",
+            "title": "Recall: BLOCK-31-A",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
+            ]
+          },
+          {
+            "id": "ethics-27-topic-recall-144",
+            "ref": "RECALL-ETHICS-27-144",
+            "title": "Recall: CASE-31",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
             ]
           }
         ],
@@ -33238,6 +34678,26 @@
             "sourceRefs": [
               "ethics-schedule-update"
             ]
+          },
+          {
+            "id": "ethics-28-topic-recall-145",
+            "ref": "RECALL-ETHICS-28-145",
+            "title": "Recall: BLOCK-32-A",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
+            ]
+          },
+          {
+            "id": "ethics-28-topic-recall-146",
+            "ref": "RECALL-ETHICS-28-146",
+            "title": "Recall: CASE-32",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
+            ]
           }
         ],
         "brief": [],
@@ -33281,6 +34741,26 @@
             "kind": "drill",
             "sourceRefs": [
               "ethics-schedule-update"
+            ]
+          },
+          {
+            "id": "ethics-29-topic-recall-147",
+            "ref": "RECALL-ETHICS-29-147",
+            "title": "Recall: FINAL",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
+            ]
+          },
+          {
+            "id": "ethics-29-topic-recall-148",
+            "ref": "RECALL-ETHICS-29-148",
+            "title": "Recall: MOCK",
+            "guide": "Close notes and retrieve the complete topic from memory. Reconstruct the definition, classification, key structures or mechanisms, relations and clinical points; then check the source and record gaps.",
+            "kind": "drill",
+            "sourceRefs": [
+              "ethics-topic-recall-update"
             ]
           }
         ],

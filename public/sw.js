@@ -19,7 +19,8 @@ self.addEventListener("fetch", (e) => {
   if (!sameOrigin) return;
   if (req.mode === "navigate") {
     e.respondWith(fetch(req).then((res) => {
-      if (res.ok && res.headers.get("content-type")?.includes("text/html")) {
+      if (!res.ok) throw new Error(`Navigation failed: ${res.status}`);
+      if (res.headers.get("content-type")?.includes("text/html")) {
         const copy = res.clone();
         e.waitUntil(caches.open(CACHE).then((c) => c.put("./", copy)));
       }

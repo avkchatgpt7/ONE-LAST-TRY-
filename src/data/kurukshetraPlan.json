@@ -25717,6 +25717,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "micro-14-theory-review",
+            "ref": "MICRO-D14-THEORY-REVIEW",
+            "title": "Main theory review: Review T15: Barriers, complement, lysozyme, interferons; Review T16: Phagocytes, inflammation, phagocytosis; Review T18: Specific immunity, antigens, immune cells; Review T19: Antibodies; Review T20: Cell-mediated immunity, immune responses; Review T21: Hypersensitivity types I and II; Review T22: Hypersensitivity types III and IV; Review T23: Immunoprophylaxis and immunotherapy",
+            "guide": "Review the listed microbiology theory topics from memory, then verify definitions, mechanisms, clinical relevance and diagnostic principles against the source. Record gaps.",
+            "kind": "theory",
+            "sourceRefs": [
+              "microbiology-theory-plan"
+            ]
+          },
+          {
             "title": "Review T15: Barriers, complement, lysozyme, interferons",
             "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",
             "kind": "drill",
@@ -26250,6 +26260,16 @@
         "title": "DAY 15",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "micro-15-theory-review",
+            "ref": "MICRO-D15-THEORY-REVIEW",
+            "title": "Main theory review: Review T52: Legionella; Review T53: Bordetella pertussis; Review T55: Corynebacterium diphtheriae; Review T68: Mycoplasma, Ureaplasma; Review T57: M. tuberculosis; Review T58: Atypical mycobacteria; Review T59: M. leprae; Review T94: Diagnosis of respiratory infections",
+            "guide": "Review the listed microbiology theory topics from memory, then verify definitions, mechanisms, clinical relevance and diagnostic principles against the source. Record gaps.",
+            "kind": "theory",
+            "sourceRefs": [
+              "microbiology-theory-plan"
+            ]
+          },
           {
             "title": "Review T52: Legionella",
             "guide": "Closed-book recall: reconstruct the organism, pathogen, key features, diagnosis and distinguishing points; check and record errors.",

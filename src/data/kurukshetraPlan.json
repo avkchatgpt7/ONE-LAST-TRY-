@@ -4062,6 +4062,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "anat-29-main-theory",
+            "ref": "ANAT-DAY-29-THEORY",
+            "title": "Main theory: 5. Calvaria. Cranial sutures; 6. Internal surface of the cranial base; 7. External surface of the cranial base; 8. Lateral surface of the skull; 9. Orbit; 10. Bony skeleton of the nasal cavity; 11. Atlanto-occipital joint. Atlanto-axial joint; 12. Temporo-mandibular joint; 196. Basis cranii – anterior, middle and posterior cerebral fossae; 200. Orbit – upper floor; 201. Orbit – middle and lower floor",
+            "guide": "Study or revise the main theory for 5. Calvaria. Cranial sutures; 6. Internal surface of the cranial base; 7. External surface of the cranial base; 8. Lateral surface of the skull; 9. Orbit; 10. Bony skeleton of the nasal cavity; 11. Atlanto-occipital joint. Atlanto-axial joint; 12. Temporo-mandibular joint; 196. Basis cranii – anterior, middle and posterior cerebral fossae; 200. Orbit – upper floor; 201. Orbit – middle and lower floor. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "5. Calvaria. Cranial sutures",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -4380,6 +4390,16 @@
         "title": "DAY 30",
         "load": "8",
         "tasks": [
+          {
+            "id": "anat-30-main-theory",
+            "ref": "ANAT-DAY-30-THEORY",
+            "title": "Main theory: 25. Muscles of facial expression; 26. Masticatory muscles; 96. External carotid artery; 97. Internal carotid artery; 98. Maxillary artery; 118. Lymphatic vessels and lymphatic nodes of the head and neck; 197. Regio temporalis; 198. Regio fronto-parieto-occipitalis; 199. Face – topographo-anatomical specificities; 202. Regio infraorbitalis, regio zygomatica; 203. Regio nasalis, regio oralis; 204. Regio buccalis, regio parotideomasseterica",
+            "guide": "Study or revise the main theory for 25. Muscles of facial expression; 26. Masticatory muscles; 96. External carotid artery; 97. Internal carotid artery; 98. Maxillary artery; 118. Lymphatic vessels and lymphatic nodes of the head and neck; 197. Regio temporalis; 198. Regio fronto-parieto-occipitalis; 199. Face – topographo-anatomical specificities; 202. Regio infraorbitalis, regio zygomatica; 203. Regio nasalis, regio oralis; 204. Regio buccalis, regio parotideomasseterica. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
           {
             "title": "25. Muscles of facial expression",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -4726,6 +4746,16 @@
         "load": "7",
         "tasks": [
           {
+            "id": "anat-31-main-theory",
+            "ref": "ANAT-DAY-31-THEORY",
+            "title": "Main theory: 29. Superficialis muscles of the neck. Neck fascia; 30. Deep muscles of the neck; 99. Subclavian artery; 205. Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare; 206. Regio sternocleidomastoidea; 207. Trigonum caroticum; 208. Regio colli lateralis; 4. Thorax. Connections of the bony elements. The thorax as a whole; 31. Muscles of the thoracic wall. Proper muscles of the thoracic wall; 109. Veins of the thoracic wall; 211. Thoracic wall",
+            "guide": "Study or revise the main theory for 29. Superficialis muscles of the neck. Neck fascia; 30. Deep muscles of the neck; 99. Subclavian artery; 205. Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare; 206. Regio sternocleidomastoidea; 207. Trigonum caroticum; 208. Regio colli lateralis; 4. Thorax. Connections of the bony elements. The thorax as a whole; 31. Muscles of the thoracic wall. Proper muscles of the thoracic wall; 109. Veins of the thoracic wall; 211. Thoracic wall. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "29. Superficialis muscles of the neck. Neck fascia",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -5045,6 +5075,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "anat-32-main-theory",
+            "ref": "ANAT-DAY-32-THEORY",
+            "title": "Main theory: 88. Heart. Development, topography and external features; 89. Heart ventricles. Heart valves; 90. Structure of the heart wall. Fibrous skeleton of the heart; 91. Pericardium. Pericardial cavity; 92. Blood supply and innervation of the heart. Impulse-conducting system; 94. Vessels of the pulmonary circulation; 113. Blood circulation in the fetus and its remnants; 102. Aortic arch. Thoracic aorta; 108. System of the superior vena cava; 212. Anterior mediastinum; 213. Posterior mediastinum",
+            "guide": "Study or revise the main theory for 88. Heart. Development, topography and external features; 89. Heart ventricles. Heart valves; 90. Structure of the heart wall. Fibrous skeleton of the heart; 91. Pericardium. Pericardial cavity; 92. Blood supply and innervation of the heart. Impulse-conducting system; 94. Vessels of the pulmonary circulation; 113. Blood circulation in the fetus and its remnants; 102. Aortic arch. Thoracic aorta; 108. System of the superior vena cava; 212. Anterior mediastinum; 213. Posterior mediastinum. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "88. Heart. Development, topography and external features",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -5362,6 +5402,16 @@
         "title": "DAY 33",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "anat-33-main-theory",
+            "ref": "ANAT-DAY-33-THEORY",
+            "title": "Main theory: 1. The bone as an organ – structure, development and growth of the bones; 2. Joints – types. Structure and mechanics; 24. Structure, subsidiary formations and mechanic of the muscles; 93. Structure of the blood vessel wall. Arteries, veins, capillaries; 3. Vertebral column. Connections between the vertebrae; 27. Superficial muscles of the back; 28. Deep muscles of the back. Dorsal fasciae; 214. Regio dorsi. Spinal canal and its content; 13. Joints of the shoulder girdle; 14. Shoulder joint; 32. Muscles of the shoulder girdle; 36. Proper muscles of the shoulder girdle",
+            "guide": "Study or revise the main theory for 1. The bone as an organ – structure, development and growth of the bones; 2. Joints – types. Structure and mechanics; 24. Structure, subsidiary formations and mechanic of the muscles; 93. Structure of the blood vessel wall. Arteries, veins, capillaries; 3. Vertebral column. Connections between the vertebrae; 27. Superficial muscles of the back; 28. Deep muscles of the back. Dorsal fasciae; 214. Regio dorsi. Spinal canal and its content; 13. Joints of the shoulder girdle; 14. Shoulder joint; 32. Muscles of the shoulder girdle; 36. Proper muscles of the shoulder girdle. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
           {
             "title": "1. The bone as an organ – structure, development and growth of the bones",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -5723,6 +5773,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "anat-34-main-theory",
+            "ref": "ANAT-DAY-34-THEORY",
+            "title": "Main theory: 209. Regio infraclavicularis; 210. Regio axillaris; 223. Regio deltoidea; 100. Axillary and brachial arteries; 15. Elbow joint. Connections of the bones of the forearm; 37. Muscles of the arm. Arm fascia; 224. Regio brachii anterior; 225. Regio brachii posterior; 226. Regio cubiti; 38. Muscles of the forearm – anterior and lateral group; 101. Radial and ulnar arteries; 227. Regio antebrachii anterior",
+            "guide": "Study or revise the main theory for 209. Regio infraclavicularis; 210. Regio axillaris; 223. Regio deltoidea; 100. Axillary and brachial arteries; 15. Elbow joint. Connections of the bones of the forearm; 37. Muscles of the arm. Arm fascia; 224. Regio brachii anterior; 225. Regio brachii posterior; 226. Regio cubiti; 38. Muscles of the forearm – anterior and lateral group; 101. Radial and ulnar arteries; 227. Regio antebrachii anterior. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "209. Regio infraclavicularis",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -6067,6 +6127,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "anat-35-main-theory",
+            "ref": "ANAT-DAY-35-THEORY",
+            "title": "Main theory: 39. Muscles of the forearm – posterior group. Forearm fascia; 228. Regio antebrachii posterior; 16. Wrist joints; 17. Carpo-metacarpal joints. Joints of the fingers; 40. Muscles of the hand; 229. Dorsum manus; 230. Palma manus; 111. Superficial and deep veins of the extremities; 119. Lymphatic vessels and lymphatic nodes of the upper extremity; 115. Lymph nodes. Thymus; 117. Bone marrow",
+            "guide": "Study or revise the main theory for 39. Muscles of the forearm – posterior group. Forearm fascia; 228. Regio antebrachii posterior; 16. Wrist joints; 17. Carpo-metacarpal joints. Joints of the fingers; 40. Muscles of the hand; 229. Dorsum manus; 230. Palma manus; 111. Superficial and deep veins of the extremities; 119. Lymphatic vessels and lymphatic nodes of the upper extremity; 115. Lymph nodes. Thymus; 117. Bone marrow. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "39. Muscles of the forearm – posterior group. Forearm fascia",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -6384,6 +6454,16 @@
         "title": "DAY 36",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "anat-36-main-theory",
+            "ref": "ANAT-DAY-36-THEORY",
+            "title": "Main theory: 33. The diaphragm; 34. Abdominal wall muscle; 35. Inguinal canal; 215. Topographo-anatomical regions of the abdomen; 216. Anterior abdominal wall, inguinal canal; 217. Upper part of the peritoneal cavity; 218. Lower part of the peritoneal cavity; 116. Spleen; 219. Regio lumbalis, retroperitoneal space; 103. Abdominal aorta; 104. Celiac trunk. Superior and inferior mesenteric arteries; 110. System of the inferior vena cava; 112. System of portal vein. Porto-caval anastomoses, cava-caval anastomoses; 121. Lymphatic vessels and lymphatic nodes in the abdominal cavity and pelvis",
+            "guide": "Study or revise the main theory for 33. The diaphragm; 34. Abdominal wall muscle; 35. Inguinal canal; 215. Topographo-anatomical regions of the abdomen; 216. Anterior abdominal wall, inguinal canal; 217. Upper part of the peritoneal cavity; 218. Lower part of the peritoneal cavity; 116. Spleen; 219. Regio lumbalis, retroperitoneal space; 103. Abdominal aorta; 104. Celiac trunk. Superior and inferior mesenteric arteries; 110. System of the inferior vena cava; 112. System of portal vein. Porto-caval anastomoses, cava-caval anastomoses; 121. Lymphatic vessels and lymphatic nodes in the abdominal cavity and pelvis. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
           {
             "title": "33. The diaphragm",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -6797,6 +6877,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "anat-37-main-theory",
+            "ref": "ANAT-DAY-37-THEORY",
+            "title": "Main theory: 18. Connections of the pelvis bones. Form and dimensions of the pelvis; 106. Internal iliac artery; 220. Peritoneal space of the male and female; 221. Regio anoperinealis and subperitoneal space in the male; 222. Regio anoperinealis and subperitoneal space in the female; 19. Hip joint; 41. Muscles around the hip joint; 231. Regio glutea; 105. Common iliac artery. External iliac artery. Femoral artery; 20. Knee joint; 42. Muscles of the thigh. Thigh fascia; 232. Regio femoris anterior; 233. Regio femoris posterior; 234. Regio genus",
+            "guide": "Study or revise the main theory for 18. Connections of the pelvis bones. Form and dimensions of the pelvis; 106. Internal iliac artery; 220. Peritoneal space of the male and female; 221. Regio anoperinealis and subperitoneal space in the male; 222. Regio anoperinealis and subperitoneal space in the female; 19. Hip joint; 41. Muscles around the hip joint; 231. Regio glutea; 105. Common iliac artery. External iliac artery. Femoral artery; 20. Knee joint; 42. Muscles of the thigh. Thigh fascia; 232. Regio femoris anterior; 233. Regio femoris posterior; 234. Regio genus. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "18. Connections of the pelvis bones. Form and dimensions of the pelvis",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -7193,6 +7283,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "anat-38-main-theory",
+            "ref": "ANAT-DAY-38-THEORY",
+            "title": "Main theory: 21. Connections of the leg bones. Ankle joint; 22. Talocalcaneonavicular joint; 23. Semi-mobile joints of the foot. Joints of the toes; 43. Muscles of the leg – anterior and lateral group; 44. Muscles of the leg – posterior group. Leg fascia; 45. Muscles and fascias of the foot; 107. Popliteal artery. Arteries of the leg and foot; 235. Regio cruris; 236. Dorsum pedis; 237. Planta pedis; 111. Superficial and deep veins of the extremities; 120. Lymphatic vessels and lymphatic nodes of the lower extremity",
+            "guide": "Study or revise the main theory for 21. Connections of the leg bones. Ankle joint; 22. Talocalcaneonavicular joint; 23. Semi-mobile joints of the foot. Joints of the toes; 43. Muscles of the leg – anterior and lateral group; 44. Muscles of the leg – posterior group. Leg fascia; 45. Muscles and fascias of the foot; 107. Popliteal artery. Arteries of the leg and foot; 235. Regio cruris; 236. Dorsum pedis; 237. Planta pedis; 111. Superficial and deep veins of the extremities; 120. Lymphatic vessels and lymphatic nodes of the lower extremity. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "21. Connections of the leg bones. Ankle joint",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -7536,6 +7636,16 @@
         "title": "DAY 39: UPPER LIMB, DISTAL",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "anat-39-main-theory",
+            "ref": "ANAT-DAY-39-THEORY",
+            "title": "Main theory: 25. Muscles of facial expression; 199. Face – topographo-anatomical specificities; 202. Regio infraorbitalis, regio zygomatica; 203. Regio nasalis, regio oralis; 29. Superficialis muscles of the neck. Neck fascia; 205. Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare; 206. Regio sternocleidomastoidea; 96. External carotid artery; 207. Trigonum caroticum; 118. Lymphatic vessels and lymphatic nodes of the head and neck; 30. Deep muscles of the neck; 99. Subclavian artery; 208. Regio colli lateralis",
+            "guide": "Study or revise the main theory for 25. Muscles of facial expression; 199. Face – topographo-anatomical specificities; 202. Regio infraorbitalis, regio zygomatica; 203. Regio nasalis, regio oralis; 29. Superficialis muscles of the neck. Neck fascia; 205. Regio suprahyoidea, regio infrahyoidea, trigonum submandibulare; 206. Regio sternocleidomastoidea; 96. External carotid artery; 207. Trigonum caroticum; 118. Lymphatic vessels and lymphatic nodes of the head and neck; 30. Deep muscles of the neck; 99. Subclavian artery; 208. Regio colli lateralis. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
           {
             "title": "25. Muscles of facial expression",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -7945,6 +8055,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "anat-40-main-theory",
+            "ref": "ANAT-DAY-40-THEORY",
+            "title": "Main theory: DAY 40: HEART AND THORAX",
+            "guide": "Study or revise the main theory for DAY 40: HEART AND THORAX. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "1) Theory: red topics from Days 31-33",
             "guide": "Complete the named practical or identification task.",
             "kind": "exam",
@@ -8009,6 +8129,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "anat-41-main-theory",
+            "ref": "ANAT-DAY-41-THEORY",
+            "title": "Main theory: DAY 41: ABDOMEN AND PELVIS",
+            "guide": "Study or revise the main theory for DAY 41: ABDOMEN AND PELVIS. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
+          {
             "title": "1) Draw 6 random limb topics and answer aloud",
             "guide": "Complete the named practical or identification task.",
             "kind": "exam",
@@ -8072,6 +8202,16 @@
         "title": "DAY 42 — FINAL MIXED MOCK AND CONSOLIDATION",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "anat-42-main-theory",
+            "ref": "ANAT-DAY-42-THEORY",
+            "title": "Main theory: DAY 42 — FINAL MIXED MOCK AND CONSOLIDATION",
+            "guide": "Study or revise the main theory for DAY 42 — FINAL MIXED MOCK AND CONSOLIDATION. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "anat-schedule-update"
+            ]
+          },
           {
             "title": "1) Theory: red topics from Days 34-36",
             "guide": "Complete the named practical or identification task.",
@@ -8184,6 +8324,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-1-main-theory",
+            "ref": "ORGANS-DAY-1-THEORY",
+            "title": "Main theory: 46. Oral cavity. Hard and soft palate",
+            "guide": "Study or revise the main theory for 46. Oral cavity. Hard and soft palate. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "46. Oral cavity. Hard and soft palate",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -8243,6 +8393,16 @@
         "title": "DAY 2",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-2-main-theory",
+            "ref": "ORGANS-DAY-2-THEORY",
+            "title": "Main theory: 47. Tongue; 48. Isthmus faucium. Tonsils",
+            "guide": "Study or revise the main theory for 47. Tongue; 48. Isthmus faucium. Tonsils. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "47. Tongue",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -8331,6 +8491,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-3-main-theory",
+            "ref": "ORGANS-DAY-3-THEORY",
+            "title": "Main theory: 49. Principal salivary glands",
+            "guide": "Study or revise the main theory for 49. Principal salivary glands. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "49. Principal salivary glands",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -8391,6 +8561,16 @@
         "title": "DAY 4",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-4-main-theory",
+            "ref": "ORGANS-DAY-4-THEORY",
+            "title": "Main theory: 50. Pharynx; 51. Oesophagus",
+            "guide": "Study or revise the main theory for 50. Pharynx; 51. Oesophagus. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "50. Pharynx",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -8479,6 +8659,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-5-main-theory",
+            "ref": "ORGANS-DAY-5-THEORY",
+            "title": "Main theory: 52. Stomach",
+            "guide": "Study or revise the main theory for 52. Stomach. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "52. Stomach",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -8539,6 +8729,16 @@
         "title": "DAY 6",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-6-main-theory",
+            "ref": "ORGANS-DAY-6-THEORY",
+            "title": "Main theory: 53. Duodenum",
+            "guide": "Study or revise the main theory for 53. Duodenum. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "53. Duodenum",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -8601,6 +8801,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-7-main-theory",
+            "ref": "ORGANS-DAY-7-THEORY",
+            "title": "Main theory: 54. Small intestine",
+            "guide": "Study or revise the main theory for 54. Small intestine. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "54. Small intestine",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -8661,6 +8871,16 @@
         "title": "DAY 8",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-8-main-theory",
+            "ref": "ORGANS-DAY-8-THEORY",
+            "title": "Main theory: 55. Large intestine – coecum, appendix, colon; 56. Large intestine – rectum",
+            "guide": "Study or revise the main theory for 55. Large intestine – coecum, appendix, colon; 56. Large intestine – rectum. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "55. Large intestine – coecum, appendix, colon",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -8749,6 +8969,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-9-main-theory",
+            "ref": "ORGANS-DAY-9-THEORY",
+            "title": "Main theory: 57. Liver",
+            "guide": "Study or revise the main theory for 57. Liver. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "57. Liver",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -8810,6 +9040,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-10-main-theory",
+            "ref": "ORGANS-DAY-10-THEORY",
+            "title": "Main theory: 58. Intra-and extrahepatal biliary ducts. Gall bladder",
+            "guide": "Study or revise the main theory for 58. Intra-and extrahepatal biliary ducts. Gall bladder. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "58. Intra-and extrahepatal biliary ducts. Gall bladder",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -8870,6 +9110,16 @@
         "title": "DAY 11",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-11-main-theory",
+            "ref": "ORGANS-DAY-11-THEORY",
+            "title": "Main theory: 59. Exocrine pancreas; 60. Peritoneum",
+            "guide": "Study or revise the main theory for 59. Exocrine pancreas; 60. Peritoneum. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "59. Exocrine pancreas",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -8958,6 +9208,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-12-main-theory",
+            "ref": "ORGANS-DAY-12-THEORY",
+            "title": "Main theory: 62. External nose. Nasal cavity. Paranasal sinuses",
+            "guide": "Study or revise the main theory for 62. External nose. Nasal cavity. Paranasal sinuses. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "61. Respiratory system – general review and growth",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -9034,6 +9294,16 @@
         "title": "DAY 13",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-13-main-theory",
+            "ref": "ORGANS-DAY-13-THEORY",
+            "title": "Main theory: 63. Larynx – cartilaginous skeleton. Principal structure; 64. Larynx – skeletal and proper muscles. Laryngeal cavity",
+            "guide": "Study or revise the main theory for 63. Larynx – cartilaginous skeleton. Principal structure; 64. Larynx – skeletal and proper muscles. Laryngeal cavity. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "63. Larynx – cartilaginous skeleton. Principal structure",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -9122,6 +9392,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-14-main-theory",
+            "ref": "ORGANS-DAY-14-THEORY",
+            "title": "Main theory: 65. Trachea. Bronchi",
+            "guide": "Study or revise the main theory for 65. Trachea. Bronchi. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "65. Trachea. Bronchi",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -9182,6 +9462,16 @@
         "title": "DAY 15",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-15-main-theory",
+            "ref": "ORGANS-DAY-15-THEORY",
+            "title": "Main theory: 66. Lungs",
+            "guide": "Study or revise the main theory for 66. Lungs. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "66. Lungs",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -9244,6 +9534,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-16-main-theory",
+            "ref": "ORGANS-DAY-16-THEORY",
+            "title": "Main theory: 67. Pleura. Pleural cavity",
+            "guide": "Study or revise the main theory for 67. Pleura. Pleural cavity. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "67. Pleura. Pleural cavity",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -9304,6 +9604,16 @@
         "title": "DAY 17",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-17-main-theory",
+            "ref": "ORGANS-DAY-17-THEORY",
+            "title": "Main theory: 65. Trachea. Bronchi; 66. Lungs; 67. Pleura. Pleural cavity",
+            "guide": "Study or revise the main theory for 65. Trachea. Bronchi; 66. Lungs; 67. Pleura. Pleural cavity. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "65. Trachea. Bronchi",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -9418,6 +9728,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-18-main-theory",
+            "ref": "ORGANS-DAY-18-THEORY",
+            "title": "Main theory: 69. Kidney",
+            "guide": "Study or revise the main theory for 69. Kidney. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "68. Urinary system – general review and growth",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -9495,6 +9815,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-19-main-theory",
+            "ref": "ORGANS-DAY-19-THEORY",
+            "title": "Main theory: 70. Renal pelvis. Ureter. Urinary bladder",
+            "guide": "Study or revise the main theory for 70. Renal pelvis. Ureter. Urinary bladder. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "70. Renal pelvis. Ureter. Urinary bladder",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -9555,6 +9885,16 @@
         "title": "DAY 20",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-20-main-theory",
+            "ref": "ORGANS-DAY-20-THEORY",
+            "title": "Main theory: 71. Urethra in males and females; 76. Penis. Scrotum",
+            "guide": "Study or revise the main theory for 71. Urethra in males and females; 76. Penis. Scrotum. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "71. Urethra in males and females",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -9643,6 +9983,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-21-main-theory",
+            "ref": "ORGANS-DAY-21-THEORY",
+            "title": "Main theory: 73. Testis",
+            "guide": "Study or revise the main theory for 73. Testis. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "72. Genitals – general review and growth",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -9719,6 +10069,16 @@
         "title": "DAY 22",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-22-main-theory",
+            "ref": "ORGANS-DAY-22-THEORY",
+            "title": "Main theory: 74. Epididymis. Seminal duct. Spermatic cord; 75. Seminal vesicles. Prostate. Bulbo-urethral gland",
+            "guide": "Study or revise the main theory for 74. Epididymis. Seminal duct. Spermatic cord; 75. Seminal vesicles. Prostate. Bulbo-urethral gland. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "74. Epididymis. Seminal duct. Spermatic cord",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -9807,6 +10167,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-23-main-theory",
+            "ref": "ORGANS-DAY-23-THEORY",
+            "title": "Main theory: 77. Ovary; 78. Uterine tube",
+            "guide": "Study or revise the main theory for 77. Ovary; 78. Uterine tube. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "77. Ovary",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -9893,6 +10263,16 @@
         "title": "DAY 24",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-24-main-theory",
+            "ref": "ORGANS-DAY-24-THEORY",
+            "title": "Main theory: 79. Uterus; 80. Vagina. External female genitals",
+            "guide": "Study or revise the main theory for 79. Uterus; 80. Vagina. External female genitals. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "79. Uterus",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -9981,6 +10361,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-25-main-theory",
+            "ref": "ORGANS-DAY-25-THEORY",
+            "title": "Main theory: 81. Perineum. Muscles and fascias; 82. Mammary gland",
+            "guide": "Study or revise the main theory for 81. Perineum. Muscles and fascias; 82. Mammary gland. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "81. Perineum. Muscles and fascias",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -10067,6 +10457,16 @@
         "title": "DAY 26",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-26-main-theory",
+            "ref": "ORGANS-DAY-26-THEORY",
+            "title": "Main theory: 83. Pituitary gland; 84. Epiphysis",
+            "guide": "Study or revise the main theory for 83. Pituitary gland; 84. Epiphysis. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "83. Pituitary gland",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -10155,6 +10555,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-27-main-theory",
+            "ref": "ORGANS-DAY-27-THEORY",
+            "title": "Main theory: 85. Thyroid gland, parathyroid glands",
+            "guide": "Study or revise the main theory for 85. Thyroid gland, parathyroid glands. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "85. Thyroid gland, parathyroid glands",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -10215,6 +10625,16 @@
         "title": "DAY 28",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-28-main-theory",
+            "ref": "ORGANS-DAY-28-THEORY",
+            "title": "Main theory: 86. Suprarenal gland. Paraganglia; 87. Endocrine pancreas. Gastro-entero-pancreatic system",
+            "guide": "Study or revise the main theory for 86. Suprarenal gland. Paraganglia; 87. Endocrine pancreas. Gastro-entero-pancreatic system. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "86. Suprarenal gland. Paraganglia",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -10302,6 +10722,16 @@
         "title": "DAY 29",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-29-main-theory",
+            "ref": "ORGANS-DAY-29-THEORY",
+            "title": "Main theory: 46. Oral cavity. Hard and soft palate; 47. Tongue; 48. Isthmus faucium. Tonsils; 49. Principal salivary glands; 50. Pharynx; 51. Oesophagus",
+            "guide": "Study or revise the main theory for 46. Oral cavity. Hard and soft palate; 47. Tongue; 48. Isthmus faucium. Tonsils; 49. Principal salivary glands; 50. Pharynx; 51. Oesophagus. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "46. Oral cavity. Hard and soft palate",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -10494,6 +10924,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-30-main-theory",
+            "ref": "ORGANS-DAY-30-THEORY",
+            "title": "Main theory: 52. Stomach; 53. Duodenum; 54. Small intestine; 55. Large intestine – coecum, appendix, colon; 56. Large intestine – rectum",
+            "guide": "Study or revise the main theory for 52. Stomach; 53. Duodenum; 54. Small intestine; 55. Large intestine – coecum, appendix, colon; 56. Large intestine – rectum. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "52. Stomach",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -10659,6 +11099,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-31-main-theory",
+            "ref": "ORGANS-DAY-31-THEORY",
+            "title": "Main theory: 57. Liver; 58. Intra-and extrahepatal biliary ducts. Gall bladder; 59. Exocrine pancreas; 60. Peritoneum",
+            "guide": "Study or revise the main theory for 57. Liver; 58. Intra-and extrahepatal biliary ducts. Gall bladder; 59. Exocrine pancreas; 60. Peritoneum. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "57. Liver",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -10797,6 +11247,16 @@
         "title": "DAY 32",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-32-main-theory",
+            "ref": "ORGANS-DAY-32-THEORY",
+            "title": "Main theory: 62. External nose. Nasal cavity. Paranasal sinuses; 63. Larynx – cartilaginous skeleton. Principal structure; 64. Larynx – skeletal and proper muscles. Laryngeal cavity; 65. Trachea. Bronchi; 66. Lungs; 67. Pleura. Pleural cavity",
+            "guide": "Study or revise the main theory for 62. External nose. Nasal cavity. Paranasal sinuses; 63. Larynx – cartilaginous skeleton. Principal structure; 64. Larynx – skeletal and proper muscles. Laryngeal cavity; 65. Trachea. Bronchi; 66. Lungs; 67. Pleura. Pleural cavity. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "61. Respiratory system – general review and growth",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -11004,6 +11464,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-33-main-theory",
+            "ref": "ORGANS-DAY-33-THEORY",
+            "title": "Main theory: 69. Kidney; 70. Renal pelvis. Ureter. Urinary bladder; 71. Urethra in males and females; 73. Testis; 74. Epididymis. Seminal duct. Spermatic cord",
+            "guide": "Study or revise the main theory for 69. Kidney; 70. Renal pelvis. Ureter. Urinary bladder; 71. Urethra in males and females; 73. Testis; 74. Epididymis. Seminal duct. Spermatic cord. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "68. Urinary system – general review and growth",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -11199,6 +11669,16 @@
         "title": "DAY 34",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-34-main-theory",
+            "ref": "ORGANS-DAY-34-THEORY",
+            "title": "Main theory: 75. Seminal vesicles. Prostate. Bulbo-urethral gland; 76. Penis. Scrotum; 77. Ovary; 78. Uterine tube; 79. Uterus; 80. Vagina. External female genitals; 81. Perineum. Muscles and fascias; 82. Mammary gland",
+            "guide": "Study or revise the main theory for 75. Seminal vesicles. Prostate. Bulbo-urethral gland; 76. Penis. Scrotum; 77. Ovary; 78. Uterine tube; 79. Uterus; 80. Vagina. External female genitals; 81. Perineum. Muscles and fascias; 82. Mammary gland. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "75. Seminal vesicles. Prostate. Bulbo-urethral gland",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -11442,6 +11922,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-35-main-theory",
+            "ref": "ORGANS-DAY-35-THEORY",
+            "title": "Main theory: 83. Pituitary gland; 84. Epiphysis; 85. Thyroid gland, parathyroid glands; 86. Suprarenal gland. Paraganglia; 87. Endocrine pancreas. Gastro-entero-pancreatic system",
+            "guide": "Study or revise the main theory for 83. Pituitary gland; 84. Epiphysis; 85. Thyroid gland, parathyroid glands; 86. Suprarenal gland. Paraganglia; 87. Endocrine pancreas. Gastro-entero-pancreatic system. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "83. Pituitary gland",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -11605,6 +12095,16 @@
         "title": "DAY 36",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-36-main-theory",
+            "ref": "ORGANS-DAY-36-THEORY",
+            "title": "Main theory: 49. Principal salivary glands; 52. Stomach; 59. Exocrine pancreas; 62. External nose. Nasal cavity. Paranasal sinuses; 82. Mammary gland; 85. Thyroid gland, parathyroid glands; 87. Endocrine pancreas. Gastro-entero-pancreatic system",
+            "guide": "Study or revise the main theory for 49. Principal salivary glands; 52. Stomach; 59. Exocrine pancreas; 62. External nose. Nasal cavity. Paranasal sinuses; 82. Mammary gland; 85. Thyroid gland, parathyroid glands; 87. Endocrine pancreas. Gastro-entero-pancreatic system. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "49. Principal salivary glands",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -11837,6 +12337,16 @@
         "title": "DAY 37",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-37-main-theory",
+            "ref": "ORGANS-DAY-37-THEORY",
+            "title": "Main theory: 46. Oral cavity. Hard and soft palate; 47. Tongue; 50. Pharynx; 51. Oesophagus; 63. Larynx – cartilaginous skeleton. Principal structure; 64. Larynx – skeletal and proper muscles. Laryngeal cavity; 65. Trachea. Bronchi; 80. Vagina. External female genitals; 81. Perineum. Muscles and fascias",
+            "guide": "Study or revise the main theory for 46. Oral cavity. Hard and soft palate; 47. Tongue; 50. Pharynx; 51. Oesophagus; 63. Larynx – cartilaginous skeleton. Principal structure; 64. Larynx – skeletal and proper muscles. Laryngeal cavity; 65. Trachea. Bronchi; 80. Vagina. External female genitals; 81. Perineum. Muscles and fascias. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "46. Oral cavity. Hard and soft palate",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -12106,6 +12616,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-38-main-theory",
+            "ref": "ORGANS-DAY-38-THEORY",
+            "title": "Main theory: 53. Duodenum; 54. Small intestine; 55. Large intestine – coecum, appendix, colon; 56. Large intestine – rectum; 70. Renal pelvis. Ureter. Urinary bladder; 71. Urethra in males and females; 78. Uterine tube; 79. Uterus",
+            "guide": "Study or revise the main theory for 53. Duodenum; 54. Small intestine; 55. Large intestine – coecum, appendix, colon; 56. Large intestine – rectum; 70. Renal pelvis. Ureter. Urinary bladder; 71. Urethra in males and females; 78. Uterine tube; 79. Uterus. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "53. Duodenum",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -12348,6 +12868,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-39-main-theory",
+            "ref": "ORGANS-DAY-39-THEORY",
+            "title": "Main theory: 48. Isthmus faucium. Tonsils; 57. Liver; 58. Intra-and extrahepatal biliary ducts. Gall bladder; 60. Peritoneum; 66. Lungs; 67. Pleura. Pleural cavity; 69. Kidney",
+            "guide": "Study or revise the main theory for 48. Isthmus faucium. Tonsils; 57. Liver; 58. Intra-and extrahepatal biliary ducts. Gall bladder; 60. Peritoneum; 66. Lungs; 67. Pleura. Pleural cavity; 69. Kidney. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "48. Isthmus faucium. Tonsils",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -12579,6 +13109,16 @@
         "title": "DAY 40",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-40-main-theory",
+            "ref": "ORGANS-DAY-40-THEORY",
+            "title": "Main theory: 73. Testis; 74. Epididymis. Seminal duct. Spermatic cord; 75. Seminal vesicles. Prostate. Bulbo-urethral gland; 76. Penis. Scrotum; 77. Ovary; 83. Pituitary gland; 84. Epiphysis; 86. Suprarenal gland. Paraganglia",
+            "guide": "Study or revise the main theory for 73. Testis; 74. Epididymis. Seminal duct. Spermatic cord; 75. Seminal vesicles. Prostate. Bulbo-urethral gland; 76. Penis. Scrotum; 77. Ovary; 83. Pituitary gland; 84. Epiphysis; 86. Suprarenal gland. Paraganglia. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "72. Genitals – general review and growth",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -12837,6 +13377,16 @@
         "title": "DAY 41. Digestive system full consolidation",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "organs-41-main-theory",
+            "ref": "ORGANS-DAY-41-THEORY",
+            "title": "Main theory: RED-LIST 46. Oral cavity. Hard and soft palate; RED-LIST 47. Tongue; RED-LIST 48. Isthmus faucium. Tonsils; RED-LIST 49. Principal salivary glands; RED-LIST 50. Pharynx; RED-LIST 51. Oesophagus; RED-LIST 52. Stomach; RED-LIST 53. Duodenum; RED-LIST 54. Small intestine; RED-LIST 55. Large intestine – coecum, appendix, colon; RED-LIST 56. Large intestine – rectum; RED-LIST 60. Peritoneum",
+            "guide": "Study or revise the main theory for RED-LIST 46. Oral cavity. Hard and soft palate; RED-LIST 47. Tongue; RED-LIST 48. Isthmus faucium. Tonsils; RED-LIST 49. Principal salivary glands; RED-LIST 50. Pharynx; RED-LIST 51. Oesophagus; RED-LIST 52. Stomach; RED-LIST 53. Duodenum; RED-LIST 54. Small intestine; RED-LIST 55. Large intestine – coecum, appendix, colon; RED-LIST 56. Large intestine – rectum; RED-LIST 60. Peritoneum. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
           {
             "title": "RED-LIST 46. Oral cavity. Hard and soft palate",
             "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
@@ -13231,6 +13781,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "organs-42-main-theory",
+            "ref": "ORGANS-DAY-42-THEORY",
+            "title": "Main theory: RED-LIST 57. Liver; RED-LIST 58. Intra-and extrahepatal biliary ducts. Gall bladder; RED-LIST 59. Exocrine pancreas; RED-LIST 62. External nose. Nasal cavity. Paranasal sinuses; RED-LIST 63. Larynx – cartilaginous skeleton. Principal structure; RED-LIST 64. Larynx – skeletal and proper muscles. Laryngeal cavity; RED-LIST 65. Trachea. Bronchi; RED-LIST 66. Lungs; RED-LIST 67. Pleura. Pleural cavity",
+            "guide": "Study or revise the main theory for RED-LIST 57. Liver; RED-LIST 58. Intra-and extrahepatal biliary ducts. Gall bladder; RED-LIST 59. Exocrine pancreas; RED-LIST 62. External nose. Nasal cavity. Paranasal sinuses; RED-LIST 63. Larynx – cartilaginous skeleton. Principal structure; RED-LIST 64. Larynx – skeletal and proper muscles. Laryngeal cavity; RED-LIST 65. Trachea. Bronchi; RED-LIST 66. Lungs; RED-LIST 67. Pleura. Pleural cavity. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "organs-schedule-update"
+            ]
+          },
+          {
             "title": "RED-LIST 57. Liver",
             "guide": "Recall the organ topic without notes; check relations, vessels, nerves, lymphatic drainage and clinical point.",
             "kind": "drill",
@@ -13576,6 +14136,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-1-main-theory",
+            "ref": "NEURO-DAY-1-THEORY",
+            "title": "Main theory: 123. Spinal cord - form, position, envelopes and blood supply",
+            "guide": "Study or revise the main theory for 123. Spinal cord - form, position, envelopes and blood supply. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "122. General review, phylogenesis and ontogenesis. Principal structure of the nervous system",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -13656,6 +14226,16 @@
         "title": "DAY 2",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-2-main-theory",
+            "ref": "NEURO-DAY-2-THEORY",
+            "title": "Main theory: 149. Meninges; 152. Venous sinuses of the dura mater, cerebral veins; 150. Circulation of the cerebro-spinal fluid. Cerebral cisternae",
+            "guide": "Study or revise the main theory for 149. Meninges; 152. Venous sinuses of the dura mater, cerebral veins; 150. Circulation of the cerebro-spinal fluid. Cerebral cisternae. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "149. Meninges",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -13774,6 +14354,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-3-main-theory",
+            "ref": "NEURO-DAY-3-THEORY",
+            "title": "Main theory: 135. Telencephalon. Sulci and gyri; 151. Blood supply of the brain - cerebral and cerebellar arteries",
+            "guide": "Study or revise the main theory for 135. Telencephalon. Sulci and gyri; 151. Blood supply of the brain - cerebral and cerebellar arteries. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "135. Telencephalon. Sulci and gyri",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -13864,6 +14454,16 @@
         "title": "DAY 4",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-4-main-theory",
+            "ref": "NEURO-DAY-4-THEORY",
+            "title": "Main theory: 124. Grey matter of the spinal cord; 125. Funicules of the white matter of the spinal cord; 153. Spinal nerves - formation. Spinal ganglia",
+            "guide": "Study or revise the main theory for 124. Grey matter of the spinal cord; 125. Funicules of the white matter of the spinal cord; 153. Spinal nerves - formation. Spinal ganglia. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "124. Grey matter of the spinal cord",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -13981,6 +14581,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-5-main-theory",
+            "ref": "NEURO-DAY-5-THEORY",
+            "title": "Main theory: 154. Dorsal rami of the spinal nerves; 195. Skin receptors of the common sensation; 194. Skin - structure. Hairs and nails",
+            "guide": "Study or revise the main theory for 154. Dorsal rami of the spinal nerves; 195. Skin receptors of the common sensation; 194. Skin - structure. Hairs and nails. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "154. Dorsal rami of the spinal nerves",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -14096,6 +14706,16 @@
         "title": "DAY 6",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-6-main-theory",
+            "ref": "NEURO-DAY-6-THEORY",
+            "title": "Main theory: 143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception); 144. System for temperature and pain; 146. System for deep sensation (proprioreception)",
+            "guide": "Study or revise the main theory for 143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception); 144. System for temperature and pain; 146. System for deep sensation (proprioreception). Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception)",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -14214,6 +14834,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-7-main-theory",
+            "ref": "NEURO-DAY-7-THEORY",
+            "title": "Main theory: 155. Cervical plexus; 156. Brachial plexus; 160. Axillary nerve. Musculocutaneous nerve",
+            "guide": "Study or revise the main theory for 155. Cervical plexus; 156. Brachial plexus; 160. Axillary nerve. Musculocutaneous nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "155. Cervical plexus",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -14330,6 +14960,16 @@
         "title": "DAY 8",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-8-main-theory",
+            "ref": "NEURO-DAY-8-THEORY",
+            "title": "Main theory: 157. Ulnar nerve; 158. Median nerve; 159. Radial nerve",
+            "guide": "Study or revise the main theory for 157. Ulnar nerve; 158. Median nerve; 159. Radial nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "157. Ulnar nerve",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -14464,6 +15104,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-9-main-theory",
+            "ref": "NEURO-DAY-9-THEORY",
+            "title": "Main theory: 126. Medulla; 127. Pons",
+            "guide": "Study or revise the main theory for 126. Medulla; 127. Pons. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "126. Medulla",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -14555,6 +15205,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-10-main-theory",
+            "ref": "NEURO-DAY-10-THEORY",
+            "title": "Main theory: 130. Fourth ventricle; 131. Midbrain",
+            "guide": "Study or revise the main theory for 130. Fourth ventricle; 131. Midbrain. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "130. Fourth ventricle",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -14645,6 +15305,16 @@
         "title": "DAY 11",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-11-main-theory",
+            "ref": "NEURO-DAY-11-THEORY",
+            "title": "Main theory: 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve",
+            "guide": "Study or revise the main theory for 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "167. Cranial nerves: external ocular muscle nerves /III, IV, VI/",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -14762,6 +15432,16 @@
         "title": "DAY 12",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-12-main-theory",
+            "ref": "NEURO-DAY-12-THEORY",
+            "title": "Main theory: 170. Maxillary nerve; 171. Mandibular nerve; 145. System for touch and pressure connected with the trigeminal nerve. (First learn: sensory chain = 3 neurons, crossing, thalamus, cortex.); 172. Facial nerve",
+            "guide": "Study or revise the main theory for 170. Maxillary nerve; 171. Mandibular nerve; 145. System for touch and pressure connected with the trigeminal nerve. (First learn: sensory chain = 3 neurons, crossing, thalamus, cortex.); 172. Facial nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "170. Maxillary nerve",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -14906,6 +15586,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-13-main-theory",
+            "ref": "NEURO-DAY-13-THEORY",
+            "title": "Main theory: 128. Cerebellum - microscopic structure of the cortex; 129. Cerebellum - fiber system and nuclei",
+            "guide": "Study or revise the main theory for 128. Cerebellum - microscopic structure of the cortex; 129. Cerebellum - fiber system and nuclei. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "128. Cerebellum - microscopic structure of the cortex",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -14995,6 +15685,16 @@
         "title": "DAY 14",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-14-main-theory",
+            "ref": "NEURO-DAY-14-THEORY",
+            "title": "Main theory: 132. Diencephalon - thalamus, epithalamus, metathalamus; 133. Diencephalon - subthalamus, hypothalamus; 134. Third ventricle",
+            "guide": "Study or revise the main theory for 132. Diencephalon - thalamus, epithalamus, metathalamus; 133. Diencephalon - subthalamus, hypothalamus; 134. Third ventricle. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "132. Diencephalon - thalamus, epithalamus, metathalamus",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -15113,6 +15813,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-15-main-theory",
+            "ref": "NEURO-DAY-15-THEORY",
+            "title": "Main theory: 142. Lateral ventricle; 139. Basal nuclei of the telencephalon; 138. Systems of fibres in the white matter of the telencephalon. Internal capsule",
+            "guide": "Study or revise the main theory for 142. Lateral ventricle; 139. Basal nuclei of the telencephalon; 138. Systems of fibres in the white matter of the telencephalon. Internal capsule. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "142. Lateral ventricle",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -15230,6 +15940,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-16-main-theory",
+            "ref": "NEURO-DAY-16-THEORY",
+            "title": "Main theory: 141. Corpus callosum. Commissures. Fornix; 136. Telencephalon. Microscopic structure of the cerebral cortex; 137. Telencephalon. Localization of the functions. Cerebral asymmetry",
+            "guide": "Study or revise the main theory for 141. Corpus callosum. Commissures. Fornix; 136. Telencephalon. Microscopic structure of the cerebral cortex; 137. Telencephalon. Localization of the functions. Cerebral asymmetry. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "141. Corpus callosum. Commissures. Fornix",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -15346,6 +16066,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-17-main-theory",
+            "ref": "NEURO-DAY-17-THEORY",
+            "title": "Main theory: 147. Efferent motor systems. Pyramidal system. Oculomotor system; 148. Efferent motor systems. Extrapyramidal system",
+            "guide": "Study or revise the main theory for 147. Efferent motor systems. Pyramidal system. Oculomotor system; 148. Efferent motor systems. Extrapyramidal system. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "147. Efferent motor systems. Pyramidal system. Oculomotor system",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -15437,6 +16167,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-18-main-theory",
+            "ref": "NEURO-DAY-18-THEORY",
+            "title": "Main theory: 183. Organ of olfaction. Olfactory pathway; 140. Rhinencephalon. Limbic system",
+            "guide": "Study or revise the main theory for 183. Organ of olfaction. Olfactory pathway; 140. Rhinencephalon. Limbic system. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "183. Organ of olfaction. Olfactory pathway",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -15527,6 +16267,16 @@
         "title": "DAY 19",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-19-main-theory",
+            "ref": "NEURO-DAY-19-THEORY",
+            "title": "Main theory: 162. Intercostal nerves; 163. Lumbar plexus; 164. Sacral plexus. Sciatic nerve. Tibial nerve",
+            "guide": "Study or revise the main theory for 162. Intercostal nerves; 163. Lumbar plexus; 164. Sacral plexus. Sciatic nerve. Tibial nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "162. Intercostal nerves",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -15645,6 +16395,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-20-main-theory",
+            "ref": "NEURO-DAY-20-THEORY",
+            "title": "Main theory: 165. Peroneal nerve; 191. External ear. Middle ear",
+            "guide": "Study or revise the main theory for 165. Peroneal nerve; 191. External ear. Middle ear. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "165. Peroneal nerve",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -15752,6 +16512,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-21-main-theory",
+            "ref": "NEURO-DAY-21-THEORY",
+            "title": "Main theory: 192. Internal ear - osseous labyrinth; 193. Internal ear - membranaceous labyrinth",
+            "guide": "Study or revise the main theory for 192. Internal ear - osseous labyrinth; 193. Internal ear - membranaceous labyrinth. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "192. Internal ear - osseous labyrinth",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -15843,6 +16613,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-22-main-theory",
+            "ref": "NEURO-DAY-22-THEORY",
+            "title": "Main theory: 173. Auditory portion of the VIII nerve. Auditory pathway; 174. Vestibular portion of the VIII nerve. Vestibular pathway",
+            "guide": "Study or revise the main theory for 173. Auditory portion of the VIII nerve. Auditory pathway; 174. Vestibular portion of the VIII nerve. Vestibular pathway. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "173. Auditory portion of the VIII nerve. Auditory pathway",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -15933,6 +16713,16 @@
         "title": "DAY 23",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-23-main-theory",
+            "ref": "NEURO-DAY-23-THEORY",
+            "title": "Main theory: 186. External tunic of the eyeball; 187. Middle tunic of the eyeball",
+            "guide": "Study or revise the main theory for 186. External tunic of the eyeball; 187. Middle tunic of the eyeball. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "185. Organ of the vision - general review",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -16039,6 +16829,16 @@
         "title": "DAY 24",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-24-main-theory",
+            "ref": "NEURO-DAY-24-THEORY",
+            "title": "Main theory: 188. Retina. Visual pathway; 189. Central part of the eyeball, ocular chambers; 190. Subsidiary organs of the eye. Blood supply of the eye",
+            "guide": "Study or revise the main theory for 188. Retina. Visual pathway; 189. Central part of the eyeball, ocular chambers; 190. Subsidiary organs of the eye. Blood supply of the eye. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "188. Retina. Visual pathway",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -16157,6 +16957,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-25-main-theory",
+            "ref": "NEURO-DAY-25-THEORY",
+            "title": "Main theory: 184. Organ of the taste. Gustatory pathway; 175. Glossopharyngeal nerve",
+            "guide": "Study or revise the main theory for 184. Organ of the taste. Gustatory pathway; 175. Glossopharyngeal nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "184. Organ of the taste. Gustatory pathway",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -16248,6 +17058,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-26-main-theory",
+            "ref": "NEURO-DAY-26-THEORY",
+            "title": "Main theory: 176. Vagus nerve; 177. Accessory nerve. Hypoglossal nerve",
+            "guide": "Study or revise the main theory for 176. Vagus nerve; 177. Accessory nerve. Hypoglossal nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "176. Vagus nerve",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -16338,6 +17158,16 @@
         "title": "DAY 27",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-27-main-theory",
+            "ref": "NEURO-DAY-27-THEORY",
+            "title": "Main theory: 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system",
+            "guide": "Study or revise the main theory for 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "178. Autonomic nervous system. General review",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -16446,6 +17276,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-28-main-theory",
+            "ref": "NEURO-DAY-28-THEORY",
+            "title": "Main theory: 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities",
+            "guide": "Study or revise the main theory for 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "181. Autonomic plexuses and ganglia in the region of the head and neck",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -16536,6 +17376,16 @@
         "title": "DAY 29",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-29-main-theory",
+            "ref": "NEURO-DAY-29-THEORY",
+            "title": "Main theory: 123. Spinal cord - form, position, envelopes and blood supply; 124. Grey matter of the spinal cord; 125. Funicules of the white matter of the spinal cord; 149. Meninges; 150. Circulation of the cerebro-spinal fluid. Cerebral cisternae; 152. Venous sinuses of the dura mater, cerebral veins; 153. Spinal nerves - formation. Spinal ganglia",
+            "guide": "Study or revise the main theory for 123. Spinal cord - form, position, envelopes and blood supply; 124. Grey matter of the spinal cord; 125. Funicules of the white matter of the spinal cord; 149. Meninges; 150. Circulation of the cerebro-spinal fluid. Cerebral cisternae; 152. Venous sinuses of the dura mater, cerebral veins; 153. Spinal nerves - formation. Spinal ganglia. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "122. General review, phylogenesis and ontogenesis. Principal structure of the nervous system",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -16772,6 +17622,16 @@
         "title": "DAY 30",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-30-main-theory",
+            "ref": "NEURO-DAY-30-THEORY",
+            "title": "Main theory: 135. Telencephalon. Sulci and gyri; 151. Blood supply of the brain - cerebral and cerebellar arteries; 126. Medulla; 127. Pons; 130. Fourth ventricle; 131. Midbrain; 128. Cerebellum - microscopic structure of the cortex; 129. Cerebellum - fiber system and nuclei",
+            "guide": "Study or revise the main theory for 135. Telencephalon. Sulci and gyri; 151. Blood supply of the brain - cerebral and cerebellar arteries; 126. Medulla; 127. Pons; 130. Fourth ventricle; 131. Midbrain; 128. Cerebellum - microscopic structure of the cortex; 129. Cerebellum - fiber system and nuclei. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "135. Telencephalon. Sulci and gyri",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -17018,6 +17878,16 @@
         "title": "DAY 31",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-31-main-theory",
+            "ref": "NEURO-DAY-31-THEORY",
+            "title": "Main theory: 132. Diencephalon - thalamus, epithalamus, metathalamus; 133. Diencephalon - subthalamus, hypothalamus; 134. Third ventricle; 136. Telencephalon. Microscopic structure of the cerebral cortex; 137. Telencephalon. Localization of the functions. Cerebral asymmetry; 138. Systems of fibres in the white matter of the telencephalon. Internal capsule; 139. Basal nuclei of the telencephalon; 140. Rhinencephalon. Limbic system; 141. Corpus callosum. Commissures. Fornix; 142. Lateral ventricle",
+            "guide": "Study or revise the main theory for 132. Diencephalon - thalamus, epithalamus, metathalamus; 133. Diencephalon - subthalamus, hypothalamus; 134. Third ventricle; 136. Telencephalon. Microscopic structure of the cerebral cortex; 137. Telencephalon. Localization of the functions. Cerebral asymmetry; 138. Systems of fibres in the white matter of the telencephalon. Internal capsule; 139. Basal nuclei of the telencephalon; 140. Rhinencephalon. Limbic system; 141. Corpus callosum. Commissures. Fornix; 142. Lateral ventricle. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "132. Diencephalon - thalamus, epithalamus, metathalamus",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -17316,6 +18186,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-32-main-theory",
+            "ref": "NEURO-DAY-32-THEORY",
+            "title": "Main theory: 143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception); 144. System for temperature and pain; 145. System for touch and pressure connected with the trigeminal nerve. (First learn: sensory chain = 3 neurons, crossing, thalamus, cortex.); 146. System for deep sensation (proprioreception); 147. Efferent motor systems. Pyramidal system. Oculomotor system; 148. Efferent motor systems. Extrapyramidal system; 194. Skin - structure. Hairs and nails; 195. Skin receptors of the common sensation",
+            "guide": "Study or revise the main theory for 143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception); 144. System for temperature and pain; 145. System for touch and pressure connected with the trigeminal nerve. (First learn: sensory chain = 3 neurons, crossing, thalamus, cortex.); 146. System for deep sensation (proprioreception); 147. Efferent motor systems. Pyramidal system. Oculomotor system; 148. Efferent motor systems. Extrapyramidal system; 194. Skin - structure. Hairs and nails; 195. Skin receptors of the common sensation. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception)",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -17561,6 +18441,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-33-main-theory",
+            "ref": "NEURO-DAY-33-THEORY",
+            "title": "Main theory: 154. Dorsal rami of the spinal nerves; 155. Cervical plexus; 156. Brachial plexus; 157. Ulnar nerve; 158. Median nerve; 159. Radial nerve; 160. Axillary nerve. Musculocutaneous nerve",
+            "guide": "Study or revise the main theory for 154. Dorsal rami of the spinal nerves; 155. Cervical plexus; 156. Brachial plexus; 157. Ulnar nerve; 158. Median nerve; 159. Radial nerve; 160. Axillary nerve. Musculocutaneous nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "154. Dorsal rami of the spinal nerves",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -17796,6 +18686,16 @@
         "title": "DAY 34",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-34-main-theory",
+            "ref": "NEURO-DAY-34-THEORY",
+            "title": "Main theory: 162. Intercostal nerves; 163. Lumbar plexus; 164. Sacral plexus. Sciatic nerve. Tibial nerve; 165. Peroneal nerve; 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system; 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities",
+            "guide": "Study or revise the main theory for 162. Intercostal nerves; 163. Lumbar plexus; 164. Sacral plexus. Sciatic nerve. Tibial nerve; 165. Peroneal nerve; 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system; 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "162. Intercostal nerves",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -18074,6 +18974,16 @@
         "title": "DAY 35",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-35-main-theory",
+            "ref": "NEURO-DAY-35-THEORY",
+            "title": "Main theory: 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve; 170. Maxillary nerve; 171. Mandibular nerve; 172. Facial nerve; 173. Auditory portion of the VIII nerve. Auditory pathway; 174. Vestibular portion of the VIII nerve. Vestibular pathway; 175. Glossopharyngeal nerve; 176. Vagus nerve; 177. Accessory nerve. Hypoglossal nerve",
+            "guide": "Study or revise the main theory for 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve; 170. Maxillary nerve; 171. Mandibular nerve; 172. Facial nerve; 173. Auditory portion of the VIII nerve. Auditory pathway; 174. Vestibular portion of the VIII nerve. Vestibular pathway; 175. Glossopharyngeal nerve; 176. Vagus nerve; 177. Accessory nerve. Hypoglossal nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "167. Cranial nerves: external ocular muscle nerves /III, IV, VI/",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -18399,6 +19309,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-36-main-theory",
+            "ref": "NEURO-DAY-36-THEORY",
+            "title": "Main theory: 183. Organ of olfaction. Olfactory pathway; 184. Organ of the taste. Gustatory pathway; 186. External tunic of the eyeball; 187. Middle tunic of the eyeball; 188. Retina. Visual pathway; 189. Central part of the eyeball, ocular chambers; 190. Subsidiary organs of the eye. Blood supply of the eye; 191. External ear. Middle ear; 192. Internal ear - osseous labyrinth; 193. Internal ear - membranaceous labyrinth",
+            "guide": "Study or revise the main theory for 183. Organ of olfaction. Olfactory pathway; 184. Organ of the taste. Gustatory pathway; 186. External tunic of the eyeball; 187. Middle tunic of the eyeball; 188. Retina. Visual pathway; 189. Central part of the eyeball, ocular chambers; 190. Subsidiary organs of the eye. Blood supply of the eye; 191. External ear. Middle ear; 192. Internal ear - osseous labyrinth; 193. Internal ear - membranaceous labyrinth. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "183. Organ of olfaction. Olfactory pathway",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -18711,6 +19631,16 @@
         "title": "DAY 37",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-37-main-theory",
+            "ref": "NEURO-DAY-37-THEORY",
+            "title": "Main theory: 123. Spinal cord - form, position, envelopes and blood supply; 124. Grey matter of the spinal cord; 125. Funicules of the white matter of the spinal cord; 143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception); 144. System for temperature and pain; 146. System for deep sensation (proprioreception); 153. Spinal nerves - formation. Spinal ganglia; 154. Dorsal rami of the spinal nerves; 155. Cervical plexus; 156. Brachial plexus; 157. Ulnar nerve; 158. Median nerve; 159. Radial nerve; 160. Axillary nerve. Musculocutaneous nerve",
+            "guide": "Study or revise the main theory for 123. Spinal cord - form, position, envelopes and blood supply; 124. Grey matter of the spinal cord; 125. Funicules of the white matter of the spinal cord; 143. Functional systems (pathways) in the CNS. Systems of common sense - system for touch and pressure (exteroreception); 144. System for temperature and pain; 146. System for deep sensation (proprioreception); 153. Spinal nerves - formation. Spinal ganglia; 154. Dorsal rami of the spinal nerves; 155. Cervical plexus; 156. Brachial plexus; 157. Ulnar nerve; 158. Median nerve; 159. Radial nerve; 160. Axillary nerve. Musculocutaneous nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "122. General review, phylogenesis and ontogenesis. Principal structure of the nervous system",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -19145,6 +20075,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-38-main-theory",
+            "ref": "NEURO-DAY-38-THEORY",
+            "title": "Main theory: 126. Medulla; 127. Pons; 130. Fourth ventricle; 131. Midbrain; 145. System for touch and pressure connected with the trigeminal nerve. (First learn: sensory chain = 3 neurons, crossing, thalamus, cortex.); 147. Efferent motor systems. Pyramidal system. Oculomotor system; 148. Efferent motor systems. Extrapyramidal system; 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve; 170. Maxillary nerve; 171. Mandibular nerve; 172. Facial nerve",
+            "guide": "Study or revise the main theory for 126. Medulla; 127. Pons; 130. Fourth ventricle; 131. Midbrain; 145. System for touch and pressure connected with the trigeminal nerve. (First learn: sensory chain = 3 neurons, crossing, thalamus, cortex.); 147. Efferent motor systems. Pyramidal system. Oculomotor system; 148. Efferent motor systems. Extrapyramidal system; 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve; 170. Maxillary nerve; 171. Mandibular nerve; 172. Facial nerve. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "126. Medulla",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -19521,6 +20461,16 @@
         "load": "Standard",
         "tasks": [
           {
+            "id": "neuro-39-main-theory",
+            "ref": "NEURO-DAY-39-THEORY",
+            "title": "Main theory: 128. Cerebellum - microscopic structure of the cortex; 129. Cerebellum - fiber system and nuclei; 132. Diencephalon - thalamus, epithalamus, metathalamus; 133. Diencephalon - subthalamus, hypothalamus; 134. Third ventricle; 136. Telencephalon. Microscopic structure of the cerebral cortex; 137. Telencephalon. Localization of the functions. Cerebral asymmetry; 138. Systems of fibres in the white matter of the telencephalon. Internal capsule; 139. Basal nuclei of the telencephalon; 140. Rhinencephalon. Limbic system; 141. Corpus callosum. Commissures. Fornix; 142. Lateral ventricle; 183. Organ of olfaction. Olfactory pathway",
+            "guide": "Study or revise the main theory for 128. Cerebellum - microscopic structure of the cortex; 129. Cerebellum - fiber system and nuclei; 132. Diencephalon - thalamus, epithalamus, metathalamus; 133. Diencephalon - subthalamus, hypothalamus; 134. Third ventricle; 136. Telencephalon. Microscopic structure of the cerebral cortex; 137. Telencephalon. Localization of the functions. Cerebral asymmetry; 138. Systems of fibres in the white matter of the telencephalon. Internal capsule; 139. Basal nuclei of the telencephalon; 140. Rhinencephalon. Limbic system; 141. Corpus callosum. Commissures. Fornix; 142. Lateral ventricle; 183. Organ of olfaction. Olfactory pathway. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "title": "128. Cerebellum - microscopic structure of the cortex",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
             "kind": "drill",
@@ -19895,6 +20845,16 @@
         "title": "DAY 40",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-40-main-theory",
+            "ref": "NEURO-DAY-40-THEORY",
+            "title": "Main theory: 135. Telencephalon. Sulci and gyri; 149. Meninges; 150. Circulation of the cerebro-spinal fluid. Cerebral cisternae; 151. Blood supply of the brain - cerebral and cerebellar arteries; 152. Venous sinuses of the dura mater, cerebral veins; 162. Intercostal nerves; 163. Lumbar plexus; 164. Sacral plexus. Sciatic nerve. Tibial nerve; 165. Peroneal nerve; 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system; 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities",
+            "guide": "Study or revise the main theory for 135. Telencephalon. Sulci and gyri; 149. Meninges; 150. Circulation of the cerebro-spinal fluid. Cerebral cisternae; 151. Blood supply of the brain - cerebral and cerebellar arteries; 152. Venous sinuses of the dura mater, cerebral veins; 162. Intercostal nerves; 163. Lumbar plexus; 164. Sacral plexus. Sciatic nerve. Tibial nerve; 165. Peroneal nerve; 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system; 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "135. Telencephalon. Sulci and gyri",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",
@@ -20308,6 +21268,16 @@
         "load": "—",
         "tasks": [
           {
+            "id": "neuro-41-main-theory",
+            "ref": "NEURO-DAY-41-THEORY",
+            "title": "Main theory: NOT ACTIVE",
+            "guide": "Study or revise the main theory for NOT ACTIVE. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
+          {
             "id": "neuro-41-slide-1",
             "title": "Slides: eye + skin",
             "guide": "Revision slides: eye and skin. For each slide state stain, low-power pattern, high-power landmarks and two identifying clues.",
@@ -20344,6 +21314,16 @@
         "title": "DAY 42 - MOCK 1 (full exam simulation, timed)",
         "load": "Standard",
         "tasks": [
+          {
+            "id": "neuro-42-main-theory",
+            "ref": "NEURO-DAY-42-THEORY",
+            "title": "Main theory: 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve; 170. Maxillary nerve; 171. Mandibular nerve; 172. Facial nerve; 173. Auditory portion of the VIII nerve. Auditory pathway; 174. Vestibular portion of the VIII nerve. Vestibular pathway; 175. Glossopharyngeal nerve; 176. Vagus nerve; 177. Accessory nerve. Hypoglossal nerve; 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system; 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities",
+            "guide": "Study or revise the main theory for 167. Cranial nerves: external ocular muscle nerves /III, IV, VI/; 168. Cranial nerves: Trigeminal nerve /V/ - general view of its nuclei and branches; 169. Ophthalmic nerve; 170. Maxillary nerve; 171. Mandibular nerve; 172. Facial nerve; 173. Auditory portion of the VIII nerve. Auditory pathway; 174. Vestibular portion of the VIII nerve. Vestibular pathway; 175. Glossopharyngeal nerve; 176. Vagus nerve; 177. Accessory nerve. Hypoglossal nerve; 179. Sympathetic part of the autonomic nervous system; 180. Parasympathetic part of the autonomic nervous system; 181. Autonomic plexuses and ganglia in the region of the head and neck; 182. Autonomic plexuses and ganglia in the region of the thoracic and abdominal cavities. Build the structured outline, explain it aloud, and connect it to the practical identification, slide and clinical relevance for today.",
+            "kind": "theory",
+            "sourceRefs": [
+              "neuro-schedule-update"
+            ]
+          },
           {
             "title": "167. Cranial nerves: external ocular muscle nerves /III, IV, VI/",
             "guide": "Closed-book revision: give a 60-second outline, reconstruct the key structure or pathway, then check the source and record gaps.",

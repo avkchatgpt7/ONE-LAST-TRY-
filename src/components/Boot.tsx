@@ -62,7 +62,7 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
             </div>
             <div className="mt-5 max-w-xl border-l-2 border-amberx/70 bg-black/35 px-4 py-3 entrance enter-4"><p className="font-tech text-[9px] tracking-[0.2em] text-amberx">A WORD FROM KRISHNA</p><p className="mt-1 text-sm leading-relaxed text-steel">“{counsel.q}”</p><p className="mt-1 font-tech text-[9px] tracking-widest text-amberx/80">{counsel.by}</p></div>
           </div>
-          <div className="hero-edge"<i /><i /><i /></div>
+          <div className="hero-edge" aria-hidden><i /><i /><i /></div>
         </section>
 
         <section className="dossier-area home-width" id="dossiers" aria-labelledby="dossiers-title">

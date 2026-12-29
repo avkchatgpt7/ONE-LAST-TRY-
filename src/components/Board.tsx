@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type Dispatch } from "react";
 import { ArcReactor as Bat, CheckIcon, Ring } from "./Art";
-import { activeSubjects, KIND_LABEL, loadTone, taskId, type Kind, type Subject, type Task } from "../data";
+import { activeSubjects, KIND_LABEL, loadTone, taskId, QUOTES, type Kind, type Subject, type Task } from "../data";
 import { dueGates, gateColour, taskBaseXp, type Action, type Completion, type Derived, type Save } from "../game/logic";
 import { DayBriefing, RevisionQueue } from "./StudyTools";
 import { Icon } from "./Icons";
@@ -144,6 +144,7 @@ export function TaskBoard({ save, d, subject, onToggle, dispatch, onGrade }: {
   const [tab, setTab] = useState<"quests" | "brief" | "notes">("quests");
   const due = subject.id === "neuro" ? dueGates(save, day) : [];
   const openNotes = save.notes.filter(n => !n.resolved && n.sid === subject.id && n.day <= day).length + due.length;
+  const counsel = QUOTES[(day - 1) % QUOTES.length];
   return (
     <section aria-label={`${subject.name} mission board`}>
       <div className="hud-card clip-notch p-4 sm:p-5">
@@ -179,6 +180,7 @@ export function TaskBoard({ save, d, subject, onToggle, dispatch, onGrade }: {
         </div>
       )}
 
+      <div className="mt-3 border-l-2 border-amberx/70 bg-amberx/5 px-3 py-2.5"><p className="font-tech text-[9px] tracking-[0.2em] text-amberx">GUIDANCE FROM KRISHNA</p><p className="mt-1 text-sm leading-relaxed text-steel">“{counsel.q}”</p><p className="mt-1 font-tech text-[9px] tracking-widest text-amberx/80">{counsel.by}</p></div>
       <div className="study-tabs" aria-label="Dossier views">{([['quests', 'Tasks'], ['brief', 'Night briefing'], ['notes', 'Recall & notes']] as const).map(([value, label]) => <button key={value} className={tab === value ? 'selected' : ''} onClick={() => setTab(value)} aria-pressed={tab === value}>{label}{value === 'notes' && openNotes > 0 && <small>{openNotes}</small>}</button>)}</div>
       {tab === "brief" && <DayBriefing subject={subject} day={day} />}
       {tab === "notes" && <RevisionQueue key={subject.id} save={save} subject={subject} dispatch={dispatch} onGrade={onGrade} />}

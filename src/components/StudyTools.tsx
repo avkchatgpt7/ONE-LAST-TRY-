@@ -1,5 +1,5 @@
 import { useState, type Dispatch } from "react";
-import { NIGHTS, SUBJECTS, TASK_INDEX, TOTAL_TASKS, type Brief, type Subject } from "../data";
+import { NIGHTS, SUBJECTS, TASK_INDEX, TOTAL_TASKS, QUOTES, type Brief, type Subject } from "../data";
 import { gateColour, taskBaseXp, type Action, type Save } from "../game/logic";
 import { Modal } from "./Overlays";
 import { Icon } from "./Icons";
@@ -10,11 +10,13 @@ export function BriefList({ items }: { items: Brief[] }) {
 }
 export function DayBriefing({ subject, day }: { subject: Subject; day: number }) {
   const plan = subject.days[day - 1];
+  const counsel = QUOTES[(day - 1) % QUOTES.length];
   return <div className="study-sheet rise-in">
     <p className="eyebrow">FIELD BRIEFING / DAY {String(day).padStart(2, "0")}</p>
     <h3>Daily subject overview</h3>
     <div className="brief-grouping-note"><Icon name="layers" size={15} /><p><strong>Main-task hierarchy.</strong> Each theory, practical, dissection, laboratory, slide, recall and assessment task is checked independently. Supporting subtopics and explanations stay nested under MORE INFO.</p></div>
     <BriefList items={plan.brief || []} />
+    <div className="mt-4 border-l-2 border-amberx/70 bg-amberx/5 px-3 py-3"><p className="font-tech text-[9px] tracking-[0.2em] text-amberx">KRISHNA GUIDANCE FOR TODAY</p><p className="mt-1 text-sm leading-relaxed text-steel">“{counsel.q}”</p><p className="mt-1 font-tech text-[9px] tracking-widest text-amberx/80">{counsel.by}</p></div>
     <details className="field-details"><summary>Subject protocol<Icon name="down" size={14} /></summary><BriefList items={subject.protocol || []} /></details>
     {day === NIGHTS && <details className="field-details"><summary>Final revision handoff<Icon name="down" size={14} /></summary><BriefList items={subject.handoff || []} /></details>}
   </div>;
@@ -44,7 +46,7 @@ export function RevisionQueue({ save, subject, dispatch, onGrade }: { save: Save
       const m = TASK_INDEX.get(id);
       if (m && mask !== 7) entries.push(`Neuroanatomy | Day ${m.day} | ${gateColour(mask)}\n${m.task.ref}. ${m.task.title}`);
     }
-    const url = URL.createObjectURL(new Blob([`JARVIS // OPERATION KURUKSHETRA\n45-day campaign revision handoff | 26 Dec 2026 - 8 Feb 2027\n\n${entries.join("\n\n") || "No entries recorded."}`], { type: "text/plain;charset=utf-8" }));
+    const url = URL.createObjectURL(new Blob([`JARVIS // OPERATION KURUKSHETRA\n42-day campaign revision handoff | 30 Dec 2026 - 9 Feb 2027\n\n${entries.join("\n\n") || "No entries recorded."}`], { type: "text/plain;charset=utf-8" }));
     const a = document.createElement("a"); a.href = url; a.download = "jarvis-kurukshetra-revision-handoff.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   return <div className="study-sheet rise-in">

@@ -143,3 +143,16 @@ body {
   .do-shake, .stamp-in, .flicker-in { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+
+/* IRON MAN / JARVIS holographic interface layer */
+:root{color-scheme:dark}
+body{background:radial-gradient(ellipse at 50% -18%,#103b69 0%,#07172c 34%,#030812 76%);background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.22;background-image:linear-gradient(rgba(74,174,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(74,174,255,.11) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 88%)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2;opacity:.13;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(103,201,255,.12) 4px,transparent 5px);mix-blend-mode:screen}
+.hud-card{background:linear-gradient(145deg,rgba(11,42,70,.76),rgba(5,15,31,.88));border:1px solid rgba(72,190,255,.38);box-shadow:inset 0 0 24px rgba(40,153,255,.07),0 0 18px rgba(0,132,255,.08),0 12px 36px rgba(0,0,0,.35);backdrop-filter:blur(14px)}
+.glow-text{text-shadow:0 0 8px #43baff,0 0 24px #168cffaa,0 0 54px #765dff66}
+.beam{background:conic-gradient(from 180deg at 50% -6%,transparent 40%,rgba(0,130,255,.08) 46%,rgba(63,209,255,.22) 50%,rgba(0,130,255,.08) 54%,transparent 60%);filter:blur(1px)}
+.rain{background-image:repeating-linear-gradient(99deg,transparent 0 58px,rgba(54,190,255,.09) 58px 59px)}
+.signal-pulse{animation:arcPulse 3s ease-in-out infinite}
+@keyframes arcPulse{0%,100%{filter:drop-shadow(0 0 8px #159dff) drop-shadow(0 0 20px #157bff66)}50%{filter:drop-shadow(0 0 17px #68e4ff) drop-shadow(0 0 34px #397dff)}}

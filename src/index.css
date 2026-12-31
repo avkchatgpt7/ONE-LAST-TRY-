@@ -156,3 +156,12 @@ body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2;opaci
 .rain{background-image:repeating-linear-gradient(99deg,transparent 0 58px,rgba(54,190,255,.09) 58px 59px)}
 .signal-pulse{animation:arcPulse 3s ease-in-out infinite}
 @keyframes arcPulse{0%,100%{filter:drop-shadow(0 0 8px #159dff) drop-shadow(0 0 20px #157bff66)}50%{filter:drop-shadow(0 0 17px #68e4ff) drop-shadow(0 0 34px #397dff)}}
+
+
+/* STARK INDUSTRIES // premium titanium + holographic glass finish */
+:root{--stark-cyan:#65e8ff;--stark-blue:#398cff;--stark-violet:#9b8cff;--stark-titanium:#d9e7f2;--stark-red:#ff5268}
+body{background-color:#030811;background-image:radial-gradient(ellipse at 50% -20%,rgba(22,95,151,.42),transparent 52%),radial-gradient(ellipse at 92% 38%,rgba(77,61,163,.12),transparent 34%),linear-gradient(145deg,#050b15,#030710 65%,#080b18)}
+.hud-card{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(17,42,65,.82),rgba(5,15,29,.92) 58%,rgba(10,13,31,.9));border-color:rgba(111,207,255,.3);box-shadow:inset 0 1px 0 rgba(220,245,255,.13),inset 0 0 32px rgba(37,148,220,.055),0 12px 40px rgba(0,0,0,.32)}
+.hud-card:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 0 42%,rgba(132,219,255,.035) 49%,transparent 57%);opacity:.8}
+.glow-text{text-shadow:0 0 10px rgba(75,193,255,.42),0 0 30px rgba(77,132,255,.2)}
+::selection{background:rgba(71,190,255,.32);color:#f5fcff}

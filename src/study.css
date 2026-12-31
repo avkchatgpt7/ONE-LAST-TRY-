@@ -16,3 +16,31 @@ button:not(:disabled),summary,a[href]{cursor:pointer}button:disabled{cursor:not-
 @media(max-width:640px){.modal-pad{padding:21px 18px}.sheet-header h2{font-size:30px}.sheet-header .eyebrow{font-size:8px}.modal-actions>*{flex-grow:1}.study-tabs{gap:16px}.study-tabs button{font-size:12px}.gate-options button{padding:11px}.brief-list dd,.sheet-intro{font-size:13.5px}.modal-actions .secondary-control{font-size:12px}.dialog-sheet{max-height:88svh}.study-sheet{padding:8px 2px}.pause-content{padding-block:26px}}
 .quest-bundle-label{display:inline-flex;align-items:center;gap:4px;font:9px/1.4 "Share Tech Mono",monospace;color:#8ec8e9;letter-spacing:.2px;background:#25465a55;border:1px solid #466c8555;padding:2px 5px;border-radius:2px}.quest-guide-copy{white-space:pre-line;overflow-wrap:anywhere}.quest-bundle-brief{padding:0 0 12px;margin-bottom:12px;border-bottom:1px solid #37546977}.quest-bundle-heading{display:flex;align-items:center;gap:7px;color:#9ed6f6;font:10px/1.5 "Share Tech Mono",monospace;letter-spacing:.9px}.quest-bundle-brief>p{font:12px/1.6 "Barlow",sans-serif;color:#9cb6ca;margin-top:5px}.board-grouping-note{display:flex;align-items:center;gap:6px;font:11px/1.4 "Barlow",sans-serif;color:#91b4cc;margin-top:9px}.dossier-grouping-intro{display:flex;align-items:center;gap:6px;font:12px/1.5 "Barlow",sans-serif;color:#8fa6ba;margin-top:7px}.brief-grouping-note,.gate-bundle-note{display:flex;align-items:flex-start;gap:9px;padding:11px 12px;background:#172c3977;border:1px solid #3d607b77;color:#abc6d9;border-radius:3px;margin:13px 0}.brief-grouping-note svg,.gate-bundle-note svg{flex-shrink:0;margin-top:2px;color:#7ac4f4}.brief-grouping-note p,.gate-bundle-note span{font:13px/1.6 "Barlow",sans-serif}.brief-grouping-note strong{font-weight:600;color:#d4e8f5}.gate-bundle-note{margin:15px 0}.gate-bundle-note span{font-size:12.5px}
 @media(max-width:540px){.dossier-grouping-intro{font-size:11px}.quest-bundle-label{font-size:8px;letter-spacing:0}.board-grouping-note{font-size:10px}.quest-bundle-heading{font-size:9px;letter-spacing:.6px}}
+
+/* IRON MAN / JARVIS holographic study surfaces */
+.dialog-sheet{border:1px solid rgba(66,190,255,.5);background:linear-gradient(145deg,rgba(8,34,58,.97),rgba(4,12,27,.98));box-shadow:0 0 0 1px #163c5b55,0 0 34px #007bff22,0 25px 90px #000b;backdrop-filter:blur(18px)}
+.sheet-header h2,.pause-content h2{color:#e4faff;text-shadow:0 0 16px #149dff44}
+.study-tabs{border-color:#1b557b}.study-tabs button.selected{color:#69e6ff}.study-tabs button.selected:after{background:linear-gradient(90deg,#4de5ff,#5a9cff,#9b83ff);box-shadow:0 0 10px #36cfff}
+.study-tabs small{color:#a99aff}
+.study-sheet h3{color:#dff7ff}
+.brief-list>div{border-color:#194563}.brief-list dt{color:#aeeaff}
+.primary-control{background:linear-gradient(110deg,#55e4ff,#438fff 65%,#806aff);border-color:#8cecff;color:#041222;box-shadow:0 0 14px #168fff33}
+.primary-control:hover{background:linear-gradient(110deg,#a5f8ff,#70baff 65%,#ad9aff)}
+.secondary-control{background:rgba(9,39,63,.8);border-color:#286b94;color:#c9f1ff}
+.secondary-control:hover{background:#10436a;border-color:#59dfff}
+.gate-options button{border-color:#1b5b82;background:linear-gradient(120deg,#0b2a46,#0a192d)}
+.gate-options button.passed{border-color:#4bcfff;background:#0c3851;box-shadow:inset 0 0 20px #0e9bd322}
+.gate-number{border-color:#327ca4;color:#82dfff}
+.passed .gate-number{color:#c1f7ff;border-color:#55dcff;box-shadow:0 0 10px #25caff55}
+.field-details{border-color:#1b557b}
+.field-details .brief-list{border-color:#2b8ab4}
+.recall-entry,.saved-note{border-color:#194563}
+.recall-entry:hover,.text-action,.queue-heading button{color:#6ee6ff}
+.recall-alert,.migration-note{background:#101f48;color:#c4c0ff;border-left-color:#8b7bff}
+.note-form textarea,.note-form select{background:#061526;border-color:#1d5c83;color:#e3f8ff}
+.note-form textarea:focus,.note-form select:focus{border-color:#56dcff;box-shadow:0 0 0 2px #21baff22}
+.hud-card{background:linear-gradient(145deg,rgba(9,42,68,.92),rgba(5,15,30,.96));border-color:#1c719b;box-shadow:inset 0 0 24px #087fc312,0 0 18px #007bff16}
+.quest-bundle-label{color:#8ceaff;background:#06395788;border-color:#2286ae88}
+.quest-bundle-brief{border-color:#1c5d80}.quest-bundle-heading{color:#83eaff}
+.brief-grouping-note,.gate-bundle-note{background:#092b43aa;border-color:#1b7194;color:#b9e8f8}
+.brief-grouping-note svg,.gate-bundle-note svg{color:#67e5ff}

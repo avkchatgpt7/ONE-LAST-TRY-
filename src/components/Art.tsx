@@ -4,9 +4,9 @@ import type { ReactNode } from "react";
 export function ArcReactor({ className = "" }: { className?: string }) {
   return <svg viewBox="0 0 64 64" className={className} fill="none" aria-hidden="true">
     <circle cx="32" cy="32" r="27" stroke="currentColor" strokeWidth="2.2" opacity=".55"/>
-    <circle cx="32" cy="32" r="20" stroke="#D9A441" strokeWidth="2"/>
+    <circle cx="32" cy="32" r="20" stroke="#67E8FF" strokeWidth="2"/>
     <circle cx="32" cy="32" r="13" stroke="currentColor" strokeWidth="2.5"/>
-    <path d="M32 6v10M32 48v10M6 32h10M48 32h10M13.6 13.6l7.1 7.1m22.6 22.6 7.1 7.1m0-36.8-7.1 7.1M20.7 43.3l-7.1 7.1" stroke="#D9A441" strokeWidth="2"/>
+    <path d="M32 6v10M32 48v10M6 32h10M48 32h10M13.6 13.6l7.1 7.1m22.6 22.6 7.1 7.1m0-36.8-7.1 7.1M20.7 43.3l-7.1 7.1" stroke="#67E8FF" strokeWidth="2"/>
     <path d="m32 20 4 8 8 4-8 4-4 8-4-8-8-4 8-4z" fill="currentColor"/>
   </svg>;
 }

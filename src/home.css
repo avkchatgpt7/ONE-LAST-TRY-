@@ -106,3 +106,39 @@
 .timeline-dates button.timeline-active{background:linear-gradient(#0d5c8770,#081c35aa);box-shadow:0 -2px #56e6ff,0 0 18px #078bd933}
 .timeline-dates .timeline-active span,.timeline-dates .timeline-active strong{color:#74eaff;text-shadow:0 0 12px #23baff55}
 .home-footer{background:#030914;border-color:#164362}
+
+
+/* STARK INDUSTRIES // executive command interface */
+.command-home{background:radial-gradient(ellipse at 76% 8%,rgba(21,83,133,.38),transparent 42%),linear-gradient(145deg,#060d18 0%,#071426 48%,#070b17 100%);color:#e5f1fb}
+.home-header{background:rgba(4,11,21,.78);border-bottom:1px solid rgba(89,177,226,.25);box-shadow:0 8px 34px rgba(0,0,0,.25)}
+.wayne-lockup{filter:drop-shadow(0 0 12px rgba(42,160,226,.12))}
+.wayne-wordmark{letter-spacing:3px;color:#eaf6ff}.wayne-wordmark>span{letter-spacing:3px;color:#7eabc8}
+.terminal-status{color:#8eabc0}.terminal-status i{background:#68eaff;box-shadow:0 0 10px #43dfff}
+.campaign-hero{background:radial-gradient(ellipse at 76% 34%,rgba(16,91,144,.55),transparent 42%),linear-gradient(110deg,#050c18,#08182b 55%,#090d1c)}
+.hero-shade{background:linear-gradient(90deg,rgba(2,8,17,.97) 0%,rgba(3,12,25,.82) 31%,rgba(4,17,32,.26) 62%,rgba(4,9,20,.06) 100%),linear-gradient(0deg,rgba(3,9,18,.82),transparent 28%)}
+.hero-kicker{color:#85dfff;letter-spacing:2.4px}
+.campaign-hero h1 span{color:#f0f7fc;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.campaign-hero h1 strong{background:linear-gradient(100deg,#d9faff 0%,#68dfff 24%,#4c9cff 62%,#a99aff 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 22px rgba(36,153,255,.22))}
+.deploy-button{background:linear-gradient(110deg,#b8f5ff 0%,#5edaff 24%,#438fff 72%,#806eff 100%);border:1px solid rgba(205,249,255,.75);box-shadow:0 8px 26px rgba(28,137,231,.2),inset 0 1px 0 rgba(255,255,255,.65);font-weight:700;letter-spacing:.35px}
+.deploy-button:hover{background:linear-gradient(110deg,#e1fcff,#83e7ff 28%,#70adff 75%,#a99aff);box-shadow:0 10px 32px rgba(37,153,255,.3)}
+.brief-button{border:1px solid rgba(117,181,220,.42);background:linear-gradient(135deg,rgba(13,36,58,.88),rgba(7,18,33,.88));box-shadow:inset 0 1px 0 rgba(220,245,255,.07)}
+.brief-button:hover{border-color:#75dfff;background:#102c48}
+.hero-edge{height:1px;background:linear-gradient(90deg,#4de4ff55,#3e8eff22 65%,transparent)}
+.hero-edge i{height:2px;background:#67e7ff;box-shadow:0 0 12px #37cfff}
+.section-heading h2,.timeline-heading h2{color:#e8f4fc;letter-spacing:.35px}
+.eyebrow{color:#75dfff;letter-spacing:2px}.mini-rule{background:#a99aff}
+.dossier-button{border:1px solid rgba(112,185,225,.25);background:linear-gradient(145deg,rgba(16,39,61,.9),rgba(5,15,28,.95) 72%);box-shadow:inset 0 1px 0 rgba(220,245,255,.08),0 12px 30px rgba(0,0,0,.22);border-radius:3px}
+.dossier-button:after{content:"";position:absolute;inset:1px;pointer-events:none;border:1px solid rgba(160,218,248,.035)}
+.dossier-button:hover{border-color:rgba(102,222,255,.78);box-shadow:0 0 0 1px rgba(75,199,255,.08),0 12px 34px rgba(0,111,190,.18),inset 0 0 28px rgba(48,170,235,.07)}
+.dossier-top{color:#68869d}.dossier-top span{color:#9fc1d8}
+.dossier-code{color:#8bdfff;letter-spacing:1.9px}
+.dossier-copy h3{color:#eaf5fb;letter-spacing:.15px}.dossier-scope{color:#91a9bc}
+.specimen-art{filter:drop-shadow(0 0 18px rgba(39,155,220,.12))}
+.specimen-grid{opacity:.34;background-image:linear-gradient(rgba(91,179,220,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(91,179,220,.13) 1px,transparent 1px)}
+.dossier-track{height:1px;background:rgba(105,185,222,.16)}.dossier-track>span{height:2px;box-shadow:0 0 9px var(--sector-color)}
+.timeline-heading>span{color:#7899b2}.timeline-dates{border-color:rgba(83,159,203,.22)}
+.timeline-dates button{border-color:rgba(83,159,203,.16)}
+.timeline-dates button.timeline-active{background:linear-gradient(180deg,rgba(26,107,153,.3),rgba(9,27,48,.3));box-shadow:0 -2px #69e7ff,0 0 24px rgba(30,151,216,.1)}
+.timeline-dates .timeline-active span,.timeline-dates .timeline-active strong{color:#9ceeff}
+.home-footer{background:rgba(3,8,16,.88);border-color:rgba(80,148,189,.2);color:#718da3}
+.home-footer button:hover{color:#8ceaff}

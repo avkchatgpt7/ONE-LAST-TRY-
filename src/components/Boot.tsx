@@ -51,6 +51,12 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
         <section className="campaign-hero" aria-label="JARVIS Operation Kurukshetra campaign">
           <img className="hero-art" src={watch} alt="A cinematic night skyline prepared for the Stark Industries command centre." fetchPriority="high" />
           <div className="hero-shade" />
+          <div className="stark-interface" aria-hidden="true">
+            <div className="stark-readout stark-readout-top"><span>STARK INDUSTRIES</span><b>LAB / 07</b><i>SECURE UPLINK</i></div>
+            <div className="stark-reticle"><span className="reticle-ring reticle-ring-a" /><span className="reticle-ring reticle-ring-b" /><span className="reticle-core" /><i className="reticle-cross reticle-cross-h" /><i className="reticle-cross reticle-cross-v" /><b>ARC REACTOR / ONLINE</b></div>
+            <div className="stark-telemetry"><span>POWER CORE</span><strong>98.7<span>%</span></strong><i><b /></i><small>OUTPUT NOMINAL</small><span className="telemetry-divider" /><span>NEURAL LINK</span><strong>ACTIVE</strong><small>J.A.R.V.I.S. // CONNECTED</small></div>
+            <div className="stark-corner-mark">MK / XLVII <span>—</span> FIELD SYSTEMS</div>
+          </div>
           <div className="hero-content home-width">
             <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> STARK INDUSTRIES / JARVIS COMMAND <span className="kicker-slash">/</span> OPERATION KURUKSHETRA</div>
             <h1 className="entrance enter-2"><span>JARVIS</span><strong>OPERATION KURUKSHETRA</strong></h1>

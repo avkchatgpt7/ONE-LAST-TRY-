@@ -36,7 +36,7 @@ export const QUOTES: { q: string; by: string }[] = [
  { q: "Lift yourself by your own effort. Do not become the voice that keeps you down.", by: "BHAGAVAD GITA · 6.5 (PARAPHRASED)" },
  { q: "A restless mind can be trained through practice and patient detachment. Begin again.", by: "BHAGAVAD GITA · 6.35 (PARAPHRASED)" },
  { q: "Do the duty in front of you with steadiness. Do not let fear of the result steal the work.", by: "BHAGAVAD GITA · 2.48 (PARAPHRASED)" },
- { q: "Do not fight all forty-two days at once. Face the next duty with a steady mind.", by: "KRISHNA'S COUNSEL · ORIGINAL" },
+ { q: "Do not fight all forty days at once. Face the next duty with a steady mind.", by: "KRISHNA'S COUNSEL · ORIGINAL" },
  { q: "A missed hour is not a ruined day. Return to the page; do not punish yourself with delay.", by: "KRISHNA'S COUNSEL · ORIGINAL" },
  { q: "Do not wait until you feel fearless. Let preparation be the answer you give to fear.", by: "KRISHNA'S COUNSEL · ORIGINAL" },
  { q: "You may rest without surrendering. Recover with intention, then return to your duty.", by: "KRISHNA'S COUNSEL · ORIGINAL" },

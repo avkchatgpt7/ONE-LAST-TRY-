@@ -1,4 +1,4 @@
-const CACHE = "jarvis-kurukshetra-42d-v2";
+const CACHE = "jarvis-kurukshetra-40d-v3";
 const CORE = ["./", "./index.html", "./sw.js", "./manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {

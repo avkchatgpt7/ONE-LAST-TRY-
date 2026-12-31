@@ -44,3 +44,28 @@ button:not(:disabled),summary,a[href]{cursor:pointer}button:disabled{cursor:not-
 .quest-bundle-brief{border-color:#1c5d80}.quest-bundle-heading{color:#83eaff}
 .brief-grouping-note,.gate-bundle-note{background:#092b43aa;border-color:#1b7194;color:#b9e8f8}
 .brief-grouping-note svg,.gate-bundle-note svg{color:#67e5ff}
+
+
+/* STARK INDUSTRIES // precision UI, titanium surfaces, controlled glow */
+.dialog-sheet{border:1px solid rgba(116,202,240,.42);border-radius:4px;background:linear-gradient(145deg,rgba(11,35,57,.98),rgba(4,12,25,.985) 70%,rgba(11,14,34,.98));box-shadow:inset 0 1px 0 rgba(229,249,255,.1),0 0 0 1px rgba(37,112,159,.12),0 28px 100px rgba(0,0,0,.65),0 0 44px rgba(0,126,207,.12)}
+.sheet-header h2,.pause-content h2{color:#eefaff;letter-spacing:.5px}
+.study-tabs{border-color:rgba(99,174,215,.24)}.study-tabs button{color:#8da9bd}.study-tabs button.selected{color:#9ceeff}.study-tabs button.selected:after{height:2px;background:linear-gradient(90deg,#65eaff,#438fff,#9b8cff);box-shadow:0 0 10px rgba(71,194,255,.3)}
+.study-sheet h3{color:#e5f6ff}.brief-list>div{border-color:rgba(87,155,194,.2)}.brief-list dt{color:#b7eaff}.brief-list dd,.sheet-intro,.field-details{color:#a9bdcd}
+.primary-control{background:linear-gradient(110deg,#b7f4ff,#5edaff 30%,#438fff 74%,#806eff);border:1px solid rgba(203,247,255,.72);color:#031322;box-shadow:0 5px 20px rgba(30,142,222,.16),inset 0 1px 0 rgba(255,255,255,.55)}
+.primary-control:hover{background:linear-gradient(110deg,#e5fdff,#8cecff 30%,#79b3ff 74%,#afa0ff)}
+.secondary-control{background:linear-gradient(135deg,rgba(17,43,65,.9),rgba(7,19,33,.92));border-color:rgba(112,179,216,.36);color:#c8e8f8}
+.secondary-control:hover{background:#12304a;border-color:#76dfff}
+.gate-options button{background:linear-gradient(135deg,rgba(13,42,64,.9),rgba(7,19,34,.95));border-color:rgba(87,169,211,.3)}
+.gate-options button:hover{border-color:rgba(106,218,255,.7)}
+.gate-options button.passed{border-color:#69dfff;background:linear-gradient(135deg,#0d3a54,#10264a);box-shadow:inset 0 0 22px rgba(20,163,219,.1)}
+.gate-number{border-color:#367a9d;color:#9beaff}
+.recall-entry,.saved-note{border-color:rgba(87,155,194,.2)}.recall-entry:hover,.text-action,.queue-heading button{color:#8beaff}
+.note-form textarea,.note-form select{background:rgba(3,14,27,.88);border-color:rgba(96,164,203,.34);color:#e6f8ff}
+.note-form textarea:focus,.note-form select:focus{border-color:#69dfff;box-shadow:0 0 0 2px rgba(43,182,239,.12)}
+.hud-card{border-color:rgba(109,196,234,.3);background:linear-gradient(145deg,rgba(13,42,65,.9),rgba(5,15,29,.96));box-shadow:inset 0 1px 0 rgba(225,248,255,.08),inset 0 0 24px rgba(0,139,207,.05),0 12px 34px rgba(0,0,0,.22)}
+.quest-bundle-label{color:#9beaff;background:rgba(9,64,91,.38);border-color:rgba(74,188,225,.35)}
+.quest-bundle-brief{border-color:rgba(93,169,207,.25)}.quest-bundle-heading{color:#9beaff}
+.brief-grouping-note,.gate-bundle-note{background:linear-gradient(135deg,rgba(9,42,62,.8),rgba(8,21,41,.8));border-color:rgba(94,174,213,.25);color:#c0e0ef}
+.brief-grouping-note svg,.gate-bundle-note svg{color:#78e7ff}
+.cloud-panel{border-color:rgba(111,198,236,.38);background:linear-gradient(145deg,#102b43,#071322 72%,#11132c);box-shadow:0 0 40px rgba(0,132,208,.13),0 25px 90px #000b}
+.cloud-panel input{background:#061322;border-color:#315c78}.cloud-actions button{border-color:#3b86ac;background:linear-gradient(120deg,#0d3b59,#132c52);color:#dffaff}

@@ -54,13 +54,13 @@ export default function Boot({ save, d, onStart, onPanel, onMute }: Props) {
           <div className="hero-content home-width">
             <div className="hero-kicker entrance enter-1"><span className="signal-stripes"><i /><i /><i /></span> STARK INDUSTRIES / JARVIS COMMAND <span className="kicker-slash">/</span> OPERATION KURUKSHETRA</div>
             <h1 className="entrance enter-2"><span>JARVIS</span><strong>OPERATION KURUKSHETRA</strong></h1>
-            <p className="hero-copy entrance enter-3">Forty-two days. Eight disciplines. One campaign.</p>
-            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2026-12-30">30 DEC 2026</time><span className="date-rule" /><time dateTime="2027-02-09">09 FEB 2027</time></div>
+            <p className="hero-copy entrance enter-3">Forty days. Eight disciplines. One campaign.</p>
+            <div className="mission-dates entrance enter-3"><Icon name="calendar" size={15} /><time dateTime="2027-01-01">01 JAN 2027</time><span className="date-rule" /><time dateTime="2027-02-09">09 FEB 2027</time></div>
             <div className="hero-actions entrance enter-4">
               <button className="deploy-button" onClick={() => onStart()}><Icon name="play" size={14} /><span>{resume ? "Resume" : "Initiate"} level {number(save.day)}</span><Icon className="deploy-arrow" name="arrow" size={17} /></button>
               <button className="brief-button" onClick={() => onPanel("briefing")}><Icon name="file" size={16} />Mission briefing</button>
             </div>
-            <div className="mt-5 max-w-xl border-l-2 border-amberx/70 bg-black/35 px-4 py-3 entrance enter-4"><p className="font-tech text-[9px] tracking-[0.2em] text-amberx">A WORD FROM KRISHNA</p><p className="mt-1 text-sm leading-relaxed text-steel">“{counsel.q}”</p><p className="mt-1 font-tech text-[9px] tracking-widest text-amberx/80">{counsel.by}</p></div>
+            <div className="mt-5 max-w-xl border-l-2 border-ice/70 bg-black/35 px-4 py-3 entrance enter-4"><p className="font-tech text-[9px] tracking-[0.2em] text-ice">A WORD FROM KRISHNA</p><p className="mt-1 text-sm leading-relaxed text-steel">“{counsel.q}”</p><p className="mt-1 font-tech text-[9px] tracking-widest text-ice/80">{counsel.by}</p></div>
           </div>
           <div className="hero-edge" aria-hidden><i /><i /><i /></div>
         </section>

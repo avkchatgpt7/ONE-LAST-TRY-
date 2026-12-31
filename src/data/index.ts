@@ -5,13 +5,13 @@ export * from "./types";
 export const SUBJECTS = RAW as unknown as Subject[];
 /** Subjects with scheduled quests on the selected campaign day. */
 export const activeSubjects = (day: number) => SUBJECTS.filter(subject => (subject.days[day - 1]?.tasks.length ?? 0) > 0);
-export const NIGHTS = 42;
-export const START = new Date(2026, 11, 30);
+export const NIGHTS = 40;
+export const START = new Date(2027, 0, 1);
 export const dateOf = (day: number) => new Date(START.getFullYear(), START.getMonth(), START.getDate() + day - 1);
 export const fmtDate = (d: Date) => d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }).toUpperCase().replace(/,/g, "");
 export function campaignClock(now = new Date()) {
   const a = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  const diff = Math.round((a - Date.UTC(2026, 11, 30)) / 86400000) + 1;
+  const diff = Math.round((a - Date.UTC(2027, 0, 1)) / 86400000) + 1;
   return { night: Math.min(NIGHTS, Math.max(1, diff)), phase: diff < 1 ? "pre" : diff > NIGHTS ? "post" : "live", tminus: 1 - diff };
 }
 export const XP: Record<Kind, number> = { theory: 100, practical: 150, lab: 150, slide: 80, exam: 250, drill: 90 };
@@ -64,8 +64,8 @@ export const RANKS: { xp: number; name: string }[] = [
  { xp: 0, name: "INITIATE" }, { xp: 1200, name: "FIELD ENGINEER" }, { xp: 3000, name: "ARC OPERATIVE" }, { xp: 6000, name: "TACTICAL SCHOLAR" }, { xp: 10500, name: "STARK PROTOTYPE" }, { xp: 17000, name: "IRON LEGION" }, { xp: 26000, name: "COMMANDER" }, { xp: 38000, name: "ARJUNA'S DISCIPLE" }, { xp: 54000, name: "KURUKSHETRA VETERAN" }, { xp: 78000, name: "THE VICTOR" },
 ];
 export function loadTone(load: string): { label: string; cls: string } {
- const l=load.toLowerCase(); if(l.includes("final")) return {label:"FINAL CAMPAIGN",cls:"text-[#F3C66A] border-[#F3C66A]/40 bg-[#F3C66A]/10"};
+ const l=load.toLowerCase(); if(l.includes("final")) return {label:"FINAL CAMPAIGN",cls:"text-[#9B83FF] border-[#9B83FF]/40 bg-[#9B83FF]/10"};
  if(l.includes("heavy")) return {label:"HEAVY",cls:"text-[#FF6A63] border-[#FF6A63]/40 bg-[#FF6A63]/10"};
  if(l.includes("light")) return {label:"LIGHT",cls:"text-[#C7D3E4] border-[#C7D3E4]/30 bg-[#C7D3E4]/5"};
- return {label:l.toUpperCase(),cls:"text-[#55C7FF] border-[#55C7FF]/40 bg-[#55C7FF]/10"};
+ return {label:l.toUpperCase(),cls:"text-[#65D9FF] border-[#65D9FF]/40 bg-[#65D9FF]/10"};
 }

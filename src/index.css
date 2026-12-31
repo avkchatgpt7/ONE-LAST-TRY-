@@ -7,14 +7,14 @@
   --color-abyss: #04070d;
   --color-panel: #0a1322;
   --color-panel2: #0e1b30;
-  --color-volt: #e05a4f;
+  --color-volt: #5a9cff;
   --color-ice: #65cfff;
   --color-steel: #c7d3e4;
   --color-dim: #7e90ab;
   --color-alarm: #ff6258;
   --color-toxin: #46e0a5;
-  --color-amberx: #e7b653;
-  --color-line: rgba(214, 166, 78, 0.19);
+  --color-amberx: #9b83ff;
+  --color-line: rgba(91, 156, 255, 0.22);
 }
 
 html { scroll-behavior: smooth; }
@@ -25,16 +25,16 @@ body {
   overscroll-behavior-y: none;
   -webkit-tap-highlight-color: transparent;
 }
-::selection { background: rgba(224, 90, 79, 0.35); color: #eaf4ff; }
+::selection { background: rgba(91, 156, 255, 0.35); color: #eaf4ff; }
 
 /* ── Gotham scrollbars ─────────────────────────── */
 * { scrollbar-width: thin; scrollbar-color: #17324f #060b14; }
 *::-webkit-scrollbar { width: 9px; height: 9px; }
 *::-webkit-scrollbar-track { background: #060b14; }
 *::-webkit-scrollbar-thumb { background: #17324f; border-radius: 6px; border: 2px solid #060b14; }
-*::-webkit-scrollbar-thumb:hover { background: #e05a4f; }
+*::-webkit-scrollbar-thumb:hover { background: #9b83ff; }
 
-:focus-visible { outline: 2px solid #e05a4f; outline-offset: 2px; border-radius: 4px; }
+:focus-visible { outline: 2px solid #65d9ff; outline-offset: 2px; border-radius: 4px; }
 
 /* ── Atmosphere layers ─────────────────────────── */
 .rain {

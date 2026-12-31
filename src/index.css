@@ -165,3 +165,8 @@ body{background-color:#030811;background-image:radial-gradient(ellipse at 50% -2
 .hud-card:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 0 42%,rgba(132,219,255,.035) 49%,transparent 57%);opacity:.8}
 .glow-text{text-shadow:0 0 10px rgba(75,193,255,.42),0 0 30px rgba(77,132,255,.2)}
 ::selection{background:rgba(71,190,255,.32);color:#f5fcff}
+
+
+/* STARK WORKSPACE // cool titanium finish */
+:root{--color-volt:#55baff;--color-ice:#73eaff;--color-amberx:#9b8cff;--color-line:rgba(91,190,235,.22)}
+button:focus-visible,a:focus-visible{outline-color:#73eaff}

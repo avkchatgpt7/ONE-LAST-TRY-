@@ -2,7 +2,72 @@ import RAW from "./kurukshetraPlan.json";
 import type { Kind, Subject } from "./types";
 
 export * from "./types";
-export const SUBJECTS = RAW as unknown as Subject[];
+const SOURCE_SUBJECTS = RAW as unknown as Subject[];
+
+// Keep neuroanatomy pins grouped by region/day instead of turning every
+// structure into a separate checkbox. Topic and slide entries stay intact.
+function arrangeNeuroDay(day: any, dayIndex: number) {
+  if (dayIndex >= 25 || !day.tasks?.length) return day;
+  const topicTasks = day.tasks.filter((t: any) =>
+    /^\d+\.\s/.test(t.title) && !/^Recall:/i.test(t.title)
+  );
+  const recallTasks = day.tasks.filter((t: any) => /^Recall:/i.test(t.title));
+  const pinItems = day.tasks.filter((t: any) =>
+    !/^Topics?:$/i.test(t.title) &&
+    !/^Pins?(?:\/slides?)?:?$/i.test(t.title) &&
+    !/^Recall:/i.test(t.title) &&
+    !/^\d+\.\s/.test(t.title) &&
+    !/^Slides?:/i.test(t.title) &&
+    !/^Slide\s/i.test(t.title)
+  );
+  const slideItems = day.tasks.filter((t: any) =>
+    /^Slides?:/i.test(t.title) || /^Slide\s/i.test(t.title)
+  );
+  const grouped: any[] = [...topicTasks];
+  if (pinItems.length) {
+    grouped.push({
+      id: `ult27-neuro-${dayIndex + 1}-pins-group`,
+      ref: `NEURO-${dayIndex + 1}-PINS`,
+      title: "Pins: identify all listed structures",
+      guide: pinItems.map((t: any) => t.title.replace(/^Pins?:\s*/i, "")).join(" • "),
+      kind: "practical",
+      sourceRefs: [...new Set(pinItems.flatMap((t: any) => t.sourceRefs ?? []))],
+    });
+  }
+  if (slideItems.length) {
+    grouped.push({
+      id: `ult27-neuro-${dayIndex + 1}-slides-group`,
+      ref: `NEURO-${dayIndex + 1}-SLIDES`,
+      title: "Slides: identify all listed histology slides",
+      guide: slideItems.map((t: any) => t.title).join(" • "),
+      kind: "slide",
+      sourceRefs: [...new Set(slideItems.flatMap((t: any) => t.sourceRefs ?? []))],
+    });
+  }
+  grouped.push(...recallTasks);
+  return { ...day, tasks: grouped };
+}
+
+function arrangeSocialDay(day: any, dayIndex: number) {
+  if (!day.tasks?.length) return day;
+  const topics = day.tasks.filter((t: any) => /^\[\s*\]\s*\d+\.\s/.test(t.title));
+  const sourceRefs = [...new Set(day.tasks.flatMap((t: any) => t.sourceRefs ?? []))];
+  const recall = {
+    id: `ult27-social-${dayIndex + 1}-recall`,
+    ref: `SOCIAL-${dayIndex + 1}-RECALL`,
+    title: "Recall",
+    guide: "Recall today's original topic names and key points with notes closed.",
+    kind: "drill",
+    sourceRefs,
+  };
+  return { ...day, tasks: [...topics, recall] };
+}
+
+export const SUBJECTS: Subject[] = SOURCE_SUBJECTS.map(subject => {
+  if (subject.id === "neuro") return { ...subject, days: subject.days.map(arrangeNeuroDay) };
+  if (subject.id === "social") return { ...subject, days: subject.days.map(arrangeSocialDay) };
+  return subject;
+});
 /** Subjects with scheduled quests on the selected campaign day. */
 export const activeSubjects = (day: number) => SUBJECTS.filter(subject => (subject.days[day - 1]?.tasks.length ?? 0) > 0);
 export const NIGHTS = 40;

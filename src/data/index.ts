@@ -16,6 +16,7 @@ function arrangeNeuroDay(day: any, dayIndex: number) {
     !/^Topics?:$/i.test(t.title) &&
     !/^Pins?(?:\/slides?)?:?$/i.test(t.title) &&
     !/^Recall:/i.test(t.title) &&
+    !/^All days:/i.test(t.title) &&
     !/^\d+\.\s/.test(t.title) &&
     !/^Slides?:/i.test(t.title) &&
     !/^Slide\s/i.test(t.title)

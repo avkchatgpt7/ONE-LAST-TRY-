@@ -64,9 +64,31 @@ function arrangeSocialDay(day: any, dayIndex: number) {
   return { ...day, tasks: [...topics, recall] };
 }
 
+function singleTaskDay(day: any, dayIndex: number, title: string, activeDays: number[]) {
+  const campaignDay = dayIndex + 1;
+  const active = activeDays.includes(campaignDay);
+  return {
+    ...day,
+    tasks: active ? [{
+      id: `ult27-${title.toLowerCase().replace(/\s+/g, "-")}-day-${campaignDay}`,
+      ref: `ULT27-${title.toUpperCase().replace(/\s+/g, "-")}-D${campaignDay}`,
+      title,
+      guide: title,
+      kind: "theory" as const,
+    }] : [],
+  };
+}
+
 export const SUBJECTS: Subject[] = SOURCE_SUBJECTS.map(subject => {
   if (subject.id === "neuro") return { ...subject, days: subject.days.map(arrangeNeuroDay) };
-  if (subject.id === "social") return { ...subject, days: subject.days.map(arrangeSocialDay) };
+  if (subject.id === "bg") return {
+    ...subject,
+    days: subject.days.map((day, i) => singleTaskDay(day, i, "Learn Bulgarian", [2, 3])),
+  };
+  if (subject.id === "social") return {
+    ...subject,
+    days: subject.days.map((day, i) => singleTaskDay(day, i, "Learn Social Medicine", [4, 5, 6])),
+  };
   return subject;
 });
 /** Subjects with scheduled quests on the selected campaign day. */
